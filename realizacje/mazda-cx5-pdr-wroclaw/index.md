@@ -7,9 +7,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mazda CX-5
 - Uszkodzenie / element karoserii: Głębokie wgniecenie prawego przedniego błotnika i przetłoczenia nad nadkolem
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiła Mazda CX-5 z głębokim wgnieceniem prawego przedniego błotnika. Uszkodzenie obejmowało również charakterystyczne przetłoczenie nad nadkolem, co znacznie zwiększało stopień trudności naprawy.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 4 godz.
+- Koszt naprawy: 600 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 W przypadku tego rodzaju deformacji samo wyrównanie powierzchni blachy nie wystarcza. Konieczne jest precyzyjne odtworzenie linii nadwozia, zachowanie właściwego profilu błotnika oraz przywrócenie naturalnego przebiegu refleksów świetlnych na lakierze.
 

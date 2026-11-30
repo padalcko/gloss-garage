@@ -7,9 +7,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz V-Class
 - Uszkodzenie / element karoserii: Miejscowe wgniecenie w obrębie przetłoczenia karoserii
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage trafił Mercedes-Benz Klasy V z miejscowym wgnieceniem w obrębie przetłoczenia karoserii.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 1 godz.
+- Koszt naprawy: 300 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 Uszkodzenia w takich miejscach wymagają szczególnej precyzji. Przywrócenie pierwotnego kształtu elementu wymaga nie tylko usunięcia wgniecenia, ale również dokładnego odtworzenia fabrycznej linii nadwozia.
 

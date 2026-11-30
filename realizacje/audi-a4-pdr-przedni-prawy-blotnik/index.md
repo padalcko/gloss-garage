@@ -7,9 +7,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Audi A4
 - Uszkodzenie / element karoserii: Wgniecenie prawego przedniego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 W czarnym Audi A4 usunęliśmy wgniecenie na prawym przednim błotniku metodą PDR. Naprawa w Gloss Garage pozwoliła przywrócić kształt powierzchni bez klasycznego szpachlowania i lakierowania.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 ## Problem: wgniecenie przedniego błotnika
 

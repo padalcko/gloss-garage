@@ -10,14 +10,34 @@ IMAGES={v['file']:v for row in IMAGE_ROWS for v in row['variants']}
 VARIANTS={(row['slug'],row['number']):row['variants'] for row in IMAGE_ROWS}
 E=lambda s:html.escape(s,quote=True)
 def publication(row,lang):
- value=row.get('published')
+ value=row.get('publicationDate',row.get('published'))
  if not value:return ''
  date.fromisoformat(value)
  label='Data publikacji' if lang=='pl' else 'Дата публикации'
  return f'<p class="case-date">{label}: <time datetime="{value}">{date.fromisoformat(value):%d.%m.%Y}</time></p>'
-def author(lang):
+def author(row,lang):
  role='Mistrz PDR | Gloss Garage' if lang=='pl' else 'Мастер PDR | Gloss Garage'
- return f'<div class="container case-author"><p><strong>Serhii Zadorozhnii</strong></p><p>{role}</p></div>'
+ return f'<div class="container case-author"><p><strong>{E(row.get("author","Serhii Zadorozhnii"))}</strong></p><p>{role}</p></div>'
+def repair_values(row,lang):
+ minutes=row.get('repairDurationMinutes')
+ cost=row.get('repairCostPLN')
+ duration='—' if minutes is None else (f'{minutes // 60} godz.' if lang=='pl' else f'{minutes // 60} часа' if minutes // 60 in (3,4) else f'{minutes // 60} час') if minutes % 60==0 else f'{minutes} '+('min' if lang=='pl' else 'мин')
+ return duration, '—' if cost is None else f'{cost} zł'
+def repair_card(row,lang):
+ duration,cost=repair_values(row,lang)
+ labels=('Czas naprawy','Koszt naprawy') if lang=='pl' else ('Время ремонта','Стоимость ремонта')
+ icons=("<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>","<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 10h18M6 6V4h13\"/></svg>")
+ return '<div class="case-facts case-facts--card">'+''.join(f'<div class="case-fact">{icon}<span class="case-fact__text"><span class="case-fact__label">{label}</span><strong>{value}</strong></span></div>' for icon,label,value in zip(icons,labels,(duration,cost)))+'</div>'
+def repair_detail(row,lang,home):
+ duration,cost=repair_values(row,lang)
+ labels=('Czas naprawy','Koszt naprawy','Technologia','Lakierowanie') if lang=='pl' else ('Время ремонта','Стоимость ремонта','Технология','Покраска')
+ values=(duration,cost,'PDR','Nie' if lang=='pl' else 'Нет')
+ title='Szczegóły realizacji' if lang=='pl' else 'Детали выполненной работы'
+ body=f'<section class="container case-repair"><h2>{title}</h2><dl class="case-facts case-facts--detail">'+''.join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label,value in zip(labels,values))+'</dl>'
+ if row.get('repairCostPLN') is not None:
+  explanation='Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.' if lang=='pl' else 'Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта.'
+  body+=f'<p>{explanation} <a href="{home}#contact">'+('Wyślij zdjęcia do wyceny' if lang=='pl' else 'Отправить фотографии для оценки')+'</a></p>'
+ return body+'</section>'
 def card_description(row,lang):
  damage=row[lang]['damage'].rstrip('. ')
  repair='Naprawa metodą PDR bez lakierowania.' if lang=='pl' else 'Ремонт методом PDR без покраски.'
@@ -75,28 +95,29 @@ for lang in COPY:
   breadcrumb='<nav class="container case-breadcrumbs" aria-label="'+c['crumb']+'"><ol>'+''.join(f'<li><a href="{u.removeprefix(BASE)}">{E(t)}</a></li>' if i<len(crumbs)-1 else f'<li aria-current="page">{E(t)}</li>' for i,(t,u) in enumerate(crumbs))+'</ol></nav>'
   schema={'@context':'https://schema.org','@graph':[{'@type':'WebPage','@id':url+'#webpage','url':url,'name':d['title'],'description':d['description'],'inLanguage':lang,'isPartOf':{'@id':BASE+'/#website'},'publisher':{'@id':BASE+'/#business'},'about':[{'@id':BASE+'/#business'},{'@id':BASE+home+'#pdr-service'}],'primaryImageOfPage':{'@type':'ImageObject','url':og},'breadcrumb':{'@id':url+'#breadcrumbs'}},{'@type':'BreadcrumbList','@id':url+'#breadcrumbs','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':u} for i,(t,u) in enumerate(crumbs)]}]}
   if slug:
-   person={'@type':'Person','name':'Serhii Zadorozhnii','jobTitle':'Mistrz PDR' if lang=='pl' else 'Мастер PDR','worksFor':{'@id':BASE+'/#business'}}
-   dates={key:DATA[slug][key] for key in ('published','modified') if DATA[slug].get(key)}
-   dates={('datePublished' if key=='published' else 'dateModified'):value for key,value in dates.items()}
+   person={'@type':'Person','name':DATA[slug].get('author','Serhii Zadorozhnii'),'jobTitle':'Mistrz PDR' if lang=='pl' else 'Мастер PDR','worksFor':{'@id':BASE+'/#business'}}
+   dates={key:DATA[slug][key] for key in ('publicationDate','modified') if DATA[slug].get(key)}
+   dates={('datePublished' if key=='publicationDate' else 'dateModified'):value for key,value in dates.items()}
    if DATA[slug].get('article'):
     schema['@graph'].append({'@type':'Article','@id':url+'#article','headline':d['h1'],'description':d['description'],'inLanguage':lang,'mainEntityOfPage':{'@id':url+'#webpage'},'author':person,'publisher':{'@id':BASE+'/#business'},'image':[BASE+'/'+VARIANTS[(slug,n)][-1]['file'] for n in range(1,len(d['alts'])+1)],**dates})
    else:schema['@graph'][0].update(author=person,**dates)
   body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+('Wrocław i okolice' if lang=='pl' else 'Вроцлав и окрестности')+f'</p><h1>{E(d["h1"])}</h1>'+(publication(DATA[slug],lang) if slug else '')+f'<p class="case-lead">{E(d["lead"])}</p></div></section>'
   if slug:
    if d.get('intro'):body+='<div class="container case-copy">'+paragraphs(d['intro'])+'</div>'
+   body+=repair_detail(DATA[slug],lang,home)
    body+=f'<section class="section gallery"><div class="container"><h2>{c["gallery"]}</h2><div class="case-gallery">'+''.join('<figure>'+photo(slug,n,lang)+f'<figcaption>{E(d.get("captions",d["alts"])[n-1])}</figcaption></figure>' for n,alt in enumerate(d['alts'],1))+'</div></div></section>'
    body+='<div class="section"><div class="container case-copy">'+''.join(f'<section><h2>{E(h)}</h2>{paragraphs(p)}</section>' for h,p in d['sections'])+'</div></div>'
-   body+=author(lang)
+   body+=author(DATA[slug],lang)
   else:
    body+='<section class="section gallery" aria-label="'+c['label']+'"><div class="container case-cards">'
    # Confirmed first-commit dates sort newest first; undated drafts follow dated work.
-   ordered=sorted(reversed(list(DATA.items())),key=lambda item:item[1].get('published',''),reverse=True)
+   ordered=sorted(reversed(list(DATA.items())),key=lambda item:item[1].get('publicationDate',''),reverse=True)
    for i,(s,car) in enumerate(ordered):
     img=photo(s,car.get('cover',1),lang,True)
     if not i:img=img.replace('loading="lazy"','loading="eager"')
     if i:img=img.replace('loading="eager"','loading="lazy"')
     model=car[lang].get('card_model',car['car'])
-    body+=f'<article class="card case-card">{img}<div class="case-card__date">{publication(car,lang)}</div><h2>{E(model)}</h2><p class="case-card__description">{E(card_description(car,lang))}</p><p class="case-tag">{c["tag"]}</p><a class="btn btn--black" href="{route(lang,s)}" aria-label="{E(car[lang].get("card_read",c["read"]))}: {E(model)}">{E(car[lang].get("card_read",c["read"]))}</a></article>'
+    body+=f'<article class="card case-card">{img}<div class="case-card__date">{publication(car,lang)}</div><h2>{E(model)}</h2><p class="case-card__description">{E(card_description(car,lang))}</p>{repair_card(car,lang)}<p class="case-tag">{c["tag"]}</p><a class="btn btn--black" href="{route(lang,s)}" aria-label="{E(car[lang].get("card_read",c["read"]))}: {E(model)}">{E(car[lang].get("card_read",c["read"]))}</a></article>'
    body+='</div></section>'
   body+=f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(d.get("cta",c["cta"]))}</h2><p>{E(d.get("cta_text",c["cta_text"]))}</p><div class="case-actions"><a class="btn btn--red" href="https://wa.me/380667835184" target="_blank" rel="noopener noreferrer">{E(d.get("whatsapp",c["whatsapp"]))}</a><a class="btn btn--outline" href="{home}#contact">{c["contact"]}</a></div>'
   if not slug:body+=f'<nav class="case-links" aria-label="{c["label"]}"><a href="{route(lang)}">{c["back"]}</a><a href="{home}#pdr">{c["service"]}</a></nav>'

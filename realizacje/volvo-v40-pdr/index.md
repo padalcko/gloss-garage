@@ -7,9 +7,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volvo V40
 - Uszkodzenie / element karoserii: Rozległa deformacja lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło Volvo V40 z rozległym uszkodzeniem lewego tylnego błotnika. Deformacja obejmowała znaczną część powierzchni elementu, w tym okolice nadkola oraz charakterystyczne przetłoczenia karoserii.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 3 godz.
+- Koszt naprawy: 800 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 Tego rodzaju uszkodzenia wymagają dużej precyzji, doświadczenia oraz odpowiedniej kontroli naprężeń blachy. Szczególnie istotne jest zachowanie prawidłowego profilu nadkola i odtworzenie oryginalnych linii nadwozia.
 

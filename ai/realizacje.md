@@ -22,6 +22,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/).
 
+Czas naprawy: 40 min. Koszt naprawy: 300 zł.
+
 ## BMW M5 G90
 
 Problem: Wgniecenie lewego tylnego błotnika.
@@ -30,6 +32,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/).
 
+Czas naprawy: 20 min. Koszt naprawy: 100 zł.
+
 ## BMW X4
 
 Problem: Miejscowe wgniecenia karoserii.
@@ -37,6 +41,8 @@ Problem: Miejscowe wgniecenia karoserii.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/).
+
+Czas naprawy: 1 godz.. Koszt naprawy: 400 zł.
 
 ## Mazda CX-5
 
@@ -54,6 +60,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/).
 
+Czas naprawy: 4 godz.. Koszt naprawy: 600 zł.
+
 ## Mercedes-Benz EQS
 
 Problem: Miejscowe deformacje karoserii w okolicy tylnego błotnika.
@@ -61,6 +69,8 @@ Problem: Miejscowe deformacje karoserii w okolicy tylnego błotnika.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/).
+
+Czas naprawy: 30 min. Koszt naprawy: 300 zł.
 
 ## Mercedes-Benz GLE
 
@@ -77,6 +87,8 @@ Problem: Miejscowe wgniecenie w obrębie przetłoczenia karoserii.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/).
+
+Czas naprawy: 1 godz.. Koszt naprawy: 300 zł.
 
 ## Toyota Corolla
 
@@ -101,3 +113,5 @@ Problem: Rozległa deformacja lewego tylnego błotnika.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-v40-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/).
+
+Czas naprawy: 3 godz.. Koszt naprawy: 800 zł.

@@ -1,7 +1,8 @@
 {
   "audi-a4-pdr-przedni-prawy-blotnik": {
-    "published": "2026-10-05",
+    "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Audi A4",
     "pl": {
       "title": "Audi A4 — naprawa prawego błotnika PDR | Gloss Garage",
@@ -35,8 +36,9 @@
     }
   },
   "toyota-corolla-pdr-prawe-przednie-drzwi": {
-    "published": "2026-10-05",
+    "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Toyota Corolla",
     "pl": {
       "title": "Toyota Corolla — drzwi pod lampą PDR | Gloss Garage",
@@ -70,8 +72,9 @@
     }
   },
   "volkswagen-tiguan-pdr-prawy-tylny-blotnik": {
-    "published": "2026-10-05",
+    "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Volkswagen Tiguan",
     "pl": {
       "title": "Volkswagen Tiguan — tylny błotnik bez szpachli | Gloss Garage",
@@ -105,8 +108,9 @@
     }
   },
   "mazda-cx5-pdr-przedni-prawy-blotnik": {
-    "published": "2026-10-26",
+    "publicationDate": "2026-10-26",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Mazda CX-5",
     "cover": 4,
     "pl": {
@@ -161,8 +165,11 @@
     }
   },
   "audi-q8-usuwanie-wgniecenia-maski-pdr": {
-    "published": "2026-11-03",
+    "repairDurationMinutes": 40,
+    "repairCostPLN": 300,
+    "publicationDate": "2026-11-03",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Audi Q8",
     "cover": 2,
     "article": true,
@@ -266,8 +273,11 @@
     }
   },
   "bmw-m5-g90-pdr-wroclaw": {
-    "published": "2026-11-24",
+    "repairDurationMinutes": 20,
+    "repairCostPLN": 100,
+    "publicationDate": "2026-11-24",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "BMW M5 G90",
     "cover": 2,
     "article": true,
@@ -306,8 +316,11 @@
     }
   },
   "mercedes-benz-v-class-pdr-wroclaw": {
-    "published": "2026-11-24",
+    "repairDurationMinutes": 60,
+    "repairCostPLN": 300,
+    "publicationDate": "2026-11-24",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Mercedes-Benz V-Class",
     "cover": 2,
     "article": true,
@@ -347,8 +360,11 @@
     }
   },
   "mazda-cx5-pdr-wroclaw": {
-    "published": "2026-11-24",
+    "repairDurationMinutes": 240,
+    "repairCostPLN": 600,
+    "publicationDate": "2026-11-24",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Mazda CX-5",
     "cover": 5,
     "article": true,
@@ -394,8 +410,11 @@
     }
   },
   "volvo-v40-pdr": {
-    "published": "2026-11-24",
+    "repairDurationMinutes": 180,
+    "repairCostPLN": 800,
+    "publicationDate": "2026-11-24",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Volvo V40",
     "cover": 3,
     "article": true,
@@ -439,8 +458,9 @@
     }
   },
   "mercedes-benz-gle-pdr-wroclaw": {
-    "published": "2026-11-24",
+    "publicationDate": "2026-11-24",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Mercedes-Benz GLE",
     "cover": 2,
     "article": true,
@@ -478,8 +498,11 @@
     }
   },
   "bmw-x4-pdr-wroclaw": {
-    "published": "2026-11-30",
+    "repairDurationMinutes": 60,
+    "repairCostPLN": 400,
+    "publicationDate": "2026-11-30",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "BMW X4",
     "cover": 2,
     "article": true,
@@ -523,8 +546,11 @@
     }
   },
   "mercedes-benz-eqs-pdr-wroclaw": {
-    "published": "2026-11-30",
+    "repairDurationMinutes": 30,
+    "repairCostPLN": 300,
+    "publicationDate": "2026-11-30",
     "modified": "2026-11-30",
+    "author": "Serhii Zadorozhnii",
     "car": "Mercedes-Benz EQS",
     "cover": 4,
     "article": true,

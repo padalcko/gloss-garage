@@ -7,9 +7,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW X4
 - Uszkodzenie / element karoserii: Miejscowe wgniecenia karoserii
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami karoserii. Uszkodzenia powodowały widoczne zniekształcenia powierzchni, szczególnie dobrze widoczne w świetle specjalistycznej lampy PDR.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 1 godz.
+- Koszt naprawy: 400 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 ## Na czym polegała naprawa BMW X4?
 

@@ -7,9 +7,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz EQS
 - Uszkodzenie / element karoserii: Miejscowe deformacje karoserii w okolicy tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniecenia mogą negatywnie wpływać na wygląd nadwozia. Do serwisu Gloss Garage we Wrocławiu trafił egzemplarz z miejscowymi deformacjami karoserii.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 30 min
+- Koszt naprawy: 300 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 ## Naprawa karoserii metodą PDR
 

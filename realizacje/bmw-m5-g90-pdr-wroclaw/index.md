@@ -7,9 +7,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW M5 G90
 - Uszkodzenie / element karoserii: Wgniecenie lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW M5 generacji G90 z wgnieceniem na lewym tylnym błotniku, w okolicy nadkola.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 20 min
+- Koszt naprawy: 100 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 Uszkodzenie znajdowało się w pobliżu charakterystycznego przetłoczenia karoserii. Naprawa takiego elementu wymaga precyzji, doświadczenia oraz odpowiedniej kontroli powierzchni za pomocą specjalistycznego oświetlenia PDR.
 

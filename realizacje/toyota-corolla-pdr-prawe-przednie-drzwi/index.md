@@ -7,9 +7,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Toyota Corolla
 - Uszkodzenie / element karoserii: Wgniecenie prawych przednich drzwi
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Biała Toyota Corolla trafiła do Gloss Garage z wgnieceniem na prawych przednich drzwiach. Wykonaliśmy naprawę metodą PDR. Zdjęcia z lampą pokazują, jak można oceniać geometrię powierzchni podczas takiej pracy.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 ## Problem: wgniecenie drzwi
 

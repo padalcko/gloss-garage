@@ -212,6 +212,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/).
 
+Czas naprawy: 40 min. Koszt naprawy: 300 zł.
+
 ## BMW M5 G90
 
 Problem: Wgniecenie lewego tylnego błotnika.
@@ -220,6 +222,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/).
 
+Czas naprawy: 20 min. Koszt naprawy: 100 zł.
+
 ## BMW X4
 
 Problem: Miejscowe wgniecenia karoserii.
@@ -227,6 +231,8 @@ Problem: Miejscowe wgniecenia karoserii.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/).
+
+Czas naprawy: 1 godz.. Koszt naprawy: 400 zł.
 
 ## Mazda CX-5
 
@@ -244,6 +250,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/).
 
+Czas naprawy: 4 godz.. Koszt naprawy: 600 zł.
+
 ## Mercedes-Benz EQS
 
 Problem: Miejscowe deformacje karoserii w okolicy tylnego błotnika.
@@ -251,6 +259,8 @@ Problem: Miejscowe deformacje karoserii w okolicy tylnego błotnika.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/).
+
+Czas naprawy: 30 min. Koszt naprawy: 300 zł.
 
 ## Mercedes-Benz GLE
 
@@ -267,6 +277,8 @@ Problem: Miejscowe wgniecenie w obrębie przetłoczenia karoserii.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/).
+
+Czas naprawy: 1 godz.. Koszt naprawy: 300 zł.
 
 ## Toyota Corolla
 
@@ -292,6 +304,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-v40-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/).
 
+Czas naprawy: 3 godz.. Koszt naprawy: 800 zł.
+
 
 # Audi A4 — prawy przedni błotnik bez lakierowania
 
@@ -302,9 +316,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Audi A4
 - Uszkodzenie / element karoserii: Wgniecenie prawego przedniego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 W czarnym Audi A4 usunęliśmy wgniecenie na prawym przednim błotniku metodą PDR. Naprawa w Gloss Garage pozwoliła przywrócić kształt powierzchni bez klasycznego szpachlowania i lakierowania.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 ## Problem: wgniecenie przedniego błotnika
 
@@ -356,9 +378,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Audi Q8
 - Uszkodzenie / element karoserii: Wgniecenie maski
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria maski.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 40 min
+- Koszt naprawy: 300 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 ## Wgniecenie maski Audi Q8 – na czym polegał problem?
 
@@ -443,9 +475,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW M5 G90
 - Uszkodzenie / element karoserii: Wgniecenie lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW M5 generacji G90 z wgnieceniem na lewym tylnym błotniku, w okolicy nadkola.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 20 min
+- Koszt naprawy: 100 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 Uszkodzenie znajdowało się w pobliżu charakterystycznego przetłoczenia karoserii. Naprawa takiego elementu wymaga precyzji, doświadczenia oraz odpowiedniej kontroli powierzchni za pomocą specjalistycznego oświetlenia PDR.
 
@@ -484,9 +526,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW X4
 - Uszkodzenie / element karoserii: Miejscowe wgniecenia karoserii
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami karoserii. Uszkodzenia powodowały widoczne zniekształcenia powierzchni, szczególnie dobrze widoczne w świetle specjalistycznej lampy PDR.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 1 godz.
+- Koszt naprawy: 400 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 ## Na czym polegała naprawa BMW X4?
 
@@ -529,9 +581,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mazda CX-5
 - Uszkodzenie / element karoserii: Wgniecenie przedniego prawego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage trafiła Mazda CX-5 z uszkodzonym przednim prawym błotnikiem. Na powierzchni elementu znajdowało się wyraźne wgniecenie, które zaburzało fabryczną linię nadwozia.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 ## Naprawa metodą PDR
 
@@ -579,9 +639,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mazda CX-5
 - Uszkodzenie / element karoserii: Głębokie wgniecenie prawego przedniego błotnika i przetłoczenia nad nadkolem
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiła Mazda CX-5 z głębokim wgnieceniem prawego przedniego błotnika. Uszkodzenie obejmowało również charakterystyczne przetłoczenie nad nadkolem, co znacznie zwiększało stopień trudności naprawy.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 4 godz.
+- Koszt naprawy: 600 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 W przypadku tego rodzaju deformacji samo wyrównanie powierzchni blachy nie wystarcza. Konieczne jest precyzyjne odtworzenie linii nadwozia, zachowanie właściwego profilu błotnika oraz przywrócenie naturalnego przebiegu refleksów świetlnych na lakierze.
 
@@ -645,9 +715,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz EQS
 - Uszkodzenie / element karoserii: Miejscowe deformacje karoserii w okolicy tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniecenia mogą negatywnie wpływać na wygląd nadwozia. Do serwisu Gloss Garage we Wrocławiu trafił egzemplarz z miejscowymi deformacjami karoserii.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 30 min
+- Koszt naprawy: 300 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 ## Naprawa karoserii metodą PDR
 
@@ -700,9 +780,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz GLE
 - Uszkodzenie / element karoserii: Wgniecenie karoserii w okolicy nadkola
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafił Mercedes-Benz GLE z wgnieceniem karoserii w okolicy nadkola. Uszkodzenie znajdowało się w wymagającym miejscu, blisko krawędzi elementu, co wymagało szczególnej precyzji podczas naprawy.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 Zastosowanie technologii PDR (Paintless Dent Repair) pozwoliło przywrócić prawidłowy kształt powierzchni bez konieczności szpachlowania i ponownego lakierowania elementu.
 
@@ -734,9 +822,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz V-Class
 - Uszkodzenie / element karoserii: Miejscowe wgniecenie w obrębie przetłoczenia karoserii
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage trafił Mercedes-Benz Klasy V z miejscowym wgnieceniem w obrębie przetłoczenia karoserii.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 1 godz.
+- Koszt naprawy: 300 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 Uszkodzenia w takich miejscach wymagają szczególnej precyzji. Przywrócenie pierwotnego kształtu elementu wymaga nie tylko usunięcia wgniecenia, ale również dokładnego odtworzenia fabrycznej linii nadwozia.
 
@@ -774,9 +872,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Toyota Corolla
 - Uszkodzenie / element karoserii: Wgniecenie prawych przednich drzwi
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Biała Toyota Corolla trafiła do Gloss Garage z wgnieceniem na prawych przednich drzwiach. Wykonaliśmy naprawę metodą PDR. Zdjęcia z lampą pokazują, jak można oceniać geometrię powierzchni podczas takiej pracy.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 ## Problem: wgniecenie drzwi
 
@@ -820,9 +926,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volkswagen Tiguan
 - Uszkodzenie / element karoserii: Wgniecenie prawego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 W ciemnoszarym Volkswagenie Tiguanie usunęliśmy wgniecenie na prawym tylnym błotniku. Technologia PDR pozwoliła naprawić element bez szpachli i ponownego lakierowania.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 ## Uszkodzenie przy tylnym nadkolu
 
@@ -874,9 +988,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volvo V40
 - Uszkodzenie / element karoserii: Rozległa deformacja lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło Volvo V40 z rozległym uszkodzeniem lewego tylnego błotnika. Deformacja obejmowała znaczną część powierzchni elementu, w tym okolice nadkola oraz charakterystyczne przetłoczenia karoserii.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 3 godz.
+- Koszt naprawy: 800 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 Tego rodzaju uszkodzenia wymagają dużej precyzji, doświadczenia oraz odpowiedniej kontroli naprężeń blachy. Szczególnie istotne jest zachowanie prawidłowego profilu nadkola i odtworzenie oryginalnych linii nadwozia.
 

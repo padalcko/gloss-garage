@@ -7,9 +7,19 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Audi Q8
 - Uszkodzenie / element karoserii: Wgniecenie maski
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria maski.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 40 min
+- Koszt naprawy: 300 zł
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
 
 ## Wgniecenie maski Audi Q8 – na czym polegał problem?
 

@@ -7,9 +7,17 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz GLE
 - Uszkodzenie / element karoserii: Wgniecenie karoserii w okolicy nadkola
 - Metoda: PDR — Paintless Dent Repair
+- Autor: Serhii Zadorozhnii
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafił Mercedes-Benz GLE z wgnieceniem karoserii w okolicy nadkola. Uszkodzenie znajdowało się w wymagającym miejscu, blisko krawędzi elementu, co wymagało szczególnej precyzji podczas naprawy.
+
+## Szczegóły realizacji
+
+- Czas naprawy: —
+- Koszt naprawy: —
+- Technologia: PDR
+- Lakierowanie: Nie
 
 Zastosowanie technologii PDR (Paintless Dent Repair) pozwoliło przywrócić prawidłowy kształt powierzchni bez konieczności szpachlowania i ponownego lakierowania elementu.
 
