@@ -1,27 +1,27 @@
 {
   "counts": {
-    "markdown_resources": 26,
-    "links_checked": 2068,
+    "markdown_resources": 28,
+    "links_checked": 2219,
     "llms_resources": 2,
-    "html_pages": 26,
-    "json_ld_blocks": 28,
+    "html_pages": 28,
+    "json_ld_blocks": 30,
     "schema_AutoRepair": 2,
     "schema_PostalAddress": 2,
     "schema_City": 4,
     "schema_Place": 4,
     "schema_WebSite": 2,
-    "schema_WebPage": 24,
+    "schema_WebPage": 26,
     "schema_Service": 2,
     "schema_FAQPage": 2,
     "schema_Question": 20,
     "schema_Answer": 20,
     "schema_ContactPage": 2,
-    "schema_BreadcrumbList": 24,
-    "schema_ListItem": 68,
-    "schema_ImageObject": 22,
-    "case_paragraphs_checked": 133,
-    "schema_Article": 12,
-    "sitemap_urls": 26
+    "schema_BreadcrumbList": 26,
+    "schema_ListItem": 74,
+    "schema_ImageObject": 24,
+    "case_paragraphs_checked": 143,
+    "schema_Article": 14,
+    "sitemap_urls": 28
   },
   "errors": [],
   "http": [],
@@ -33,8 +33,9 @@
     "https://raccoon-studio.com.ua/",
     "https://wa.me/380667835184",
     "https://www.facebook.com/people/PDR_Wroclaw/100094086760978/",
-    "https://www.google.com/maps/dir/?api=1&destination=Radwanice%2C%20ul.%20Szkolna%2055",
+    "https://www.google.com/maps/dir/?api=1&destination=ul.%20Szkolna%2055%2C%2055-010%20Radwanice%2C%20Polska",
     "https://www.google.com/maps?q=Radwanice%20Szkolna%2055&output=embed",
+    "https://www.google.com/maps?q=ul.%20Szkolna%2055%2C%2055-010%20Radwanice%2C%20Polska&output=embed",
     "https://www.googletagmanager.com/gtag/js?id=G-GPXSKXM487",
     "https://www.instagram.com/pdr.glossgarage"
   ],
@@ -257,6 +258,34 @@
     },
     {
       "type": "WebPage",
+      "page": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ImageObject",
+      "page": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "BreadcrumbList",
+      "page": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ListItem",
+      "page": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ListItem",
+      "page": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ListItem",
+      "page": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "Article",
+      "page": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "WebPage",
       "page": "https://gg-pdr.pl/realizacje/"
     },
     {
@@ -674,6 +703,34 @@
     {
       "type": "Article",
       "page": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/"
+    },
+    {
+      "type": "WebPage",
+      "page": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ImageObject",
+      "page": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "BreadcrumbList",
+      "page": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ListItem",
+      "page": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ListItem",
+      "page": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "ListItem",
+      "page": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "type": "Article",
+      "page": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/"
     },
     {
       "type": "WebPage",

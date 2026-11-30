@@ -1154,5 +1154,73 @@
         "bytes": 75604
       }
     ]
+  },
+  {
+    "original": "IMG_8930.JPG",
+    "slug": "bmw-x4-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 114781,
+    "variants": [
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 15382
+      },
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 27100
+      },
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 45954
+      },
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 70218
+      }
+    ]
+  },
+  {
+    "original": "IMG_8931.JPG",
+    "slug": "bmw-x4-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 101017,
+    "variants": [
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 13110
+      },
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 22830
+      },
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 38434
+      },
+      {
+        "file": "images/realizacje/bmw-x4-pdr-wroclaw-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 57108
+      }
+    ]
   }
 ]

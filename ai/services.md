@@ -29,6 +29,7 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [Audi A4 — prawy przedni błotnik bez lakierowania](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/)
 - [Audi Q8 – usuwanie wgniecenia maski metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/)
 - [BMW M5 G90 – usuwanie wgniecenia bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/)
+- [BMW X4 – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/)
 - [Mazda CX-5 – usuwanie wgniecenia przedniego prawego błotnika metodą PDR](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/)
 - [Mazda CX-5 – usuwanie wgniecenia przedniego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/)
 - [Mercedes-Benz GLE – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/)

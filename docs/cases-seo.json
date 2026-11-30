@@ -132,6 +132,18 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
+    "title": "BMW X4 – naprawa PDR Wrocław | Gloss Garage",
+    "description": "Usuwanie wgnieceń w BMW X4 metodą PDR we Wrocławiu. Precyzyjna naprawa bez lakierowania. Zobacz efekt przed i po naprawie w Gloss Garage.",
+    "canonical": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -262,5 +274,17 @@
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+    "title": "BMW X4 – ремонт PDR во Вроцлаве | Gloss Garage",
+    "description": "Удаление вмятин на BMW X4 без покраски во Вроцлаве. Профессиональный ремонт PDR в Gloss Garage. Фотографии до и после ремонта.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after.webp"
   }
 ]

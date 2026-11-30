@@ -454,5 +454,48 @@
       "cta": "Обнаружили вмятину на автомобиле?",
       "whatsapp": "Оценить стоимость ремонта по фото"
     }
+  },
+  "bmw-x4-pdr-wroclaw": {
+    "car": "BMW X4",
+    "cover": 2,
+    "article": true,
+    "related": ["mercedes-benz-gle-pdr-wroclaw", "bmw-m5-g90-pdr-wroclaw"],
+    "pl": {
+      "title": "BMW X4 – naprawa PDR Wrocław | Gloss Garage",
+      "description": "Usuwanie wgnieceń w BMW X4 metodą PDR we Wrocławiu. Precyzyjna naprawa bez lakierowania. Zobacz efekt przed i po naprawie w Gloss Garage.",
+      "h1": "BMW X4 – usuwanie wgnieceń bez lakierowania we Wrocławiu",
+      "lead": "Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami karoserii. Uszkodzenia powodowały widoczne zniekształcenia powierzchni, szczególnie dobrze widoczne w świetle specjalistycznej lampy PDR.",
+      "sections": [
+        ["Na czym polegała naprawa BMW X4?", "Do usunięcia wgnieceń wykorzystaliśmy technologię PDR (Paintless Dent Repair). Podczas pracy zastosowaliśmy specjalistyczne oświetlenie oraz technikę klejową, która pozwala na kontrolowane wyciąganie odkształconej blachy.\n\nPrecyzyjna kontrola odbicia światła umożliwiła stopniowe przywrócenie właściwego kształtu powierzchni bez konieczności lakierowania."],
+        ["Efekt naprawy PDR", "- Usunięcie miejscowych wgnieceń.\n- Przywrócenie prawidłowego kształtu powierzchni.\n- Naprawa bez szpachlowania i ponownego lakierowania.\n- Zachowanie estetyki karoserii BMW X4.\n\nZdjęcia przed i po naprawie pokazują różnicę w odbiciu światła na powierzchni karoserii."],
+        ["Usuwanie wgnieceń bez lakierowania – Wrocław", "Masz podobne uszkodzenie samochodu? Skontaktuj się z Gloss Garage. Prześlij zdjęcia wgniecenia przez WhatsApp, aby otrzymać wstępną wycenę naprawy PDR."]
+      ],
+      "alts": ["BMW X4 przed usunięciem wgnieceń metodą PDR we Wrocławiu", "BMW X4 po naprawie wgnieceń bez lakierowania w Gloss Garage"],
+      "captions": ["PRZED", "PO"],
+      "damage": "Miejscowe wgniecenia karoserii",
+      "card_title": "BMW X4",
+      "card_description": "Usuwanie wgnieceń bez lakierowania",
+      "cta": "Wyślij zdjęcie i wyceń naprawę",
+      "whatsapp": "Wyślij zdjęcie i wyceń naprawę"
+    },
+    "ru": {
+      "title": "BMW X4 – ремонт PDR во Вроцлаве | Gloss Garage",
+      "description": "Удаление вмятин на BMW X4 без покраски во Вроцлаве. Профессиональный ремонт PDR в Gloss Garage. Фотографии до и после ремонта.",
+      "h1": "BMW X4 – удаление вмятин без покраски во Вроцлаве",
+      "lead": "В сервис Gloss Garage во Вроцлаве поступил автомобиль BMW X4 с локальными вмятинами на кузове. Деформации поверхности были особенно хорошо заметны при использовании профессионального диагностического освещения PDR.",
+      "sections": [
+        ["Как выполнялся ремонт BMW X4?", "Для устранения повреждений применялась технология PDR (Paintless Dent Repair). В процессе ремонта использовались специальное освещение и клеевая технология, позволяющая контролируемо вытягивать деформированный металл.\n\nКонтроль отражения световых линий позволил постепенно восстановить правильную геометрию поверхности без необходимости повторной покраски."],
+        ["Результат ремонта", "- Удаление локальных вмятин.\n- Восстановление геометрии поверхности.\n- Ремонт без шпаклёвки и повторной покраски.\n- Сохранение эстетического вида кузова BMW X4.\n\nНа фотографиях до и после ремонта хорошо видна разница в отражении световых линий."],
+        ["Удаление вмятин без покраски во Вроцлаве", "Если на вашем автомобиле появились вмятины, обратитесь в Gloss Garage. Отправьте фотографии повреждений через WhatsApp для предварительной оценки стоимости ремонта PDR."]
+      ],
+      "alts": ["BMW X4 до удаления вмятин методом PDR во Вроцлаве", "BMW X4 после удаления вмятин без покраски в Gloss Garage"],
+      "captions": ["ДО", "ПОСЛЕ"],
+      "damage": "Локальные вмятины на кузове",
+      "card_title": "BMW X4",
+      "card_description": "Удаление вмятин без покраски",
+      "card_read": "Смотреть результат",
+      "cta": "Отправить фото для оценки ремонта",
+      "whatsapp": "Отправить фото для оценки ремонта"
+    }
   }
 }
