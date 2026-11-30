@@ -1,0 +1,53 @@
+# Mercedes-Benz EQS – usuwanie wgnieceń bez lakierowania we Wrocławiu
+
+Źródło HTML: [Mercedes-Benz EQS – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/)
+
+Język: Polski. HTML jest źródłem nadrzędnym.
+
+- Samochód: Mercedes-Benz EQS
+- Uszkodzenie / element karoserii: Miejscowe deformacje karoserii w okolicy tylnego błotnika
+- Metoda: PDR — Paintless Dent Repair
+- Wykonawca: Gloss Garage
+
+Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniecenia mogą negatywnie wpływać na wygląd nadwozia. Do serwisu Gloss Garage we Wrocławiu trafił egzemplarz z miejscowymi deformacjami karoserii.
+
+## Naprawa karoserii metodą PDR
+
+Do usunięcia wgnieceń zastosowaliśmy technologię PDR (Paintless Dent Repair), która pozwala przywrócić właściwy kształt elementów nadwozia bez konieczności ponownego lakierowania.
+
+Szczególnej precyzji wymagała naprawa w okolicy tylnego błotnika. Ciemny lakier oraz profilowana powierzchnia nadwozia sprawiają, że nawet niewielkie nierówności są dobrze widoczne w odbiciu światła.
+
+Podczas pracy wykorzystaliśmy specjalistyczne oświetlenie PDR, umożliwiające dokładną ocenę deformacji oraz kontrolę efektu naprawy.
+
+## Efekt naprawy Mercedes-Benz EQS
+
+- Usunięcie miejscowych wgnieceń.
+- Przywrócenie właściwego kształtu naprawianej powierzchni.
+- Zachowanie istniejącej powłoki lakierniczej.
+- Naprawa bez szpachlowania i ponownego lakierowania.
+
+Zdjęcia przed i po naprawie pokazują różnicę w przebiegu linii światła odbijających się od karoserii.
+
+## PDR Wrocław – profesjonalna naprawa samochodów premium
+
+Gloss Garage specjalizuje się w usuwaniu wgnieceń bez lakierowania we Wrocławiu. Naprawiamy samochody różnych marek, w tym Mercedes-Benz oraz inne pojazdy klasy premium.
+
+## Zdjęcia
+
+![Mercedes-Benz EQS – dodatkowe ujęcie karoserii w świetle lampy PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-01-540.webp)
+
+DETAL · 01
+
+![Mercedes-Benz EQS – detal powierzchni karoserii z odbiciem lampy PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-02-540.webp)
+
+DETAL · 02
+
+![Mercedes-Benz EQS przed naprawą PDR – wgniecenie przy tylnym błotniku](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-before-540.webp)
+
+PRZED
+
+![Mercedes-Benz EQS po naprawie PDR – tylna część karoserii w świetle lampy](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after-540.webp)
+
+PO
+
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)

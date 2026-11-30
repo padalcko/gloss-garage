@@ -1222,5 +1222,141 @@
         "bytes": 57108
       }
     ]
+  },
+  {
+    "original": "IMG_8932.JPG",
+    "slug": "mercedes-benz-eqs-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 152080,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-01-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 19964
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-01-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 40572
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-01-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 67252
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-01.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 104514
+      }
+    ]
+  },
+  {
+    "original": "IMG_8933.JPG",
+    "slug": "mercedes-benz-eqs-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 124179,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-02-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 13148
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-02-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 26036
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-02-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 47928
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-detail-02.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 74688
+      }
+    ]
+  },
+  {
+    "original": "IMG_8934.JPG",
+    "slug": "mercedes-benz-eqs-pdr-wroclaw",
+    "number": 3,
+    "width": 960,
+    "height": 1280,
+    "bytes": 120883,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 15794
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 29546
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 52022
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 75532
+      }
+    ]
+  },
+  {
+    "original": "IMG_8935.JPG",
+    "slug": "mercedes-benz-eqs-pdr-wroclaw",
+    "number": 4,
+    "width": 960,
+    "height": 1280,
+    "bytes": 122668,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 16854
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 29406
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 50652
+      },
+      {
+        "file": "images/realizacje/mercedes-eqs-pdr-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 73414
+      }
+    ]
   }
 ]

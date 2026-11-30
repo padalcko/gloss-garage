@@ -32,6 +32,7 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [BMW X4 – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/)
 - [Mazda CX-5 – usuwanie wgniecenia przedniego prawego błotnika metodą PDR](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/)
 - [Mazda CX-5 – usuwanie wgniecenia przedniego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/)
+- [Mercedes-Benz EQS – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/)
 - [Mercedes-Benz GLE – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/)
 - [Mercedes-Benz Klasy V – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/)
 - [Toyota Corolla — naprawa prawych przednich drzwi PDR](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/)

@@ -1,5 +1,7 @@
 {
   "audi-a4-pdr-przedni-prawy-blotnik": {
+    "published": "2026-10-05",
+    "modified": "2026-11-30",
     "car": "Audi A4",
     "pl": {
       "title": "Audi A4 — naprawa prawego błotnika PDR | Gloss Garage",
@@ -33,6 +35,8 @@
     }
   },
   "toyota-corolla-pdr-prawe-przednie-drzwi": {
+    "published": "2026-10-05",
+    "modified": "2026-11-30",
     "car": "Toyota Corolla",
     "pl": {
       "title": "Toyota Corolla — drzwi pod lampą PDR | Gloss Garage",
@@ -66,6 +70,8 @@
     }
   },
   "volkswagen-tiguan-pdr-prawy-tylny-blotnik": {
+    "published": "2026-10-05",
+    "modified": "2026-11-30",
     "car": "Volkswagen Tiguan",
     "pl": {
       "title": "Volkswagen Tiguan — tylny błotnik bez szpachli | Gloss Garage",
@@ -99,6 +105,8 @@
     }
   },
   "mazda-cx5-pdr-przedni-prawy-blotnik": {
+    "published": "2026-10-26",
+    "modified": "2026-11-30",
     "car": "Mazda CX-5",
     "cover": 4,
     "pl": {
@@ -153,6 +161,8 @@
     }
   },
   "audi-q8-usuwanie-wgniecenia-maski-pdr": {
+    "published": "2026-11-03",
+    "modified": "2026-11-30",
     "car": "Audi Q8",
     "cover": 2,
     "article": true,
@@ -256,6 +266,8 @@
     }
   },
   "bmw-m5-g90-pdr-wroclaw": {
+    "published": "2026-11-24",
+    "modified": "2026-11-30",
     "car": "BMW M5 G90",
     "cover": 2,
     "article": true,
@@ -294,12 +306,15 @@
     }
   },
   "mercedes-benz-v-class-pdr-wroclaw": {
+    "published": "2026-11-24",
+    "modified": "2026-11-30",
     "car": "Mercedes-Benz V-Class",
     "cover": 2,
     "article": true,
     "markdown_intro": true,
     "related": ["bmw-m5-g90-pdr-wroclaw", "audi-q8-usuwanie-wgniecenia-maski-pdr"],
     "pl": {
+      "card_model": "Mercedes-Benz Klasy V",
       "title": "Mercedes-Benz Klasy V – naprawa PDR Wrocław | Gloss Garage",
       "description": "Usuwanie wgniecenia bez lakierowania w Mercedes-Benz Klasy V. Zobacz efekt naprawy PDR we Wrocławiu. Wyślij zdjęcie do wyceny w Gloss Garage.",
       "h1": "Mercedes-Benz Klasy V – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu",
@@ -315,6 +330,7 @@
       "whatsapp": "Wyślij zdjęcie do wyceny"
     },
     "ru": {
+      "card_model": "Mercedes-Benz V-класса",
       "title": "Mercedes-Benz V-Class – PDR Вроцлав | Gloss Garage",
       "description": "Удаление вмятины без покраски Mercedes-Benz V-Class во Вроцлаве. Результат ремонта PDR в Gloss Garage. Предварительная оценка по фотографии.",
       "h1": "Mercedes-Benz V-Class – удаление вмятины без покраски во Вроцлаве",
@@ -331,6 +347,8 @@
     }
   },
   "mazda-cx5-pdr-wroclaw": {
+    "published": "2026-11-24",
+    "modified": "2026-11-30",
     "car": "Mazda CX-5",
     "cover": 5,
     "article": true,
@@ -376,6 +394,8 @@
     }
   },
   "volvo-v40-pdr": {
+    "published": "2026-11-24",
+    "modified": "2026-11-30",
     "car": "Volvo V40",
     "cover": 3,
     "article": true,
@@ -419,6 +439,8 @@
     }
   },
   "mercedes-benz-gle-pdr-wroclaw": {
+    "published": "2026-11-24",
+    "modified": "2026-11-30",
     "car": "Mercedes-Benz GLE",
     "cover": 2,
     "article": true,
@@ -456,6 +478,8 @@
     }
   },
   "bmw-x4-pdr-wroclaw": {
+    "published": "2026-11-30",
+    "modified": "2026-11-30",
     "car": "BMW X4",
     "cover": 2,
     "article": true,
@@ -496,6 +520,55 @@
       "card_read": "Смотреть результат",
       "cta": "Отправить фото для оценки ремонта",
       "whatsapp": "Отправить фото для оценки ремонта"
+    }
+  },
+  "mercedes-benz-eqs-pdr-wroclaw": {
+    "published": "2026-11-30",
+    "modified": "2026-11-30",
+    "car": "Mercedes-Benz EQS",
+    "cover": 4,
+    "article": true,
+    "markdown_intro": true,
+    "related": ["mercedes-benz-gle-pdr-wroclaw", "mercedes-benz-v-class-pdr-wroclaw"],
+    "pl": {
+      "title": "Mercedes-Benz EQS – PDR Wrocław | Gloss Garage",
+      "description": "Usuwanie wgnieceń bez lakierowania Mercedes-Benz EQS we Wrocławiu. Zobacz efekt naprawy PDR w Gloss Garage. Wycena na podstawie zdjęć.",
+      "h1": "Mercedes-Benz EQS – usuwanie wgnieceń bez lakierowania we Wrocławiu",
+      "lead": "Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniecenia mogą negatywnie wpływać na wygląd nadwozia. Do serwisu Gloss Garage we Wrocławiu trafił egzemplarz z miejscowymi deformacjami karoserii.",
+      "intro": "",
+      "sections": [
+        ["Naprawa karoserii metodą PDR", "Do usunięcia wgnieceń zastosowaliśmy technologię PDR (Paintless Dent Repair), która pozwala przywrócić właściwy kształt elementów nadwozia bez konieczności ponownego lakierowania.\n\nSzczególnej precyzji wymagała naprawa w okolicy tylnego błotnika. Ciemny lakier oraz profilowana powierzchnia nadwozia sprawiają, że nawet niewielkie nierówności są dobrze widoczne w odbiciu światła.\n\nPodczas pracy wykorzystaliśmy specjalistyczne oświetlenie PDR, umożliwiające dokładną ocenę deformacji oraz kontrolę efektu naprawy."],
+        ["Efekt naprawy Mercedes-Benz EQS", "- Usunięcie miejscowych wgnieceń.\n- Przywrócenie właściwego kształtu naprawianej powierzchni.\n- Zachowanie istniejącej powłoki lakierniczej.\n- Naprawa bez szpachlowania i ponownego lakierowania.\n\nZdjęcia przed i po naprawie pokazują różnicę w przebiegu linii światła odbijających się od karoserii."],
+        ["PDR Wrocław – profesjonalna naprawa samochodów premium", "Gloss Garage specjalizuje się w usuwaniu wgnieceń bez lakierowania we Wrocławiu. Naprawiamy samochody różnych marek, w tym Mercedes-Benz oraz inne pojazdy klasy premium."]
+      ],
+      "alts": ["Mercedes-Benz EQS – dodatkowe ujęcie karoserii w świetle lampy PDR", "Mercedes-Benz EQS – detal powierzchni karoserii z odbiciem lampy PDR", "Mercedes-Benz EQS przed naprawą PDR – wgniecenie przy tylnym błotniku", "Mercedes-Benz EQS po naprawie PDR – tylna część karoserii w świetle lampy"],
+      "captions": ["DETAL · 01", "DETAL · 02", "PRZED", "PO"],
+      "damage": "Miejscowe deformacje karoserii w okolicy tylnego błotnika",
+      "card_title": "Mercedes-Benz EQS",
+      "card_description": "Usuwanie wgnieceń bez lakierowania metodą PDR.",
+      "cta": "Masz wgniecenie w swoim samochodzie?",
+      "cta_text": "Prześlij nam zdjęcia uszkodzenia przez WhatsApp. Ocenimy możliwość wykonania naprawy metodą PDR i przygotujemy indywidualną wycenę.",
+      "whatsapp": "Wyślij zdjęcie do wyceny"
+    },
+    "ru": {
+      "title": "Mercedes-Benz EQS – удаление вмятин PDR Вроцлав",
+      "description": "Удаление вмятин без покраски Mercedes-Benz EQS во Вроцлаве. Результат ремонта PDR в Gloss Garage. Оценка стоимости по фото.",
+      "h1": "Mercedes-Benz EQS – удаление вмятин без покраски во Вроцлаве",
+      "lead": "Mercedes-Benz EQS относится к автомобилям премиального класса, внешний вид которых требует особого внимания. Даже небольшие деформации кузова становятся заметными на тёмном лакокрасочном покрытии.",
+      "intro": "В сервис Gloss Garage во Вроцлаве поступил Mercedes-Benz EQS с локальными вмятинами на кузове.",
+      "sections": [
+        ["Восстановление кузова по технологии PDR", "Для устранения повреждений использовалась технология PDR (Paintless Dent Repair), позволяющая восстановить геометрию кузовных элементов без повторной покраски.\n\nОсобого внимания потребовала область заднего крыла. Сложная форма поверхности и тёмный цвет автомобиля требуют высокой точности при восстановлении металла.\n\nВ процессе ремонта применялось специальное освещение PDR, позволяющее контролировать состояние поверхности и оценивать результат по отражению световых линий."],
+        ["Результат ремонта Mercedes-Benz EQS", "- Удаление локальных вмятин.\n- Восстановление формы кузовного элемента.\n- Сохранение существующего лакокрасочного покрытия.\n- Ремонт без шпаклёвки и повторной покраски.\n\nНа фотографиях до и после ремонта хорошо видна разница в отражении световых линий на поверхности кузова."],
+        ["PDR во Вроцлаве – ремонт автомобилей премиального класса", "Gloss Garage специализируется на профессиональном удалении вмятин без покраски во Вроцлаве. Мы работаем с автомобилями различных марок, включая Mercedes-Benz и другие автомобили премиального сегмента."]
+      ],
+      "alts": ["Mercedes-Benz EQS – дополнительный снимок кузова при освещении лампой PDR", "Mercedes-Benz EQS – деталь поверхности кузова с отражением лампы PDR", "Mercedes-Benz EQS до ремонта PDR – вмятина возле заднего крыла", "Mercedes-Benz EQS после ремонта PDR – задняя часть кузова при освещении лампой"],
+      "captions": ["ДЕТАЛЬ · 01", "ДЕТАЛЬ · 02", "ДО", "ПОСЛЕ"],
+      "damage": "Локальные вмятины кузова в области заднего крыла",
+      "card_title": "Mercedes-Benz EQS",
+      "card_description": "Удаление вмятин без покраски методом PDR.",
+      "cta": "Обнаружили вмятину на автомобиле?",
+      "cta_text": "Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность ремонта по технологии PDR и подготовим индивидуальное предложение.",
+      "whatsapp": "Отправить фото для оценки"
     }
   }
 }

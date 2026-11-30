@@ -54,6 +54,14 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/).
 
+## Mercedes-Benz EQS
+
+Problem: Miejscowe deformacje karoserii w okolicy tylnego błotnika.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/).
+
 ## Mercedes-Benz GLE
 
 Problem: Wgniecenie karoserii w okolicy nadkola.

@@ -144,6 +144,18 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+    "title": "Mercedes-Benz EQS – PDR Wrocław | Gloss Garage",
+    "description": "Usuwanie wgnieceń bez lakierowania Mercedes-Benz EQS we Wrocławiu. Zobacz efekt naprawy PDR w Gloss Garage. Wycena na podstawie zdjęć.",
+    "canonical": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -286,5 +298,17 @@
       "x-default": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+    "title": "Mercedes-Benz EQS – удаление вмятин PDR Вроцлав",
+    "description": "Удаление вмятин без покраски Mercedes-Benz EQS во Вроцлаве. Результат ремонта PDR в Gloss Garage. Оценка стоимости по фото.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after.webp"
   }
 ]

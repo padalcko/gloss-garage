@@ -60,6 +60,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/>; rel="canonical"
 
+/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/>; rel="canonical"
+
 /realizacje/mercedes-benz-gle-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -114,6 +119,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/>; rel="canonical"
+
+/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8

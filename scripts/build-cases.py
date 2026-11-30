@@ -1,6 +1,7 @@
 """Generate bilingual static case pages from existing site chrome and factual content."""
 from pathlib import Path
 import json,re,html
+from datetime import date
 ROOT=Path(__file__).resolve().parents[1]
 DATA=json.loads((ROOT/'scripts/cases-content.json').read_text())
 BASE='https://gg-pdr.pl'
@@ -8,6 +9,19 @@ IMAGE_ROWS=json.loads((ROOT/'docs/image-audit.json').read_text())
 IMAGES={v['file']:v for row in IMAGE_ROWS for v in row['variants']}
 VARIANTS={(row['slug'],row['number']):row['variants'] for row in IMAGE_ROWS}
 E=lambda s:html.escape(s,quote=True)
+def publication(row,lang):
+ value=row.get('published')
+ if not value:return ''
+ date.fromisoformat(value)
+ label='Data publikacji' if lang=='pl' else 'Дата публикации'
+ return f'<p class="case-date">{label}: <time datetime="{value}">{date.fromisoformat(value):%d.%m.%Y}</time></p>'
+def author(lang):
+ role='Mistrz PDR | Gloss Garage' if lang=='pl' else 'Мастер PDR | Gloss Garage'
+ return f'<div class="container case-author"><p><strong>Serhii Zadorozhnii</strong></p><p>{role}</p></div>'
+def card_description(row,lang):
+ damage=row[lang]['damage'].rstrip('. ')
+ repair='Naprawa metodą PDR bez lakierowania.' if lang=='pl' else 'Ремонт методом PDR без покраски.'
+ return damage[0].upper()+damage[1:]+'. '+repair
 COPY={
 'pl':dict(label='Realizacje',home='Strona główna',title='Realizacje PDR we Wrocławiu — zdjęcia napraw | Gloss Garage',description='Rzeczywiste naprawy PDR w Gloss Garage we Wrocławiu i okolicach. Zobacz zdjęcia i opisy usuwania wgnieceń z drzwi i błotników bez lakierowania.',h1='Realizacje Gloss Garage — naprawy PDR',lead='Rzeczywiste samochody, konkretne uszkodzenia i naprawy wykonane w Gloss Garage we Wrocławiu i okolicach. Pokazujemy przykłady wgnieceń, które udało się usunąć bez tradycyjnego lakierowania.',gallery='Zdjęcia realizacji',read='Zobacz realizację',tag='PDR · bez lakierowania',cta='Masz podobne wgniecenie?',cta_text='Wyślij nam zdjęcia uszkodzenia z kilku perspektyw. Ocenimy wstępnie, czy można je usunąć metodą PDR bez lakierowania. Ostateczny dobór metody wymaga oględzin.',whatsapp='Wyślij zdjęcia przez WhatsApp',contact='Kontakt',back='Wszystkie realizacje',service='Usługi PDR',crumb='Ścieżka nawigacji'),
 'ru':dict(label='Наши работы',home='Главная',title='Работы Gloss Garage — примеры ремонта PDR во Вроцлаве',description='Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.',h1='Работы Gloss Garage — ремонт PDR',lead='Реальные автомобили, конкретные повреждения и ремонт, выполненный Gloss Garage во Вроцлаве и окрестностях. Показываем примеры вмятин, которые удалось удалить без традиционной покраски.',gallery='Фотографии работы',read='Посмотреть работу',tag='PDR · без покраски',cta='У вас похожая вмятина?',cta_text='Отправьте фотографии повреждения с разных ракурсов. Предварительно оценим, можно ли удалить вмятину методом PDR без покраски. Окончательный выбор метода возможен после осмотра.',whatsapp='Отправить фото в WhatsApp',contact='Контакты',back='Все работы',service='Услуги PDR',crumb='Навигационная цепочка')}
@@ -60,23 +74,33 @@ for lang in COPY:
   if slug:crumbs.append((DATA[slug]['car'],url))
   breadcrumb='<nav class="container case-breadcrumbs" aria-label="'+c['crumb']+'"><ol>'+''.join(f'<li><a href="{u.removeprefix(BASE)}">{E(t)}</a></li>' if i<len(crumbs)-1 else f'<li aria-current="page">{E(t)}</li>' for i,(t,u) in enumerate(crumbs))+'</ol></nav>'
   schema={'@context':'https://schema.org','@graph':[{'@type':'WebPage','@id':url+'#webpage','url':url,'name':d['title'],'description':d['description'],'inLanguage':lang,'isPartOf':{'@id':BASE+'/#website'},'publisher':{'@id':BASE+'/#business'},'about':[{'@id':BASE+'/#business'},{'@id':BASE+home+'#pdr-service'}],'primaryImageOfPage':{'@type':'ImageObject','url':og},'breadcrumb':{'@id':url+'#breadcrumbs'}},{'@type':'BreadcrumbList','@id':url+'#breadcrumbs','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':u} for i,(t,u) in enumerate(crumbs)]}]}
-  if slug and DATA[slug].get('article'):
-   schema['@graph'].append({'@type':'Article','@id':url+'#article','headline':d['h1'],'description':d['description'],'inLanguage':lang,'mainEntityOfPage':{'@id':url+'#webpage'},'author':{'@id':BASE+'/#business'},'publisher':{'@id':BASE+'/#business'},'image':[BASE+'/'+VARIANTS[(slug,n)][-1]['file'] for n in range(1,len(d['alts'])+1)]})
-  body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+('Wrocław i okolice' if lang=='pl' else 'Вроцлав и окрестности')+f'</p><h1>{E(d["h1"])}</h1><p class="case-lead">{E(d["lead"])}</p></div></section>'
+  if slug:
+   person={'@type':'Person','name':'Serhii Zadorozhnii','jobTitle':'Mistrz PDR' if lang=='pl' else 'Мастер PDR','worksFor':{'@id':BASE+'/#business'}}
+   dates={key:DATA[slug][key] for key in ('published','modified') if DATA[slug].get(key)}
+   dates={('datePublished' if key=='published' else 'dateModified'):value for key,value in dates.items()}
+   if DATA[slug].get('article'):
+    schema['@graph'].append({'@type':'Article','@id':url+'#article','headline':d['h1'],'description':d['description'],'inLanguage':lang,'mainEntityOfPage':{'@id':url+'#webpage'},'author':person,'publisher':{'@id':BASE+'/#business'},'image':[BASE+'/'+VARIANTS[(slug,n)][-1]['file'] for n in range(1,len(d['alts'])+1)],**dates})
+   else:schema['@graph'][0].update(author=person,**dates)
+  body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+('Wrocław i okolice' if lang=='pl' else 'Вроцлав и окрестности')+f'</p><h1>{E(d["h1"])}</h1>'+(publication(DATA[slug],lang) if slug else '')+f'<p class="case-lead">{E(d["lead"])}</p></div></section>'
   if slug:
    if d.get('intro'):body+='<div class="container case-copy">'+paragraphs(d['intro'])+'</div>'
    body+=f'<section class="section gallery"><div class="container"><h2>{c["gallery"]}</h2><div class="case-gallery">'+''.join('<figure>'+photo(slug,n,lang)+f'<figcaption>{E(d.get("captions",d["alts"])[n-1])}</figcaption></figure>' for n,alt in enumerate(d['alts'],1))+'</div></div></section>'
    body+='<div class="section"><div class="container case-copy">'+''.join(f'<section><h2>{E(h)}</h2>{paragraphs(p)}</section>' for h,p in d['sections'])+'</div></div>'
+   body+=author(lang)
   else:
    body+='<section class="section gallery" aria-label="'+c['label']+'"><div class="container case-cards">'
-   # New cases are appended to the content registry; show newest cards first.
-   for i,(s,car) in enumerate(reversed(DATA.items())):
+   # Confirmed first-commit dates sort newest first; undated drafts follow dated work.
+   ordered=sorted(reversed(list(DATA.items())),key=lambda item:item[1].get('published',''),reverse=True)
+   for i,(s,car) in enumerate(ordered):
     img=photo(s,car.get('cover',1),lang,True)
     if not i:img=img.replace('loading="lazy"','loading="eager"')
     if i:img=img.replace('loading="eager"','loading="lazy"')
-    body+=f'<article class="card case-card">{img}<h2>{E(car[lang].get("card_title",car["car"]))}</h2><p>'+(E(car[lang]["card_description"]) if "card_description" in car[lang] else E(car[lang]["damage"])+'. '+('Naprawa w Gloss Garage z zachowaniem oryginalnego lakieru.' if lang=='pl' else 'Ремонт в Gloss Garage с сохранением оригинальной краски.'))+f'</p><p class="case-tag">{c["tag"]}</p><a class="btn btn--black" href="{route(lang,s)}" aria-label="{E(car[lang].get("card_read",c["read"]))}: {car["car"]}">{E(car[lang].get("card_read",c["read"]))}</a></article>'
+    model=car[lang].get('card_model',car['car'])
+    body+=f'<article class="card case-card">{img}<div class="case-card__date">{publication(car,lang)}</div><h2>{E(model)}</h2><p class="case-card__description">{E(card_description(car,lang))}</p><p class="case-tag">{c["tag"]}</p><a class="btn btn--black" href="{route(lang,s)}" aria-label="{E(car[lang].get("card_read",c["read"]))}: {E(model)}">{E(car[lang].get("card_read",c["read"]))}</a></article>'
    body+='</div></section>'
-  body+=f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(d.get("cta",c["cta"]))}</h2><p>{c["cta_text"]}</p><div class="case-actions"><a class="btn btn--red" href="https://wa.me/380667835184" target="_blank" rel="noopener noreferrer">{E(d.get("whatsapp",c["whatsapp"]))}</a><a class="btn btn--outline" href="{home}#contact">{c["contact"]}</a></div><nav class="case-links" aria-label="{c["label"]}"><a href="{route(lang)}">{c["back"]}</a><a href="{home}#pdr">{c["service"]}</a></nav></div></section>'
+  body+=f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(d.get("cta",c["cta"]))}</h2><p>{E(d.get("cta_text",c["cta_text"]))}</p><div class="case-actions"><a class="btn btn--red" href="https://wa.me/380667835184" target="_blank" rel="noopener noreferrer">{E(d.get("whatsapp",c["whatsapp"]))}</a><a class="btn btn--outline" href="{home}#contact">{c["contact"]}</a></div>'
+  if not slug:body+=f'<nav class="case-links" aria-label="{c["label"]}"><a href="{route(lang)}">{c["back"]}</a><a href="{home}#pdr">{c["service"]}</a></nav>'
+  body+='</div></section>'
   if slug and DATA[slug].get('related'):
    related=''.join(f'<a href="{route(lang,other)}">{E(DATA[other]["car"])}</a>' for other in DATA[slug]['related'])
    body+='<nav class="container case-links" aria-label="'+c['label']+'">'+related+'</nav>'
