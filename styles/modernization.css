@@ -382,6 +382,8 @@
 .about-page__brands .card { text-align: center; padding: 10px 6px; font-weight: 700; }
 .about-page .home-list__grid { margin-top: 18px; }
 .about-page .pdr-faq__answer a { text-decoration: underline; text-underline-offset: .15em; }
+.about-page #about-answer-4 a { color: var(--red); }
+.about-page #about-answer-4 a:is(:hover, :focus-visible) { text-decoration-thickness: 2px; }
 .about-page .case-cta .case-copy { text-align: center; }
 .about-page .case-cta .about-page__name { margin-top: 14px; }
 @media (min-width: 621px) {

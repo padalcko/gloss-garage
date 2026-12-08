@@ -1,5 +1,6 @@
 {
   "published": "2026-12-08",
+  "modified": "2026-12-08",
   "since": 2020,
   "city": "Wrocław",
   "country": "PL",
@@ -21,7 +22,6 @@
   "knows_about": [
     "Paintless Dent Repair",
     "PDR",
-    "Automotive dent repair",
     "Paintless dent removal",
     "Automotive body repair",
     "PDR tools",
@@ -32,13 +32,13 @@
   "pl": {
     "title": "Serhii Zadorozhnii – mistrz PDR Wrocław | Gloss Garage",
     "description": "Poznaj mistrza PDR Serhii Zadorozhnii. Doświadczenie od 2020 roku, profesjonalne narzędzia i usuwanie wgnieceń bez lakierowania we Wrocławiu.",
-    "person_description": "Specjalista PDR zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku w Gloss Garage we Wrocławiu.",
-    "alt": "Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage we Wrocławiu",
+    "person_description": "Serhii Zadorozhnii jest specjalistą PDR, który od 2020 roku zajmuje się profesjonalnym usuwaniem wgnieceń bez lakierowania. Pracuje w Gloss Garage w Radwanicach koło Wrocławia.",
+    "alt": "Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage w Radwanicach koło Wrocławia",
     "hero": {
       "eyebrow": "Poznaj Gloss Garage",
       "h1": "Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji",
       "intro": [
-        "Cześć, mam na imię Sergii.",
+        "Cześć, mam na imię Serhii.",
         "Od 2020 roku zajmuję się profesjonalnym usuwaniem wgnieceń bez lakierowania, wykorzystując technologię PDR (Paintless Dent Repair).",
         "Każde auto traktuję jak swoje własne. Precyzja, cierpliwość i dbałość o detale to podstawa mojej pracy.",
         "W Gloss Garage we Wrocławiu pomagam właścicielom samochodów przywrócić estetykę karoserii bez zbędnej ingerencji w jej strukturę i z zachowaniem oryginalnego lakieru wszędzie tam, gdzie pozwala na to charakter uszkodzenia.",
@@ -78,10 +78,9 @@
     "equipment": {
       "title": "Profesjonalne narzędzia i technologie PDR",
       "intro": [
-        "Precyzyjna naprawa karoserii wymaga nie tylko doświadczenia, ale również odpowiedniego wyposażenia.",
-        "W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.",
+        "Precyzyjna naprawa karoserii wymaga doświadczenia, cierpliwości i odpowiedniego wyposażenia. W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.",
         "Mój warsztat wyposażony jest w specjalistyczne haki i dźwignie PDR, systemy klejowe, młotki do precyzyjnej korekty powierzchni oraz pięć profesjonalnych lamp PDR.",
-        "Każde narzędzie ma określone zastosowanie. Dobieram wyposażenie indywidualnie do rodzaju uszkodzenia, konstrukcji elementu, dostępności uszkodzonego miejsca oraz materiału karoserii."
+        "Dobre narzędzia nie zastąpią doświadczenia, ale pozwalają dokładniej kontrolować proces naprawy. Technikę i wyposażenie dobieram indywidualnie do rodzaju uszkodzenia, konstrukcji elementu, dostępności uszkodzonego miejsca oraz materiału karoserii."
       ],
       "features": [
         [
@@ -103,11 +102,6 @@
           "Specjalistyczne młotki i narzędzia do korekty powierzchni umożliwiają precyzyjną pracę nad lokalnymi nierównościami i naprężeniami materiału.",
           "To właśnie kontrola detali ma szczególne znaczenie podczas końcowego etapu naprawy."
         ]
-      ],
-      "conclusion": [
-        "Profesjonalne wyposażenie, doświadczenie i precyzja",
-        "Dobre narzędzia nie zastąpią doświadczenia. W rękach specjalisty pozwalają jednak pracować dokładniej, kontrolować proces naprawy i dobierać odpowiednią technikę do konkretnego uszkodzenia.",
-        "Nie ograniczam się do jednej metody pracy. Każdy samochód wymaga indywidualnego podejścia."
       ],
       "brands_title": "Wybrane marki narzędzi wykorzystywanych w warsztacie",
       "brands_note": "Korzystam z profesjonalnego wyposażenia różnych producentów, dobierając narzędzia do charakteru wykonywanej naprawy."
@@ -184,7 +178,7 @@
         ],
         [
           "Gdzie znajduje się Gloss Garage?",
-          "Gloss Garage działa we Wrocławiu i specjalizuje się w usuwaniu wgnieceń metodą PDR. Aktualny adres oraz dane kontaktowe znajdują się na stronie [Kontakt](@page:kontakt/)."
+          "Gloss Garage znajduje się przy ul. Szkolnej 55 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](@page:kontakt/)."
         ],
         [
           "Ile kosztuje usunięcie wgniecenia?",
@@ -210,13 +204,13 @@
   "ru": {
     "title": "Serhii Zadorozhnii – мастер PDR Вроцлав | Gloss Garage",
     "description": "Познакомьтесь с мастером PDR Serhii Zadorozhnii. Опыт с 2020 года, профессиональное оборудование и удаление вмятин без покраски во Вроцлаве.",
-    "person_description": "Специалист PDR, профессионально занимающийся удалением вмятин без покраски с 2020 года в Gloss Garage во Вроцлаве.",
-    "alt": "Serhii Zadorozhnii, мастер PDR в автосервисе Gloss Garage во Вроцлаве",
+    "person_description": "Serhii Zadorozhnii — специалист PDR, который с 2020 года профессионально занимается удалением вмятин без покраски. Работает в Gloss Garage в Радванице рядом с Вроцлавом.",
+    "alt": "Serhii Zadorozhnii, мастер PDR в автосервисе Gloss Garage в Радванице рядом с Вроцлавом",
     "hero": {
       "eyebrow": "Знакомство с Gloss Garage",
       "h1": "Gloss Garage – опыт, точность и любовь к автомобилям",
       "intro": [
-        "Привет, меня зовут Сергей.",
+        "Здравствуйте! Меня зовут Serhii Zadorozhnii.",
         "С 2020 года я профессионально занимаюсь удалением вмятин без покраски, используя технологию PDR (Paintless Dent Repair).",
         "К каждому автомобилю я отношусь как к собственному. Точность, терпение и внимание к деталям являются основой моей работы.",
         "В Gloss Garage во Вроцлаве я помогаю владельцам автомобилей восстановить внешний вид кузова без лишнего вмешательства в его структуру и с сохранением оригинального лакокрасочного покрытия во всех случаях, когда это позволяет характер повреждения.",
@@ -256,10 +250,9 @@
     "equipment": {
       "title": "Профессиональные инструменты и технологии PDR",
       "intro": [
-        "Точный ремонт кузова требует не только опыта, но и соответствующего профессионального оборудования.",
-        "В своей ежедневной работе я использую инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO.",
-        "Моя мастерская оснащена специализированными крючками и рычагами PDR, клеевыми системами, молотками для точной коррекции поверхности, а также пятью профессиональными лампами PDR.",
-        "Каждый инструмент имеет своё назначение. Оборудование подбираю индивидуально с учётом характера повреждения, конструкции кузовного элемента, доступности повреждённого участка и материала кузова."
+        "Точное восстановление кузова требует опыта, терпения и профессионального оборудования. В своей ежедневной работе я использую инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO.",
+        "Моя мастерская оснащена специализированными крючками и рычагами PDR, клеевыми системами, молотками для точной коррекции поверхности и пятью профессиональными лампами PDR.",
+        "Хорошие инструменты не заменяют опыт мастера, но позволяют точнее контролировать процесс ремонта. Технологию и оборудование я подбираю индивидуально с учётом характера повреждения, конструкции кузовного элемента, доступности повреждённого участка и материала кузова."
       ],
       "features": [
         [
@@ -281,11 +274,6 @@
           "Специализированные молотки и инструменты для коррекции поверхности позволяют точно работать с локальными неровностями и напряжениями материала.",
           "Контроль мельчайших деталей особенно важен на заключительном этапе ремонта."
         ]
-      ],
-      "conclusion": [
-        "Профессиональное оборудование, опыт и точность",
-        "Хорошие инструменты не заменяют опыт мастера. Однако в руках специалиста они позволяют работать точнее, контролировать процесс ремонта и выбирать подходящую технологию для конкретного повреждения.",
-        "Я не ограничиваюсь одним методом работы. Каждый автомобиль требует индивидуального подхода."
       ],
       "brands_title": "Некоторые марки инструментов, используемых в мастерской",
       "brands_note": "Я использую профессиональное оборудование разных производителей, подбирая инструменты с учётом характера выполняемого ремонта."
@@ -362,7 +350,7 @@
         ],
         [
           "Где находится Gloss Garage?",
-          "Gloss Garage работает во Вроцлаве и специализируется на удалении вмятин методом PDR. Актуальный адрес и контактные данные указаны на странице [Контакты](@page:kontakt/)."
+          "Gloss Garage находится по адресу: ul. Szkolna 55, Radwanice, рядом с Вроцлавом. Мы специализируемся на профессиональном удалении вмятин без покраски методом PDR. Контактные данные, карту проезда и возможность записаться на ремонт вы найдёте на странице [Контакты](@page:kontakt/)."
         ],
         [
           "Сколько стоит удаление вмятины?",

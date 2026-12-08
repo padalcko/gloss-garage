@@ -1467,7 +1467,9 @@
       "business_id": "https://gg-pdr.pl/#business",
       "professional_activity_since": 2020,
       "location": {
-        "city": "Wrocław",
+        "street_address": "ul. Szkolna 55",
+        "locality": "Radwanice",
+        "nearby_city": "Wrocław",
         "country": "PL"
       },
       "specialization": "Paintless Dent Repair",

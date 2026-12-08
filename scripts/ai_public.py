@@ -79,7 +79,7 @@ def about_resources():
                    md_link(d['hero']['primary'], WHATSAPP) + ' · ' + md_link(d['hero']['secondary'], BASE + path(lang, 'realizacje/')), facts]
         approach, equipment = d['approach'], d['equipment']
         profile.extend(['## ' + approach['title'], *approach['paragraphs'], '## ' + equipment['title'], *equipment['intro']])
-        for title, *texts in [*equipment['features'], equipment['conclusion']]:
+        for title, *texts in equipment['features']:
             profile.extend(['### ' + title, *texts])
         profile.extend(['### ' + equipment['brands_title'], ' · '.join(PROFILE['brands']), equipment['brands_note']])
         for key in ('principles', 'process'):
@@ -261,7 +261,10 @@ def catalog(pages, business, company, resources):
         'realizations': realizations, 'articles': articles,
         'authors': [{'id': AUTHOR_KEY, 'schema_id': AUTHOR_ID, 'name': AUTHOR['name'], 'role_pl': AUTHOR['pl'],
                      'role_ru': AUTHOR['ru'], 'organization': business['name'], 'business_id': business['@id'],
-                     'professional_activity_since': PROFILE['since'], 'location': {'city': PROFILE['city'], 'country': PROFILE['country']},
+                     'professional_activity_since': PROFILE['since'],
+                     'location': {'street_address': business['address']['streetAddress'],
+                                  'locality': business['address']['addressLocality'],
+                                  'nearby_city': PROFILE['city'], 'country': PROFILE['country']},
                      'specialization': 'Paintless Dent Repair', 'profile_image': BASE + PORTRAIT['file'],
                      'url_pl': BASE + PROFILE_PATHS['pl'], 'url_ru': BASE + PROFILE_PATHS['ru'],
                      'equipment': PROFILE['equipment'], 'equipment_brands': PROFILE['brands'],

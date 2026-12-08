@@ -239,8 +239,8 @@ def about_page(lang, articles):
     brands = ''.join(f'<li class="card">{E(brand)}</li>' for brand in PROFILE['brands'])
     equipment_body = (f'<div class="about-page__copy">{paragraphs(equipment["intro"])}</div>'
                       f'<div class="about-page__grid">{about_cards(equipment["features"], ("wrench", "grip", "lightbulb", "hammer"))}</div>'
-                      f'<div class="about-page__copy"><h3>{E(equipment["conclusion"][0])}</h3>{paragraphs(equipment["conclusion"][1:])}'
-                      f'<h3>{E(equipment["brands_title"])}</h3></div><ul class="about-page__brands" role="list">{brands}</ul>'
+                      f'<div class="about-page__copy"><h3>{E(equipment["brands_title"])}</h3></div>'
+                      f'<ul class="about-page__brands" role="list">{brands}</ul>'
                       f'<div class="about-page__copy"><p>{E(equipment["brands_note"])}</p></div>')
     content += about_section(equipment['title'], equipment_body)
     for key in ('principles', 'process'):
@@ -324,7 +324,7 @@ def main():
             blog_article(lang, article)
     update_sitemap('PRICING AND BLOG', [(prices, PUBLIC['updated']), (blog, PUBLIC['updated']),
                                         *((article_routes(article), article['modified']) for article in articles)])
-    update_sitemap('ABOUT PAGES', [(PROFILE_PATHS, PROFILE['published'])])
+    update_sitemap('ABOUT PAGES', [(PROFILE_PATHS, PROFILE['modified'])])
     error = ROOT / '404.html'
     source = error.read_text()
     home = home_source('pl')

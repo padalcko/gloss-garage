@@ -8,11 +8,11 @@ Język: polski (pl).
 
 Poznaj Gloss Garage
 
-![Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage we Wrocławiu](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+![Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage w Radwanicach koło Wrocławia](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
 
 Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
 
-Cześć, mam na imię Sergii.
+Cześć, mam na imię Serhii.
 
 Od 2020 roku zajmuję się profesjonalnym usuwaniem wgnieceń bez lakierowania, wykorzystując technologię PDR (Paintless Dent Repair).
 
@@ -43,13 +43,11 @@ Uczciwa ocena uszkodzenia jest dla mnie równie ważna jak sam proces naprawy.
 
 ## Profesjonalne narzędzia i technologie PDR
 
-Precyzyjna naprawa karoserii wymaga nie tylko doświadczenia, ale również odpowiedniego wyposażenia.
-
-W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.
+Precyzyjna naprawa karoserii wymaga doświadczenia, cierpliwości i odpowiedniego wyposażenia. W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.
 
 Mój warsztat wyposażony jest w specjalistyczne haki i dźwignie PDR, systemy klejowe, młotki do precyzyjnej korekty powierzchni oraz pięć profesjonalnych lamp PDR.
 
-Każde narzędzie ma określone zastosowanie. Dobieram wyposażenie indywidualnie do rodzaju uszkodzenia, konstrukcji elementu, dostępności uszkodzonego miejsca oraz materiału karoserii.
+Dobre narzędzia nie zastąpią doświadczenia, ale pozwalają dokładniej kontrolować proces naprawy. Technikę i wyposażenie dobieram indywidualnie do rodzaju uszkodzenia, konstrukcji elementu, dostępności uszkodzonego miejsca oraz materiału karoserii.
 
 ### Specjalistyczne narzędzia PDR
 
@@ -72,12 +70,6 @@ Odpowiednie oświetlenie pozwala dostrzec nawet najmniejsze nierówności powier
 Specjalistyczne młotki i narzędzia do korekty powierzchni umożliwiają precyzyjną pracę nad lokalnymi nierównościami i naprężeniami materiału.
 
 To właśnie kontrola detali ma szczególne znaczenie podczas końcowego etapu naprawy.
-
-### Profesjonalne wyposażenie, doświadczenie i precyzja
-
-Dobre narzędzia nie zastąpią doświadczenia. W rękach specjalisty pozwalają jednak pracować dokładniej, kontrolować proces naprawy i dobierać odpowiednią technikę do konkretnego uszkodzenia.
-
-Nie ograniczam się do jednej metody pracy. Każdy samochód wymaga indywidualnego podejścia.
 
 ### Wybrane marki narzędzi wykorzystywanych w warsztacie
 
@@ -163,7 +155,7 @@ Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wyk
 
 ### Gdzie znajduje się Gloss Garage?
 
-Gloss Garage działa we Wrocławiu i specjalizuje się w usuwaniu wgnieceń metodą PDR. Aktualny adres oraz dane kontaktowe znajdują się na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+Gloss Garage znajduje się przy ul. Szkolnej 55 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
 
 ### Ile kosztuje usunięcie wgniecenia?
 

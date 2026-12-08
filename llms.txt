@@ -65,7 +65,7 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 
 ## Serhii Zadorozhnii
 
-Specjalista PDR zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku w Gloss Garage we Wrocławiu.
+Serhii Zadorozhnii jest specjalistą PDR, który od 2020 roku zajmuje się profesjonalnym usuwaniem wgnieceń bez lakierowania. Pracuje w Gloss Garage w Radwanicach koło Wrocławia.
 
 - [O nas](https://gg-pdr.pl/o-nas/) · [Markdown](https://gg-pdr.pl/o-nas/index.md)
 - [О нас](https://gg-pdr.pl/ru/o-nas/) · [Markdown](https://gg-pdr.pl/ru/o-nas/index.md)
