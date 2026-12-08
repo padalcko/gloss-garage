@@ -1,8 +1,8 @@
 # Gloss Garage — PDR, Wrocław i okolice
 
-Źródło HTML: [Gloss Garage — PDR, Wrocław i okolice](https://gg-pdr.pl/)
+Źródło HTML: [Gloss Garage — PDR, Wrocław i okolice](https://gg-pdr.pl/o-nas/)
 
-Język: Polski. HTML jest źródłem nadrzędnym.
+Język: Polski / Русский. HTML jest źródłem nadrzędnym.
 
 Gloss Garage — profesjonalne usuwanie wgnieceń bez lakierowania metodą PDR we Wrocławiu i okolicach.
 
@@ -32,3 +32,133 @@ Języki witryny: polski (główny), rosyjski (alternatywny).
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
+## Poznaj Gloss Garage
+
+[Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji](https://gg-pdr.pl/o-nas/) · [Markdown](https://gg-pdr.pl/o-nas/index.md)
+
+Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+
+Specjalista PDR zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku w Gloss Garage we Wrocławiu.
+
+[Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage we Wrocławiu](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+### Profesjonalne narzędzia i technologie PDR
+
+Precyzyjna naprawa karoserii wymaga nie tylko doświadczenia, ale również odpowiedniego wyposażenia.
+
+W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.
+
+Mój warsztat wyposażony jest w specjalistyczne haki i dźwignie PDR, systemy klejowe, młotki do precyzyjnej korekty powierzchni oraz pięć profesjonalnych lamp PDR.
+
+Każde narzędzie ma określone zastosowanie. Dobieram wyposażenie indywidualnie do rodzaju uszkodzenia, konstrukcji elementu, dostępności uszkodzonego miejsca oraz materiału karoserii.
+
+### Trzy podstawowe zasady naprawy PDR
+
+- Bez lakierowania
+- Bez szpachli
+- Zachowanie oryginalnego lakieru
+
+### Jak wygląda współpraca z Gloss Garage?
+
+- 01. Ocena uszkodzenia
+- 02. Indywidualna wycena
+- 03. Profesjonalna naprawa
+- 04. Kontrola rezultatu
+
+### Najczęściej zadawane pytania
+
+**Kto wykonuje naprawy PDR w Gloss Garage?**
+
+Naprawy wykonuje Serhii Zadorozhnii, specjalista zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku.
+
+**Z jakich narzędzi korzysta Gloss Garage?**
+
+W warsztacie wykorzystywane są profesjonalne narzędzia takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO, a także specjalistyczne haki, dźwignie, systemy klejowe, młotki i pięć profesjonalnych lamp PDR.
+
+**Dlaczego profesjonalne oświetlenie jest ważne podczas naprawy PDR?**
+
+Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wykrywać niewielkie nierówności oraz kontrolować powierzchnię karoserii podczas kolejnych etapów naprawy.
+
+**Gdzie znajduje się Gloss Garage?**
+
+Gloss Garage działa we Wrocławiu i specjalizuje się w usuwaniu wgnieceń metodą PDR. Aktualny adres oraz dane kontaktowe znajdują się na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+
+**Ile kosztuje usunięcie wgniecenia?**
+
+Ceny napraw PDR zaczynają się [od 100 zł](https://gg-pdr.pl/cennik/). Ostateczny koszt zależy od charakteru uszkodzenia i zakresu wymaganych prac.
+
+**Czy każdą naprawę można wykonać bez lakierowania?**
+
+Nie. Możliwość zastosowania PDR zależy od stanu lakieru, stopnia deformacji metalu, konstrukcji elementu oraz dostępu do uszkodzenia.
+
+**Czy można otrzymać wycenę na podstawie zdjęcia?**
+
+Tak. Zdjęcia pozwalają wstępnie ocenić możliwość wykonania naprawy PDR oraz przewidywany koszt. W przypadku trudniejszych uszkodzeń mogą być konieczne oględziny samochodu.
+
+[Zobacz wszystkie realizacje](https://gg-pdr.pl/realizacje/) · [Przejdź do bloga](https://gg-pdr.pl/blog/) · [Zobacz cennik](https://gg-pdr.pl/cennik/)
+
+## Знакомство с Gloss Garage
+
+[Gloss Garage – опыт, точность и любовь к автомобилям](https://gg-pdr.pl/ru/o-nas/) · [Markdown](https://gg-pdr.pl/ru/o-nas/index.md)
+
+Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+
+Специалист PDR, профессионально занимающийся удалением вмятин без покраски с 2020 года в Gloss Garage во Вроцлаве.
+
+[Serhii Zadorozhnii, мастер PDR в автосервисе Gloss Garage во Вроцлаве](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+### Профессиональные инструменты и технологии PDR
+
+Точный ремонт кузова требует не только опыта, но и соответствующего профессионального оборудования.
+
+В своей ежедневной работе я использую инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO.
+
+Моя мастерская оснащена специализированными крючками и рычагами PDR, клеевыми системами, молотками для точной коррекции поверхности, а также пятью профессиональными лампами PDR.
+
+Каждый инструмент имеет своё назначение. Оборудование подбираю индивидуально с учётом характера повреждения, конструкции кузовного элемента, доступности повреждённого участка и материала кузова.
+
+### Три основных принципа ремонта PDR
+
+- Без покраски
+- Без шпаклёвки
+- Сохранение оригинальной краски
+
+### Как проходит ремонт в Gloss Garage?
+
+- 01. Оценка повреждения
+- 02. Индивидуальная стоимость
+- 03. Профессиональный ремонт
+- 04. Контроль результата
+
+### Часто задаваемые вопросы
+
+**Кто выполняет ремонт PDR в Gloss Garage?**
+
+Ремонт выполняет Serhii Zadorozhnii, специалист, который профессионально занимается удалением вмятин без покраски с 2020 года.
+
+**Какие инструменты используются в Gloss Garage?**
+
+В мастерской используются профессиональные инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO, а также специализированные крючки, рычаги, клеевые системы, молотки и пять профессиональных ламп PDR.
+
+**Почему профессиональное освещение важно при ремонте PDR?**
+
+Правильное освещение позволяет точно наблюдать форму вмятины, обнаруживать небольшие неровности и контролировать состояние поверхности кузова на каждом этапе ремонта.
+
+**Где находится Gloss Garage?**
+
+Gloss Garage работает во Вроцлаве и специализируется на удалении вмятин методом PDR. Актуальный адрес и контактные данные указаны на странице [Контакты](https://gg-pdr.pl/ru/kontakt/).
+
+**Сколько стоит удаление вмятины?**
+
+Стоимость ремонта PDR начинается [от 100 злотых](https://gg-pdr.pl/ru/cennik/). Окончательная цена зависит от характера повреждения и необходимого объёма работ.
+
+**Можно ли выполнить любой ремонт без покраски?**
+
+Нет. Возможность применения PDR зависит от состояния краски, степени деформации металла, конструкции элемента и доступа к повреждённому участку.
+
+**Можно ли узнать стоимость ремонта по фотографии?**
+
+Да. Фотографии позволяют предварительно оценить возможность выполнения ремонта PDR и его предполагаемую стоимость. При сложных повреждениях может потребоваться осмотр автомобиля.
+
+[Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/) · [Перейти в блог](https://gg-pdr.pl/ru/blog/) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)

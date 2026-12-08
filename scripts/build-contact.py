@@ -1,6 +1,7 @@
 """Generate contact pages using the current localized home page components."""
 from pathlib import Path
 import re, json, html
+from location_map import CONTACT_EMBED, DIRECTIONS_URL, render_location_map
 from shared_chrome import ROOT, BASE, ANALYTICS, NAVIGATION, chrome, footer
 copy={
 'pl': dict(title='Kontakt | Gloss Garage – PDR Wrocław', desc='Skontaktuj się z Gloss Garage we Wrocławiu. Usuwanie wgnieceń bez lakierowania metodą PDR. Sprawdź adres serwisu, telefon i wyślij zdjęcia uszkodzenia.', h1='Kontakt', home='Strona główna', crumb='Ścieżka nawigacji', brand='Gloss Garage – PDR Wrocław', intro=['Masz wgniecenie na karoserii samochodu? Skontaktuj się z Gloss Garage we Wrocławiu. Specjalizujemy się w usuwaniu wgnieceń bez lakierowania metodą PDR, naprawie uszkodzeń parkingowych oraz wgnieceń powstałych w wyniku gradobicia.','Prześlij nam zdjęcia uszkodzenia lub odwiedź nasz serwis. Pomożemy ocenić możliwości naprawy i ustalić dalsze szczegóły.'], details='Dane kontaktowe', address='Adres serwisu', phone='Telefon', map='Jak do nas trafić?', maptext='Odwiedź Gloss Garage we Wrocławiu. Skorzystaj z poniższej mapy, aby sprawdzić lokalizację naszego serwisu i wyznaczyć trasę dojazdu.', map_title='Mapa dojazdu do Gloss Garage w Radwanicach', route='Wyznacz trasę', contact='Skontaktuj się z nami', formtext=['Chcesz poznać możliwości naprawy wgniecenia bez lakierowania? Skorzystaj z formularza kontaktowego lub prześlij zdjęcia uszkodzenia przez WhatsApp.','Skontaktujemy się z Tobą, aby omówić szczegóły naprawy.']),
@@ -26,9 +27,7 @@ for lang,c in copy.items():
  pin=icon('<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>')
  phone=icon('<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.4 2.8a2 2 0 0 1-.6 1.7L7.6 9.5a16 16 0 0 0 6.9 6.9l1.3-1.3a2 2 0 0 1 1.7-.6l2.8.4a2 2 0 0 1 1.7 2Z"/>')
  message=icon('<path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 21l1.5-5A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11h8M8 14h5"/>')
- map_label='Pokaż mapę Google' if lang=='pl' else 'Показать карту Google'
- map_notice='Mapa ładuje zawartość z serwerów Google.' if lang=='pl' else 'Карта загружает содержимое с серверов Google.'
- address_query='ul.%20Szkolna%2055%2C%2055-010%20Radwanice%2C%20Polska'
+ map_content=render_location_map(lang,CONTACT_EMBED,c['map_title'])
  body=f'''<nav class="container case-breadcrumbs" aria-label="{c['crumb']}"><ol><li><a href="{home}">{c['home']}</a></li><li aria-current="page">{c['h1']}</li></ol></nav>
  <section class="contact-intro"><div class="container"><h1>{c['h1']}</h1><p class="contact-intro__brand"><strong>{c['brand']}</strong></p>{ps(c['intro'])}</div></section>
  <section class="contact-section"><div class="container"><div class="contact-cards">
@@ -37,7 +36,7 @@ for lang,c in copy.items():
  <article class="contact-card">{message}<div><h3>WhatsApp</h3><a href="https://wa.me/380667835184" target="_blank" rel="noopener noreferrer">+380 66 783 51 84</a><p>{c['photo']}</p></div></article></div>
  </div></section>
  <section class="contact-section contact-work"><div class="container contact-work__grid"><div class="contact-work__column"><h2>{c['contact']}</h2>{form}</div>
- <div class="contact-work__column"><h2>{c['map']}</h2><div class="map contact-map"><div class="map-preview"><p>{map_notice}</p><button class="btn btn--outline" type="button" data-load-map>{map_label}</button></div><iframe hidden data-map-src="https://www.google.com/maps?q={address_query}&amp;output=embed" loading="lazy" title="{c['map_title']}"></iframe></div><a class="btn btn--black" href="https://www.google.com/maps/dir/?api=1&amp;destination={address_query}" target="_blank" rel="noopener noreferrer">{c['route']}</a></div></div></section>'''
+ <div class="contact-work__column"><h2>{c['map']}</h2><div class="map contact-map">{map_content}</div><a class="btn btn--black" href="{esc(DIRECTIONS_URL)}" target="_blank" rel="noopener noreferrer">{c['route']}</a></div></div></section>'''
  document=f'<!doctype html><html lang="{lang}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">{meta}<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">{fonts}<link rel="stylesheet" href="/styles/contact.css">{analytics}<script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script><!-- BEGIN GENERATED SEARCH -->\n<link rel="describedby" href="/llms.txt">\n<!-- END GENERATED SEARCH -->\n</head><body class="case-page contact-page">{header}<main>{body}</main>{pagefooter}{mobile}<script src="/js/script.js"></script></body></html>\n'
  target=ROOT/path.strip('/')/'index.html';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(document)
 p=ROOT/'sitemap.xml';s=p.read_text();s=re.sub(r'\s*<!-- CONTACT PAGES START -->.*?<!-- CONTACT PAGES END -->','',s,flags=re.S)

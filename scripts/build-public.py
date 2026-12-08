@@ -3,6 +3,9 @@ import json
 import re
 from html import escape as E
 
+from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS, author_avatar, author_name, author_person
+from case_cards import ORDERED, case_card
+from location_map import HOME_EMBED, HOME_TITLE, render_location_map
 from public_content import PUBLIC, ARTICLES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
 from shared_chrome import (
     ANALYTICS, AUTHOR, AUTHOR_ID, BASE, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP,
@@ -38,7 +41,7 @@ def action(href, label, style='red'):
     return f'<a class="btn btn--{style}" href="{href}">{E(label)}</a>'
 
 
-def write_page(lang, translations, section, title, description, heading, content, graph, parents=(), image='/images/og-image.jpg', lastmod=None):
+def write_page(lang, translations, section, title, description, heading, content, graph, parents=(), image='/images/og-image.jpg', lastmod=None, image_alt='', extras=''):
     source = home_source(lang)
     href = translations[lang]
     url = BASE + href
@@ -54,6 +57,8 @@ def write_page(lang, translations, section, title, description, heading, content
     meta = f'<title>{E(title)}</title><meta name="description" content="{E(description)}"><link rel="canonical" href="{url}">\n' + language_links(translations)
     tags = {'type': 'article' if parents else 'website', 'title': title, 'description': description, 'url': url, 'image': BASE + image,
             'locale': 'pl_PL' if lang == 'pl' else 'ru_RU', 'locale:alternate': 'ru_RU' if lang == 'pl' else 'pl_PL'}
+    if image_alt:
+        tags['image:alt'] = image_alt
     meta += ''.join(f'<meta property="og:{key}" content="{E(value)}">\n' for key, value in tags.items())
     meta += ''.join(f'<meta name="twitter:{key}" content="{E(tags[key])}">\n' for key in ('title', 'description', 'image'))
     meta += '<meta name="twitter:card" content="summary_large_image">\n'
@@ -66,7 +71,7 @@ def write_page(lang, translations, section, title, description, heading, content
     schema = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', '\\u003c')
     document = (f'<!doctype html>\n<html lang="{lang}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">\n{meta}'
                 '<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
-                f'{fonts}{ANALYTICS}{NAVIGATION}<script type="application/ld+json">{schema}</script></head>\n'
+                f'{fonts}{ANALYTICS}{NAVIGATION}{extras}<script type="application/ld+json">{schema}</script></head>\n'
                 f'<body class="case-page modern-page">{chrome(lang, section, source, translations)}<main>{breadcrumb}{content}</main>{pagefooter}{mobile}</body></html>\n')
     directory = ROOT / href.strip('/')
     directory.mkdir(parents=True, exist_ok=True)
@@ -155,7 +160,7 @@ def blog_article(lang, article):
     translations = article_routes(article)
     page = page_entity('WebPage', translations[lang], d['title'], d['description'], lang)
     publisher = {'@id': BASE + '/#business'}
-    author = {'@type': 'Person', '@id': AUTHOR_ID, 'name': AUTHOR['name'], 'jobTitle': AUTHOR[lang], 'worksFor': publisher}
+    author = author_person(lang)
     post = {'@type': 'BlogPosting', '@id': page['url'] + '#article', 'headline': d['h1'], 'description': d['description'],
             'datePublished': article['published'], 'dateModified': article['modified'], 'inLanguage': lang,
             'mainEntityOfPage': {'@id': page['@id']}, 'publisher': publisher, 'author': author}
@@ -178,14 +183,90 @@ def blog_article(lang, article):
         pricing, cases = extra
         pricing_action = action(path(lang,"cennik/"), pricing,"outline")
         cases_link = f'<p class="article-related"><a href="{path(lang,"realizacje/")}">{E(cases)}</a></p>'
-    byline = (f'<p class="article-byline"><strong>{AUTHOR["name"]}</strong><br>{AUTHOR[lang]} | Gloss Garage<br>'
-              f'<time datetime="{article["published"]}">{d["date"]}</time></p>')
+    byline = (f'<div class="article-byline author-profile">{author_avatar(lang)}<p><strong>{author_name(lang)}</strong><br>{AUTHOR[lang]} | Gloss Garage<br>'
+              f'<time datetime="{article["published"]}">{d["date"]}</time></p></div>')
     content = (f'<section class="section"><div class="container case-heading"><h1>{E(d["h1"])}</h1>{byline}</div></section>'
                f'<article class="container article-content">{cover}{article_html(article, lang)}</article>'
                f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta_title)}</h2><p>{inline_html(cta_text, lang)}</p>'
                f'<div class="case-actions">{action(WHATSAPP, cta)}{pricing_action}</div>{cases_link}</div></section>')
     write_page(lang, translations, f'blog/{d["slug"]}/', d['title'], d['description'], d['h1'], content, graph,
                parents=[(NAV[lang][3], path(lang, 'blog/'))], image=image, lastmod=article['modified'])
+
+
+def paragraphs(texts):
+    return ''.join(f'<p>{E(text)}</p>' for text in texts)
+
+
+def about_cards(items, icons=()):
+    return ''.join(f'<article class="card">{f"""<i class="fas fa-{icons[i]}" aria-hidden="true"></i>""" if icons else ""}'
+                   f'<h3>{E(title)}</h3>{paragraphs(texts)}</article>' for i, (title, *texts) in enumerate(items))
+
+
+def about_section(title, body):
+    return f'<section class="section"><div class="container"><h2>{E(title)}</h2>{body}</div></section>'
+
+
+def about_faq(lang, faq_data):
+    items = []
+    for index, (question, answer) in enumerate(faq_data['items'], 1):
+        question_id = f'about-question-{index}'
+        answer_id = f'about-answer-{index}'
+        items.append(f'<section class="pdr-faq__item"><h3 class="pdr-faq__question"><button class="pdr-faq__trigger" type="button" id="{question_id}" aria-expanded="true" aria-controls="{answer_id}">'
+                     f'<span class="pdr-faq__number" aria-hidden="true">{index:02d}</span><span class="pdr-faq__text">{E(question)}</span><span class="pdr-faq__icon" aria-hidden="true">+</span>'
+                     f'</button></h3><div class="pdr-faq__answer" id="{answer_id}"><div class="pdr-faq__answer-inner"><p>{inline_html(answer, lang)}</p></div></div></section>')
+    return (f'<section class="section pdr-faq" id="faq" aria-labelledby="about-faq-title"><div class="container">'
+            f'<div class="section__head pdr-faq__heading"><h2 id="about-faq-title">{E(faq_data["title"])}</h2></div>'
+            f'<div class="pdr-faq__list">{"".join(items)}</div></div></section>')
+
+
+def about_page(lang, articles):
+    data = PROFILE[lang]
+    hero = data['hero']
+    about_url = PROFILE_PATHS[lang]
+    case_url = path(lang, 'realizacje/')
+    blog_url = path(lang, 'blog/')
+    byline = f'<p class="about-page__name"><strong>{AUTHOR["name"]}</strong><br>{AUTHOR[lang]} | Gloss Garage</p>'
+    picture = photo(PROFILE['images'], data['alt'], '(min-width: 981px) min(45vw, 525px), 100vw', eager=True)
+    stats = ''.join(f'<div><dt>{E(label)}</dt><dd>{E(value)}</dd></div>' for value, label in hero['facts'])
+    content = (f'<section class="section about-page__intro"><div class="container"><div class="about-page__hero">'
+               f'<div class="about-page__heading"><p class="section__label">{E(hero["eyebrow"])}</p><h1>{E(hero["h1"])}</h1></div>'
+               f'<div class="about-page__portrait">{picture}</div><div class="about-page__bio">{byline}{paragraphs(hero["intro"])}'
+               f'<div class="case-actions">{action(WHATSAPP, hero["primary"])}{action(case_url, hero["secondary"], "outline")}</div></div></div>'
+               f'<dl class="about-page__facts">{stats}</dl></div></section>')
+    approach = data['approach']
+    content += about_section(approach['title'], f'<div class="about-page__copy">{paragraphs(approach["paragraphs"])}</div>')
+    equipment = data['equipment']
+    brands = ''.join(f'<li class="card">{E(brand)}</li>' for brand in PROFILE['brands'])
+    equipment_body = (f'<div class="about-page__copy">{paragraphs(equipment["intro"])}</div>'
+                      f'<div class="about-page__grid">{about_cards(equipment["features"], ("wrench", "grip", "lightbulb", "hammer"))}</div>'
+                      f'<div class="about-page__copy"><h3>{E(equipment["conclusion"][0])}</h3>{paragraphs(equipment["conclusion"][1:])}'
+                      f'<h3>{E(equipment["brands_title"])}</h3></div><ul class="about-page__brands" role="list">{brands}</ul>'
+                      f'<div class="about-page__copy"><p>{E(equipment["brands_note"])}</p></div>')
+    content += about_section(equipment['title'], equipment_body)
+    for key in ('principles', 'process'):
+        section = data[key]
+        content += about_section(section['title'], f'<div class="about-page__grid about-page__grid--{key}">{about_cards(section["items"])}</div>')
+    cases = ''.join(case_card(slug, row, lang, compact=True) for slug, row in [item for item in ORDERED if item[1].get('publicationDate')][:4])
+    latest = ''.join(article_card(article, lang, 'h3') for article in [item for item in articles if item.get('author', AUTHOR['name']) == AUTHOR['name']][:3])
+    for key, route, cards, grid in (('cases', case_url, cases, 'case-cards home-list__grid'), ('blog', blog_url, latest, 'home-list__grid about-page__blog')):
+        section = data[key]
+        content += (f'<section class="section home-list"><div class="container"><h2>{E(section["title"])}</h2>'
+                    f'<div class="about-page__copy">{paragraphs(section["intro"])}</div>'
+                    f'<div class="{grid}">{cards}</div>{section_cta(route, section["cta"])}</div></section>')
+    content += about_faq(lang, data['faq'])
+    cta = data['cta']
+    content += (f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta["title"])}</h2><p>{E(cta["text"])}</p>'
+                f'{byline}<div class="case-actions">{action(WHATSAPP, cta["primary"])}{action(path(lang, "cennik/"), cta["secondary"], "outline")}</div></div></section>')
+    page = page_entity('AboutPage', about_url, data['title'], data['description'], lang)
+    page.update(mainEntity={'@id': AUTHOR_ID}, about={'@id': BASE + '/#business'})
+    page_url = BASE + about_url
+    faqs = [{'@type': 'Question', 'name': question, 'acceptedAnswer': {'@type': 'Answer', 'text': article_inline(answer, lang, lambda label, href: label)}}
+            for question, answer in data['faq']['items']]
+    graph = [page, author_person(lang, full=True), {'@type': 'FAQPage', '@id': page_url + '#faq', 'url': page_url + '#faq',
+             'inLanguage': lang, 'isPartOf': {'@id': page['@id']}, 'mainEntity': faqs}]
+    write_page(lang, PROFILE_PATHS, 'o-nas/', data['title'], data['description'], NAV[lang][4],
+               f'<div class="about-page">{content}</div>', graph, image=PORTRAIT['file'], image_alt=data['alt'],
+               extras='<script src="/js/faq.js" defer></script>')
 
 
 def homepage_hero(lang):
@@ -219,6 +300,9 @@ def homepage(lang, articles):
                 f'<div class="home-list__grid home-list__grid--centered">{cards}</div>{section_cta(path(lang,"blog/"), link)}</div></section>')
     source = re.sub(r'<section class="section home-list" id="latest-blog">.*?</section>\s*', '', source, flags=re.S)
     source = source.replace('<section class="section pdr-faq" id="faq"', featured + '\n      <section class="section pdr-faq" id="faq"', 1)
+    source = re.sub(r'(<section class="map"[^>]*>).*?(</section>)',
+                    lambda m: m[1] + '\n        ' + render_location_map(lang, HOME_EMBED, HOME_TITLE[lang], show_directions=True) + '\n      ' + m[2],
+                    source, count=1, flags=re.S)
     target.write_text(source)
 
 
@@ -228,6 +312,7 @@ def main():
     articles = sorted(ARTICLES.values(), key=lambda article: article['published'], reverse=True)
     for lang in LANGUAGES:
         homepage(lang, articles)
+        about_page(lang, articles)
         pricing_page(lang, prices)
         title, description = PUBLIC[lang]['blog']
         cards = ''.join(article_card(article, lang, 'h2') for article in articles)
@@ -239,6 +324,7 @@ def main():
             blog_article(lang, article)
     update_sitemap('PRICING AND BLOG', [(prices, PUBLIC['updated']), (blog, PUBLIC['updated']),
                                         *((article_routes(article), article['modified']) for article in articles)])
+    update_sitemap('ABOUT PAGES', [(PROFILE_PATHS, PROFILE['published'])])
     error = ROOT / '404.html'
     source = error.read_text()
     home = home_source('pl')

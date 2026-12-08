@@ -4,9 +4,9 @@ Polski jest językiem głównym. HTML pozostaje źródłem nadrzędnym.
 
 # Gloss Garage — PDR, Wrocław i okolice
 
-Źródło HTML: [Gloss Garage — PDR, Wrocław i okolice](https://gg-pdr.pl/)
+Źródło HTML: [Gloss Garage — PDR, Wrocław i okolice](https://gg-pdr.pl/o-nas/)
 
-Język: Polski. HTML jest źródłem nadrzędnym.
+Język: Polski / Русский. HTML jest źródłem nadrzędnym.
 
 Gloss Garage — profesjonalne usuwanie wgnieceń bez lakierowania metodą PDR we Wrocławiu i okolicach.
 
@@ -36,6 +36,136 @@ Języki witryny: polski (główny), rosyjski (alternatywny).
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
+## Poznaj Gloss Garage
+
+[Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji](https://gg-pdr.pl/o-nas/) · [Markdown](https://gg-pdr.pl/o-nas/index.md)
+
+Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+
+Specjalista PDR zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku w Gloss Garage we Wrocławiu.
+
+[Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage we Wrocławiu](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+### Profesjonalne narzędzia i technologie PDR
+
+Precyzyjna naprawa karoserii wymaga nie tylko doświadczenia, ale również odpowiedniego wyposażenia.
+
+W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.
+
+Mój warsztat wyposażony jest w specjalistyczne haki i dźwignie PDR, systemy klejowe, młotki do precyzyjnej korekty powierzchni oraz pięć profesjonalnych lamp PDR.
+
+Każde narzędzie ma określone zastosowanie. Dobieram wyposażenie indywidualnie do rodzaju uszkodzenia, konstrukcji elementu, dostępności uszkodzonego miejsca oraz materiału karoserii.
+
+### Trzy podstawowe zasady naprawy PDR
+
+- Bez lakierowania
+- Bez szpachli
+- Zachowanie oryginalnego lakieru
+
+### Jak wygląda współpraca z Gloss Garage?
+
+- 01. Ocena uszkodzenia
+- 02. Indywidualna wycena
+- 03. Profesjonalna naprawa
+- 04. Kontrola rezultatu
+
+### Najczęściej zadawane pytania
+
+**Kto wykonuje naprawy PDR w Gloss Garage?**
+
+Naprawy wykonuje Serhii Zadorozhnii, specjalista zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku.
+
+**Z jakich narzędzi korzysta Gloss Garage?**
+
+W warsztacie wykorzystywane są profesjonalne narzędzia takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO, a także specjalistyczne haki, dźwignie, systemy klejowe, młotki i pięć profesjonalnych lamp PDR.
+
+**Dlaczego profesjonalne oświetlenie jest ważne podczas naprawy PDR?**
+
+Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wykrywać niewielkie nierówności oraz kontrolować powierzchnię karoserii podczas kolejnych etapów naprawy.
+
+**Gdzie znajduje się Gloss Garage?**
+
+Gloss Garage działa we Wrocławiu i specjalizuje się w usuwaniu wgnieceń metodą PDR. Aktualny adres oraz dane kontaktowe znajdują się na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+
+**Ile kosztuje usunięcie wgniecenia?**
+
+Ceny napraw PDR zaczynają się [od 100 zł](https://gg-pdr.pl/cennik/). Ostateczny koszt zależy od charakteru uszkodzenia i zakresu wymaganych prac.
+
+**Czy każdą naprawę można wykonać bez lakierowania?**
+
+Nie. Możliwość zastosowania PDR zależy od stanu lakieru, stopnia deformacji metalu, konstrukcji elementu oraz dostępu do uszkodzenia.
+
+**Czy można otrzymać wycenę na podstawie zdjęcia?**
+
+Tak. Zdjęcia pozwalają wstępnie ocenić możliwość wykonania naprawy PDR oraz przewidywany koszt. W przypadku trudniejszych uszkodzeń mogą być konieczne oględziny samochodu.
+
+[Zobacz wszystkie realizacje](https://gg-pdr.pl/realizacje/) · [Przejdź do bloga](https://gg-pdr.pl/blog/) · [Zobacz cennik](https://gg-pdr.pl/cennik/)
+
+## Знакомство с Gloss Garage
+
+[Gloss Garage – опыт, точность и любовь к автомобилям](https://gg-pdr.pl/ru/o-nas/) · [Markdown](https://gg-pdr.pl/ru/o-nas/index.md)
+
+Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+
+Специалист PDR, профессионально занимающийся удалением вмятин без покраски с 2020 года в Gloss Garage во Вроцлаве.
+
+[Serhii Zadorozhnii, мастер PDR в автосервисе Gloss Garage во Вроцлаве](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+### Профессиональные инструменты и технологии PDR
+
+Точный ремонт кузова требует не только опыта, но и соответствующего профессионального оборудования.
+
+В своей ежедневной работе я использую инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO.
+
+Моя мастерская оснащена специализированными крючками и рычагами PDR, клеевыми системами, молотками для точной коррекции поверхности, а также пятью профессиональными лампами PDR.
+
+Каждый инструмент имеет своё назначение. Оборудование подбираю индивидуально с учётом характера повреждения, конструкции кузовного элемента, доступности повреждённого участка и материала кузова.
+
+### Три основных принципа ремонта PDR
+
+- Без покраски
+- Без шпаклёвки
+- Сохранение оригинальной краски
+
+### Как проходит ремонт в Gloss Garage?
+
+- 01. Оценка повреждения
+- 02. Индивидуальная стоимость
+- 03. Профессиональный ремонт
+- 04. Контроль результата
+
+### Часто задаваемые вопросы
+
+**Кто выполняет ремонт PDR в Gloss Garage?**
+
+Ремонт выполняет Serhii Zadorozhnii, специалист, который профессионально занимается удалением вмятин без покраски с 2020 года.
+
+**Какие инструменты используются в Gloss Garage?**
+
+В мастерской используются профессиональные инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO, а также специализированные крючки, рычаги, клеевые системы, молотки и пять профессиональных ламп PDR.
+
+**Почему профессиональное освещение важно при ремонте PDR?**
+
+Правильное освещение позволяет точно наблюдать форму вмятины, обнаруживать небольшие неровности и контролировать состояние поверхности кузова на каждом этапе ремонта.
+
+**Где находится Gloss Garage?**
+
+Gloss Garage работает во Вроцлаве и специализируется на удалении вмятин методом PDR. Актуальный адрес и контактные данные указаны на странице [Контакты](https://gg-pdr.pl/ru/kontakt/).
+
+**Сколько стоит удаление вмятины?**
+
+Стоимость ремонта PDR начинается [от 100 злотых](https://gg-pdr.pl/ru/cennik/). Окончательная цена зависит от характера повреждения и необходимого объёма работ.
+
+**Можно ли выполнить любой ремонт без покраски?**
+
+Нет. Возможность применения PDR зависит от состояния краски, степени деформации металла, конструкции элемента и доступа к повреждённому участку.
+
+**Можно ли узнать стоимость ремонта по фотографии?**
+
+Да. Фотографии позволяют предварительно оценить возможность выполнения ремонта PDR и его предполагаемую стоимость. При сложных повреждениях может потребоваться осмотр автомобиля.
+
+[Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/) · [Перейти в блог](https://gg-pdr.pl/ru/blog/) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)
 
 
 # Usługi Gloss Garage
@@ -216,6 +346,8 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 
 Gloss Garage wykonuje naprawy PDR we Wrocławiu i okolicach. Poniżej udokumentowane realizacje; podpisy zdjęć opisują poszczególne ujęcia.
 
+Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) · [Профиль мастера](https://gg-pdr.pl/ru/o-nas/)
+
 ## Audi A4
 
 Problem: Wgniecenie prawego przedniego błotnika.
@@ -360,7 +492,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Audi A4
 - Uszkodzenie / element karoserii: Wgniecenie prawego przedniego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 W czarnym Audi A4 usunęliśmy wgniecenie na prawym przednim błotniku metodą PDR. Naprawa w Gloss Garage pozwoliła przywrócić kształt powierzchni bez klasycznego szpachlowania i lakierowania.
@@ -422,7 +554,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Audi Q8
 - Uszkodzenie / element karoserii: Wgniecenie maski
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria maski.
@@ -519,7 +651,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW Serii 5 (BMW 5 Series)
 - Uszkodzenie / element karoserii: Głębokie wgniecenie drzwi przy krawędzi elementu
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 - Miejsce naprawy: Wrocław, PL
 - Data publikacji: 2026-12-08
@@ -615,7 +747,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW M5 G90
 - Uszkodzenie / element karoserii: Wgniecenie lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW M5 generacji G90 z wgnieceniem na lewym tylnym błotniku, w okolicy nadkola.
@@ -666,7 +798,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW X4
 - Uszkodzenie / element karoserii: Miejscowe wgniecenia karoserii
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami karoserii. Uszkodzenia powodowały widoczne zniekształcenia powierzchni, szczególnie dobrze widoczne w świetle specjalistycznej lampy PDR.
@@ -721,7 +853,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mazda CX-5
 - Uszkodzenie / element karoserii: Wgniecenie przedniego prawego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage trafiła Mazda CX-5 z uszkodzonym przednim prawym błotnikiem. Na powierzchni elementu znajdowało się wyraźne wgniecenie, które zaburzało fabryczną linię nadwozia.
@@ -779,7 +911,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mazda CX-5
 - Uszkodzenie / element karoserii: Głębokie wgniecenie prawego przedniego błotnika i przetłoczenia nad nadkolem
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiła Mazda CX-5 z głębokim wgnieceniem prawego przedniego błotnika. Uszkodzenie obejmowało również charakterystyczne przetłoczenie nad nadkolem, co znacznie zwiększało stopień trudności naprawy.
@@ -855,7 +987,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz EQS
 - Uszkodzenie / element karoserii: Miejscowe deformacje karoserii w okolicy tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniecenia mogą negatywnie wpływać na wygląd nadwozia. Do serwisu Gloss Garage we Wrocławiu trafił egzemplarz z miejscowymi deformacjami karoserii.
@@ -920,7 +1052,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz GLE
 - Uszkodzenie / element karoserii: Wgniecenie karoserii w okolicy nadkola
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafił Mercedes-Benz GLE z wgnieceniem karoserii w okolicy nadkola. Uszkodzenie znajdowało się w wymagającym miejscu, blisko krawędzi elementu, co wymagało szczególnej precyzji podczas naprawy.
@@ -962,7 +1094,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz V-Class
 - Uszkodzenie / element karoserii: Miejscowe wgniecenie w obrębie przetłoczenia karoserii
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage trafił Mercedes-Benz Klasy V z miejscowym wgnieceniem w obrębie przetłoczenia karoserii.
@@ -1012,7 +1144,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Toyota Corolla
 - Uszkodzenie / element karoserii: Wgniecenie prawych przednich drzwi
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Biała Toyota Corolla trafiła do Gloss Garage z wgnieceniem na prawych przednich drzwiach. Wykonaliśmy naprawę metodą PDR. Zdjęcia z lampą pokazują, jak można oceniać geometrię powierzchni podczas takiej pracy.
@@ -1066,7 +1198,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volkswagen Tiguan
 - Uszkodzenie / element karoserii: Wgniecenie prawego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 W ciemnoszarym Volkswagenie Tiguanie usunęliśmy wgniecenie na prawym tylnym błotniku. Technologia PDR pozwoliła naprawić element bez szpachli i ponownego lakierowania.
@@ -1128,7 +1260,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volvo V40
 - Uszkodzenie / element karoserii: Rozległa deformacja lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło Volvo V40 z rozległym uszkodzeniem lewego tylnego błotnika. Deformacja obejmowała znaczną część powierzchni elementu, w tym okolice nadkola oraz charakterystyczne przetłoczenia karoserii.
@@ -1191,7 +1323,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volvo XC90
 - Uszkodzenie / element karoserii: Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 - Miejsce naprawy: Wrocław, PL
 - Data publikacji: 2026-12-08
@@ -1256,7 +1388,7 @@ Każde uszkodzenie oceniamy indywidualnie.
 - Автомобиль: Audi A4
 - Повреждение / элемент кузова: Вмятина на правом переднем крыле
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 На чёрном Audi A4 мы удалили вмятину на правом переднем крыле методом PDR. Ремонт в Gloss Garage позволил восстановить форму поверхности без шпаклёвки и повторной покраски.
@@ -1318,7 +1450,7 @@ Każde uszkodzenie oceniamy indywidualnie.
 - Автомобиль: Audi Q8
 - Повреждение / элемент кузова: Вмятина на капоте
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 Точный ремонт без покраски. Заводское покрытие сохранено. Геометрия капота восстановлена.
@@ -1419,7 +1551,7 @@ Gloss Garage специализируется на удалении вмятин
 - Автомобиль: BMW 5 серии (BMW 5 Series)
 - Повреждение / элемент кузова: Глубокая вмятина возле края двери
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 - Место ремонта: Wrocław, PL
 - Дата публикации: 2026-12-08
@@ -1515,7 +1647,7 @@ Gloss Garage специализируется на удалении вмятин
 - Автомобиль: BMW M5 G90
 - Повреждение / элемент кузова: Вмятина левого заднего крыла
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage во Вроцлаве поступил BMW M5 поколения G90 с вмятиной на левом заднем крыле в районе колёсной арки.
@@ -1566,7 +1698,7 @@ Gloss Garage специализируется на удалении вмятин
 - Автомобиль: BMW X4
 - Повреждение / элемент кузова: Локальные вмятины на кузове
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage во Вроцлаве поступил автомобиль BMW X4 с локальными вмятинами на кузове. Деформации поверхности были особенно хорошо заметны при использовании профессионального диагностического освещения PDR.
@@ -1621,7 +1753,7 @@ Gloss Garage специализируется на удалении вмятин
 - Автомобиль: Mazda CX-5
 - Повреждение / элемент кузова: Вмятина переднего правого крыла
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage поступила Mazda CX-5 с повреждением переднего правого крыла. На поверхности кузовного элемента находилась заметная вмятина, нарушавшая заводскую геометрию крыла.
@@ -1679,7 +1811,7 @@ Mazda CX-5 — переднее правое крыло после ремонт�
 - Автомобиль: Mazda CX-5
 - Повреждение / элемент кузова: Глубокая вмятина переднего правого крыла и ребра жёсткости над колёсной аркой
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage во Вроцлаве поступил автомобиль Mazda CX-5 с глубокой вмятиной на переднем правом крыле. Повреждение также затронуло ребро жёсткости над колёсной аркой, что значительно усложняло восстановление кузовного элемента.
@@ -1757,7 +1889,7 @@ Gloss Garage специализируется на профессиональн�
 - Автомобиль: Mercedes-Benz EQS
 - Повреждение / элемент кузова: Локальные вмятины кузова в области заднего крыла
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 Mercedes-Benz EQS относится к автомобилям премиального класса, внешний вид которых требует особого внимания. Даже небольшие деформации кузова становятся заметными на тёмном лакокрасочном покрытии.
@@ -1824,7 +1956,7 @@ Gloss Garage специализируется на профессиональн�
 - Автомобиль: Mercedes-Benz GLE
 - Повреждение / элемент кузова: Вмятина кузова возле колёсной арки
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage во Вроцлаве поступил Mercedes-Benz GLE с вмятиной кузова в области колёсной арки. Повреждение располагалось рядом с краем кузовного элемента, что требовало особой точности при выполнении ремонта.
@@ -1866,7 +1998,7 @@ Gloss Garage специализируется на профессиональн�
 - Автомобиль: Mercedes-Benz V-Class
 - Повреждение / элемент кузова: Локальная вмятина в области ребра жёсткости кузовного элемента
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage поступил Mercedes-Benz V-Class с локальной вмятиной в области ребра жёсткости кузовного элемента.
@@ -1916,7 +2048,7 @@ Gloss Garage – профессиональный PDR-ремонт во Вроц
 - Автомобиль: Toyota Corolla
 - Повреждение / элемент кузова: Вмятина на правой передней двери
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 Белая Toyota Corolla поступила в Gloss Garage с вмятиной на правой передней двери. Мы выполнили ремонт методом PDR. Фотографии с лампой показывают, как контролируют геометрию поверхности при такой работе.
@@ -1970,7 +2102,7 @@ PDR не восстанавливает повреждённое лакокра�
 - Автомобиль: Volkswagen Tiguan
 - Повреждение / элемент кузова: Вмятина на правом заднем крыле
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 На тёмно-сером Volkswagen Tiguan мы удалили вмятину на правом заднем крыле. Технология PDR позволила восстановить элемент без шпаклёвки и повторной покраски.
@@ -2032,7 +2164,7 @@ Gloss Garage удалил вмятину методом PDR и восстано�
 - Автомобиль: Volvo V40
 - Повреждение / элемент кузова: Масштабная деформация заднего левого крыла
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage во Вроцлаве поступил автомобиль Volvo V40 с масштабным повреждением заднего левого крыла. Деформация затронула значительную часть кузовного элемента, включая область колёсной арки и характерные линии кузова.
@@ -2095,7 +2227,7 @@ Gloss Garage удалил вмятину методом PDR и восстано�
 - Автомобиль: Volvo XC90
 - Повреждение / элемент кузова: Две глубокие вмятины крышки багажника в зоне ребра жёсткости
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 - Место ремонта: Wrocław, PL
 - Дата публикации: 2026-12-08
@@ -2203,7 +2335,7 @@ Documented repair prices apply to individual completed repairs and do not guaran
 
 [HTML](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/)
 
-Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
 
 8 grudnia 2026 (2026-12-08)
 
@@ -2393,7 +2525,7 @@ Skontaktuj się z [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). Prze
 
 [HTML](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/)
 
-Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
 
 8 декабря 2026 (2026-12-08)
 
@@ -2583,7 +2715,7 @@ PDR не заменяет восстановление потрескавшей�
 
 [HTML](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/)
 
-Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
 
 8 grudnia 2026 (2026-12-08)
 
@@ -2738,7 +2870,7 @@ Prześlij zdjęcia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). 
 
 [HTML](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/)
 
-Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
 
 8 декабря 2026 (2026-12-08)
 
@@ -2893,7 +3025,7 @@ PDR является эффективной технологией удален�
 
 [HTML](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/)
 
-Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
 
 8 grudnia 2026 (2026-12-08)
 
@@ -3033,7 +3165,7 @@ Prześlij zdjęcia uszkodzenia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl
 
 [HTML](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/)
 
-Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
 
 8 декабря 2026 (2026-12-08)
 
@@ -3173,7 +3305,7 @@ PDR является подходящим решением, когда позв�
 
 [HTML](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/)
 
-Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
 
 8 grudnia 2026 (2026-12-08)
 
@@ -3356,7 +3488,7 @@ Prześlij zdjęcia samochodu do Gloss Garage. Ocenimy możliwość wykonania nap
 
 [HTML](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/)
 
-Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
 
 8 декабря 2026 (2026-12-08)
 
@@ -3543,7 +3675,7 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Практическая информация об удалении вмятин без покраски, стоимости ремонта, уходе за автомобилем и реальных случаях из нашей мастерской.
 
-Autor: Serhii Zadorozhnii — Mistrz PDR / Мастер PDR, Gloss Garage.
+Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
 ## Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?
 
@@ -3645,3 +3777,379 @@ Prices and durations refer to individual completed repairs. Final quotes depend 
 PDR may preserve existing paint when the damage is suitable for the method.
 
 Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
+
+
+# Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji
+
+[HTML](https://gg-pdr.pl/o-nas/)
+
+Język: polski (pl).
+
+2026-12-08
+
+Poznaj Gloss Garage
+
+![Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage we Wrocławiu](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+
+Cześć, mam na imię Sergii.
+
+Od 2020 roku zajmuję się profesjonalnym usuwaniem wgnieceń bez lakierowania, wykorzystując technologię PDR (Paintless Dent Repair).
+
+Każde auto traktuję jak swoje własne. Precyzja, cierpliwość i dbałość o detale to podstawa mojej pracy.
+
+W Gloss Garage we Wrocławiu pomagam właścicielom samochodów przywrócić estetykę karoserii bez zbędnej ingerencji w jej strukturę i z zachowaniem oryginalnego lakieru wszędzie tam, gdzie pozwala na to charakter uszkodzenia.
+
+W swojej pracy łączę doświadczenie, profesjonalne narzędzia i indywidualne podejście do każdego samochodu.
+
+[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184) · [Zobacz moje realizacje](https://gg-pdr.pl/realizacje/)
+
+- Początek mojej pracy w PDR: 2020
+- Profesjonalnych lamp PDR: 5
+- Ceny napraw PDR: Od 100 zł
+- Gloss Garage: Wrocław
+
+## Moje podejście do naprawy samochodów
+
+Nie ma dwóch identycznych wgnieceń. Nawet podobne uszkodzenia mogą wymagać zupełnie innego podejścia, zależnie od konstrukcji elementu, rodzaju metalu i stanu lakieru.
+
+Dlatego każdą naprawę rozpoczynam od indywidualnej oceny uszkodzenia. Zależy mi nie tylko na usunięciu wgniecenia, ale przede wszystkim na uzyskaniu możliwie najlepszego rezultatu bez niepotrzebnej ingerencji w karoserię.
+
+Technologia PDR wymaga doświadczenia, odpowiednich narzędzi oraz cierpliwości. W tej pracy liczą się nawet najmniejsze detale. Każdy ruch narzędzia ma znaczenie, a jakość naprawy zależy od precyzyjnej kontroli powierzchni.
+
+Nie każde uszkodzenie można naprawić bez lakierowania. Jeżeli charakter wgniecenia wymaga zastosowania innej technologii, informuję o tym klienta przed rozpoczęciem prac.
+
+Uczciwa ocena uszkodzenia jest dla mnie równie ważna jak sam proces naprawy.
+
+## Profesjonalne narzędzia i technologie PDR
+
+Precyzyjna naprawa karoserii wymaga nie tylko doświadczenia, ale również odpowiedniego wyposażenia.
+
+W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.
+
+Mój warsztat wyposażony jest w specjalistyczne haki i dźwignie PDR, systemy klejowe, młotki do precyzyjnej korekty powierzchni oraz pięć profesjonalnych lamp PDR.
+
+Każde narzędzie ma określone zastosowanie. Dobieram wyposażenie indywidualnie do rodzaju uszkodzenia, konstrukcji elementu, dostępności uszkodzonego miejsca oraz materiału karoserii.
+
+### Specjalistyczne narzędzia PDR
+
+Profesjonalne haki, dźwignie i narzędzia o różnych kształtach pozwalają pracować z uszkodzeniami znajdującymi się w różnych częściach karoserii, również w miejscach o ograniczonym dostępie.
+
+### Systemy klejowe PDR
+
+Techniki klejowe umożliwiają pracę od zewnętrznej strony elementu w sytuacjach, w których dostęp do uszkodzenia od wewnątrz jest utrudniony lub niemożliwy.
+
+Ich zastosowanie zależy między innymi od stanu powłoki lakierniczej.
+
+### Profesjonalne oświetlenie
+
+W warsztacie korzystam z pięciu profesjonalnych lamp PDR.
+
+Odpowiednie oświetlenie pozwala dostrzec nawet najmniejsze nierówności powierzchni, analizować kształt wgniecenia oraz kontrolować rezultat na kolejnych etapach naprawy.
+
+### Precyzyjna korekta powierzchni
+
+Specjalistyczne młotki i narzędzia do korekty powierzchni umożliwiają precyzyjną pracę nad lokalnymi nierównościami i naprężeniami materiału.
+
+To właśnie kontrola detali ma szczególne znaczenie podczas końcowego etapu naprawy.
+
+### Profesjonalne wyposażenie, doświadczenie i precyzja
+
+Dobre narzędzia nie zastąpią doświadczenia. W rękach specjalisty pozwalają jednak pracować dokładniej, kontrolować proces naprawy i dobierać odpowiednią technikę do konkretnego uszkodzenia.
+
+Nie ograniczam się do jednej metody pracy. Każdy samochód wymaga indywidualnego podejścia.
+
+### Wybrane marki narzędzi wykorzystywanych w warsztacie
+
+Milwaukee · A1 Tools · Dentcraft · KECO
+
+Korzystam z profesjonalnego wyposażenia różnych producentów, dobierając narzędzia do charakteru wykonywanej naprawy.
+
+## Trzy podstawowe zasady naprawy PDR
+
+### Bez lakierowania
+
+Przy odpowiednio zakwalifikowanych uszkodzeniach przywracam kształt karoserii bez konieczności ponownego malowania elementu.
+
+### Bez szpachli
+
+Technologia PDR polega na precyzyjnym przywracaniu kształtu metalu, bez stosowania szpachli do wypełniania wgnieceń.
+
+### Zachowanie oryginalnego lakieru
+
+Jeżeli stan powłoki lakierniczej i charakter uszkodzenia na to pozwalają, naprawa umożliwia zachowanie oryginalnego lakieru samochodu.
+
+## Jak wygląda współpraca z Gloss Garage?
+
+### 01. Ocena uszkodzenia
+
+Prześlij zdjęcia samochodu lub umów się na oględziny. Ocenię możliwość wykonania naprawy metodą PDR.
+
+### 02. Indywidualna wycena
+
+Ustalimy przewidywany koszt, zakres prac oraz orientacyjny czas naprawy.
+
+### 03. Profesjonalna naprawa
+
+Przywracam kształt uszkodzonego elementu, wykorzystując odpowiednio dobrane narzędzia oraz profesjonalne oświetlenie PDR.
+
+### 04. Kontrola rezultatu
+
+Po zakończeniu prac sprawdzam powierzchnię naprawianego elementu i oceniam uzyskany efekt.
+
+## Moje realizacje – rzeczywiste efekty pracy
+
+Każda naprawa to osobna historia. Od niewielkich wgnieceń parkingowych po bardziej wymagające deformacje karoserii.
+
+Najlepszym sposobem na ocenę jakości pracy są rzeczywiste efekty napraw.
+
+Zobacz realizacje Gloss Garage, zdjęcia przed i po naprawie, czas wykonania oraz koszt poszczególnych prac.
+
+- [BMW SERII 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) · 2026-12-08 · 8 godzin · 1200 zł
+- [VOLVO XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · 2026-12-08 · 3 godziny · 1000 zł
+- [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · 2026-11-30 · 30 minut · 300 zł
+- [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) · 2026-11-30 · 1 godzina · 400 zł
+
+[Zobacz wszystkie realizacje](https://gg-pdr.pl/realizacje/)
+
+## Dzielę się wiedzą i doświadczeniem
+
+Chcę, aby właściciele samochodów wiedzieli, na czym polega technologia PDR, kiedy warto z niej skorzystać i od czego zależy koszt naprawy.
+
+Na blogu Gloss Garage wyjaśniam możliwości i ograniczenia usuwania wgnieceń bez lakierowania, porównuję technologie naprawy oraz przedstawiam praktyczne informacje dotyczące pielęgnacji i napraw karoserii.
+
+- [Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · 8 grudnia 2026 · Serhii Zadorozhnii
+  Jak wygląda naprawa samochodu po gradzie? Omawiamy wycenę, technologię PDR i najważniejsze informacje dla właścicieli pojazdów.
+- [Czy każde wgniecenie można usunąć bez lakierowania?](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/) · 8 grudnia 2026 · Serhii Zadorozhnii
+  Wyjaśniamy możliwości i ograniczenia PDR oraz czynniki decydujące o skuteczności naprawy bez lakierowania.
+- [PDR czy lakierowanie? Którą metodę naprawy wybrać?](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/) · 8 grudnia 2026 · Serhii Zadorozhnii
+  Porównujemy PDR i tradycyjne naprawy lakiernicze. Sprawdź, kiedy warto wybrać usuwanie wgnieceń bez lakierowania.
+
+[Przejdź do bloga](https://gg-pdr.pl/blog/)
+
+## Najczęściej zadawane pytania
+
+### Kto wykonuje naprawy PDR w Gloss Garage?
+
+Naprawy wykonuje Serhii Zadorozhnii, specjalista zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku.
+
+### Z jakich narzędzi korzysta Gloss Garage?
+
+W warsztacie wykorzystywane są profesjonalne narzędzia takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO, a także specjalistyczne haki, dźwignie, systemy klejowe, młotki i pięć profesjonalnych lamp PDR.
+
+### Dlaczego profesjonalne oświetlenie jest ważne podczas naprawy PDR?
+
+Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wykrywać niewielkie nierówności oraz kontrolować powierzchnię karoserii podczas kolejnych etapów naprawy.
+
+### Gdzie znajduje się Gloss Garage?
+
+Gloss Garage działa we Wrocławiu i specjalizuje się w usuwaniu wgnieceń metodą PDR. Aktualny adres oraz dane kontaktowe znajdują się na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+
+### Ile kosztuje usunięcie wgniecenia?
+
+Ceny napraw PDR zaczynają się [od 100 zł](https://gg-pdr.pl/cennik/). Ostateczny koszt zależy od charakteru uszkodzenia i zakresu wymaganych prac.
+
+### Czy każdą naprawę można wykonać bez lakierowania?
+
+Nie. Możliwość zastosowania PDR zależy od stanu lakieru, stopnia deformacji metalu, konstrukcji elementu oraz dostępu do uszkodzenia.
+
+### Czy można otrzymać wycenę na podstawie zdjęcia?
+
+Tak. Zdjęcia pozwalają wstępnie ocenić możliwość wykonania naprawy PDR oraz przewidywany koszt. W przypadku trudniejszych uszkodzeń mogą być konieczne oględziny samochodu.
+
+## Twój samochód zasługuje na precyzyjną naprawę
+
+Prześlij zdjęcia uszkodzenia. Osobiście ocenię możliwość wykonania naprawy metodą PDR i przygotuję wstępną wycenę.
+
+Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+
+[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184) · [Zobacz cennik](https://gg-pdr.pl/cennik/)
+
+
+# Gloss Garage – опыт, точность и любовь к автомобилям
+
+[HTML](https://gg-pdr.pl/ru/o-nas/)
+
+Язык: русский (ru).
+
+2026-12-08
+
+Знакомство с Gloss Garage
+
+![Serhii Zadorozhnii, мастер PDR в автосервисе Gloss Garage во Вроцлаве](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+
+Привет, меня зовут Сергей.
+
+С 2020 года я профессионально занимаюсь удалением вмятин без покраски, используя технологию PDR (Paintless Dent Repair).
+
+К каждому автомобилю я отношусь как к собственному. Точность, терпение и внимание к деталям являются основой моей работы.
+
+В Gloss Garage во Вроцлаве я помогаю владельцам автомобилей восстановить внешний вид кузова без лишнего вмешательства в его структуру и с сохранением оригинального лакокрасочного покрытия во всех случаях, когда это позволяет характер повреждения.
+
+В своей работе я объединяю профессиональный опыт, современное оборудование и индивидуальный подход к каждому автомобилю.
+
+[Оценить ремонт по фото](https://wa.me/380667835184) · [Посмотреть мои работы](https://gg-pdr.pl/ru/realizacje/)
+
+- Начало профессиональной деятельности в PDR: 2020
+- Профессиональных ламп PDR: 5
+- Стоимость ремонта PDR: От 100 zł
+- Gloss Garage: Вроцлав
+
+## Мой подход к ремонту автомобилей
+
+Не существует двух абсолютно одинаковых вмятин. Даже внешне похожие повреждения могут требовать совершенно разного подхода в зависимости от конструкции кузовного элемента, материала и состояния лакокрасочного покрытия.
+
+Поэтому каждый ремонт я начинаю с индивидуальной оценки повреждения. Для меня важно не просто устранить вмятину, а добиться максимально качественного результата без лишнего вмешательства в кузов автомобиля.
+
+Технология PDR требует опыта, специальных инструментов и терпения. В этой работе имеют значение даже самые незначительные детали. Каждое движение инструмента важно, а качество ремонта зависит от точного контроля поверхности.
+
+Не каждое повреждение можно устранить без покраски. Если характер вмятины требует применения другой технологии, я сообщаю об этом клиенту до начала работ.
+
+Честная оценка повреждения для меня не менее важна, чем сам процесс ремонта.
+
+## Профессиональные инструменты и технологии PDR
+
+Точный ремонт кузова требует не только опыта, но и соответствующего профессионального оборудования.
+
+В своей ежедневной работе я использую инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO.
+
+Моя мастерская оснащена специализированными крючками и рычагами PDR, клеевыми системами, молотками для точной коррекции поверхности, а также пятью профессиональными лампами PDR.
+
+Каждый инструмент имеет своё назначение. Оборудование подбираю индивидуально с учётом характера повреждения, конструкции кузовного элемента, доступности повреждённого участка и материала кузова.
+
+### Специализированные инструменты PDR
+
+Профессиональные крючки, рычаги и инструменты различных форм позволяют работать с повреждениями, расположенными на разных участках кузова, в том числе в местах с ограниченным доступом.
+
+### Клеевые системы PDR
+
+Клеевые технологии позволяют работать с внешней стороны кузовного элемента в случаях, когда доступ к повреждению изнутри затруднён или невозможен.
+
+Возможность их применения зависит в том числе от состояния лакокрасочного покрытия.
+
+### Профессиональное освещение
+
+В мастерской я использую пять профессиональных ламп PDR.
+
+Правильное освещение позволяет замечать даже мельчайшие неровности поверхности, анализировать форму вмятины и контролировать результат на каждом этапе ремонта.
+
+### Точная коррекция поверхности
+
+Специализированные молотки и инструменты для коррекции поверхности позволяют точно работать с локальными неровностями и напряжениями материала.
+
+Контроль мельчайших деталей особенно важен на заключительном этапе ремонта.
+
+### Профессиональное оборудование, опыт и точность
+
+Хорошие инструменты не заменяют опыт мастера. Однако в руках специалиста они позволяют работать точнее, контролировать процесс ремонта и выбирать подходящую технологию для конкретного повреждения.
+
+Я не ограничиваюсь одним методом работы. Каждый автомобиль требует индивидуального подхода.
+
+### Некоторые марки инструментов, используемых в мастерской
+
+Milwaukee · A1 Tools · Dentcraft · KECO
+
+Я использую профессиональное оборудование разных производителей, подбирая инструменты с учётом характера выполняемого ремонта.
+
+## Три основных принципа ремонта PDR
+
+### Без покраски
+
+При подходящем характере повреждения я восстанавливаю форму кузова без необходимости повторного окрашивания элемента.
+
+### Без шпаклёвки
+
+Технология PDR заключается в точном восстановлении формы металла без использования шпаклёвки для заполнения вмятин.
+
+### Сохранение оригинальной краски
+
+Если состояние лакокрасочного покрытия и характер повреждения позволяют, ремонт выполняется с сохранением оригинального покрытия автомобиля.
+
+## Как проходит ремонт в Gloss Garage?
+
+### 01. Оценка повреждения
+
+Отправьте фотографии автомобиля или договоритесь об осмотре. Я оценю возможность выполнения ремонта методом PDR.
+
+### 02. Индивидуальная стоимость
+
+Согласуем предполагаемую стоимость, объём работ и ориентировочную продолжительность ремонта.
+
+### 03. Профессиональный ремонт
+
+Восстанавливаю форму повреждённого элемента с использованием специально подобранных инструментов и профессионального освещения PDR.
+
+### 04. Контроль результата
+
+После завершения работ проверяю поверхность отремонтированного элемента и оцениваю полученный результат.
+
+## Мои работы – реальные результаты ремонта
+
+Каждый ремонт представляет собой отдельную историю. От небольших парковочных вмятин до более сложных деформаций кузова.
+
+Лучший способ оценить качество работы — увидеть реальные результаты ремонта.
+
+Посмотрите выполненные работы Gloss Garage, фотографии до и после ремонта, продолжительность и стоимость выполненных работ.
+
+- [BMW 5 СЕРИИ](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) · 2026-12-08 · 8 часов · 1200 zł
+- [VOLVO XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · 2026-12-08 · 3 часа · 1000 zł
+- [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · 2026-11-30 · 30 минут · 300 zł
+- [BMW X4](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/) · 2026-11-30 · 1 час · 400 zł
+
+[Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/)
+
+## Делюсь знаниями и опытом
+
+Я хочу, чтобы владельцы автомобилей понимали, как работает технология PDR, когда её стоит применять и от чего зависит стоимость ремонта.
+
+В блоге Gloss Garage я рассказываю о возможностях и ограничениях удаления вмятин без покраски, сравниваю технологии ремонта и делюсь практической информацией о восстановлении и уходе за кузовом автомобиля.
+
+- [Удаление вмятин после града: что необходимо знать?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · 8 декабря 2026 · Serhii Zadorozhnii
+  Как восстановить автомобиль после града? Рассказываем о технологии PDR, оценке повреждений, стоимости и сроках ремонта.
+- [Можно ли удалить любую вмятину без покраски?](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · 8 декабря 2026 · Serhii Zadorozhnii
+  Рассказываем о возможностях и ограничениях PDR, а также о факторах, влияющих на результат ремонта.
+- [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · 8 декабря 2026 · Serhii Zadorozhnii
+  Сравниваем PDR и традиционный кузовной ремонт. Узнайте, когда можно устранить вмятину без покраски.
+
+[Перейти в блог](https://gg-pdr.pl/ru/blog/)
+
+## Часто задаваемые вопросы
+
+### Кто выполняет ремонт PDR в Gloss Garage?
+
+Ремонт выполняет Serhii Zadorozhnii, специалист, который профессионально занимается удалением вмятин без покраски с 2020 года.
+
+### Какие инструменты используются в Gloss Garage?
+
+В мастерской используются профессиональные инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO, а также специализированные крючки, рычаги, клеевые системы, молотки и пять профессиональных ламп PDR.
+
+### Почему профессиональное освещение важно при ремонте PDR?
+
+Правильное освещение позволяет точно наблюдать форму вмятины, обнаруживать небольшие неровности и контролировать состояние поверхности кузова на каждом этапе ремонта.
+
+### Где находится Gloss Garage?
+
+Gloss Garage работает во Вроцлаве и специализируется на удалении вмятин методом PDR. Актуальный адрес и контактные данные указаны на странице [Контакты](https://gg-pdr.pl/ru/kontakt/).
+
+### Сколько стоит удаление вмятины?
+
+Стоимость ремонта PDR начинается [от 100 злотых](https://gg-pdr.pl/ru/cennik/). Окончательная цена зависит от характера повреждения и необходимого объёма работ.
+
+### Можно ли выполнить любой ремонт без покраски?
+
+Нет. Возможность применения PDR зависит от состояния краски, степени деформации металла, конструкции элемента и доступа к повреждённому участку.
+
+### Можно ли узнать стоимость ремонта по фотографии?
+
+Да. Фотографии позволяют предварительно оценить возможность выполнения ремонта PDR и его предполагаемую стоимость. При сложных повреждениях может потребоваться осмотр автомобиля.
+
+## Ваш автомобиль заслуживает качественного ремонта
+
+Отправьте фотографии повреждения. Я лично оценю возможность выполнения ремонта методом PDR и подготовлю предварительный расчёт стоимости.
+
+Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+
+[Оценить ремонт по фото](https://wa.me/380667835184) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)

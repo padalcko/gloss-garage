@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volvo V40
 - Uszkodzenie / element karoserii: Rozległa deformacja lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło Volvo V40 z rozległym uszkodzeniem lewego tylnego błotnika. Deformacja obejmowała znaczną część powierzchni elementu, w tym okolice nadkola oraz charakterystyczne przetłoczenia karoserii.

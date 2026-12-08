@@ -7,7 +7,7 @@
 - Автомобиль: BMW 5 серии (BMW 5 Series)
 - Повреждение / элемент кузова: Глубокая вмятина возле края двери
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 - Место ремонта: Wrocław, PL
 - Дата публикации: 2026-12-08

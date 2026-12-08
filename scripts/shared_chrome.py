@@ -7,10 +7,10 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://gg-pdr.pl'
 LANGUAGES = ('pl', 'ru')
 NAV = {
-    'pl': ('Strona główna', 'Realizacje', 'Cennik', 'Blog', 'Kontakt'),
-    'ru': ('Главная', 'Наши работы', 'Цены', 'Блог', 'Контакты'),
+    'pl': ('Strona główna', 'Realizacje', 'Cennik', 'Blog', 'O nas', 'Kontakt'),
+    'ru': ('Главная', 'Наши работы', 'Цены', 'Блог', 'О нас', 'Контакты'),
 }
-SECTIONS = ('', 'realizacje/', 'cennik/', 'blog/', 'kontakt/')
+SECTIONS = ('', 'realizacje/', 'cennik/', 'blog/', 'o-nas/', 'kontakt/')
 AUTHOR = {'name': 'Serhii Zadorozhnii', 'pl': 'Mistrz PDR', 'ru': 'Мастер PDR'}
 AUTHOR_ID = BASE + '/#serhii-zadorozhnii'
 ANALYTICS = '<script src="/js/analytics-consent.js" defer></script>'
@@ -32,11 +32,13 @@ def get(pattern, source):
 
 def footer(lang, source):
     markup = get(r'<footer\b.*?</footer>', source)
-    if 'data-analytics-settings' in markup:
-        return markup
     label = 'Ustawienia analityki' if lang == 'pl' else 'Настройки аналитики'
     settings = f'<button type="button" class="analytics-settings" data-analytics-settings hidden>{label}</button>'
-    return re.sub(r'(<p>© \d{4} Gloss Garage)(</p>)', rf'\g<1>{settings}\2', markup, count=1)
+    previous_copyright = r'<p>© (\d{4} Gloss Garage)(?:<button\b[^>]*data-analytics-settings[^>]*>[^<]*</button>)?</p>'
+    return re.sub(previous_copyright, lambda m: (
+        '<p class="footer__copyright"><span>©</span><span class="footer__copyright-text">'
+        f'<span>{m[1]}</span>{settings}</span></p>'
+    ), markup, count=1)
 
 
 def section_cta(href, label):

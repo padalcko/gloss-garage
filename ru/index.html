@@ -190,7 +190,7 @@
     <a href="/ru/" class="logo" aria-label="Gloss Garage — главная">
           <span>G</span><span>G</span>
         </a>
-    <nav id="site-navigation" class="header__nav" aria-label="Навигация"><a href="/ru/" aria-current="page"><span>Главная</span></a><a href="/ru/realizacje/"><span>Наши работы</span></a><a href="/ru/cennik/"><span>Цены</span></a><a href="/ru/blog/"><span>Блог</span></a><a href="/ru/kontakt/"><span>Контакты</span></a></nav>
+    <nav id="site-navigation" class="header__nav" aria-label="Навигация"><a href="/ru/" aria-current="page"><span>Главная</span></a><a href="/ru/realizacje/"><span>Наши работы</span></a><a href="/ru/cennik/"><span>Цены</span></a><a href="/ru/blog/"><span>Блог</span></a><a href="/ru/o-nas/"><span>О нас</span></a><a href="/ru/kontakt/"><span>Контакты</span></a></nav>
     <details class="header__languages" aria-label="Выбор языка">
       <summary aria-label="Выбор языка: RU">RU</summary>
       <div class="header__language-links"><a href="/" lang="pl" hreflang="pl">PL — Polski</a><a href="/ru/" lang="ru" hreflang="ru" aria-current="page">RU — Русский</a></div>
@@ -521,11 +521,20 @@
     ==================================================== -->
 
       <section class="map" aria-label="Расположение Gloss Garage">
-        <div class="map-preview"><p>Карта загружает содержимое с серверов Google.</p><button class="btn btn--outline" type="button" data-load-map>Показать карту Google</button></div><iframe
-          hidden data-map-src="https://www.google.com/maps?q=Radwanice%20Szkolna%2055&output=embed"
-          loading="lazy"
-          title="Gloss Garage — Radwanice, ul. Szkolna 55"
-        ></iframe>
+        <div class="location-map">
+          <div class="location-map__preview" data-map-preview>
+            <img class="location-map__image" src="/images/gloss-garage-location-map.svg" width="960" height="640" loading="eager" alt="Карта расположения Gloss Garage, ul. Szkolna 55, Радванице возле Вроцлава.">
+            <a class="location-map__credit" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+            <div class="location-map__card">
+              <strong>Gloss Garage</strong>
+              <p>ul. Szkolna 55, Radwanice</p>
+              <p class="location-map__notice" id="location-map-notice">При открытии интерактивной карты устанавливается соединение с серверами Google.</p>
+              <button class="btn btn--black location-map__open" type="button" aria-describedby="location-map-notice" data-load-map>Открыть интерактивную карту</button>
+            </div>
+          </div>
+          <iframe hidden data-map-src="https://www.google.com/maps?q=Radwanice%20Szkolna%2055&amp;output=embed" width="960" height="640" loading="eager" title="Gloss Garage — Радванице, ul. Szkolna 55"></iframe>
+          <a class="location-map__directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=ul.%20Szkolna%2055%2C%2055-010%20Radwanice%2C%20Polska" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+        </div>
       </section>
     </main>
 
@@ -619,7 +628,7 @@
       <!-- FOOTER BOTTOM -->
 
       <div class="container footer__bottom">
-        <p>© 2026 Gloss Garage<button type="button" class="analytics-settings" data-analytics-settings hidden>Настройки аналитики</button></p>
+        <p class="footer__copyright"><span>©</span><span class="footer__copyright-text"><span>2026 Gloss Garage</span><button type="button" class="analytics-settings" data-analytics-settings hidden>Настройки аналитики</button></span></p>
 
         <p>
           Создано

@@ -136,6 +136,14 @@
       "title": "Kontakt"
     },
     {
+      "url": "https://gg-pdr.pl/o-nas/",
+      "language": "pl",
+      "title": "Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji",
+      "type": "AboutPage",
+      "author_id": "serhii-zadorozhnii",
+      "publication_date": "2026-12-08"
+    },
+    {
       "url": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
       "language": "pl",
       "title": "Audi A4 — prawy przedni błotnik bez lakierowania"
@@ -249,6 +257,14 @@
       "url": "https://gg-pdr.pl/ru/kontakt/",
       "language": "ru",
       "title": "Контакты"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/o-nas/",
+      "language": "ru",
+      "title": "Gloss Garage – опыт, точность и любовь к автомобилям",
+      "type": "AboutPage",
+      "author_id": "serhii-zadorozhnii",
+      "publication_date": "2026-12-08"
     },
     {
       "url": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
@@ -1447,14 +1463,64 @@
       "name": "Serhii Zadorozhnii",
       "role_pl": "Mistrz PDR",
       "role_ru": "Мастер PDR",
-      "organization": "Gloss Garage"
+      "organization": "Gloss Garage",
+      "business_id": "https://gg-pdr.pl/#business",
+      "professional_activity_since": 2020,
+      "location": {
+        "city": "Wrocław",
+        "country": "PL"
+      },
+      "specialization": "Paintless Dent Repair",
+      "profile_image": "https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp",
+      "url_pl": "https://gg-pdr.pl/o-nas/",
+      "url_ru": "https://gg-pdr.pl/ru/o-nas/",
+      "equipment": [
+        "PDR hooks",
+        "PDR levers",
+        "Glue pulling systems",
+        "Professional PDR lamps",
+        "Precision correction hammers",
+        "Surface correction tools"
+      ],
+      "equipment_brands": [
+        "Milwaukee",
+        "A1 Tools",
+        "Dentcraft",
+        "KECO"
+      ],
+      "professional_pdr_lamp_count": 5,
+      "related_service_ids": [
+        "pdr"
+      ],
+      "related_realization_ids": [
+        "audi-a4-pdr-przedni-prawy-blotnik",
+        "toyota-corolla-pdr-prawe-przednie-drzwi",
+        "volkswagen-tiguan-pdr-prawy-tylny-blotnik",
+        "mazda-cx5-pdr-przedni-prawy-blotnik",
+        "audi-q8-usuwanie-wgniecenia-maski-pdr",
+        "bmw-m5-g90-pdr-wroclaw",
+        "mercedes-benz-v-class-pdr-wroclaw",
+        "mazda-cx5-pdr-wroclaw",
+        "volvo-v40-pdr",
+        "mercedes-benz-gle-pdr-wroclaw",
+        "bmw-x4-pdr-wroclaw",
+        "mercedes-benz-eqs-pdr-wroclaw",
+        "volvo-xc90-pdr-wroclaw",
+        "bmw-5-series-pdr-wroclaw"
+      ],
+      "related_article_ids": [
+        "hail-damage-pdr",
+        "pdr-limitations",
+        "pdr-vs-painting",
+        "pdr-pricing"
+      ]
     }
   ],
   "ai_resources": [
     {
       "title": "Gloss Garage — PDR, Wrocław i okolice",
       "url": "https://gg-pdr.pl/ai/about.md",
-      "canonical_source": "https://gg-pdr.pl/"
+      "canonical_source": "https://gg-pdr.pl/o-nas/"
     },
     {
       "title": "Usługi Gloss Garage",
@@ -1670,6 +1736,16 @@
       "title": "Gloss Garage — Blog",
       "url": "https://gg-pdr.pl/ai/blog.md",
       "canonical_source": "https://gg-pdr.pl/blog/"
+    },
+    {
+      "title": "Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji",
+      "url": "https://gg-pdr.pl/o-nas/index.md",
+      "canonical_source": "https://gg-pdr.pl/o-nas/"
+    },
+    {
+      "title": "Gloss Garage – опыт, точность и любовь к автомобилям",
+      "url": "https://gg-pdr.pl/ru/o-nas/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/o-nas/"
     },
     {
       "url": "https://gg-pdr.pl/llms.txt"

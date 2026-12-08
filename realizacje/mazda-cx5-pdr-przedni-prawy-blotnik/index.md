@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mazda CX-5
 - Uszkodzenie / element karoserii: Wgniecenie przedniego prawego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage trafiła Mazda CX-5 z uszkodzonym przednim prawym błotnikiem. Na powierzchni elementu znajdowało się wyraźne wgniecenie, które zaburzało fabryczną linię nadwozia.

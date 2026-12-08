@@ -84,8 +84,9 @@ if (leadForm && formStatus) {
 
 document.querySelectorAll("[data-load-map]").forEach(button => {
   button.addEventListener("click", () => {
-    const preview = button.closest(".map-preview");
-    const frame = preview.nextElementSibling;
+    const map = button.closest(".location-map");
+    const preview = map.querySelector("[data-map-preview]");
+    const frame = map.querySelector("iframe[data-map-src]");
     frame.src = frame.dataset.mapSrc;
     frame.hidden = false;
     preview.hidden = true;

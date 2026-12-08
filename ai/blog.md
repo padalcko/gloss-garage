@@ -8,7 +8,7 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Практическая информация об удалении вмятин без покраски, стоимости ремонта, уходе за автомобилем и реальных случаях из нашей мастерской.
 
-Autor: Serhii Zadorozhnii — Mistrz PDR / Мастер PDR, Gloss Garage.
+Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
 ## Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?
 

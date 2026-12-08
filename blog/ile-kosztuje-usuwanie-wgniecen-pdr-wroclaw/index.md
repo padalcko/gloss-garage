@@ -2,7 +2,7 @@
 
 [HTML](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/)
 
-Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
 
 8 grudnia 2026 (2026-12-08)
 

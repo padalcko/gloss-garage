@@ -1,6 +1,8 @@
 """Generate the new AI resources from the same data used by the public pages."""
 import json
 
+from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS
+from case_cards import ORDERED
 from public_content import ARTICLE_LINK, ARTICLES, CASES, CASE_ROUTES, PUBLIC, article_inline, article_link_url, article_routes, minutes_label, repair_rows
 from shared_chrome import AUTHOR, AUTHOR_ID, BASE, LANGUAGES, ROOT, WHATSAPP, path
 
@@ -60,6 +62,77 @@ def editorial_links(article, lang):
     return ' · '.join(md_link(title, BASE + href) for href, title in routes.items())
 
 
+def about_resources():
+    cases = [(slug, row) for slug, row in ORDERED if row.get('publicationDate')][:4]
+    latest = sorted((article for article in ARTICLES.values() if article.get('author', AUTHOR['name']) == AUTHOR['name']),
+                    key=lambda article: article['published'], reverse=True)[:3]
+    for lang in LANGUAGES:
+        d = PROFILE[lang]
+        ru = lang == 'ru'
+        canonical = BASE + PROFILE_PATHS[lang]
+        bio = AUTHOR['name'] + ' — ' + AUTHOR[lang] + ' | Gloss Garage'
+        portrait = f'![{d["alt"]}]({BASE}{PORTRAIT["file"]})'
+        faq_text = ['### ' + question + '\n\n' + article_markdown(answer, lang) for question, answer in d['faq']['items']]
+        facts = '\n'.join(f'- {label}: {value}' for value, label in d['hero']['facts'])
+        profile = [md_link('HTML', canonical), 'Язык: русский (ru).' if ru else 'Język: polski (pl).',
+                   PROFILE['published'], d['hero']['eyebrow'], portrait, bio, *d['hero']['intro'],
+                   md_link(d['hero']['primary'], WHATSAPP) + ' · ' + md_link(d['hero']['secondary'], BASE + path(lang, 'realizacje/')), facts]
+        approach, equipment = d['approach'], d['equipment']
+        profile.extend(['## ' + approach['title'], *approach['paragraphs'], '## ' + equipment['title'], *equipment['intro']])
+        for title, *texts in [*equipment['features'], equipment['conclusion']]:
+            profile.extend(['### ' + title, *texts])
+        profile.extend(['### ' + equipment['brands_title'], ' · '.join(PROFILE['brands']), equipment['brands_note']])
+        for key in ('principles', 'process'):
+            section = d[key]
+            profile.append('## ' + section['title'])
+            for title, *texts in section['items']:
+                profile.extend(['### ' + title, *texts])
+        profile.extend(['## ' + d['cases']['title'], *d['cases']['intro']])
+        case_links = []
+        for slug, row in cases:
+            title = row[lang].get('card_model', row['car'])
+            duration = row.get('repairDurationMinutes')
+            price = row.get('repairCostPLN')
+            parts = [md_link(title, BASE + CASE_ROUTES[slug][lang]), row['publicationDate']]
+            if duration is not None:
+                parts.append(minutes_label(duration, lang))
+            if price is not None:
+                parts.append(f'{price} zł')
+            case_links.append('- ' + ' · '.join(parts))
+        profile.extend(['\n'.join(case_links), md_link(d['cases']['cta'], BASE + path(lang, 'realizacje/'))])
+        profile.extend(['## ' + d['blog']['title'], *d['blog']['intro']])
+        article_links = []
+        for article in latest:
+            localized = article[lang]
+            article_links.append('- ' + md_link(localized['h1'], BASE + article_routes(article)[lang]) + ' · ' +
+                                 localized['date'] + ' · ' + AUTHOR['name'] + '\n  ' +
+                                 localized.get('card_description', localized['description']))
+        profile.extend(['\n'.join(article_links), md_link(d['blog']['cta'], BASE + path(lang, 'blog/')),
+                        '## ' + d['faq']['title'], *faq_text, '## ' + d['cta']['title'], d['cta']['text'], bio,
+                        md_link(d['cta']['primary'], WHATSAPP) + ' · ' + md_link(d['cta']['secondary'], BASE + path(lang, 'cennik/'))])
+        yield PROFILE_PATHS[lang].lstrip('/') + 'index.md', d['hero']['h1'], canonical, '\n\n'.join(profile)
+
+
+def about_summary():
+    blocks = []
+    for lang in LANGUAGES:
+        d = PROFILE[lang]
+        canonical = BASE + PROFILE_PATHS[lang]
+        links = [md_link(d['cases']['cta'], BASE + path(lang, 'realizacje/')),
+                 md_link(d['blog']['cta'], BASE + path(lang, 'blog/')),
+                 md_link(d['cta']['secondary'], BASE + path(lang, 'cennik/'))]
+        blocks.extend(['## ' + d['hero']['eyebrow'], md_link(d['hero']['h1'], canonical) + ' · ' + md_link('Markdown', canonical + 'index.md'),
+                       AUTHOR['name'] + ' — ' + AUTHOR[lang] + ' | Gloss Garage', d['person_description'],
+                       md_link(d['alt'], BASE + PORTRAIT['file']),
+                       '### ' + d['equipment']['title'], *d['equipment']['intro'],
+                       '### ' + d['principles']['title'], '\n'.join('- ' + title for title, *_ in d['principles']['items']),
+                       '### ' + d['process']['title'], '\n'.join('- ' + title for title, *_ in d['process']['items']),
+                       '### ' + d['faq']['title'],
+                       '\n\n'.join(f'**{question}**\n\n{article_markdown(answer, lang)}' for question, answer in d['faq']['items']),
+                       ' · '.join(links)])
+    return '\n\n'.join(blocks)
+
+
 def new_resources():
     pricing = ['Official website: ' + md_link(BASE + '/', BASE + '/'), 'Pricing pages:\n\n' +
                '\n'.join('- ' + md_link(BASE + path(lang, 'cennik/'), BASE + path(lang, 'cennik/')) for lang in LANGUAGES),
@@ -82,7 +155,8 @@ def new_resources():
     yield 'ai/pricing.md', 'Gloss Garage — Pricing', BASE + '/cennik/', '\n\n'.join(pricing)
 
     blog = [md_link(PUBLIC[lang]['blog'][0], BASE + path(lang, 'blog/')) + '\n\n' + PUBLIC[lang]['blog'][1] for lang in LANGUAGES]
-    blog.append('Autor: ' + AUTHOR['name'] + ' — ' + AUTHOR['pl'] + ' / ' + AUTHOR['ru'] + ', Gloss Garage.')
+    blog.append('Autor: ' + md_link(AUTHOR['name'], BASE + PROFILE_PATHS['pl']) + ' — ' + AUTHOR['pl'] +
+                ' / ' + md_link(AUTHOR['ru'], BASE + PROFILE_PATHS['ru']) + ', Gloss Garage.')
     for article in sorted(ARTICLES.values(), key=lambda row: row['published'], reverse=True):
         facts = article_facts(article)
         for lang, href in article_routes(article).items():
@@ -95,7 +169,8 @@ def new_resources():
                 display_rows = ([md_link(name, url), duration, price] for name, url, duration, price in repair_rows(article, lang))
                 article_body = article_body.replace('{{repair_examples}}', table(data['table_headings'], display_rows))
             cover = f'![{data["alt"]}]({BASE}{article["images"][-1]["file"]})' if article.get('images') else ''
-            metadata = f'{md_link("HTML", canonical)}\n\n{AUTHOR["name"]} — {AUTHOR[lang]} | Gloss Garage\n\n{data["date"]} ({article["published"]})'
+            profile_link = md_link(AUTHOR['name'], BASE + PROFILE_PATHS[lang])
+            metadata = f'{md_link("HTML", canonical)}\n\n{profile_link} — {AUTHOR[lang]} | Gloss Garage\n\n{data["date"]} ({article["published"]})'
             cta_title, cta_text, cta, *extra = data['cta']
             closing = [f'## {cta_title}', article_markdown(cta_text, lang), md_link(cta, WHATSAPP)]
             if extra:
@@ -180,10 +255,19 @@ def catalog(pages, business, company, resources):
         'services': service_data,
         'pricing': {'currency': 'PLN', 'urls': {lang: BASE + path(lang, 'cennik/') for lang in LANGUAGES},
                     'services': [s['id'] for s in service_data], 'completed_repair_prices': 'realizations[].repair_price'},
-        'pages': [{'url': page['url'], 'language': page['lang'], 'title': page['title']} for page in pages],
+        'pages': [{'url': page['url'], 'language': page['lang'], 'title': page['title'],
+                   **({'type': 'AboutPage', 'author_id': AUTHOR_KEY, 'publication_date': PROFILE['published']}
+                      if page['url'] == BASE + PROFILE_PATHS[page['lang']] else {})} for page in pages],
         'realizations': realizations, 'articles': articles,
         'authors': [{'id': AUTHOR_KEY, 'schema_id': AUTHOR_ID, 'name': AUTHOR['name'], 'role_pl': AUTHOR['pl'],
-                     'role_ru': AUTHOR['ru'], 'organization': business['name']}],
+                     'role_ru': AUTHOR['ru'], 'organization': business['name'], 'business_id': business['@id'],
+                     'professional_activity_since': PROFILE['since'], 'location': {'city': PROFILE['city'], 'country': PROFILE['country']},
+                     'specialization': 'Paintless Dent Repair', 'profile_image': BASE + PORTRAIT['file'],
+                     'url_pl': BASE + PROFILE_PATHS['pl'], 'url_ru': BASE + PROFILE_PATHS['ru'],
+                     'equipment': PROFILE['equipment'], 'equipment_brands': PROFILE['brands'],
+                     'professional_pdr_lamp_count': PROFILE['lamp_count'], 'related_service_ids': ['pdr'],
+                     'related_realization_ids': [row['id'] for row in realizations if CASES[row['id']].get('author') == AUTHOR['name']],
+                     'related_article_ids': [row['id'] for row in articles if ARTICLES[row['id']].get('author', AUTHOR['name']) == AUTHOR['name']]}],
         'ai_resources': [{'title': title, 'url': BASE + '/' + resource, 'canonical_source': canonical}
                          for resource, (title, canonical) in resources.items()] +
                         [{'url': BASE + '/llms.txt'}, {'url': BASE + '/llms-full.txt'}, {'url': BASE + '/ai-catalog.json'}],

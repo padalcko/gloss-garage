@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW M5 G90
 - Uszkodzenie / element karoserii: Wgniecenie lewego tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW M5 generacji G90 z wgnieceniem na lewym tylnym błotniku, w okolicy nadkola.

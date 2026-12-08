@@ -6,6 +6,8 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 
 Gloss Garage wykonuje naprawy PDR we Wrocławiu i okolicach. Poniżej udokumentowane realizacje; podpisy zdjęć opisują poszczególne ujęcia.
 
+Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) · [Профиль мастера](https://gg-pdr.pl/ru/o-nas/)
+
 ## Audi A4
 
 Problem: Wgniecenie prawego przedniego błotnika.

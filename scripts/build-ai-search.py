@@ -6,7 +6,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import argparse, json, re
 from site_content import Parser, markdown, clean
-from ai_public import catalog, new_resources
+from ai_public import about_resources, about_summary, catalog, md_link, new_resources
+from author_profile import PROFILE, PROFILE_PATHS
 from public_content import CASES, PUBLIC
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://gg-pdr.pl'
@@ -47,8 +48,8 @@ def build(pages):
     social=business['sameAs']; whatsapp=next(n.attrs['href'] for n in contacts.all('a') if 'wa.me/' in n.attrs.get('href',''))
     cases=[p for p in pages if re.fullmatch(r'/(ru/)?realizacje/[^/]+/',urlsplit(p['url']).path)]
     plcases=[p for p in cases if p['lang']=='pl']
-    def add(path,title,canonical,body):
-        content=f'# {title}\n\nŹródło HTML: [{title}]({canonical})\n\nJęzyk: Polski. HTML jest źródłem nadrzędnym.\n\n'+clean(body)
+    def add(path,title,canonical,body,language='Polski'):
+        content=f'# {title}\n\nŹródło HTML: [{title}]({canonical})\n\nJęzyk: {language}. HTML jest źródłem nadrzędnym.\n\n'+clean(body)
         output[ROOT/path]=content;resources[path]=(title,canonical)
     discovery='[Cennik]('+BASE+'/cennik/) · [Цены]('+BASE+'/ru/cennik/) · [Blog]('+BASE+'/blog/) · [Блог]('+BASE+'/ru/blog/)'
     discovery+='\n\n[Pricing]('+BASE+'/ai/pricing.md) · [Blog index]('+BASE+'/ai/blog.md) · [AI catalog]('+BASE+'/ai-catalog.json)'
@@ -56,7 +57,9 @@ def build(pages):
     contact=f"Firma: {business['name']}\n\nWitryna: [{BASE}/]({BASE}/)\n\nAdres: {business['address']['streetAddress']}, {business['address']['addressLocality']}, Polska.\n\nObszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach.\n\nTelefon: [{business['telephone']}](tel:{business['telephone']})\n\nWhatsApp: [{whatsapp}]({whatsapp})\n\nJęzyki witryny: polski (główny), rosyjski (alternatywny).\n\n"
     contact+='\n'.join(f'- [{"Instagram" if "instagram" in u else "Facebook"}]({u})' for u in social)
     contact+='\n\n[Formularz kontaktowy i wycena ze zdjęć]('+BASE+'/kontakt/) · [Контакты]('+BASE+'/ru/kontakt/).'
-    add('ai/about.md','Gloss Garage — PDR, Wrocław i okolice',BASE+'/',summary+'\n\n'+contact+'\n\n[Usługi PDR]('+BASE+'/#pdr) · [Wykonane naprawy]('+BASE+'/realizacje/)\n\n'+discovery)
+    add('ai/about.md','Gloss Garage — PDR, Wrocław i okolice',BASE+PROFILE_PATHS['pl'],
+        summary+'\n\n'+contact+'\n\n[Usługi PDR]('+BASE+'/#pdr) · [Wykonane naprawy]('+BASE+'/realizacje/)\n\n'+discovery+'\n\n'+about_summary(),
+        language='Polski / Русский')
     services=node(home,id='pdr')
     servicebody='Metoda wszystkich poniższych napraw: PDR (Paintless Dent Repair). Obszar: Wrocław i okolice.\n\n'
     for card in services.all('article'):
@@ -69,6 +72,7 @@ def build(pages):
     add('ai/faq.md','Pytania o naprawę PDR w Gloss Garage',BASE+'/#faq','\n\n'.join('## '+q+'\n\n'+a for q,a in faqs(home))+'\n\n'+discovery)
     add('ai/contact.md','Kontakt — Gloss Garage',BASE+'/kontakt/',contact+'\n\n'+discovery)
     body='Gloss Garage wykonuje naprawy PDR we Wrocławiu i okolicach. Poniżej udokumentowane realizacje; podpisy zdjęć opisują poszczególne ujęcia.\n\n'
+    body+='Autor: '+md_link('Serhii Zadorozhnii',BASE+PROFILE_PATHS['pl'])+' · '+md_link('Профиль мастера',BASE+PROFILE_PATHS['ru'])+'\n\n'
     data=CASES
     for p in plcases:
         slug=p['path'].parent.name;d=data[slug]
@@ -82,7 +86,7 @@ def build(pages):
         copy=d[lang]
         details=copy.get('repair_details')
         model=f'{copy["car"]} ({d["car"]})' if copy.get('car') else d['car']
-        fields=[('Автомобиль' if ru else 'Samochód',model),('Повреждение / элемент кузова' if ru else 'Uszkodzenie / element karoserii',copy['damage']),('Метод' if ru else 'Metoda','PDR — Paintless Dent Repair'),('Автор' if ru else 'Autor',d['author']),('Исполнитель' if ru else 'Wykonawca','Gloss Garage')]
+        fields=[('Автомобиль' if ru else 'Samochód',model),('Повреждение / элемент кузова' if ru else 'Uszkodzenie / element karoserii',copy['damage']),('Метод' if ru else 'Metoda','PDR — Paintless Dent Repair'),('Автор' if ru else 'Autor',md_link(d['author'],BASE+PROFILE_PATHS[lang])),('Исполнитель' if ru else 'Wykonawca','Gloss Garage')]
         if d.get('location'):
             fields += [('Место ремонта' if ru else 'Miejsce naprawy', f'{d["location"]}, {d["country"]}'),
                        ('Дата публикации' if ru else 'Data publikacji', d['publicationDate'])]
@@ -109,7 +113,7 @@ def build(pages):
             text+='\n\n'.join('### '+q+'\n\n'+a for q,a in copy['answers'])
         text+='\n\n['+('Услуги PDR' if ru else 'Usługi PDR')+']('+BASE+root+'#pdr) · ['+('Контакты' if ru else 'Kontakt')+']('+BASE+root+'kontakt/)\n'
         target=p['path'].with_suffix('.md');output[target]=clean(text);resources[str(target.relative_to(ROOT))]=(p['title'],p['url'])
-    for target,title,canonical,body in new_resources():
+    for target,title,canonical,body in (*new_resources(),*about_resources()):
         output[ROOT/target]=clean('# '+title+'\n\n'+body)
         resources[target]=(title,canonical)
     company=[n.text() for n in node(home, **{'class':'footer__company'}).all('dd')]
@@ -118,6 +122,10 @@ def build(pages):
     for title,url in [('Gloss Garage',BASE+'/'),('Usługi PDR — wgniecenia parkingowe, po gradobiciu, trudne elementy',BASE+'/#pdr'),('Realizacje',BASE+'/realizacje/'),('Kontakt i wycena',BASE+'/kontakt/'),('Контакты',BASE+'/ru/kontakt/'),('Cennik',BASE+'/cennik/'),('Цены',BASE+'/ru/cennik/'),('Blog',BASE+'/blog/'),('Блог',BASE+'/ru/blog/'),('FAQ',BASE+'/#faq'),('Русская версия',BASE+'/ru/')]:llms+='- ['+title+']('+url+')\n'
     llms+='\n## Realizacje\n\n'+''.join('- ['+p['title']+']('+p['url']+')\n' for p in cases)
     llms+='\n## Artykuły / Статьи\n\n'+''.join('- ['+title+']('+canonical+') · [Markdown]('+BASE+'/'+target+')\n' for target,(title,canonical) in resources.items() if target.startswith(('blog/','ru/blog/')))
+    llms+='\n## Serhii Zadorozhnii\n\n'+PROFILE['pl']['person_description']+'\n\n'
+    for label,lang in [('O nas','pl'),('О нас','ru')]:
+        href=BASE+PROFILE_PATHS[lang]
+        llms+='- '+md_link(label,href)+' · '+md_link('Markdown',href+'index.md')+'\n'
     llms+='\n## Materiały AI-readable\n\n'+''.join('- ['+title+']('+BASE+'/'+path+')\n' for path,(title,_) in resources.items() if path.startswith('ai/'))
     llms+='- [AI catalog]('+BASE+'/ai-catalog.json)\n'
     llms+='- [Pełny dokument wiedzy]('+BASE+'/llms-full.txt)\n'
@@ -167,7 +175,7 @@ def main():
             stale.append(str(path.relative_to(ROOT)))
             if not args.check:path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
     expected={p for p in output if p.suffix=='.md'}
-    orphans=[str(p.relative_to(ROOT)) for base in ('ai','realizacje','ru/realizacje','blog','ru/blog') for p in (ROOT/base).rglob('*.md') if p not in expected]
+    orphans=[str(p.relative_to(ROOT)) for base in ('ai','realizacje','ru/realizacje','blog','ru/blog','o-nas','ru/o-nas') for p in (ROOT/base).rglob('*.md') if p not in expected]
     print(json.dumps({'stale' if args.check else 'updated':stale,'orphans_require_review':orphans},ensure_ascii=False,indent=2))
     if orphans or args.check and stale:raise SystemExit(1)
 if __name__=='__main__':main()

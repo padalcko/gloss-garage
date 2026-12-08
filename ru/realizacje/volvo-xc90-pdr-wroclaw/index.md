@@ -7,7 +7,7 @@
 - Автомобиль: Volvo XC90
 - Повреждение / элемент кузова: Две глубокие вмятины крышки багажника в зоне ребра жёсткости
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 - Место ремонта: Wrocław, PL
 - Дата публикации: 2026-12-08

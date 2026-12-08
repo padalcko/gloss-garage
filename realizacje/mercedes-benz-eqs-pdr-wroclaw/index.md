@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Mercedes-Benz EQS
 - Uszkodzenie / element karoserii: Miejscowe deformacje karoserii w okolicy tylnego błotnika
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniecenia mogą negatywnie wpływać na wygląd nadwozia. Do serwisu Gloss Garage we Wrocławiu trafił egzemplarz z miejscowymi deformacjami karoserii.

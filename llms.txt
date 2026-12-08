@@ -63,6 +63,13 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 - [Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/index.md)
 - [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md)
 
+## Serhii Zadorozhnii
+
+Specjalista PDR zajmujący się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku w Gloss Garage we Wrocławiu.
+
+- [O nas](https://gg-pdr.pl/o-nas/) · [Markdown](https://gg-pdr.pl/o-nas/index.md)
+- [О нас](https://gg-pdr.pl/ru/o-nas/) · [Markdown](https://gg-pdr.pl/ru/o-nas/index.md)
+
 ## Materiały AI-readable
 
 - [Gloss Garage — PDR, Wrocław i okolice](https://gg-pdr.pl/ai/about.md)

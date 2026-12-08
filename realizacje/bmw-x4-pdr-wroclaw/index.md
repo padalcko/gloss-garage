@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW X4
 - Uszkodzenie / element karoserii: Miejscowe wgniecenia karoserii
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami karoserii. Uszkodzenia powodowały widoczne zniekształcenia powierzchni, szczególnie dobrze widoczne w świetle specjalistycznej lampy PDR.

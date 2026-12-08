@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Volvo XC90
 - Uszkodzenie / element karoserii: Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 - Miejsce naprawy: Wrocław, PL
 - Data publikacji: 2026-12-08

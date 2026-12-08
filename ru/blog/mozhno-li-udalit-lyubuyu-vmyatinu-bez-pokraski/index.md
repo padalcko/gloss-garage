@@ -2,7 +2,7 @@
 
 [HTML](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/)
 
-Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+[Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
 
 8 декабря 2026 (2026-12-08)
 

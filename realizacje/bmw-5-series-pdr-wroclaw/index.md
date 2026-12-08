@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: BMW Serii 5 (BMW 5 Series)
 - Uszkodzenie / element karoserii: Głębokie wgniecenie drzwi przy krawędzi elementu
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 - Miejsce naprawy: Wrocław, PL
 - Data publikacji: 2026-12-08

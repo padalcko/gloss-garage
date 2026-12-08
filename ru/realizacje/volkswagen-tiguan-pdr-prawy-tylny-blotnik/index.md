@@ -7,7 +7,7 @@
 - Автомобиль: Volkswagen Tiguan
 - Повреждение / элемент кузова: Вмятина на правом заднем крыле
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 На тёмно-сером Volkswagen Tiguan мы удалили вмятину на правом заднем крыле. Технология PDR позволила восстановить элемент без шпаклёвки и повторной покраски.

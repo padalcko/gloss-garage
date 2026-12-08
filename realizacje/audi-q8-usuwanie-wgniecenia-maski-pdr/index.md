@@ -7,7 +7,7 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Samochód: Audi Q8
 - Uszkodzenie / element karoserii: Wgniecenie maski
 - Metoda: PDR — Paintless Dent Repair
-- Autor: Serhii Zadorozhnii
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
 - Wykonawca: Gloss Garage
 
 Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria maski.

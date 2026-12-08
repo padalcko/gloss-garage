@@ -7,7 +7,7 @@
 - Автомобиль: Mercedes-Benz V-Class
 - Повреждение / элемент кузова: Локальная вмятина в области ребра жёсткости кузовного элемента
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 В сервис Gloss Garage поступил Mercedes-Benz V-Class с локальной вмятиной в области ребра жёсткости кузовного элемента.

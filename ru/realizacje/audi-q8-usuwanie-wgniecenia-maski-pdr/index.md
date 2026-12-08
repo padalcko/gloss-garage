@@ -7,7 +7,7 @@
 - Автомобиль: Audi Q8
 - Повреждение / элемент кузова: Вмятина на капоте
 - Метод: PDR — Paintless Dent Repair
-- Автор: Serhii Zadorozhnii
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
 - Исполнитель: Gloss Garage
 
 Точный ремонт без покраски. Заводское покрытие сохранено. Геометрия капота восстановлена.
