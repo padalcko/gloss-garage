@@ -252,6 +252,14 @@
 @media (min-width: 621px) {
   .home-list .home-list__grid, .modern-page .blog-grid, .modern-page .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-list__grid--centered { --home-blog-card-width: calc((100% - 18px) / 2); }
+  .home-list .home-list__grid--centered:has(> .blog-card:nth-child(4)) { display: grid; }
+  .blog-grid > .blog-card,
+  .home-list__grid--centered:has(> .blog-card:nth-child(4)) > .blog-card {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 5;
+  }
+  .blog-card .btn { align-self: end; justify-self: start; }
 }
 @media (min-width: 981px) {
   .home-list .home-list__grid, .modern-page .blog-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }

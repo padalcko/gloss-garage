@@ -1,7 +1,7 @@
 """Generate the new AI resources from the same data used by the public pages."""
 import json
 
-from public_content import ARTICLES, CASES, CASE_ROUTES, PUBLIC, article_routes, minutes_label, repair_rows
+from public_content import ARTICLE_LINK, ARTICLES, CASES, CASE_ROUTES, PUBLIC, article_inline, article_link_url, article_routes, minutes_label, repair_rows
 from shared_chrome import AUTHOR, AUTHOR_ID, BASE, LANGUAGES, ROOT, WHATSAPP, path
 
 AUTHOR_KEY = 'serhii-zadorozhnii'
@@ -28,6 +28,8 @@ def services():
 
 
 def article_facts(article):
+    if 'key_facts' in article:
+        return {'statements': article['key_facts']}
     examples = [CASES[key] for key in article['examples'] if key in CASES and CASES[key].get('publicationDate')]
     prices = [row['repairCostPLN'] for row in examples if row.get('repairCostPLN') is not None]
     minutes = [row['repairDurationMinutes'] for row in examples if row.get('repairDurationMinutes') is not None]
@@ -39,6 +41,23 @@ def article_facts(article):
         'final_quote_depends_on_damage_and_required_work': True,
         'pdr_may_preserve_paint_when_damage_is_suitable': True,
     }
+
+
+def article_markdown(text, lang):
+    return article_inline(text, lang, lambda label, href: md_link(label, BASE + href))
+
+
+def editorial_links(article, lang):
+    data = article[lang]
+    routes = {}
+    for match in ARTICLE_LINK.finditer(data['body'] + '\n' + data['cta'][1]):
+        _, kind, target = match.groups()
+        if kind == 'article':
+            routes[article_link_url(kind, target, lang)] = ARTICLES[target][lang]['h1']
+    for slug in article['examples']:
+        if slug in CASES and CASES[slug].get('publicationDate'):
+            routes[CASE_ROUTES[slug][lang]] = CASES[slug][lang].get('car', CASES[slug]['car'])
+    return ' · '.join(md_link(title, BASE + href) for href, title in routes.items())
 
 
 def new_resources():
@@ -66,23 +85,34 @@ def new_resources():
     blog.append('Autor: ' + AUTHOR['name'] + ' — ' + AUTHOR['pl'] + ' / ' + AUTHOR['ru'] + ', Gloss Garage.')
     for article in sorted(ARTICLES.values(), key=lambda row: row['published'], reverse=True):
         facts = article_facts(article)
-        cost = '–'.join(map(str, facts['documented_repair_price_range'])) if facts['documented_repair_price_range'] else None
-        minutes = '–'.join(map(str, facts['documented_repair_duration_minutes'])) if facts['documented_repair_duration_minutes'] else None
-        related = [md_link(CASES[slug]['car'], BASE + CASE_ROUTES[slug]['pl']) for slug in article['examples']
-                   if slug in CASES and CASES[slug].get('publicationDate')]
         for lang, href in article_routes(article).items():
             data = article[lang]
             canonical = BASE + href
             md_url = canonical + 'index.md'
-            blog.extend([f'## {data["h1"]}', data['description'], f'{article["published"]} · ' + md_link('HTML', canonical) + ' · ' + md_link('Markdown', md_url)])
-            display_rows = ([md_link(name, url), duration, price] for name, url, duration, price in repair_rows(article, lang))
-            article_body = data['body'].replace('{{repair_examples}}', table(data['table_headings'], display_rows))
+            blog.extend([f'## {data["h1"]}', data.get('card_description', data['description']), f'{article["published"]} · ' + md_link('HTML', canonical) + ' · ' + md_link('Markdown', md_url)])
+            article_body = article_markdown(data['body'], lang)
+            if '{{repair_examples}}' in article_body:
+                display_rows = ([md_link(name, url), duration, price] for name, url, duration, price in repair_rows(article, lang))
+                article_body = article_body.replace('{{repair_examples}}', table(data['table_headings'], display_rows))
             cover = f'![{data["alt"]}]({BASE}{article["images"][-1]["file"]})' if article.get('images') else ''
             metadata = f'{md_link("HTML", canonical)}\n\n{AUTHOR["name"]} — {AUTHOR[lang]} | Gloss Garage\n\n{data["date"]} ({article["published"]})'
-            cta_title, cta_text, cta, pricing_label, cases_label = data['cta']
-            related_links = [md_link(pricing_label, BASE + path(lang, 'cennik/')), md_link(cases_label, BASE + path(lang, 'realizacje/'))]
-            article_end = '\n\n'.join([f'## {cta_title}', cta_text, md_link(cta, WHATSAPP), ' · '.join(related_links)])
+            cta_title, cta_text, cta, *extra = data['cta']
+            closing = [f'## {cta_title}', article_markdown(cta_text, lang), md_link(cta, WHATSAPP)]
+            if extra:
+                pricing_label, cases_label = extra
+                closing.append(md_link(pricing_label, BASE + path(lang, 'cennik/')) + ' · ' + md_link(cases_label, BASE + path(lang, 'realizacje/')))
+            article_end = '\n\n'.join(closing)
+            if 'key_facts' in article:
+                metadata += '\n\n' + ('Język: polski (pl).' if lang == 'pl' else 'Язык: русский (ru).')
+                blog.append(('Powiązane materiały: ' if lang == 'pl' else 'Связанные материалы: ') + editorial_links(article, lang))
             yield href.lstrip('/') + 'index.md', data['h1'], canonical, '\n\n'.join(filter(None, (metadata, cover, article_body, article_end)))
+        if 'statements' in facts:
+            blog.extend(['### Key facts', '\n'.join('- ' + item for item in facts['statements'])])
+            continue
+        cost = '–'.join(map(str, facts['documented_repair_price_range'])) if facts['documented_repair_price_range'] else None
+        minutes = '–'.join(map(str, facts['documented_repair_duration_minutes'])) if facts['documented_repair_duration_minutes'] else None
+        related = [md_link(CASES[slug]['car'], BASE + CASE_ROUTES[slug]['pl']) for slug in article['examples']
+                   if slug in CASES and CASES[slug].get('publicationDate')]
         blog.extend(['### Documented pricing', f'PDR starting price: {facts["pdr_price_from"]} PLN.'])
         if cost:
             blog.append(f'Documented repair examples: {cost} PLN.')
@@ -136,7 +166,7 @@ def catalog(pages, business, company, resources):
                          'summary_pl': article['pl']['description'], 'summary_ru': article['ru']['description'],
                          'url_pl': urls['pl'], 'url_ru': urls['ru'], 'author_id': AUTHOR_KEY,
                          'date_published': article['published'], 'date_modified': article['modified'],
-                         'topic': 'Paintless Dent Repair pricing', 'key_facts': article_facts(article),
+                         'topic': article.get('topic', 'Paintless Dent Repair pricing'), 'key_facts': article_facts(article),
                          'related_realization_ids': [slug for slug in article['examples'] if slug in CASES and CASES[slug].get('publicationDate')],
                          'related_service_ids': ['pdr'], 'markdown_urls': {lang: url + 'index.md' for lang, url in urls.items()}})
     service_data = list(services())

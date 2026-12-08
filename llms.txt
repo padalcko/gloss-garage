@@ -54,8 +54,14 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 
 ## Artykuły / Статьи
 
-- [Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/)
-- [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/)
+- [Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md)
+- [Удаление вмятин после града: что необходимо знать?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md)
+- [Czy każde wgniecenie można usunąć bez lakierowania?](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/) · [Markdown](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md)
+- [Можно ли удалить любую вмятину без покраски?](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Markdown](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md)
+- [PDR czy lakierowanie? Którą metodę naprawy wybrać?](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/) · [Markdown](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/index.md)
+- [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/index.md)
+- [Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/index.md)
+- [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md)
 
 ## Materiały AI-readable
 

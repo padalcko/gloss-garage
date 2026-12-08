@@ -3,7 +3,7 @@ import json
 import re
 from html import escape as E
 
-from public_content import PUBLIC, ARTICLES, article_routes, faq, repair_rows, sections
+from public_content import PUBLIC, ARTICLES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
 from shared_chrome import (
     ANALYTICS, AUTHOR, AUTHOR_ID, BASE, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP,
     chrome, footer, get, home_source, language_links, path, section_cta, update_sitemap,
@@ -26,7 +26,7 @@ def article_card(article, lang, heading):
     cover = photo(article['images'], d['alt'], '(min-width: 981px) 25vw, (min-width: 621px) 50vw, 100vw') if article.get('images') else ''
     return (f'<article class="card blog-card">{cover}<{heading}>{E(d["h1"])}</{heading}>'
             f'<p class="blog-card__meta"><time datetime="{article["published"]}">{E(d["date"])}</time> · {AUTHOR["name"]}</p>'
-            f'<p>{E(d["description"])}</p><a class="btn btn--black" href="{href}">{BLOG_LABEL[lang]}</a></article>')
+            f'<p>{E(d.get("card_description", d["description"]))}</p><a class="btn btn--black" href="{href}">{BLOG_LABEL[lang]}</a></article>')
 
 
 def intro(title, text=''):
@@ -97,36 +97,56 @@ def pricing_page(lang, translations):
     write_page(lang, translations, 'cennik/', d['title'], d['description'], d['h1'], content, [page, catalog])
 
 
-def table(article, lang):
-    columns = article[lang]['table_headings']
+def table_markup(columns, rows, label):
     header = ''.join(f'<th scope="col">{E(label)}</th>' for label in columns)
+    return f'<div class="repair-table" role="region" aria-label="{E(label)}" tabindex="0"><table><thead><tr>{header}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
+
+def repair_table(article, lang):
     rows = []
     for name, url, duration, cost in repair_rows(article, lang):
         name = f'<a href="{url}">{E(name)}</a>' if url else E(name)
         rows.append(f'<tr><th scope="row">{name}</th><td>{E(duration)}</td><td>{E(cost)}</td></tr>')
     label = 'Przykłady napraw PDR' if lang == 'pl' else 'Примеры ремонта PDR'
-    return f'<div class="repair-table" role="region" aria-label="{label}" tabindex="0"><table><thead><tr>{header}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+    return table_markup(article[lang]['table_headings'], rows, label)
+
+
+def inline_html(text, lang):
+    return article_inline(text, lang, lambda label, href: f'<a href="{E(href)}">{E(label)}</a>', E)
+
+
+def editorial_table(block, lang, label):
+    headings, _, *rows = [[cell.strip() for cell in line.strip('|').split('|')] for line in block.splitlines()]
+    rendered = []
+    for name, *cells in rows:
+        values = ''.join(f'<td>{inline_html(cell, lang)}</td>' for cell in cells)
+        rendered.append(f'<tr><th scope="row">{inline_html(name, lang)}</th>{values}</tr>')
+    return table_markup(headings, rendered, label)
 
 
 def article_html(article, lang):
     output = []
-    faq_heading = {'pl': 'Najczęściej zadawane pytania', 'ru': 'Часто задаваемые вопросы'}[lang]
+    section_heading = article[lang]['h1']
     for block in sections(article, lang):
         block = block.strip()
         if not block:
             continue
         if block == '{{repair_examples}}':
-            output.append(table(article, lang))
+            output.append(repair_table(article, lang))
+        elif block.startswith('| '):
+            output.append(editorial_table(block, lang, section_heading))
         elif block.startswith(('## ', '### ')):
             level, text = block.split(' ', 1)
-            marker = ' id="article-faq"' if text == faq_heading else ''
+            if level == '##':
+                section_heading = text
+            marker = ' id="article-faq"' if text == FAQ_TITLES[lang] else ''
             output.append(f'<h{len(level)}{marker}>{E(text)}</h{len(level)}>')
         elif block.startswith('- '):
-            output.append('<ul>' + ''.join(f'<li>{E(line[2:])}</li>' for line in block.splitlines()) + '</ul>')
+            output.append('<ul>' + ''.join(f'<li>{inline_html(line[2:], lang)}</li>' for line in block.splitlines()) + '</ul>')
         elif block.startswith('1. '):
-            output.append('<ol>' + ''.join(f'<li>{E(line.split(". ", 1)[1])}</li>' for line in block.splitlines()) + '</ol>')
+            output.append('<ol>' + ''.join(f'<li>{inline_html(line.split(". ", 1)[1], lang)}</li>' for line in block.splitlines()) + '</ol>')
         else:
-            output.append(f'<p>{E(block)}</p>')
+            output.append(f'<p>{inline_html(block, lang)}</p>')
     return ''.join(output)
 
 
@@ -139,6 +159,8 @@ def blog_article(lang, article):
     post = {'@type': 'BlogPosting', '@id': page['url'] + '#article', 'headline': d['h1'], 'description': d['description'],
             'datePublished': article['published'], 'dateModified': article['modified'], 'inLanguage': lang,
             'mainEntityOfPage': {'@id': page['@id']}, 'publisher': publisher, 'author': author}
+    if article.get('about'):
+        post.update(articleSection='PDR', about=[{'@type': 'Thing', 'name': name} for name in article['about']])
     questions = [{'@type': 'Question', 'name': question, 'acceptedAnswer': {'@type': 'Answer', 'text': answer}}
                  for question, answer in faq(article, lang)]
     graph = [page, post]
@@ -150,14 +172,18 @@ def blog_article(lang, article):
         image = article['images'][-1]['file']
         cover = f'<div class="article-cover">{photo(article["images"], d["alt"], "(min-width: 832px) 800px, 100vw", eager=True)}</div>'
         post['image'] = {'@type': 'ImageObject', 'url': BASE + image}
-    cta_title, cta_text, cta, pricing, cases = d['cta']
+    cta_title, cta_text, cta, *extra = d['cta']
+    pricing_action = cases_link = ''
+    if extra:
+        pricing, cases = extra
+        pricing_action = action(path(lang,"cennik/"), pricing,"outline")
+        cases_link = f'<p class="article-related"><a href="{path(lang,"realizacje/")}">{E(cases)}</a></p>'
     byline = (f'<p class="article-byline"><strong>{AUTHOR["name"]}</strong><br>{AUTHOR[lang]} | Gloss Garage<br>'
               f'<time datetime="{article["published"]}">{d["date"]}</time></p>')
     content = (f'<section class="section"><div class="container case-heading"><h1>{E(d["h1"])}</h1>{byline}</div></section>'
                f'<article class="container article-content">{cover}{article_html(article, lang)}</article>'
-               f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta_title)}</h2><p>{E(cta_text)}</p>'
-               f'<div class="case-actions">{action(WHATSAPP, cta)}{action(path(lang,"cennik/"), pricing,"outline")}</div>'
-               f'<p class="article-related"><a href="{path(lang,"realizacje/")}">{E(cases)}</a></p></div></section>')
+               f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta_title)}</h2><p>{inline_html(cta_text, lang)}</p>'
+               f'<div class="case-actions">{action(WHATSAPP, cta)}{pricing_action}</div>{cases_link}</div></section>')
     write_page(lang, translations, f'blog/{d["slug"]}/', d['title'], d['description'], d['h1'], content, graph,
                parents=[(NAV[lang][3], path(lang, 'blog/'))], image=image, lastmod=article['modified'])
 

@@ -96,6 +96,11 @@
   },
   "pages": [
     {
+      "url": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/",
+      "language": "pl",
+      "title": "Czy każde wgniecenie można usunąć bez lakierowania?"
+    },
+    {
       "url": "https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/",
       "language": "pl",
       "title": "Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?"
@@ -104,6 +109,16 @@
       "url": "https://gg-pdr.pl/blog/",
       "language": "pl",
       "title": "Blog Gloss Garage – poradnik PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/",
+      "language": "pl",
+      "title": "PDR czy lakierowanie? Którą metodę naprawy wybrać?"
+    },
+    {
+      "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/",
+      "language": "pl",
+      "title": "Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?"
     },
     {
       "url": "https://gg-pdr.pl/cennik/",
@@ -201,9 +216,24 @@
       "title": "Блог Gloss Garage – всё о ремонте PDR"
     },
     {
+      "url": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/",
+      "language": "ru",
+      "title": "Можно ли удалить любую вмятину без покраски?"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/",
+      "language": "ru",
+      "title": "PDR или покраска? Какой способ ремонта кузова выбрать?"
+    },
+    {
       "url": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/",
       "language": "ru",
       "title": "Сколько стоит удаление вмятин PDR во Вроцлаве?"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/",
+      "language": "ru",
+      "title": "Удаление вмятин после града: что необходимо знать?"
     },
     {
       "url": "https://gg-pdr.pl/ru/cennik/",
@@ -1261,6 +1291,109 @@
   ],
   "articles": [
     {
+      "id": "hail-damage-pdr",
+      "title_pl": "Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?",
+      "title_ru": "Удаление вмятин после града: что необходимо знать?",
+      "summary_pl": "Samochód uszkodzony przez grad? Dowiedz się, jak wygląda naprawa PDR, od czego zależy koszt i kiedy można uniknąć lakierowania.",
+      "summary_ru": "Ремонт автомобиля после града без покраски. Особенности технологии PDR, оценка стоимости, сроки и страхование AC во Вроцлаве.",
+      "url_pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-08",
+      "date_modified": "2026-12-08",
+      "topic": "Paintless repair of hail damage",
+      "key_facts": {
+        "statements": [
+          "Selected hail dents can be repaired without repainting.",
+          "Repair scope depends on dent count, depth, distribution and panel construction.",
+          "Hail damage repair requires an individual quotation.",
+          "The 100 PLN PDR starting price is not a full-vehicle hail repair price.",
+          "Multiple damaged panels may require several days of work.",
+          "AC insurance coverage depends on individual policy terms."
+        ]
+      },
+      "related_realization_ids": [],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md"
+      }
+    },
+    {
+      "id": "pdr-limitations",
+      "title_pl": "Czy każde wgniecenie można usunąć bez lakierowania?",
+      "title_ru": "Можно ли удалить любую вмятину без покраски?",
+      "summary_pl": "Sprawdź, jakie wgniecenia można usunąć bez lakierowania i kiedy PDR nie wystarczy. Praktyczne wskazówki mistrza PDR z Wrocławia.",
+      "summary_ru": "Какие вмятины можно удалить методом PDR? Ограничения технологии, состояние краски и металла. Советы мастера Gloss Garage во Вроцлаве.",
+      "url_pl": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-08",
+      "date_modified": "2026-12-08",
+      "topic": "PDR eligibility and limitations",
+      "key_facts": {
+        "statements": [
+          "Not every dent is suitable for paintless dent repair.",
+          "Dent diameter alone does not determine repairability.",
+          "Paint condition, metal deformation and access affect feasibility.",
+          "PDR does not restore missing paint or remove scratches.",
+          "Selected aluminium body panels can be repaired using PDR.",
+          "Photo-based assessment is preliminary."
+        ]
+      },
+      "related_realization_ids": [
+        "bmw-m5-g90-pdr-wroclaw",
+        "volvo-xc90-pdr-wroclaw",
+        "bmw-5-series-pdr-wroclaw"
+      ],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md"
+      }
+    },
+    {
+      "id": "pdr-vs-painting",
+      "title_pl": "PDR czy lakierowanie? Którą metodę naprawy wybrać?",
+      "title_ru": "PDR или покраска? Какой способ ремонта кузова выбрать?",
+      "summary_pl": "PDR czy tradycyjne lakierowanie? Sprawdź różnice, koszty i możliwości zachowania oryginalnego lakieru. Poradnik Gloss Garage Wrocław.",
+      "summary_ru": "PDR или традиционный кузовной ремонт? Сравнение технологий, стоимости и возможности сохранения оригинальной краски. Gloss Garage Вроцлав.",
+      "url_pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-08",
+      "date_modified": "2026-12-08",
+      "topic": "PDR and conventional body repair",
+      "key_facts": {
+        "statements": [
+          "PDR can restore suitable dents without repainting.",
+          "PDR may preserve the existing paint coating.",
+          "Paint damage may require additional refinishing.",
+          "Repair method depends on damage characteristics.",
+          "PDR and conventional body repair can be combined in selected cases.",
+          "Gloss Garage PDR starting price: 100 PLN."
+        ]
+      },
+      "related_realization_ids": [
+        "bmw-m5-g90-pdr-wroclaw",
+        "audi-q8-usuwanie-wgniecenia-maski-pdr",
+        "mercedes-benz-eqs-pdr-wroclaw",
+        "volvo-xc90-pdr-wroclaw",
+        "bmw-5-series-pdr-wroclaw"
+      ],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/index.md"
+      }
+    },
+    {
       "id": "pdr-pricing",
       "title_pl": "Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?",
       "title_ru": "Сколько стоит удаление вмятин PDR во Вроцлаве?",
@@ -1492,6 +1625,36 @@
       "title": "Gloss Garage — Pricing",
       "url": "https://gg-pdr.pl/ai/pricing.md",
       "canonical_source": "https://gg-pdr.pl/cennik/"
+    },
+    {
+      "title": "Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?",
+      "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/"
+    },
+    {
+      "title": "Удаление вмятин после града: что необходимо знать?",
+      "url": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/"
+    },
+    {
+      "title": "Czy każde wgniecenie można usunąć bez lakierowania?",
+      "url": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/"
+    },
+    {
+      "title": "Можно ли удалить любую вмятину без покраски?",
+      "url": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/"
+    },
+    {
+      "title": "PDR czy lakierowanie? Którą metodę naprawy wybrać?",
+      "url": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/"
+    },
+    {
+      "title": "PDR или покраска? Какой способ ремонта кузова выбрать?",
+      "url": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/"
     },
     {
       "title": "Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?",

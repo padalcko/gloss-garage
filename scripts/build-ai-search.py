@@ -117,7 +117,7 @@ def build(pages):
     llms='# Gloss Garage\n\n> '+summary.replace('\n\n',' ')+'\n\nAdres: ul. Szkolna 55, Radwanice, Polska. Obszar obsługi: Wrocław i okolice.\nJęzyki witryny: polski (główny) i rosyjski. Canonical website: '+BASE+'/.\nTelefon: '+business['telephone']+'. WhatsApp: '+whatsapp+'.\nHTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.\n\n## Główne strony\n\n'
     for title,url in [('Gloss Garage',BASE+'/'),('Usługi PDR — wgniecenia parkingowe, po gradobiciu, trudne elementy',BASE+'/#pdr'),('Realizacje',BASE+'/realizacje/'),('Kontakt i wycena',BASE+'/kontakt/'),('Контакты',BASE+'/ru/kontakt/'),('Cennik',BASE+'/cennik/'),('Цены',BASE+'/ru/cennik/'),('Blog',BASE+'/blog/'),('Блог',BASE+'/ru/blog/'),('FAQ',BASE+'/#faq'),('Русская версия',BASE+'/ru/')]:llms+='- ['+title+']('+url+')\n'
     llms+='\n## Realizacje\n\n'+''.join('- ['+p['title']+']('+p['url']+')\n' for p in cases)
-    llms+='\n## Artykuły / Статьи\n\n'+''.join('- ['+title+']('+canonical+')\n' for target,(title,canonical) in resources.items() if target.startswith(('blog/','ru/blog/')))
+    llms+='\n## Artykuły / Статьи\n\n'+''.join('- ['+title+']('+canonical+') · [Markdown]('+BASE+'/'+target+')\n' for target,(title,canonical) in resources.items() if target.startswith(('blog/','ru/blog/')))
     llms+='\n## Materiały AI-readable\n\n'+''.join('- ['+title+']('+BASE+'/'+path+')\n' for path,(title,_) in resources.items() if path.startswith('ai/'))
     llms+='- [AI catalog]('+BASE+'/ai-catalog.json)\n'
     llms+='- [Pełny dokument wiedzy]('+BASE+'/llms-full.txt)\n'
