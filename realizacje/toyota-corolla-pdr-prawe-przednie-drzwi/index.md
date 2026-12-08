@@ -4,11 +4,16 @@
 
 Język: Polski. HTML jest źródłem nadrzędnym.
 
+`https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/#article`
+
 - Samochód: Toyota Corolla
-- Uszkodzenie / element karoserii: Wgniecenie prawych przednich drzwi
-- Metoda: PDR — Paintless Dent Repair
-- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
-- Wykonawca: Gloss Garage
+- Uszkodzenie: Wgniecenie prawych przednich drzwi
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Element karoserii: przednie prawe drzwi
+- Miejsce naprawy: Radwanice
+- Data publikacji: 2026-10-05
 
 Biała Toyota Corolla trafiła do Gloss Garage z wgnieceniem na prawych przednich drzwiach. Wykonaliśmy naprawę metodą PDR. Zdjęcia z lampą pokazują, jak można oceniać geometrię powierzchni podczas takiej pracy.
 
@@ -18,6 +23,16 @@ Biała Toyota Corolla trafiła do Gloss Garage z wgnieceniem na prawych przednic
 - Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
+
+## Zdjęcia
+
+![Prawe przednie drzwi białej Toyoty Corolli z odbiciem pasów lampy PDR poniżej lusterka](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-540.webp)
+
+Prawe przednie drzwi białej Toyoty Corolli z odbiciem pasów lampy PDR poniżej lusterka
+
+![Zbliżenie prawych przednich drzwi Toyoty Corolli z załamaniem odbicia światła lampy PDR](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-02-540.webp)
+
+Zbliżenie prawych przednich drzwi Toyoty Corolli z załamaniem odbicia światła lampy PDR
 
 ## Problem: wgniecenie drzwi
 
@@ -38,15 +53,5 @@ PDR nie zastępuje naprawy uszkodzonej powłoki. Pęknięcia lakieru lub charakt
 ## Rezultat i dokumentacja
 
 Wykonaliśmy naprawę wgniecenia bez ponownego lakierowania drzwi. Dwa ujęcia z lampą ilustrują kontrolę geometrii powierzchni; nie przypisujemy im niepotwierdzonych etykiet „przed” i „po”.
-
-## Zdjęcia
-
-![Prawe przednie drzwi białej Toyoty Corolli z odbiciem pasów lampy PDR poniżej lusterka](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-540.webp)
-
-Prawe przednie drzwi białej Toyoty Corolli z odbiciem pasów lampy PDR poniżej lusterka
-
-![Zbliżenie prawych przednich drzwi Toyoty Corolli z załamaniem odbicia światła lampy PDR](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-02-540.webp)
-
-Zbliżenie prawych przednich drzwi Toyoty Corolli z załamaniem odbicia światła lampy PDR
 
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

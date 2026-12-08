@@ -4,11 +4,16 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/#article`
+
 - Автомобиль: Toyota Corolla
-- Повреждение / элемент кузова: Вмятина на правой передней двери
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
+- Повреждение: Вмятина на правой передней двери
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: передняя правая дверь
+- Место ремонта: Radwanice
+- Дата публикации: 2026-10-05
 
 Белая Toyota Corolla поступила в Gloss Garage с вмятиной на правой передней двери. Мы выполнили ремонт методом PDR. Фотографии с лампой показывают, как контролируют геометрию поверхности при такой работе.
 
@@ -18,6 +23,16 @@
 - Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
+
+## Фотографии
+
+![Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-540.webp)
+
+Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом
+
+![Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-02-540.webp)
+
+Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR
 
 ## Повреждение двери
 
@@ -38,15 +53,5 @@ PDR не восстанавливает повреждённое лакокра�
 ## Результат и фотографии
 
 Ремонт вмятины выполнен без повторной покраски двери. Два снимка с лампой иллюстрируют контроль геометрии. Мы не обозначаем их как «до» и «после», поскольку порядок съёмки не подтверждён.
-
-## Фотографии
-
-![Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-540.webp)
-
-Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом
-
-![Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-02-540.webp)
-
-Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR
 
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

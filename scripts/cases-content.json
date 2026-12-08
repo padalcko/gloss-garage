@@ -1,5 +1,10 @@
 {
   "audi-a4-pdr-przedni-prawy-blotnik": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "przedni prawy błotnik",
+      "ru": "переднее правое крыло"
+    },
     "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
     "author": "Serhii Zadorozhnii",
@@ -36,6 +41,11 @@
     }
   },
   "toyota-corolla-pdr-prawe-przednie-drzwi": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "przednie prawe drzwi",
+      "ru": "передняя правая дверь"
+    },
     "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
     "author": "Serhii Zadorozhnii",
@@ -72,6 +82,10 @@
     }
   },
   "volkswagen-tiguan-pdr-prawy-tylny-blotnik": {
+    "damageLocation": {
+      "pl": "tylny prawy błotnik",
+      "ru": "заднее правое крыло"
+    },
     "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
     "author": "Serhii Zadorozhnii",
@@ -108,6 +122,11 @@
     }
   },
   "mazda-cx5-pdr-przedni-prawy-blotnik": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "przedni prawy błotnik",
+      "ru": "переднее правое крыло"
+    },
     "publicationDate": "2026-10-26",
     "modified": "2026-11-30",
     "author": "Serhii Zadorozhnii",
@@ -165,6 +184,11 @@
     }
   },
   "audi-q8-usuwanie-wgniecenia-maski-pdr": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "maska",
+      "ru": "капот"
+    },
     "repairDurationMinutes": 40,
     "repairCostPLN": 300,
     "publicationDate": "2026-11-03",
@@ -273,6 +297,11 @@
     }
   },
   "bmw-m5-g90-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "lewy tylny błotnik",
+      "ru": "левое заднее крыло"
+    },
     "repairDurationMinutes": 20,
     "repairCostPLN": 100,
     "publicationDate": "2026-11-24",
@@ -316,6 +345,11 @@
     }
   },
   "mercedes-benz-v-class-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "repairResult": {
+      "pl": "Dzięki zastosowaniu technologii PDR przywrócono prawidłowy kształt karoserii, zachowując oryginalną powłokę lakierniczą.",
+      "ru": "Применение технологии PDR позволило восстановить форму кузова с сохранением оригинального лакокрасочного покрытия."
+    },
     "repairDurationMinutes": 60,
     "repairCostPLN": 300,
     "publicationDate": "2026-11-24",
@@ -360,6 +394,11 @@
     }
   },
   "mazda-cx5-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "prawy przedni błotnik, przetłoczenie nad nadkolem",
+      "ru": "переднее правое крыло, ребро жёсткости над колёсной аркой"
+    },
     "repairDurationMinutes": 240,
     "repairCostPLN": 600,
     "publicationDate": "2026-11-24",
@@ -410,6 +449,11 @@
     }
   },
   "volvo-v40-pdr": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "lewy tylny błotnik",
+      "ru": "левое заднее крыло"
+    },
     "repairDurationMinutes": 180,
     "repairCostPLN": 800,
     "publicationDate": "2026-11-24",
@@ -458,6 +502,11 @@
     }
   },
   "mercedes-benz-gle-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "repairResult": {
+      "pl": "Efektem wykonanej pracy jest usunięcie wgniecenia oraz przywrócenie naturalnej geometrii karoserii. Widoczne zarysowanie lakieru pozostaje odrębnym uszkodzeniem, którego usunięcie nie jest rezultatem naprawy PDR.",
+      "ru": "В результате выполненных работ вмятина была устранена, а геометрия кузова восстановлена. Оставшаяся царапина лакокрасочного покрытия является отдельным повреждением, устранение которого не является результатом PDR-ремонта."
+    },
     "publicationDate": "2026-11-24",
     "modified": "2026-11-30",
     "author": "Serhii Zadorozhnii",
@@ -498,6 +547,7 @@
     }
   },
   "bmw-x4-pdr-wroclaw": {
+    "repairCity": "Radwanice",
     "repairDurationMinutes": 60,
     "repairCostPLN": 400,
     "publicationDate": "2026-11-30",
@@ -546,6 +596,11 @@
     }
   },
   "mercedes-benz-eqs-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "okolica tylnego błotnika",
+      "ru": "область заднего крыла"
+    },
     "repairDurationMinutes": 30,
     "repairCostPLN": 300,
     "publicationDate": "2026-11-30",
@@ -598,6 +653,11 @@
     }
   },
   "volvo-xc90-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "klapa bagażnika, obszar przetłoczenia",
+      "ru": "крышка багажника, зона ребра жёсткости"
+    },
     "repairDurationMinutes": 180,
     "repairCostPLN": 1000,
     "publicationDate": "2026-12-08",
@@ -703,6 +763,11 @@
     }
   },
   "bmw-5-series-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "damageLocation": {
+      "pl": "drzwi, krawędź elementu",
+      "ru": "дверь, край кузовного элемента"
+    },
     "repairDurationMinutes": 480,
     "repairCostPLN": 1200,
     "publicationDate": "2026-12-08",

@@ -4,12 +4,15 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/#article`
+
 - Автомобиль: BMW 5 серии (BMW 5 Series)
-- Повреждение / элемент кузова: Глубокая вмятина возле края двери
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
-- Место ремонта: Wrocław, PL
+- Повреждение: Глубокая вмятина возле края двери
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: дверь, край кузовного элемента
+- Место ремонта: Radwanice
 - Дата публикации: 2026-12-08
 
 Глубокая вмятина на двери BMW 5 серии находилась непосредственно возле края кузовного элемента. Повреждение затрагивало и прилегающую поверхность металла, деформация которой была особенно хорошо заметна в отражении света диагностической лампы PDR.
@@ -92,3 +95,5 @@ Gloss Garage специализируется на удалении вмятин
 Нет. Метод PDR восстанавливает форму металла, но не устраняет сколы краски и глубокие царапины.
 
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+[BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [BMW X4](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/)

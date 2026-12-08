@@ -4,11 +4,16 @@
 
 Język: Polski. HTML jest źródłem nadrzędnym.
 
+`https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/#article`
+
 - Samochód: Audi A4
-- Uszkodzenie / element karoserii: Wgniecenie prawego przedniego błotnika
-- Metoda: PDR — Paintless Dent Repair
-- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
-- Wykonawca: Gloss Garage
+- Uszkodzenie: Wgniecenie prawego przedniego błotnika
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Element karoserii: przedni prawy błotnik
+- Miejsce naprawy: Radwanice
+- Data publikacji: 2026-10-05
 
 W czarnym Audi A4 usunęliśmy wgniecenie na prawym przednim błotniku metodą PDR. Naprawa w Gloss Garage pozwoliła przywrócić kształt powierzchni bez klasycznego szpachlowania i lakierowania.
 
@@ -18,6 +23,24 @@ W czarnym Audi A4 usunęliśmy wgniecenie na prawym przednim błotniku metodą P
 - Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
+
+## Zdjęcia
+
+![Prawy przedni błotnik czarnego Audi A4 z odbiciem tablicy kontrolnej PDR przy reflektorze](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-540.webp)
+
+Prawy przedni błotnik czarnego Audi A4 z odbiciem tablicy kontrolnej PDR przy reflektorze
+
+![Zbliżenie odbicia linii tablicy PDR na prawym przednim błotniku Audi A4](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-02-540.webp)
+
+Zbliżenie odbicia linii tablicy PDR na prawym przednim błotniku Audi A4
+
+![Krawędź prawego przedniego błotnika Audi A4 przy kole i połączeniu ze zderzakiem](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-03-540.webp)
+
+Krawędź prawego przedniego błotnika Audi A4 przy kole i połączeniu ze zderzakiem
+
+![Prawy przedni błotnik Audi A4 nad kołem, widok z niskiej perspektywy](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-04-540.webp)
+
+Prawy przedni błotnik Audi A4 nad kołem, widok z niskiej perspektywy
 
 ## Problem: wgniecenie przedniego błotnika
 
@@ -38,23 +61,5 @@ Zachowanie fabrycznej farby oznacza brak potrzeby dobierania nowego odcienia i m
 ## Rezultat naprawy
 
 Wgniecenie zostało usunięte bez ponownego lakierowania błotnika. Galeria dokumentuje powierzchnię i jej odbicia z różnych kątów. Nie traktujemy tych ujęć jako porównania „przed i po”, ponieważ nie mamy potwierdzonej kolejności wykonania zdjęć.
-
-## Zdjęcia
-
-![Prawy przedni błotnik czarnego Audi A4 z odbiciem tablicy kontrolnej PDR przy reflektorze](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-540.webp)
-
-Prawy przedni błotnik czarnego Audi A4 z odbiciem tablicy kontrolnej PDR przy reflektorze
-
-![Zbliżenie odbicia linii tablicy PDR na prawym przednim błotniku Audi A4](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-02-540.webp)
-
-Zbliżenie odbicia linii tablicy PDR na prawym przednim błotniku Audi A4
-
-![Krawędź prawego przedniego błotnika Audi A4 przy kole i połączeniu ze zderzakiem](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-03-540.webp)
-
-Krawędź prawego przedniego błotnika Audi A4 przy kole i połączeniu ze zderzakiem
-
-![Prawy przedni błotnik Audi A4 nad kołem, widok z niskiej perspektywy](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-04-540.webp)
-
-Prawy przedni błotnik Audi A4 nad kołem, widok z niskiej perspektywy
 
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

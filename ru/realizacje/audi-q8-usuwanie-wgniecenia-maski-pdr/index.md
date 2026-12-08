@@ -4,13 +4,22 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/#article`
+
 - Автомобиль: Audi Q8
-- Повреждение / элемент кузова: Вмятина на капоте
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
+- Повреждение: Вмятина на капоте
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: капот
+- Место ремонта: Radwanice
+- Дата публикации: 2026-11-03
 
 Точный ремонт без покраски. Заводское покрытие сохранено. Геометрия капота восстановлена.
+
+Audi Q8 — автомобиль, в котором важна каждая деталь. Выразительный дизайн, строгие линии кузова и глубокий чёрный цвет подчёркивают его премиальный характер. Но даже небольшая вмятина способна нарушить идеальную поверхность кузова, особенно если повреждение находится на капоте.
+
+В Gloss Garage во Вроцлаве поступил Audi Q8 с локальной вмятиной на капоте. Перед нами стояла задача восстановить первоначальную геометрию повреждённого участка, сохранив заводское лакокрасочное покрытие автомобиля.
 
 ## Детали выполненной работы
 
@@ -20,6 +29,16 @@
 - Покраска: Нет
 
 Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+## Фотографии
+
+![Audi Q8 — вмятина на капоте до удаления методом PDR в Gloss Garage Вроцлав](https://gg-pdr.pl/images/realizacje/audi-q8-wgniecenie-maski-przed-pdr-wroclaw-540.webp)
+
+ДО
+
+![Audi Q8 — капот после удаления вмятины без покраски в Gloss Garage Вроцлав](https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw-540.webp)
+
+ПОСЛЕ
 
 ## Вмятина на капоте Audi Q8 — в чём заключалась проблема?
 
@@ -86,14 +105,6 @@ Gloss Garage специализируется на удалении вмятин
 
 **Gloss Garage — PDR Wrocław. Профессиональное удаление вмятин без покраски.**
 
-## Фотографии
-
-![Audi Q8 — вмятина на капоте до удаления методом PDR в Gloss Garage Вроцлав](https://gg-pdr.pl/images/realizacje/audi-q8-wgniecenie-maski-przed-pdr-wroclaw-540.webp)
-
-ДО
-
-![Audi Q8 — капот после удаления вмятины без покраски в Gloss Garage Вроцлав](https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw-540.webp)
-
-ПОСЛЕ
-
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+[Audi A4](https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Toyota Corolla](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Volkswagen Tiguan](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Mazda CX-5](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/)

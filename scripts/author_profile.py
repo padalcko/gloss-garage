@@ -2,22 +2,20 @@
 import json
 from html import escape
 
-from shared_chrome import AUTHOR, AUTHOR_ID, BASE, LANGUAGES, ROOT, path
+from shared_chrome import AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, LANGUAGES, ROOT, path
 
 PROFILE = json.loads((ROOT / 'scripts/about-content.json').read_text())
 PROFILE_PATHS = {lang: path(lang, 'o-nas/') for lang in LANGUAGES}
 PORTRAIT = PROFILE['images'][-1]
 
 
-def author_person(lang, full=False):
-    person = {
+def author_person(lang):
+    return {
         '@type': 'Person', '@id': AUTHOR_ID, 'name': AUTHOR['name'],
         'jobTitle': AUTHOR[lang], 'image': BASE + PORTRAIT['file'],
-        'url': BASE + PROFILE_PATHS[lang], 'worksFor': {'@id': BASE + '/#business'},
+        'url': BASE + PROFILE_PATHS[lang], 'worksFor': {'@id': BUSINESS_ID},
+        'description': PROFILE[lang]['person_description'], 'knowsAbout': PROFILE['knows_about'],
     }
-    if full:
-        person.update(description=PROFILE[lang]['person_description'], knowsAbout=PROFILE['knows_about'])
-    return person
 
 
 def author_name(lang):

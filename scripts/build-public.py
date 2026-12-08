@@ -8,8 +8,8 @@ from case_cards import ORDERED, case_card
 from location_map import HOME_EMBED, HOME_TITLE, render_location_map
 from public_content import PUBLIC, ARTICLES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
 from shared_chrome import (
-    ANALYTICS, AUTHOR, AUTHOR_ID, BASE, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP,
-    chrome, footer, get, home_source, language_links, path, section_cta, update_sitemap,
+    ANALYTICS, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP,
+    business_entity, chrome, footer, get, home_source, language_links, path, pdr_service_id, section_cta, update_sitemap,
 )
 
 BLOG_LABEL = {'pl': 'Czytaj artykuł', 'ru': 'Читать статью'}
@@ -159,13 +159,14 @@ def blog_article(lang, article):
     d = article[lang]
     translations = article_routes(article)
     page = page_entity('WebPage', translations[lang], d['title'], d['description'], lang)
-    publisher = {'@id': BASE + '/#business'}
-    author = author_person(lang)
+    publisher = {'@id': BUSINESS_ID}
     post = {'@type': 'BlogPosting', '@id': page['url'] + '#article', 'headline': d['h1'], 'description': d['description'],
             'datePublished': article['published'], 'dateModified': article['modified'], 'inLanguage': lang,
-            'mainEntityOfPage': {'@id': page['@id']}, 'publisher': publisher, 'author': author}
+            'mainEntityOfPage': {'@id': page['@id']}, 'publisher': publisher, 'author': {'@id': AUTHOR_ID},
+            'about': [{'@id': pdr_service_id(lang)}]}
     if article.get('about'):
-        post.update(articleSection='PDR', about=[{'@type': 'Thing', 'name': name} for name in article['about']])
+        post['articleSection'] = 'PDR'
+        post['about'].extend({'@type': 'Thing', 'name': name} for name in article['about'])
     questions = [{'@type': 'Question', 'name': question, 'acceptedAnswer': {'@type': 'Answer', 'text': answer}}
                  for question, answer in faq(article, lang)]
     graph = [page, post]
@@ -258,11 +259,12 @@ def about_page(lang, articles):
     content += (f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta["title"])}</h2><p>{E(cta["text"])}</p>'
                 f'{byline}<div class="case-actions">{action(WHATSAPP, cta["primary"])}{action(path(lang, "cennik/"), cta["secondary"], "outline")}</div></div></section>')
     page = page_entity('AboutPage', about_url, data['title'], data['description'], lang)
-    page.update(mainEntity={'@id': AUTHOR_ID}, about={'@id': BASE + '/#business'})
+    page.update(mainEntity={'@id': AUTHOR_ID}, about={'@id': BUSINESS_ID})
     page_url = BASE + about_url
     faqs = [{'@type': 'Question', 'name': question, 'acceptedAnswer': {'@type': 'Answer', 'text': article_inline(answer, lang, lambda label, href: label)}}
             for question, answer in data['faq']['items']]
-    graph = [page, author_person(lang, full=True), {'@type': 'FAQPage', '@id': page_url + '#faq', 'url': page_url + '#faq',
+    graph = [page, author_person(lang), business_entity(home_source(lang)),
+             {'@type': 'FAQPage', '@id': page_url + '#faq', 'url': page_url + '#faq',
              'inLanguage': lang, 'isPartOf': {'@id': page['@id']}, 'mainEntity': faqs}]
     write_page(lang, PROFILE_PATHS, 'o-nas/', data['title'], data['description'], NAV[lang][4],
                f'<div class="about-page">{content}</div>', graph, image=PORTRAIT['file'], image_alt=data['alt'],

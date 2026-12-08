@@ -4,6 +4,8 @@
 
 Язык: русский (ru).
 
+`https://gg-pdr.pl/ru/o-nas/#webpage` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business`
+
 2026-12-08
 
 Знакомство с Gloss Garage

@@ -4,11 +4,15 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/#article`
+
 - Автомобиль: Volkswagen Tiguan
-- Повреждение / элемент кузова: Вмятина на правом заднем крыле
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
+- Повреждение: Вмятина на правом заднем крыле
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: заднее правое крыло
+- Дата публикации: 2026-10-05
 
 На тёмно-сером Volkswagen Tiguan мы удалили вмятину на правом заднем крыле. Технология PDR позволила восстановить элемент без шпаклёвки и повторной покраски.
 
@@ -18,6 +22,24 @@
 - Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
+
+## Фотографии
+
+![Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-540.webp)
+
+Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой
+
+![Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-02-540.webp)
+
+Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря
+
+![Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-03-540.webp)
+
+Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле
+
+![Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-04-540.webp)
+
+Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём
 
 ## Повреждение рядом с задней аркой
 
@@ -38,23 +60,5 @@ Gloss Garage удалил вмятину методом PDR и восстано�
 ## Результат: восстановленная форма панели
 
 Вмятина удалена методом PDR без повторной покраски. Правильная геометрия поверхности особенно важна на изгибах панели и у колёсной арки. В галерее представлены разные ракурсы участка, без неподтверждённых обозначений «до и после».
-
-## Фотографии
-
-![Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-540.webp)
-
-Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой
-
-![Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-02-540.webp)
-
-Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря
-
-![Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-03-540.webp)
-
-Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле
-
-![Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-04-540.webp)
-
-Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём
 
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

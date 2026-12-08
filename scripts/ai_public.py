@@ -4,7 +4,7 @@ import json
 from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS
 from case_cards import ORDERED
 from public_content import ARTICLE_LINK, ARTICLES, CASES, CASE_ROUTES, PUBLIC, article_inline, article_link_url, article_routes, minutes_label, repair_rows
-from shared_chrome import AUTHOR, AUTHOR_ID, BASE, LANGUAGES, ROOT, WHATSAPP, path
+from shared_chrome import AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, LANGUAGES, ROOT, WHATSAPP, path, pdr_service_id
 
 AUTHOR_KEY = 'serhii-zadorozhnii'
 
@@ -21,6 +21,8 @@ def table(headings, rows):
 def services():
     for index, (key, price) in enumerate(PUBLIC['prices'].items()):
         entry = {'id': key, 'price_from': price, 'currency': 'PLN', 'pricing_type': 'starting_price'}
+        if key == 'pdr':
+            entry['schema_id'] = {lang: pdr_service_id(lang) for lang in LANGUAGES}
         for lang in LANGUAGES:
             pricing = PUBLIC[lang]['pricing']
             localized = pricing['services'][index]
@@ -75,6 +77,7 @@ def about_resources():
         faq_text = ['### ' + question + '\n\n' + article_markdown(answer, lang) for question, answer in d['faq']['items']]
         facts = '\n'.join(f'- {label}: {value}' for value, label in d['hero']['facts'])
         profile = [md_link('HTML', canonical), 'Язык: русский (ru).' if ru else 'Język: polski (pl).',
+                   f'`{canonical}#webpage` · `{AUTHOR_ID}` · `{BUSINESS_ID}`',
                    PROFILE['published'], d['hero']['eyebrow'], portrait, bio, *d['hero']['intro'],
                    md_link(d['hero']['primary'], WHATSAPP) + ' · ' + md_link(d['hero']['secondary'], BASE + path(lang, 'realizacje/')), facts]
         approach, equipment = d['approach'], d['equipment']
@@ -170,7 +173,9 @@ def new_resources():
                 article_body = article_body.replace('{{repair_examples}}', table(data['table_headings'], display_rows))
             cover = f'![{data["alt"]}]({BASE}{article["images"][-1]["file"]})' if article.get('images') else ''
             profile_link = md_link(AUTHOR['name'], BASE + PROFILE_PATHS[lang])
-            metadata = f'{md_link("HTML", canonical)}\n\n{profile_link} — {AUTHOR[lang]} | Gloss Garage\n\n{data["date"]} ({article["published"]})'
+            metadata = (f'{md_link("HTML", canonical)}\n\n`{canonical}#article` · `{AUTHOR_ID}` · `{BUSINESS_ID}` · '
+                        f'`{pdr_service_id(lang)}`\n\n{profile_link} — {AUTHOR[lang]} | Gloss Garage\n\n'
+                        f'{data["date"]} ({article["published"]})')
             cta_title, cta_text, cta, *extra = data['cta']
             closing = [f'## {cta_title}', article_markdown(cta_text, lang), md_link(cta, WHATSAPP)]
             if extra:
@@ -199,6 +204,22 @@ def new_resources():
     yield 'ai/blog.md', 'Gloss Garage — Blog', BASE + '/blog/', '\n\n'.join(blog)
 
 
+def repair_result(row, lang):
+    if row.get('repairResult'):
+        return row['repairResult'][lang]
+    return next((text.split('\n\n', 1)[0].strip() for title, text in row[lang]['sections']
+                 if title.startswith(('Efekt', 'Rezultat', 'Результат', 'Zakres wykonanych prac', 'Выполненные работы'))), None)
+
+
+def photo_phase(caption):
+    caption = caption.lower()
+    if caption == 'przed' or caption.startswith('przed ·') or ' przed naprawą' in caption:
+        return 'before'
+    if caption == 'po' or caption.startswith('po ·') or ' po naprawie' in caption:
+        return 'after'
+    return None
+
+
 def catalog(pages, business, company, resources):
     image_rows = json.loads((ROOT / 'docs/image-audit.json').read_text())
     realizations = []
@@ -212,25 +233,29 @@ def catalog(pages, business, company, resources):
                 continue
             full = image['variants'][-1]
             index = image['number'] - 1
-            images.append({'url': BASE + '/' + full['file'], 'width': full['width'], 'height': full['height'],
-                           'alt': {lang: row[lang]['alts'][index] for lang in LANGUAGES}})
+            photo = {'url': BASE + '/' + full['file'], 'width': full['width'], 'height': full['height'],
+                     'alt': {lang: row[lang]['alts'][index] for lang in LANGUAGES}}
+            phase = photo_phase(row['pl'].get('captions', row['pl']['alts'])[index])
+            if phase:
+                photo['phase'] = phase
+            images.append(photo)
         prices = row.get('repairCostPLN')
-        repair_result = {}
+        results = {}
         localized = {}
         for lang in LANGUAGES:
             data = row[lang]
             localized[lang] = {'title': data['h1'], 'damage_description': data['damage']}
-            result = next((text for title, text in data['sections']
-                           if title.startswith(('Efekt', 'Rezultat', 'Результат'))), None)
+            result = repair_result(row, lang)
             if result:
-                repair_result[lang] = result
+                results[lang] = result
         urls = {lang: BASE + CASE_ROUTES[slug][lang] for lang in LANGUAGES}
         realizations.append({'id': slug, 'vehicle_make': make, 'vehicle_model': model, 'vehicle_name': row['car'],
+                             'schema_id': {lang: url + '#article' for lang, url in urls.items()},
                              'service': 'pdr', 'damage_location': row.get('damageLocation'),
                              'damage_description': {lang: row[lang]['damage'] for lang in LANGUAGES},
-                             'repair_method': 'Paintless Dent Repair', 'repair_result': repair_result or None,
+                             'repair_method': 'Paintless Dent Repair', 'repair_result': results or None,
                              'repair_duration_minutes': row.get('repairDurationMinutes'), 'repair_price': prices,
-                             'currency': 'PLN' if prices is not None else None, 'city': row.get('location'),
+                             'currency': 'PLN' if prices is not None else None, 'city': row.get('repairCity'),
                              'publication_date': row['publicationDate'], 'technician_id': AUTHOR_KEY,
                              'images': images, 'localized_content': localized, 'url_pl': urls['pl'], 'url_ru': urls['ru'],
                              'markdown_urls': {lang: url + 'index.md' for lang, url in urls.items()}})
@@ -238,6 +263,7 @@ def catalog(pages, business, company, resources):
     for key, article in ARTICLES.items():
         urls = {lang: BASE + href for lang, href in article_routes(article).items()}
         articles.append({'id': key, 'title_pl': article['pl']['h1'], 'title_ru': article['ru']['h1'],
+                         'schema_id': {lang: url + '#article' for lang, url in urls.items()},
                          'summary_pl': article['pl']['description'], 'summary_ru': article['ru']['description'],
                          'url_pl': urls['pl'], 'url_ru': urls['ru'], 'author_id': AUTHOR_KEY,
                          'date_published': article['published'], 'date_modified': article['modified'],
@@ -249,6 +275,8 @@ def catalog(pages, business, company, resources):
         'schema_version': '1.0', 'updated_at': PUBLIC['updated'], 'website': BASE + '/', 'languages': list(LANGUAGES),
         'business': {'id': business['@id'], 'name': business['name'], 'legal_name': company[0],
                      'address': {key: value for key, value in business['address'].items() if key != '@type'},
+                     'geo': {key: value for key, value in business['geo'].items() if key != '@type'},
+                     'logo': business['logo'],
                      'telephone': business['telephone'], 'email': business.get('email'), 'service_area': business['areaServed'],
                      'social_links': business['sameAs'], 'identifiers': {'NIP': company[1], 'REGON': company[2]},
                      'url': business['url']},
@@ -256,7 +284,8 @@ def catalog(pages, business, company, resources):
         'pricing': {'currency': 'PLN', 'urls': {lang: BASE + path(lang, 'cennik/') for lang in LANGUAGES},
                     'services': [s['id'] for s in service_data], 'completed_repair_prices': 'realizations[].repair_price'},
         'pages': [{'url': page['url'], 'language': page['lang'], 'title': page['title'],
-                   **({'type': 'AboutPage', 'author_id': AUTHOR_KEY, 'publication_date': PROFILE['published']}
+                   **({'type': 'AboutPage', 'schema_id': page['url'] + '#webpage', 'author_id': AUTHOR_KEY,
+                       'publication_date': PROFILE['published']}
                       if page['url'] == BASE + PROFILE_PATHS[page['lang']] else {})} for page in pages],
         'realizations': realizations, 'articles': articles,
         'authors': [{'id': AUTHOR_KEY, 'schema_id': AUTHOR_ID, 'name': AUTHOR['name'], 'role_pl': AUTHOR['pl'],

@@ -4,12 +4,15 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/#article`
+
 - Автомобиль: Volvo XC90
-- Повреждение / элемент кузова: Две глубокие вмятины крышки багажника в зоне ребра жёсткости
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
-- Место ремонта: Wrocław, PL
+- Повреждение: Две глубокие вмятины крышки багажника в зоне ребра жёсткости
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: крышка багажника, зона ребра жёсткости
+- Место ремонта: Radwanice
 - Дата публикации: 2026-12-08
 
 Две глубокие вмятины на крышке багажника Volvo XC90 находились в сложной зоне ребра жёсткости. Такие повреждения особенно заметны на тёмном лакокрасочном покрытии, где даже небольшая деформация поверхности изменяет отражение света.
@@ -61,3 +64,5 @@ Gloss Garage специализируется на удалении вмятин
 Возможность ремонта каждого повреждения оценивается индивидуально.
 
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+[Volvo V40](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/) · [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/)

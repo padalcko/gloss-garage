@@ -2,6 +2,8 @@
 
 [HTML](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/)
 
+`https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/#article` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business` · `https://gg-pdr.pl/ru/#pdr-service`
+
 [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
 
 8 декабря 2026 (2026-12-08)

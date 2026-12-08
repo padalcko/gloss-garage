@@ -4,11 +4,16 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/#article`
+
 - Автомобиль: Audi A4
-- Повреждение / элемент кузова: Вмятина на правом переднем крыле
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
+- Повреждение: Вмятина на правом переднем крыле
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: переднее правое крыло
+- Место ремонта: Radwanice
+- Дата публикации: 2026-10-05
 
 На чёрном Audi A4 мы удалили вмятину на правом переднем крыле методом PDR. Ремонт в Gloss Garage позволил восстановить форму поверхности без шпаклёвки и повторной покраски.
 
@@ -18,6 +23,24 @@
 - Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
+
+## Фотографии
+
+![Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-540.webp)
+
+Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой
+
+![Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-02-540.webp)
+
+Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4
+
+![Край правого переднего крыла Audi A4 у колеса и стыка с бампером](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-03-540.webp)
+
+Край правого переднего крыла Audi A4 у колеса и стыка с бампером
+
+![Правое переднее крыло Audi A4 над колесом, вид снизу](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-04-540.webp)
+
+Правое переднее крыло Audi A4 над колесом, вид снизу
 
 ## Повреждение переднего крыла
 
@@ -38,23 +61,5 @@
 ## Результат
 
 Вмятина удалена без повторной покраски крыла. В галерее видны поверхность и отражения с разных сторон. Фотографии не обозначены как «до и после»: последовательность съёмки не подтверждена.
-
-## Фотографии
-
-![Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-540.webp)
-
-Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой
-
-![Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-02-540.webp)
-
-Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4
-
-![Край правого переднего крыла Audi A4 у колеса и стыка с бампером](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-03-540.webp)
-
-Край правого переднего крыла Audi A4 у колеса и стыка с бампером
-
-![Правое переднее крыло Audi A4 над колесом, вид снизу](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-04-540.webp)
-
-Правое переднее крыло Audi A4 над колесом, вид снизу
 
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

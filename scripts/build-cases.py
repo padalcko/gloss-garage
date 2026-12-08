@@ -1,8 +1,8 @@
 """Generate bilingual static case pages from existing site chrome and factual content."""
 import json,re
-from author_profile import PROFILE, author_avatar, author_name, author_person
+from author_profile import PROFILE, author_avatar, author_name
 from case_cards import COPY, IMAGES, ORDERED, VARIANTS, E, case_card, photo, publication, repair_values, route
-from shared_chrome import ANALYTICS, NAVIGATION, AUTHOR, BASE, ROOT, chrome, footer, section_cta
+from shared_chrome import ANALYTICS, NAVIGATION, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, ROOT, chrome, footer, pdr_service_id, section_cta
 from public_content import PUBLIC, CASES as DATA
 def author(lang):
  role=E(AUTHOR[lang])+' | Gloss Garage'
@@ -58,14 +58,22 @@ for lang in COPY:
   crumbs=[(c['home'],BASE+home),(c['label'],BASE+route(lang))]
   if slug:crumbs.append((d.get('car',DATA[slug]['car']),url))
   breadcrumb='<nav class="container case-breadcrumbs" aria-label="'+c['crumb']+'"><ol>'+''.join(f'<li><a href="{u.removeprefix(BASE)}">{E(t)}</a></li>' if i<len(crumbs)-1 else f'<li aria-current="page">{E(t)}</li>' for i,(t,u) in enumerate(crumbs))+'</ol></nav>'
-  schema={'@context':'https://schema.org','@graph':[{'@type':'WebPage','@id':url+'#webpage','url':url,'name':d['title'],'description':d['description'],'inLanguage':lang,'isPartOf':{'@id':BASE+'/#website'},'publisher':{'@id':BASE+'/#business'},'about':[{'@id':BASE+'/#business'},{'@id':BASE+home+'#pdr-service'}],'primaryImageOfPage':{'@type':'ImageObject','url':og},'breadcrumb':{'@id':url+'#breadcrumbs'}},{'@type':'BreadcrumbList','@id':url+'#breadcrumbs','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':u} for i,(t,u) in enumerate(crumbs)]}]}
+  service={'@id':pdr_service_id(lang)}
+  publisher={'@id':BUSINESS_ID}
+  page={'@type':'WebPage','@id':url+'#webpage','url':url,'name':d['title'],'description':d['description'],'inLanguage':lang,'isPartOf':{'@id':BASE+'/#website'},'publisher':publisher,'about':[publisher,service],'primaryImageOfPage':{'@type':'ImageObject','url':og},'breadcrumb':{'@id':url+'#breadcrumbs'}}
+  schema={'@context':'https://schema.org','@graph':[page,{'@type':'BreadcrumbList','@id':url+'#breadcrumbs','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':u} for i,(t,u) in enumerate(crumbs)]}]}
   if slug:
-   person=author_person(lang)
-   dates={key:DATA[slug][key] for key in ('publicationDate','modified') if DATA[slug].get(key)}
-   dates={('datePublished' if key=='publicationDate' else 'dateModified'):value for key,value in dates.items()}
-   if DATA[slug].get('article'):
-    schema['@graph'].append({'@type':'Article','@id':url+'#article','headline':d['h1'],'description':d['description'],'inLanguage':lang,'mainEntityOfPage':{'@id':url+'#webpage'},'author':person,'publisher':{'@id':BASE+'/#business'},'image':[BASE+'/'+VARIANTS[(slug,n)][-1]['file'] for n in range(1,len(d['alts'])+1)],**dates})
-   else:schema['@graph'][0].update(author=person,**dates)
+   row=DATA[slug]
+   article_id=url+'#article'
+   page['mainEntity']={'@id':article_id}
+   article={'@type':'Article','@id':article_id,'headline':d['h1'],'description':d['description'],
+            'inLanguage':lang,'mainEntityOfPage':{'@id':page['@id']},'author':{'@id':AUTHOR_ID},
+            'publisher':publisher,'about':service,
+            'image':[BASE+'/'+VARIANTS[(slug,n)][-1]['file'] for n in range(1,len(d['alts'])+1)]}
+   if row.get('publicationDate'):
+    article['datePublished']=row['publicationDate']
+    article['dateModified']=row.get('modified') or row['publicationDate']
+   schema['@graph'].append(article)
   body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+('Wrocław i okolice' if lang=='pl' else 'Вроцлав и окрестности')+f'</p><h1>{E(d["h1"])}</h1>'+(publication(DATA[slug],lang) if slug else '')+f'<p class="case-lead">{E(d["lead"])}</p></div></section>'
   if slug:
    if d.get('intro'):body+='<div class="container case-copy">'+paragraphs(d['intro'])+'</div>'

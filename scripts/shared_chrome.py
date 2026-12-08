@@ -1,10 +1,12 @@
 """Shared public navigation and bilingual site paths."""
 import html
+import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://gg-pdr.pl'
+BUSINESS_ID = BASE + '/#business'
 LANGUAGES = ('pl', 'ru')
 NAV = {
     'pl': ('Strona główna', 'Realizacje', 'Cennik', 'Blog', 'O nas', 'Kontakt'),
@@ -22,8 +24,21 @@ def path(lang, section=''):
     return ('/ru/' if lang == 'ru' else '/') + section
 
 
+def pdr_service_id(lang):
+    return BASE + path(lang) + '#pdr-service'
+
+
 def home_source(lang):
     return (ROOT / path(lang).strip('/') / 'index.html').read_text()
+
+
+def business_entity(source):
+    for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>', source, re.S):
+        data = json.loads(raw)
+        if data.get('@type') == 'AutoRepair' and data.get('@id') == BUSINESS_ID:
+            data.pop('@context', None)
+            return data
+    raise ValueError(f'Missing homepage business definition {BUSINESS_ID}')
 
 
 def get(pattern, source):

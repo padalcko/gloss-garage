@@ -2,6 +2,8 @@
 
 [HTML](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/)
 
+`https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/#article` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business` · `https://gg-pdr.pl/ru/#pdr-service`
+
 [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
 
 8 декабря 2026 (2026-12-08)

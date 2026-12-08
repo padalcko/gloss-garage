@@ -4,12 +4,15 @@
 
 Język: Polski. HTML jest źródłem nadrzędnym.
 
+`https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/#article`
+
 - Samochód: BMW Serii 5 (BMW 5 Series)
-- Uszkodzenie / element karoserii: Głębokie wgniecenie drzwi przy krawędzi elementu
-- Metoda: PDR — Paintless Dent Repair
-- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
-- Wykonawca: Gloss Garage
-- Miejsce naprawy: Wrocław, PL
+- Uszkodzenie: Głębokie wgniecenie drzwi przy krawędzi elementu
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Element karoserii: drzwi, krawędź elementu
+- Miejsce naprawy: Radwanice
 - Data publikacji: 2026-12-08
 
 Głębokie wgniecenie drzwi BMW Serii 5 znajdowało się tuż przy krawędzi elementu. Uszkodzenie obejmowało również sąsiednią powierzchnię blachy, której deformacja była szczególnie dobrze widoczna w świetle lampy diagnostycznej PDR.
@@ -92,3 +95,5 @@ Tak, jeżeli charakter deformacji i stan elementu pozwalają na zastosowanie tec
 Nie. Metoda PDR przywraca kształt blachy, ale nie uzupełnia ubytków lakieru ani nie usuwa głębokich zarysowań.
 
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+[BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/)

@@ -2,6 +2,8 @@
 
 [HTML](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/)
 
+`https://gg-pdr.pl/blog/pdr-czy-lakierowanie/#article` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business` · `https://gg-pdr.pl/#pdr-service`
+
 [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
 
 8 grudnia 2026 (2026-12-08)

@@ -4,11 +4,15 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/#article`
+
 - Автомобиль: BMW X4
-- Повреждение / элемент кузова: Локальные вмятины на кузове
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
+- Повреждение: Локальные вмятины на кузове
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Место ремонта: Radwanice
+- Дата публикации: 2026-11-30
 
 В сервис Gloss Garage во Вроцлаве поступил автомобиль BMW X4 с локальными вмятинами на кузове. Деформации поверхности были особенно хорошо заметны при использовании профессионального диагностического освещения PDR.
 
@@ -20,6 +24,16 @@
 - Покраска: Нет
 
 Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+## Фотографии
+
+![BMW X4 до удаления вмятин методом PDR во Вроцлаве](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-before-540.webp)
+
+ДО
+
+![BMW X4 после удаления вмятин без покраски в Gloss Garage](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after-540.webp)
+
+ПОСЛЕ
 
 ## Как выполнялся ремонт BMW X4?
 
@@ -40,14 +54,6 @@
 
 Если на вашем автомобиле появились вмятины, обратитесь в Gloss Garage. Отправьте фотографии повреждений через WhatsApp для предварительной оценки стоимости ремонта PDR.
 
-## Фотографии
-
-![BMW X4 до удаления вмятин методом PDR во Вроцлаве](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-before-540.webp)
-
-ДО
-
-![BMW X4 после удаления вмятин без покраски в Gloss Garage](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after-540.webp)
-
-ПОСЛЕ
-
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+[Mercedes-Benz GLE](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/)

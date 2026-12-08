@@ -4,12 +4,15 @@
 
 Język: Polski. HTML jest źródłem nadrzędnym.
 
+`https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/#article`
+
 - Samochód: Volvo XC90
-- Uszkodzenie / element karoserii: Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia
-- Metoda: PDR — Paintless Dent Repair
-- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
-- Wykonawca: Gloss Garage
-- Miejsce naprawy: Wrocław, PL
+- Uszkodzenie: Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Element karoserii: klapa bagażnika, obszar przetłoczenia
+- Miejsce naprawy: Radwanice
 - Data publikacji: 2026-12-08
 
 Dwa głębokie wgniecenia na klapie bagażnika Volvo XC90 znajdowały się w wymagającym obszarze przetłoczenia. Takie uszkodzenia są szczególnie widoczne na ciemnym lakierze, gdzie nawet niewielka deformacja zmienia sposób odbijania światła.
@@ -61,3 +64,5 @@ Gloss Garage specjalizuje się w usuwaniu wgnieceń bez lakierowania we Wrocław
 Każde uszkodzenie oceniamy indywidualnie.
 
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+[Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) · [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/)

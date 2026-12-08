@@ -16,6 +16,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md).
 
+Miejsce naprawy: Radwanice.
+
 ## Audi Q8
 
 Problem: Wgniecenie maski.
@@ -24,7 +26,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md).
 
-Czas naprawy: 40 min. Koszt naprawy: 300 zł.
+Czas naprawy: 40 min.
+
+Koszt naprawy: 300 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## BMW Serii 5
 
@@ -34,7 +40,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/index.md).
 
-Czas naprawy: 8 godz.. Koszt naprawy: 1200 zł.
+Czas naprawy: 8 godzin.
+
+Koszt naprawy: 1200 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## BMW M5 G90
 
@@ -44,7 +54,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/index.md).
 
-Czas naprawy: 20 min. Koszt naprawy: 100 zł.
+Czas naprawy: 20 min.
+
+Koszt naprawy: 100 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## BMW X4
 
@@ -54,7 +68,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/index.md).
 
-Czas naprawy: 1 godz.. Koszt naprawy: 400 zł.
+Czas naprawy: 1 godz..
+
+Koszt naprawy: 400 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## Mazda CX-5
 
@@ -64,6 +82,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md).
 
+Miejsce naprawy: Radwanice.
+
 ## Mazda CX-5
 
 Problem: Głębokie wgniecenie prawego przedniego błotnika i przetłoczenia nad nadkolem.
@@ -72,7 +92,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/index.md).
 
-Czas naprawy: 4 godz.. Koszt naprawy: 600 zł.
+Czas naprawy: 4 godz..
+
+Koszt naprawy: 600 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## Mercedes-Benz EQS
 
@@ -82,7 +106,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md).
 
-Czas naprawy: 30 min. Koszt naprawy: 300 zł.
+Czas naprawy: 30 min.
+
+Koszt naprawy: 300 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## Mercedes-Benz GLE
 
@@ -92,6 +120,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md).
 
+Miejsce naprawy: Radwanice.
+
 ## Mercedes-Benz V-Class
 
 Problem: Miejscowe wgniecenie w obrębie przetłoczenia karoserii.
@@ -100,7 +130,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md).
 
-Czas naprawy: 1 godz.. Koszt naprawy: 300 zł.
+Czas naprawy: 1 godz..
+
+Koszt naprawy: 300 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## Toyota Corolla
 
@@ -109,6 +143,8 @@ Problem: Wgniecenie prawych przednich drzwi.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md).
+
+Miejsce naprawy: Radwanice.
 
 ## Volkswagen Tiguan
 
@@ -126,7 +162,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-v40-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/index.md).
 
-Czas naprawy: 3 godz.. Koszt naprawy: 800 zł.
+Czas naprawy: 3 godz..
+
+Koszt naprawy: 800 zł.
+
+Miejsce naprawy: Radwanice.
 
 ## Volvo XC90
 
@@ -136,7 +176,11 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/index.md).
 
-Czas naprawy: 3 godz.. Koszt naprawy: 1000 zł.
+Czas naprawy: 3 godziny.
+
+Koszt naprawy: 1000 zł.
+
+Miejsce naprawy: Radwanice.
 
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 

@@ -8,6 +8,8 @@ Gloss Garage — profesjonalne usuwanie wgnieceń bez lakierowania metodą PDR w
 
 PDR — Paintless Dent Repair / usuwanie wgnieceń bez lakierowania.
 
+`https://gg-pdr.pl/#serhii-zadorozhnii` → `https://gg-pdr.pl/#business` → `https://gg-pdr.pl/#pdr-service` / `https://gg-pdr.pl/ru/#pdr-service`
+
 Firma: Gloss Garage
 
 Witryna: [https://gg-pdr.pl/](https://gg-pdr.pl/)

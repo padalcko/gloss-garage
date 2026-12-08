@@ -4,6 +4,8 @@
 
 Język: polski (pl).
 
+`https://gg-pdr.pl/o-nas/#webpage` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business`
+
 2026-12-08
 
 Poznaj Gloss Garage

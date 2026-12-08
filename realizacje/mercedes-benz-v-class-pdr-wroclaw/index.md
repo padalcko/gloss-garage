@@ -4,13 +4,23 @@
 
 Język: Polski. HTML jest źródłem nadrzędnym.
 
+`https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/#article`
+
 - Samochód: Mercedes-Benz V-Class
-- Uszkodzenie / element karoserii: Miejscowe wgniecenie w obrębie przetłoczenia karoserii
-- Metoda: PDR — Paintless Dent Repair
-- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
-- Wykonawca: Gloss Garage
+- Uszkodzenie: Miejscowe wgniecenie w obrębie przetłoczenia karoserii
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Miejsce naprawy: Radwanice
+- Data publikacji: 2026-11-24
 
 Do serwisu Gloss Garage trafił Mercedes-Benz Klasy V z miejscowym wgnieceniem w obrębie przetłoczenia karoserii.
+
+Uszkodzenia w takich miejscach wymagają szczególnej precyzji. Przywrócenie pierwotnego kształtu elementu wymaga nie tylko usunięcia wgniecenia, ale również dokładnego odtworzenia fabrycznej linii nadwozia.
+
+Naprawę wykonano metodą PDR (Paintless Dent Repair), bez konieczności lakierowania elementu. Profesjonalne oświetlenie diagnostyczne pozwoliło kontrolować geometrię powierzchni podczas pracy oraz ocenić efekt końcowy.
+
+Dzięki zastosowaniu technologii PDR przywrócono prawidłowy kształt karoserii, zachowując oryginalną powłokę lakierniczą.
 
 ## Szczegóły realizacji
 
@@ -20,20 +30,6 @@ Do serwisu Gloss Garage trafił Mercedes-Benz Klasy V z miejscowym wgnieceniem w
 - Lakierowanie: Nie
 
 Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
-
-Uszkodzenia w takich miejscach wymagają szczególnej precyzji. Przywrócenie pierwotnego kształtu elementu wymaga nie tylko usunięcia wgniecenia, ale również dokładnego odtworzenia fabrycznej linii nadwozia.
-
-Naprawę wykonano metodą PDR (Paintless Dent Repair), bez konieczności lakierowania elementu. Profesjonalne oświetlenie diagnostyczne pozwoliło kontrolować geometrię powierzchni podczas pracy oraz ocenić efekt końcowy.
-
-Dzięki zastosowaniu technologii PDR przywrócono prawidłowy kształt karoserii, zachowując oryginalną powłokę lakierniczą.
-
-## Usuwanie wgnieceń bez lakierowania we Wrocławiu
-
-Gloss Garage specjalizuje się w profesjonalnych naprawach PDR samochodów różnych marek, również pojazdów klasy premium.
-
-Masz podobne uszkodzenie? Prześlij nam zdjęcia wgniecenia i skorzystaj ze wstępnej wyceny naprawy.
-
-Gloss Garage – profesjonalne usuwanie wgnieceń PDR we Wrocławiu i okolicach.
 
 ## Zdjęcia
 
@@ -45,4 +41,14 @@ PRZED
 
 PO
 
+## Usuwanie wgnieceń bez lakierowania we Wrocławiu
+
+Gloss Garage specjalizuje się w profesjonalnych naprawach PDR samochodów różnych marek, również pojazdów klasy premium.
+
+Masz podobne uszkodzenie? Prześlij nam zdjęcia wgniecenia i skorzystaj ze wstępnej wyceny naprawy.
+
+Gloss Garage – profesjonalne usuwanie wgnieceń PDR we Wrocławiu i okolicach.
+
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+[BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/)

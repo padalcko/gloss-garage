@@ -4,13 +4,22 @@
 
 Język: Polski. HTML jest źródłem nadrzędnym.
 
+`https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/#article`
+
 - Samochód: Audi Q8
-- Uszkodzenie / element karoserii: Wgniecenie maski
-- Metoda: PDR — Paintless Dent Repair
-- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/)
-- Wykonawca: Gloss Garage
+- Uszkodzenie: Wgniecenie maski
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Element karoserii: maska
+- Miejsce naprawy: Radwanice
+- Data publikacji: 2026-11-03
 
 Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria maski.
+
+Audi Q8 to samochód, w którym liczy się każdy detal. Charakterystyczna sylwetka, eleganckie linie nadwozia i głęboki czarny lakier podkreślają jego prestiżowy charakter. Niestety nawet niewielkie wgniecenie potrafi zaburzyć idealną powierzchnię karoserii, szczególnie gdy znajduje się na tak widocznym elemencie jak maska.
+
+Do Gloss Garage we Wrocławiu trafiło Audi Q8 z miejscowym wgnieceniem maski. Naszym zadaniem było przywrócenie prawidłowej geometrii uszkodzonego elementu bez ingerencji w fabryczną powłokę lakierniczą.
 
 ## Szczegóły realizacji
 
@@ -20,6 +29,16 @@ Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria m
 - Lakierowanie: Nie
 
 Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
+
+## Zdjęcia
+
+![Audi Q8 – wgniecenie maski przed naprawą PDR w Gloss Garage Wrocław](https://gg-pdr.pl/images/realizacje/audi-q8-wgniecenie-maski-przed-pdr-wroclaw-540.webp)
+
+PRZED
+
+![Audi Q8 – maska po usunięciu wgniecenia bez lakierowania, Gloss Garage Wrocław](https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw-540.webp)
+
+PO
 
 ## Wgniecenie maski Audi Q8 – na czym polegał problem?
 
@@ -82,14 +101,6 @@ Jeżeli zauważyłeś uszkodzenie maski, drzwi, błotnika lub innej części kar
 
 **Gloss Garage – PDR Wrocław. Precyzyjne usuwanie wgnieceń bez lakierowania.**
 
-## Zdjęcia
-
-![Audi Q8 – wgniecenie maski przed naprawą PDR w Gloss Garage Wrocław](https://gg-pdr.pl/images/realizacje/audi-q8-wgniecenie-maski-przed-pdr-wroclaw-540.webp)
-
-PRZED
-
-![Audi Q8 – maska po usunięciu wgniecenia bez lakierowania, Gloss Garage Wrocław](https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw-540.webp)
-
-PO
-
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+[Audi A4](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Toyota Corolla](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Volkswagen Tiguan](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/)

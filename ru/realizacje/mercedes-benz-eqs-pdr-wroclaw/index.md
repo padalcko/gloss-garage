@@ -4,13 +4,20 @@
 
 Язык: Русский. HTML — основной источник.
 
+`https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/#article`
+
 - Автомобиль: Mercedes-Benz EQS
-- Повреждение / элемент кузова: Локальные вмятины кузова в области заднего крыла
-- Метод: PDR — Paintless Dent Repair
-- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/)
-- Исполнитель: Gloss Garage
+- Повреждение: Локальные вмятины кузова в области заднего крыла
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: область заднего крыла
+- Место ремонта: Radwanice
+- Дата публикации: 2026-11-30
 
 Mercedes-Benz EQS относится к автомобилям премиального класса, внешний вид которых требует особого внимания. Даже небольшие деформации кузова становятся заметными на тёмном лакокрасочном покрытии.
+
+В сервис Gloss Garage во Вроцлаве поступил Mercedes-Benz EQS с локальными вмятинами на кузове.
 
 ## Детали выполненной работы
 
@@ -21,7 +28,23 @@ Mercedes-Benz EQS относится к автомобилям премиаль�
 
 Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
 
-В сервис Gloss Garage во Вроцлаве поступил Mercedes-Benz EQS с локальными вмятинами на кузове.
+## Фотографии
+
+![Mercedes-Benz EQS – дополнительный снимок кузова при освещении лампой PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-01-540.webp)
+
+ДЕТАЛЬ · 01
+
+![Mercedes-Benz EQS – деталь поверхности кузова с отражением лампы PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-02-540.webp)
+
+ДЕТАЛЬ · 02
+
+![Mercedes-Benz EQS до ремонта PDR – вмятина возле заднего крыла](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-before-540.webp)
+
+ДО
+
+![Mercedes-Benz EQS после ремонта PDR – задняя часть кузова при освещении лампой](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after-540.webp)
+
+ПОСЛЕ
 
 ## Восстановление кузова по технологии PDR
 
@@ -44,22 +67,6 @@ Mercedes-Benz EQS относится к автомобилям премиаль�
 
 Gloss Garage специализируется на профессиональном удалении вмятин без покраски во Вроцлаве. Мы работаем с автомобилями различных марок, включая Mercedes-Benz и другие автомобили премиального сегмента.
 
-## Фотографии
-
-![Mercedes-Benz EQS – дополнительный снимок кузова при освещении лампой PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-01-540.webp)
-
-ДЕТАЛЬ · 01
-
-![Mercedes-Benz EQS – деталь поверхности кузова с отражением лампы PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-02-540.webp)
-
-ДЕТАЛЬ · 02
-
-![Mercedes-Benz EQS до ремонта PDR – вмятина возле заднего крыла](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-before-540.webp)
-
-ДО
-
-![Mercedes-Benz EQS после ремонта PDR – задняя часть кузова при освещении лампой](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after-540.webp)
-
-ПОСЛЕ
-
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+[Mercedes-Benz GLE](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/) · [Mercedes-Benz V-Class](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/)
