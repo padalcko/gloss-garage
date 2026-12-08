@@ -1358,5 +1358,141 @@
         "bytes": 73414
       }
     ]
+  },
+  {
+    "original": "photo_2026-12-08 09.17.36.jpeg",
+    "slug": "volvo-xc90-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 113825,
+    "variants": [
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 17646
+      },
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 31100
+      },
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 52418
+      },
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 78372
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-08 09.17.39.jpeg",
+    "slug": "volvo-xc90-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 115591,
+    "variants": [
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 19008
+      },
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 32784
+      },
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 53890
+      },
+      {
+        "file": "images/realizacje/volvo-xc90-pdr-wroclaw-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 79378
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-08 09.25.13.jpeg",
+    "slug": "bmw-5-series-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 115610,
+    "variants": [
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 16696
+      },
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 29528
+      },
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 51994
+      },
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 74662
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-08 09.25.16.jpeg",
+    "slug": "bmw-5-series-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 125744,
+    "variants": [
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 14794
+      },
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 29362
+      },
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 55910
+      },
+      {
+        "file": "images/realizacje/bmw-5-series-pdr-wroclaw-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 85948
+      }
+    ]
   }
 ]

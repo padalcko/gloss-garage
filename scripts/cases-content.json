@@ -596,5 +596,265 @@
       "cta_text": "Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность ремонта по технологии PDR и подготовим индивидуальное предложение.",
       "whatsapp": "Отправить фото для оценки"
     }
+  },
+  "volvo-xc90-pdr-wroclaw": {
+    "repairDurationMinutes": 180,
+    "repairCostPLN": 1000,
+    "publicationDate": "2026-12-08",
+    "author": "Serhii Zadorozhnii",
+    "car": "Volvo XC90",
+    "cover": 1,
+    "article": true,
+    "location": "Wrocław",
+    "country": "PL",
+    "related": [
+      "volvo-v40-pdr",
+      "mercedes-benz-eqs-pdr-wroclaw"
+    ],
+    "pl": {
+      "title": "Volvo XC90 – usuwanie wgnieceń PDR Wrocław | Gloss Garage",
+      "description": "Usuwanie dwóch głębokich wgnieceń klapy bagażnika Volvo XC90 metodą PDR we Wrocławiu. Czas naprawy: 3 godziny. Koszt: 1000 zł. Zdjęcia przed i po.",
+      "og_title": "Volvo XC90 – naprawa PDR we Wrocławiu",
+      "og_description": "Dwa głębokie wgniecenia, 3 godziny pracy, 1000 zł. Zobacz efekt naprawy bez lakierowania.",
+      "h1": "Volvo XC90 – usuwanie wgnieceń bez lakierowania we Wrocławiu",
+      "lead": "Dwa głębokie wgniecenia na klapie bagażnika Volvo XC90 znajdowały się w wymagającym obszarze przetłoczenia. Takie uszkodzenia są szczególnie widoczne na ciemnym lakierze, gdzie nawet niewielka deformacja zmienia sposób odbijania światła.",
+      "intro": "Samochód trafił do Gloss Garage we Wrocławiu w celu usunięcia wgnieceń metodą PDR. Naprawa trwała 3 godziny, a jej całkowity koszt wyniósł 1000 zł. Kształt uszkodzonej powierzchni został przywrócony bez ponownego lakierowania.",
+      "sections": [
+        [
+          "Naprawa klapy bagażnika Volvo XC90 metodą PDR",
+          "Wgniecenia znajdujące się w pobliżu przetłoczeń należą do bardziej wymagających uszkodzeń karoserii. W tych miejscach metal ma większą sztywność, dlatego przywrócenie jego pierwotnego kształtu wymaga precyzji i odpowiedniej kontroli powierzchni.\n\nPodczas naprawy wykorzystano specjalistyczne oświetlenie PDR. Odbicie linii świetlnych pozwalało kontrolować geometrię elementu oraz oceniać postęp pracy.\n\nZastosowanie technologii Paintless Dent Repair umożliwiło usunięcie obu wgnieceń bez konieczności ponownego lakierowania klapy bagażnika."
+        ],
+        [
+          "Efekt naprawy Volvo XC90",
+          "- Usunięcie dwóch głębokich wgnieceń.\n- Przywrócenie kształtu uszkodzonej powierzchni.\n- Zachowanie istniejącej powłoki lakierniczej.\n- Naprawa bez szpachlowania i ponownego lakierowania.\n\nNa zdjęciach wykonanych przed naprawą i po jej zakończeniu wyraźnie widać różnicę w przebiegu odbitych linii świetlnych."
+        ],
+        [
+          "Usuwanie wgnieceń Volvo metodą PDR we Wrocławiu",
+          "Gloss Garage specjalizuje się w usuwaniu wgnieceń bez lakierowania we Wrocławiu i okolicach. Technologia PDR pozwala naprawiać również wymagające uszkodzenia w obrębie przetłoczeń i krawędzi elementów karoserii, jeżeli stan powierzchni umożliwia zastosowanie tej metody.\n\nKażde uszkodzenie oceniamy indywidualnie."
+        ]
+      ],
+      "alts": [
+        "Volvo XC90 przed naprawą PDR – dwa głębokie wgniecenia klapy bagażnika widoczne w świetle lampy PDR.",
+        "Volvo XC90 po naprawie PDR – przywrócony kształt klapy bagażnika i równomierne odbicie linii świetlnych."
+      ],
+      "captions": [
+        "PRZED",
+        "PO"
+      ],
+      "gallery": "Zdjęcia z realizacji",
+      "damage": "Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia",
+      "card_model": "VOLVO XC90",
+      "card_read": "ZOBACZ REALIZACJĘ",
+      "duration": "3 godziny",
+      "author_title": "Majster PDR",
+      "repair_details": {
+        "title": "Szczegóły wykonanej pracy",
+        "price_note": "Podana cena dotyczy tej konkretnej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia.",
+        "estimate_text": "Prześlij zdjęcia uszkodzenia, aby otrzymać bezpłatną wycenę naprawy.",
+        "estimate_link": "Wyślij zdjęcia do wyceny"
+      },
+      "cta": "Masz wgniecenie na samochodzie?",
+      "cta_text": "Prześlij zdjęcia uszkodzenia przez WhatsApp. Ocenimy możliwość naprawy metodą PDR i przygotujemy indywidualną wycenę.",
+      "whatsapp": "Wyślij zdjęcia do wyceny"
+    },
+    "ru": {
+      "title": "Volvo XC90 – удаление вмятин PDR Вроцлав | Gloss Garage",
+      "description": "Удаление двух глубоких вмятин крышки багажника Volvo XC90 без покраски во Вроцлаве. Время ремонта: 3 часа. Стоимость: 1000 zł. Фото до и после.",
+      "og_title": "Volvo XC90 – ремонт PDR во Вроцлаве",
+      "og_description": "Две глубокие вмятины, 3 часа работы, 1000 zł. Результат ремонта без покраски.",
+      "h1": "Volvo XC90 – удаление вмятин без покраски во Вроцлаве",
+      "lead": "Две глубокие вмятины на крышке багажника Volvo XC90 находились в сложной зоне ребра жёсткости. Такие повреждения особенно заметны на тёмном лакокрасочном покрытии, где даже небольшая деформация поверхности изменяет отражение света.",
+      "intro": "Автомобиль поступил в Gloss Garage во Вроцлаве для удаления вмятин методом PDR. Ремонт занял 3 часа, а его общая стоимость составила 1000 zł. Геометрия повреждённой поверхности была восстановлена без повторной покраски.",
+      "sections": [
+        [
+          "Восстановление крышки багажника Volvo XC90 по технологии PDR",
+          "Вмятины в области рёбер жёсткости относятся к более сложным повреждениям кузова. Металл в таких местах обладает повышенной жёсткостью, поэтому восстановление его первоначальной формы требует точности и постоянного контроля поверхности.\n\nВ процессе ремонта применялось профессиональное освещение PDR. Отражение световых линий позволяло контролировать геометрию кузовного элемента и оценивать результат работы.\n\nПрименение технологии Paintless Dent Repair позволило устранить обе вмятины без необходимости повторной покраски крышки багажника."
+        ],
+        [
+          "Результат ремонта Volvo XC90",
+          "- Удаление двух глубоких вмятин.\n- Восстановление формы повреждённой поверхности.\n- Сохранение существующего лакокрасочного покрытия.\n- Ремонт без шпаклёвки и повторной покраски.\n\nНа фотографиях до и после ремонта хорошо видна разница в отражении световых линий на поверхности кузова."
+        ],
+        [
+          "Удаление вмятин Volvo методом PDR во Вроцлаве",
+          "Gloss Garage специализируется на удалении вмятин без покраски во Вроцлаве и окрестностях. Технология PDR позволяет устранять в том числе сложные повреждения в области рёбер жёсткости и краёв кузовных элементов, если состояние поверхности допускает применение данного метода.\n\nВозможность ремонта каждого повреждения оценивается индивидуально."
+        ]
+      ],
+      "alts": [
+        "Volvo XC90 до ремонта PDR – две глубокие вмятины крышки багажника в отражении света диагностической лампы.",
+        "Volvo XC90 после ремонта PDR – восстановленная поверхность крышки багажника с равномерным отражением световых линий."
+      ],
+      "captions": [
+        "ДО",
+        "ПОСЛЕ"
+      ],
+      "gallery": "Фотографии работы",
+      "damage": "Две глубокие вмятины крышки багажника в зоне ребра жёсткости",
+      "card_model": "VOLVO XC90",
+      "card_read": "ПОСМОТРЕТЬ РАБОТУ",
+      "duration": "3 часа",
+      "author_title": "Мастер PDR",
+      "repair_details": {
+        "title": "Детали выполненной работы",
+        "price_note": "Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально и зависит от размера, глубины и расположения повреждения.",
+        "estimate_text": "Отправьте фотографии повреждения, чтобы получить бесплатную оценку стоимости ремонта.",
+        "estimate_link": "Отправить фотографии для оценки"
+      },
+      "cta": "Обнаружили вмятину на автомобиле?",
+      "cta_text": "Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность ремонта по технологии PDR и подготовим индивидуальное предложение.",
+      "whatsapp": "Отправить фото для оценки"
+    }
+  },
+  "bmw-5-series-pdr-wroclaw": {
+    "repairDurationMinutes": 480,
+    "repairCostPLN": 1200,
+    "publicationDate": "2026-12-08",
+    "author": "Serhii Zadorozhnii",
+    "car": "BMW 5 Series",
+    "cover": 1,
+    "article": true,
+    "location": "Wrocław",
+    "country": "PL",
+    "related": [
+      "bmw-m5-g90-pdr-wroclaw",
+      "bmw-x4-pdr-wroclaw"
+    ],
+    "pl": {
+      "car": "BMW Serii 5",
+      "title": "BMW Serii 5 – usuwanie wgnieceń PDR Wrocław | Gloss Garage",
+      "description": "Usuwanie głębokiego wgniecenia drzwi BMW Serii 5 metodą PDR we Wrocławiu. Czas naprawy: 8 godzin. Koszt: 1200 zł. Zdjęcia przed i po.",
+      "og_title": "BMW Serii 5 – naprawa PDR drzwi we Wrocławiu",
+      "og_description": "Głębokie wgniecenie przy krawędzi drzwi. 8 godzin pracy, 1200 zł. Zobacz efekt naprawy metodą PDR.",
+      "h1": "BMW Serii 5 – usuwanie głębokiego wgniecenia drzwi metodą PDR we Wrocławiu",
+      "lead": "Głębokie wgniecenie drzwi BMW Serii 5 znajdowało się tuż przy krawędzi elementu. Uszkodzenie obejmowało również sąsiednią powierzchnię blachy, której deformacja była szczególnie dobrze widoczna w świetle lampy diagnostycznej PDR.",
+      "intro": "Samochód trafił do Gloss Garage we Wrocławiu w celu przywrócenia prawidłowego kształtu drzwi bez ponownego lakierowania. Ze względu na głębokość i lokalizację wgniecenia naprawa wymagała dużej precyzji oraz stopniowego korygowania powierzchni.\n\nPrace trwały 8 godzin, a całkowity koszt naprawy wyniósł 1200 zł.",
+      "sections": [
+        [
+          "Dlaczego naprawa tego wgniecenia wymagała 8 godzin?",
+          "Wgniecenia znajdujące się blisko krawędzi drzwi należą do wymagających uszkodzeń karoserii. W tych miejscach konstrukcja elementu jest sztywniejsza, a dostęp do zdeformowanej powierzchni może być ograniczony.\n\nW przypadku BMW Serii 5 konieczne było przywrócenie kształtu nie tylko centralnej części wgniecenia, lecz również przylegającego obszaru blachy.\n\nZbyt szybkie korygowanie głębokiego wgniecenia może prowadzić do powstawania dodatkowych nierówności. Dlatego istotne jest stopniowe przywracanie geometrii elementu oraz kontrolowanie efektów pracy przy użyciu specjalistycznego oświetlenia."
+        ],
+        [
+          "Usuwanie wgnieceń metodą PDR a uszkodzenia lakieru",
+          "Technologia Paintless Dent Repair pozwala przywrócić kształt zdeformowanego elementu karoserii bez konieczności jego ponownego lakierowania w ramach naprawy PDR.\n\nNależy jednak odróżnić deformację blachy od uszkodzeń powłoki lakierniczej. Metoda PDR nie usuwa ubytków lakieru ani głębokich zarysowań.\n\nW tej realizacji zakres pracy obejmował przywrócenie geometrii drzwi. Ewentualna naprawa istniejących uszkodzeń lakieru stanowi odrębny zakres prac."
+        ],
+        [
+          "Efekt naprawy BMW Serii 5",
+          "- Usunięcie głębokiego wgniecenia przy krawędzi drzwi.\n- Korekta deformacji przylegającej powierzchni.\n- Przywrócenie prawidłowego kształtu elementu.\n- Naprawa PDR bez ponownego lakierowania.\n- Czas wykonania: 8 godzin.\n\nNa zdjęciach przed naprawą i po jej zakończeniu można porównać przebieg odbitych linii świetlnych. Po wykonaniu pracy ich przebieg jest znacznie bardziej równomierny, co pozwala ocenić efekt przywrócenia geometrii powierzchni."
+        ],
+        [
+          "Naprawa wgnieceń BMW we Wrocławiu",
+          "Gloss Garage specjalizuje się w usuwaniu wgnieceń metodą PDR we Wrocławiu i okolicach.\n\nNaprawiamy zarówno niewielkie wgniecenia parkingowe, jak i bardziej wymagające deformacje drzwi, błotników, pokryw bagażnika oraz innych elementów karoserii.\n\nMożliwość zastosowania technologii PDR oraz koszt naprawy ustalamy indywidualnie na podstawie charakteru uszkodzenia."
+        ]
+      ],
+      "alts": [
+        "BMW Serii 5 przed naprawą PDR – głębokie wgniecenie drzwi przy krawędzi elementu widoczne w świetle lampy diagnostycznej.",
+        "BMW Serii 5 po naprawie PDR – przywrócony kształt powierzchni drzwi widoczny w odbiciu linii świetlnych."
+      ],
+      "captions": [
+        "PRZED",
+        "PO"
+      ],
+      "gallery": "Zdjęcia z realizacji",
+      "damage": "Głębokie wgniecenie drzwi przy krawędzi elementu",
+      "card_model": "BMW SERII 5",
+      "card_read": "ZOBACZ REALIZACJĘ",
+      "duration": "8 godzin",
+      "author_title": "Majster PDR",
+      "repair_details": {
+        "title": "Szczegóły wykonanej pracy",
+        "price_note": "Podana cena dotyczy tej konkretnej realizacji. Koszt naprawy metodą PDR zależy od głębokości, wielkości i lokalizacji wgniecenia, a także od stopnia deformacji blachy.",
+        "estimate_text": "Prześlij zdjęcia uszkodzenia, aby otrzymać indywidualną wycenę.",
+        "estimate_link": "Wyślij zdjęcia do wyceny"
+      },
+      "cta": "Masz wgniecenie na samochodzie?",
+      "cta_text": "Prześlij zdjęcia uszkodzenia przez WhatsApp. Ocenimy możliwość naprawy metodą PDR i przygotujemy indywidualną wycenę.",
+      "whatsapp": "Wyślij zdjęcia do wyceny",
+      "answers": [
+        [
+          "Ile kosztowała naprawa wgniecenia BMW Serii 5?",
+          "Naprawa głębokiego wgniecenia drzwi BMW Serii 5 metodą PDR w Gloss Garage we Wrocławiu kosztowała 1200 zł."
+        ],
+        [
+          "Ile trwała naprawa?",
+          "Naprawa trwała 8 godzin ze względu na głębokość wgniecenia i jego lokalizację przy krawędzi drzwi."
+        ],
+        [
+          "Czy można usunąć głębokie wgniecenie przy krawędzi drzwi bez lakierowania?",
+          "Tak, jeżeli charakter deformacji i stan elementu pozwalają na zastosowanie technologii PDR. Możliwość naprawy ocenia się indywidualnie."
+        ],
+        [
+          "Czy PDR usuwa również uszkodzenia lakieru?",
+          "Nie. Metoda PDR przywraca kształt blachy, ale nie uzupełnia ubytków lakieru ani nie usuwa głębokich zarysowań."
+        ]
+      ]
+    },
+    "ru": {
+      "car": "BMW 5 серии",
+      "title": "BMW 5 серии – удаление вмятин PDR Вроцлав | Gloss Garage",
+      "description": "Удаление глубокой вмятины двери BMW 5 серии методом PDR во Вроцлаве. Время ремонта: 8 часов. Стоимость: 1200 zł. Фото до и после.",
+      "og_title": "BMW 5 серии – ремонт двери методом PDR во Вроцлаве",
+      "og_description": "Глубокая вмятина возле края двери. 8 часов работы, 1200 zł. Результат ремонта без покраски.",
+      "h1": "BMW 5 серии – удаление глубокой вмятины двери методом PDR во Вроцлаве",
+      "lead": "Глубокая вмятина на двери BMW 5 серии находилась непосредственно возле края кузовного элемента. Повреждение затрагивало и прилегающую поверхность металла, деформация которой была особенно хорошо заметна в отражении света диагностической лампы PDR.",
+      "intro": "Автомобиль поступил в Gloss Garage во Вроцлаве для восстановления геометрии двери без повторной покраски. Из-за глубины и расположения вмятины ремонт требовал высокой точности и постепенной коррекции повреждённой поверхности.\n\nРабота заняла 8 часов, а её общая стоимость составила 1200 zł.",
+      "sections": [
+        [
+          "Почему ремонт этой вмятины занял 8 часов?",
+          "Вмятины, расположенные возле края двери, относятся к сложным повреждениям кузова. В таких местах конструкция элемента обладает повышенной жёсткостью, а доступ к деформированной поверхности может быть ограничен.\n\nВ случае BMW 5 серии требовалось восстановить форму не только центральной части вмятины, но и прилегающего участка металла.\n\nСлишком быстрая коррекция глубокой вмятины может привести к появлению дополнительных неровностей. Поэтому восстановление геометрии выполняется постепенно, с постоянным контролем поверхности при помощи профессионального освещения PDR."
+        ],
+        [
+          "Удаление вмятин методом PDR и повреждения лакокрасочного покрытия",
+          "Технология Paintless Dent Repair позволяет восстановить форму деформированного кузовного элемента без необходимости его повторной покраски в рамках ремонта PDR.\n\nПри этом важно различать деформацию металла и повреждения лакокрасочного покрытия. Метод PDR не устраняет сколы краски и глубокие царапины.\n\nВ данной реализации основной задачей было восстановление геометрии двери. Устранение существующих повреждений лакокрасочного покрытия относится к отдельному виду работ."
+        ],
+        [
+          "Результат ремонта BMW 5 серии",
+          "- Удаление глубокой вмятины возле края двери.\n- Коррекция деформации прилегающей поверхности.\n- Восстановление формы кузовного элемента.\n- Ремонт методом PDR без повторной покраски.\n- Продолжительность работы: 8 часов.\n\nНа фотографиях до и после ремонта можно сравнить отражение световых линий. После завершения работы их форма стала значительно более равномерной, что позволяет оценить результат восстановления геометрии поверхности."
+        ],
+        [
+          "Удаление вмятин BMW во Вроцлаве",
+          "Gloss Garage специализируется на удалении вмятин методом PDR во Вроцлаве и окрестностях.\n\nМы выполняем ремонт как небольших парковочных вмятин, так и более сложных деформаций дверей, крыльев, крышек багажника и других кузовных элементов.\n\nВозможность применения технологии PDR и стоимость ремонта определяются индивидуально с учётом характера повреждения."
+        ]
+      ],
+      "alts": [
+        "BMW 5 серии до ремонта PDR – глубокая вмятина возле края двери в отражении света диагностической лампы.",
+        "BMW 5 серии после ремонта PDR – восстановленная геометрия поверхности двери в отражении световых линий."
+      ],
+      "captions": [
+        "ДО",
+        "ПОСЛЕ"
+      ],
+      "gallery": "Фотографии работы",
+      "damage": "Глубокая вмятина возле края двери",
+      "card_model": "BMW 5 СЕРИИ",
+      "card_read": "ПОСМОТРЕТЬ РАБОТУ",
+      "duration": "8 часов",
+      "author_title": "Мастер PDR",
+      "repair_details": {
+        "title": "Детали выполненной работы",
+        "price_note": "Указанная стоимость относится к данной конкретной работе. Цена ремонта методом PDR зависит от глубины, размера и расположения вмятины, а также степени деформации металла.",
+        "estimate_text": "Отправьте фотографии повреждения для получения индивидуальной оценки стоимости ремонта.",
+        "estimate_link": "Отправить фотографии для оценки"
+      },
+      "cta": "Обнаружили вмятину на автомобиле?",
+      "cta_text": "Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность ремонта методом PDR и подготовим индивидуальное предложение.",
+      "whatsapp": "Отправить фото для оценки",
+      "answers": [
+        [
+          "Сколько стоило удаление вмятины BMW 5 серии?",
+          "Ремонт глубокой вмятины двери BMW 5 серии методом PDR в Gloss Garage во Вроцлаве стоил 1200 zł."
+        ],
+        [
+          "Сколько времени занял ремонт?",
+          "Ремонт занял 8 часов из-за глубины вмятины и её расположения возле края двери."
+        ],
+        [
+          "Можно ли удалить глубокую вмятину возле края двери без покраски?",
+          "Да, если характер деформации и состояние кузовного элемента позволяют применить технологию PDR. Возможность ремонта определяется индивидуально."
+        ],
+        [
+          "Устраняет ли PDR повреждения краски?",
+          "Нет. Метод PDR восстанавливает форму металла, но не устраняет сколы краски и глубокие царапины."
+        ]
+      ]
+    }
   }
 }

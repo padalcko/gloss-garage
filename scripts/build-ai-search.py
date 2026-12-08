@@ -65,36 +65,55 @@ def build(pages):
     data=json.loads((ROOT/'scripts/cases-content.json').read_text())
     for p in plcases:
         slug=p['path'].parent.name;d=data[slug]
-        body+='## '+d['car']+'\n\nProblem: '+d['pl']['damage']+'.\n\nRozwiązanie: naprawa metodą PDR bez ponownego lakierowania.\n\n[Pełny opis HTML]('+p['url']+') · [Markdown]('+p['url']+'index.md) · [Русский]('+BASE+'/ru/realizacje/'+slug+'/).\n\n'
+        body+='## '+d['pl'].get('car',d['car'])+'\n\nProblem: '+d['pl']['damage']+'.\n\nRozwiązanie: naprawa metodą PDR bez ponownego lakierowania.\n\n[Pełny opis HTML]('+p['url']+') · [Markdown]('+p['url']+'index.md) · [Русский]('+BASE+'/ru/realizacje/'+slug+'/).\n\n'
         if d.get('repairCostPLN') is not None:
             minutes=d['repairDurationMinutes'];duration=f'{minutes // 60} godz.' if minutes % 60==0 else f'{minutes} min'
             body+=f'Czas naprawy: {duration}. Koszt naprawy: {d["repairCostPLN"]} zł.\n\n'
     add('ai/realizacje.md','Realizacje PDR — Gloss Garage',BASE+'/realizacje/',body)
+    localized_resources=set()
     for p in cases:
         ru=p['lang']=='ru';slug=p['path'].parent.name;d=data[slug];lang=p['lang'];root='/ru/' if ru else '/'
-        fields=[('Автомобиль' if ru else 'Samochód',d['car']),('Повреждение / элемент кузова' if ru else 'Uszkodzenie / element karoserii',d[lang]['damage']),('Метод' if ru else 'Metoda','PDR — Paintless Dent Repair'),('Автор' if ru else 'Autor',d['author']),('Исполнитель' if ru else 'Wykonawca','Gloss Garage')]
+        copy=d[lang]
+        details=copy.get('repair_details')
+        model=f'{copy["car"]} ({d["car"]})' if copy.get('car') else d['car']
+        fields=[('Автомобиль' if ru else 'Samochód',model),('Повреждение / элемент кузова' if ru else 'Uszkodzenie / element karoserii',copy['damage']),('Метод' if ru else 'Metoda','PDR — Paintless Dent Repair'),('Автор' if ru else 'Autor',d['author']),('Исполнитель' if ru else 'Wykonawca','Gloss Garage')]
+        if d.get('location'):
+            fields += [('Место ремонта' if ru else 'Miejsce naprawy', f'{d["location"]}, {d["country"]}'),
+                       ('Дата публикации' if ru else 'Data publikacji', d['publicationDate'])]
+            if ru:localized_resources.add(str(p['path'].with_suffix('.md').relative_to(ROOT)))
         text='# '+p['title']+'\n\n'+('Источник HTML' if ru else 'Źródło HTML')+': ['+p['title']+']('+p['url']+')\n\n'+('Язык: Русский. HTML — основной источник.' if ru else 'Język: Polski. HTML jest źródłem nadrzędnym.')+'\n\n'
         text+='\n'.join('- '+k+': '+v for k,v in fields)+'\n\n'+d[lang]['lead']+'\n\n'
+        if details and copy.get('intro'):text+=copy['intro']+'\n\n'
         minutes=d.get('repairDurationMinutes');cost=d.get('repairCostPLN')
         duration='—' if minutes is None else (f'{minutes // 60} godz.' if minutes % 60==0 else f'{minutes} min') if not ru else (f'{minutes // 60} часа' if minutes // 60 in (3,4) else f'{minutes // 60} час') if minutes % 60==0 else f'{minutes} мин'
-        text+=('## Детали выполненной работы\n\n' if ru else '## Szczegóły realizacji\n\n')
+        duration=copy.get('duration',duration)
+        details_title=details['title'] if details else ('Детали выполненной работы' if ru else 'Szczegóły realizacji')
+        text+='## '+details_title+'\n\n'
         text+=f'- {"Время ремонта" if ru else "Czas naprawy"}: {duration}\n- {"Стоимость ремонта" if ru else "Koszt naprawy"}: {cost} zł' if cost is not None else f'- {"Время ремонта" if ru else "Czas naprawy"}: —\n- {"Стоимость ремонта" if ru else "Koszt naprawy"}: —'
         text+='\n- '+('Технология: PDR\n- Покраска: Нет' if ru else 'Technologia: PDR\n- Lakierowanie: Nie')+'\n\n'
-        if cost is not None:
+        if details:
+            repair=node(p, **{'class':'container case-repair'})
+            text+='\n\n'.join(markdown(paragraph,p['url']).strip() for paragraph in repair.all('p'))+'\n\n'
+        elif cost is not None:
             text+=('Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта.' if ru else 'Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.')+'\n\n'
-        if d.get('markdown_intro'):
+        if not details and d.get('markdown_intro'):
             text+=d[lang]['intro']+'\n\n'
-        text+='\n\n'.join('## '+h+'\n\n'+body for h,body in d[lang]['sections'])+'\n\n'
-        text+=('## Фотографии\n\n' if ru else '## Zdjęcia\n\n')+'\n\n'.join(markdown(n,p['url']) for n in p['tree'].all('figure'))
+        sections='\n\n'.join('## '+h+'\n\n'+section for h,section in copy['sections'])+'\n\n'
+        gallery='## '+copy.get('gallery','Фотографии' if ru else 'Zdjęcia')+'\n\n'+'\n\n'.join(markdown(n,p['url']) for n in p['tree'].all('figure'))
+        text+=gallery+'\n\n'+sections if details else sections+gallery
+        if copy.get('answers'):
+            text+='\n\n## '+('Вопросы и ответы' if ru else 'Pytania i odpowiedzi')+'\n\n'
+            text+='\n\n'.join('### '+q+'\n\n'+a for q,a in copy['answers'])
         text+='\n\n['+('Услуги PDR' if ru else 'Usługi PDR')+']('+BASE+root+'#pdr) · ['+('Контакты' if ru else 'Kontakt')+']('+BASE+root+'#contact)\n'
         target=p['path'].with_suffix('.md');output[target]=clean(text);resources[str(target.relative_to(ROOT))]=(p['title'],p['url'])
     llms='# Gloss Garage\n\n> '+summary.replace('\n\n',' ')+'\n\nAdres: ul. Szkolna 55, Radwanice, Polska. Obszar obsługi: Wrocław i okolice.\nJęzyki witryny: polski (główny) i rosyjski. Canonical website: '+BASE+'/.\nTelefon: '+business['telephone']+'. WhatsApp: '+whatsapp+'.\nHTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.\n\n## Główne strony\n\n'
     for title,url in [('Gloss Garage',BASE+'/'),('Usługi PDR — wgniecenia parkingowe, po gradobiciu, trudne elementy',BASE+'/#pdr'),('Realizacje',BASE+'/realizacje/'),('Kontakt i wycena',BASE+'/#contact'),('FAQ',BASE+'/#faq'),('Русская версия',BASE+'/ru/')]:llms+='- ['+title+']('+url+')\n'
     llms+='\n## Realizacje\n\n'+''.join('- ['+p['title']+']('+p['url']+')\n' for p in plcases)
+    llms+=''.join('- ['+title+']('+canonical+')\n' for path,(title,canonical) in resources.items() if path in localized_resources)
     llms+='\n## Materiały AI-readable\n\n'+''.join('- ['+title+']('+BASE+'/'+path+')\n' for path,(title,_) in resources.items() if path.startswith('ai/'))
     llms+='- [Pełny dokument wiedzy]('+BASE+'/llms-full.txt)\n'
     output[ROOT/'llms.txt']=llms
-    output[ROOT/'llms-full.txt']='# Gloss Garage — pełny dokument wiedzy\n\nPolski jest językiem głównym. HTML pozostaje źródłem nadrzędnym.\n\n'+'\n\n'.join(output[ROOT/path] for path in resources if path.startswith('ai/') or not path.startswith('ru/'))
+    output[ROOT/'llms-full.txt']='# Gloss Garage — pełny dokument wiedzy\n\nPolski jest językiem głównym. HTML pozostaje źródłem nadrzędnym.\n\n'+'\n\n'.join(output[ROOT/path] for path in resources if not path.startswith('ru/') or path in localized_resources)
     # Add schema with existing business identity; retain the existing AutoRepair block.
     for p in pages:
         url=p['url'];ru=p['lang']=='ru';homeurl=BASE+('/ru/' if ru else '/');serviceid=homeurl+'#pdr-service'

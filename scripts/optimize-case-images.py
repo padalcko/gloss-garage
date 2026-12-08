@@ -17,11 +17,13 @@ previous=root/'docs/image-audit.json'
 replaced={slug for slug,_ in groups}
 rows=[row for row in json.loads(previous.read_text()) if row['slug'] not in replaced] if previous.exists() else []
 for slug,ids in groups:
- for n,id in enumerate(ids,1):
-  p=source/id; original=Image.open(p); im=ImageOps.exif_transpose(original).convert('RGB'); variants=[]
+ photos=ids.items() if isinstance(ids,dict) else ((f'{n:02}',name) for n,name in enumerate(ids,1))
+ for n,(label,filename) in enumerate(photos,1):
+  p=source/filename; original=Image.open(p); im=ImageOps.exif_transpose(original).convert('RGB'); variants=[]
   for w in sorted({min(width, im.width) for width in (360,540,768,1086)}):
    resized=im.resize((w,round(im.height*w/im.width)),Image.Resampling.LANCZOS)
-   name=f'{slug}-{n:02}-{w}.webp'; dest=out/name; resized.save(dest,'WEBP',quality=88,method=6)
+   suffix='' if isinstance(ids,dict) and w==im.width else f'-{w}'
+   name=f'{slug}-{label}{suffix}.webp'; dest=out/name; resized.save(dest,'WEBP',quality=88,method=6)
    check=Image.open(dest);assert not check.getexif() and 'exif' not in check.info
    variants.append({'file':'images/realizacje/'+name,'width':w,'height':resized.height,'bytes':dest.stat().st_size})
   rows.append({'original':p.name,'slug':slug,'number':n,'width':original.width,'height':original.height,'bytes':p.stat().st_size,'variants':variants})

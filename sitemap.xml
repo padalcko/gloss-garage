@@ -61,20 +61,6 @@
     />
 
   </url>
-<!-- CONTACT PAGES START -->
-  <url>
-    <loc>https://gg-pdr.pl/kontakt/</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/kontakt/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/kontakt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/kontakt/" />
-  </url>
-  <url>
-    <loc>https://gg-pdr.pl/ru/kontakt/</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/kontakt/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/kontakt/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/kontakt/" />
-  </url>
-  <!-- CONTACT PAGES END -->
 
   <!-- PDR CASES START -->
   <url>
@@ -156,6 +142,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
   </url>
   <url>
+    <loc>https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+  </url>
+  <url>
     <loc>https://gg-pdr.pl/ru/realizacje/</loc>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/" />
@@ -233,5 +231,32 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
   </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+  </url>
   <!-- PDR CASES END -->
+
+  <!-- CONTACT PAGES START -->
+  <url>
+    <loc>https://gg-pdr.pl/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/kontakt/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/kontakt/" />
+  </url>
+  <!-- CONTACT PAGES END -->
 </urlset>

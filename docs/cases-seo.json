@@ -156,6 +156,30 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
+    "title": "Volvo XC90 – usuwanie wgnieceń PDR Wrocław | Gloss Garage",
+    "description": "Usuwanie dwóch głębokich wgnieceń klapy bagażnika Volvo XC90 metodą PDR we Wrocławiu. Czas naprawy: 3 godziny. Koszt: 1000 zł. Zdjęcia przed i po.",
+    "canonical": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-before.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
+    "title": "BMW Serii 5 – usuwanie wgnieceń PDR Wrocław | Gloss Garage",
+    "description": "Usuwanie głębokiego wgniecenia drzwi BMW Serii 5 metodą PDR we Wrocławiu. Czas naprawy: 8 godzin. Koszt: 1200 zł. Zdjęcia przed i po.",
+    "canonical": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -310,5 +334,29 @@
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+    "title": "Volvo XC90 – удаление вмятин PDR Вроцлав | Gloss Garage",
+    "description": "Удаление двух глубоких вмятин крышки багажника Volvo XC90 без покраски во Вроцлаве. Время ремонта: 3 часа. Стоимость: 1000 zł. Фото до и после.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-before.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+    "title": "BMW 5 серии – удаление вмятин PDR Вроцлав | Gloss Garage",
+    "description": "Удаление глубокой вмятины двери BMW 5 серии методом PDR во Вроцлаве. Время ремонта: 8 часов. Стоимость: 1200 zł. Фото до и после.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp"
   }
 ]

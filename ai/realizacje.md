@@ -24,6 +24,16 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 Czas naprawy: 40 min. Koszt naprawy: 300 zł.
 
+## BMW Serii 5
+
+Problem: Głębokie wgniecenie drzwi przy krawędzi elementu.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/).
+
+Czas naprawy: 8 godz.. Koszt naprawy: 1200 zł.
+
 ## BMW M5 G90
 
 Problem: Wgniecenie lewego tylnego błotnika.
@@ -115,3 +125,13 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-v40-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/).
 
 Czas naprawy: 3 godz.. Koszt naprawy: 800 zł.
+
+## Volvo XC90
+
+Problem: Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/).
+
+Czas naprawy: 3 godz.. Koszt naprawy: 1000 zł.
