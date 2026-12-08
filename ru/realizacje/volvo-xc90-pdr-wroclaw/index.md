@@ -60,4 +60,4 @@ Gloss Garage специализируется на удалении вмятин
 
 Возможность ремонта каждого повреждения оценивается индивидуально.
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

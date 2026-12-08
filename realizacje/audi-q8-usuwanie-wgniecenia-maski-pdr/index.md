@@ -19,7 +19,7 @@ Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria m
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 ## Wgniecenie maski Audi Q8 – na czym polegał problem?
 
@@ -92,4 +92,4 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

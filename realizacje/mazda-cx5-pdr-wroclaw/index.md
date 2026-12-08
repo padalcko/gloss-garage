@@ -19,7 +19,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiła Mazda CX-5 z głębokim wgnieceni
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 W przypadku tego rodzaju deformacji samo wyrównanie powierzchni blachy nie wystarcza. Konieczne jest precyzyjne odtworzenie linii nadwozia, zachowanie właściwego profilu błotnika oraz przywrócenie naturalnego przebiegu refleksów świetlnych na lakierze.
 
@@ -71,4 +71,4 @@ PO · 02
 
 PO · 03
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

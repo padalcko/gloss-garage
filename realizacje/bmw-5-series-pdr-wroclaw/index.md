@@ -91,4 +91,4 @@ Tak, jeżeli charakter deformacji i stan elementu pozwalają na zastosowanie tec
 
 Nie. Metoda PDR przywraca kształt blachy, ale nie uzupełnia ubytków lakieru ani nie usuwa głębokich zarysowań.
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

@@ -7,12 +7,75 @@
   <title>Nie znaleziono strony — Gloss Garage</title>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="stylesheet" href="/styles/style.css">
+<link rel="stylesheet" href="/styles/modernization.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="/js/navigation.js" defer></script>
 </head>
 <body>
-  <main class="section"><div class="container">
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo" aria-label="Gloss Garage — strona główna">
+          <span>G</span><span>G</span>
+        </a>
+    <nav id="site-navigation" class="header__nav" aria-label="Nawigacja"><a href="/"><span>Strona główna</span></a><a href="/realizacje/"><span>Realizacje</span></a><a href="/cennik/"><span>Cennik</span></a><a href="/blog/"><span>Blog</span></a><a href="/kontakt/"><span>Kontakt</span></a></nav>
+    <details class="header__languages" aria-label="Wybór języka">
+      <summary aria-label="Wybór języka: PL">PL</summary>
+      <div class="header__language-links"><a href="/" lang="pl" hreflang="pl">PL — Polski</a><a href="/ru/" lang="ru" hreflang="ru">RU — Русский</a></div>
+    </details>
+    <button class="header__toggle" type="button" aria-label="Menu główne" aria-expanded="false" aria-controls="site-navigation"><span aria-hidden="true"></span></button>
+    <a href="tel:+48884012737" class="btn btn--black header__phone">
+            <i class="fas fa-phone"></i>
+            +48 884 012 737
+          </a>
+  </div>
+</header>
+<main class="section"><div class="container">
     <h1>Nie znaleziono strony</h1>
     <p>Ta strona nie jest dostępna.</p>
     <p><a href="/">Gloss Garage — strona główna</a> · <a href="/ru/" lang="ru">Главная страница</a></p>
   </div></main>
+<nav class="mobile-bottom-nav" aria-label="Szybki kontakt">
+      <a
+        href="tel:+48884012737"
+        class="mobile-bottom-nav__item mobile-bottom-nav__item--phone"
+      >
+        <i class="fas fa-phone"></i>
+
+        <span> Zadzwoń </span>
+      </a>
+
+      <a
+        href="https://wa.me/380667835184"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mobile-bottom-nav__item mobile-bottom-nav__item--whatsapp"
+      >
+        <i class="fab fa-whatsapp"></i>
+
+        <span> WhatsApp </span>
+      </a>
+
+      <a
+        href="https://wa.me/380667835184"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mobile-bottom-nav__item"
+      >
+        <i class="fas fa-camera"></i>
+
+        <span> Wycena </span>
+      </a>
+
+      <a
+        href="https://www.instagram.com/pdr.glossgarage"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mobile-bottom-nav__item"
+      >
+        <i class="fab fa-instagram"></i>
+
+        <span> Instagram </span>
+      </a>
+    </nav>
 </body>
 </html>

@@ -170,6 +170,26 @@
   X-Content-Type-Options: nosniff
   Link: <https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/>; rel="canonical"
 
+/ai/pricing.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex
+
+/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/>; rel="canonical"
+
+/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/>; rel="canonical"
+
+/ai/blog.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex
+
 /llms.txt
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -179,4 +199,8 @@
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex
+
+/ai-catalog.json
+  Content-Type: application/json; charset=utf-8
+  X-Content-Type-Options: nosniff
 # END GENERATED AI HEADERS

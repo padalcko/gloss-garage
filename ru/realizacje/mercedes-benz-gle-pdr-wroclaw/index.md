@@ -37,4 +37,4 @@ Gloss Garage специализируется на профессиональн�
 
 ПОСЛЕ
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

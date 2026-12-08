@@ -53,4 +53,4 @@ Mazda CX-5 — восстановленная геометрия передне�
 
 Mazda CX-5 — переднее правое крыло после ремонта PDR без покраски, вид со стороны фары
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

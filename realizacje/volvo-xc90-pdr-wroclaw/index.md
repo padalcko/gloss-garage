@@ -60,4 +60,4 @@ Gloss Garage specjalizuje się w usuwaniu wgnieceń bez lakierowania we Wrocław
 
 Każde uszkodzenie oceniamy indywidualnie.
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

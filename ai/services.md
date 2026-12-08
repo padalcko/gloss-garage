@@ -40,3 +40,7 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [Volkswagen Tiguan — PDR prawego tylnego błotnika](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
 - [Volvo V40 – usuwanie rozległych wgnieceń tylnego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-v40-pdr/)
 - [Volvo XC90 – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/)
+
+[Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
+
+[Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)

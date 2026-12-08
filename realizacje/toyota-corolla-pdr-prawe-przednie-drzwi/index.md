@@ -49,4 +49,4 @@ Prawe przednie drzwi białej Toyoty Corolli z odbiciem pasów lampy PDR poniżej
 
 Zbliżenie prawych przednich drzwi Toyoty Corolli z załamaniem odbicia światła lampy PDR
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

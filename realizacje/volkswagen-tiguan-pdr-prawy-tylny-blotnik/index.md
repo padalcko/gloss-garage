@@ -57,4 +57,4 @@ Widok wzdłuż prawego boku Volkswagena Tiguana z odbiciami na tylnym błotniku
 
 Prawy tylny błotnik Volkswagena Tiguana nad kołem, widok ukośny przy tylnej lampie
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

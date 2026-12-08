@@ -19,7 +19,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiło Volvo V40 z rozległym uszkodzeni
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 Tego rodzaju uszkodzenia wymagają dużej precyzji, doświadczenia oraz odpowiedniej kontroli naprężeń blachy. Szczególnie istotne jest zachowanie prawidłowego profilu nadkola i odtworzenie oryginalnych linii nadwozia.
 
@@ -58,4 +58,4 @@ PO · 01 · przed ostatecznym montażem
 
 PO · 02 · przed ostatecznym montażem
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

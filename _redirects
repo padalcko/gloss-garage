@@ -2,6 +2,8 @@
 /docs/* /404.html 404!
 /scripts/* /404.html 404!
 /README.md /404.html 404!
+/AGENTS.md /404.html 404!
+/DESIGN_SYSTEM.md /404.html 404!
 
 # Correct vehicle identification for the published front-right fender case.
 /realizacje/volkswagen-tiguan-pdr-przedni-prawy-blotnik /realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/ 301!

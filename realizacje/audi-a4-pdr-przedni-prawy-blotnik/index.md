@@ -57,4 +57,4 @@ Krawędź prawego przedniego błotnika Audi A4 przy kole i połączeniu ze zderz
 
 Prawy przedni błotnik Audi A4 nad kołem, widok z niskiej perspektywy
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

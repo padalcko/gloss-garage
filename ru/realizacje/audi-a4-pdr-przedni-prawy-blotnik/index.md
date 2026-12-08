@@ -57,4 +57,4 @@
 
 Правое переднее крыло Audi A4 над колесом, вид снизу
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

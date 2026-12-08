@@ -53,4 +53,4 @@ Mazda CX-5 – odtworzona geometria przedniego prawego błotnika po naprawie PDR
 
 Mazda CX-5 – przedni prawy błotnik po naprawie PDR bez lakierowania, widok od strony reflektora
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

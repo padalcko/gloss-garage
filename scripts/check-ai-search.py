@@ -3,7 +3,7 @@
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit,unquote
 from urllib.robotparser import RobotFileParser
-import argparse,collections,importlib.util,json,re,sys,subprocess,xml.etree.ElementTree as ET
+import argparse,collections,importlib.util,json,re,sys,xml.etree.ElementTree as ET
 spec=importlib.util.spec_from_file_location('ai',Path(__file__).with_name('build-ai-search.py'))
 ai=importlib.util.module_from_spec(spec);spec.loader.exec_module(ai)
 R,B=ai.ROOT,ai.BASE
@@ -18,7 +18,7 @@ def walk(value):
         for child in value:yield from walk(child)
 def norm(text):return re.sub(r'\W+','',text.lower())
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--http');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--http');ap.add_argument('--no-report',action='store_true');args=ap.parse_args()
     pages=ai.discover();lookup={p['url']:p for p in pages};expected=ai.build(pages)
     ids={p['url']:{n.attrs.get('id') for n in p['tags']} for p in pages}
     schemaids=set()
@@ -84,8 +84,17 @@ def main():
                     check(obj['telephone']=='+48884012737' and obj['address']['addressLocality']=='Radwanice' and obj['address']['streetAddress']=='ul. Szkolna 55','NAP mismatch '+url)
                     check(all(s in p['source'] for s in obj['sameAs']),'sameAs not visible '+url)
                 if t=='FAQPage':
-                    visible=ai.faqs(p);actual=[(q['name'],q['acceptedAnswer']['text']) for q in obj['mainEntity']]
-                    check(len(visible)==10 and actual==visible,'FAQ visibility mismatch '+url)
+                    actual=[(q['name'],q['acceptedAnswer']['text']) for q in obj['mainEntity']]
+                    if obj['@id'].endswith('#article-faq'):
+                        heading=ai.node(p,id='article-faq')
+                        siblings=heading.parent.children
+                        visible=[]
+                        for i,element in enumerate(siblings[siblings.index(heading)+1:],siblings.index(heading)+1):
+                            if element.tag=='h2':break
+                            if element.tag=='h3' and siblings[i+1].tag=='p':
+                                visible.append((element.text(),siblings[i+1].text()))
+                    else:visible=ai.faqs(p)
+                    check(bool(visible) and actual==visible,'FAQ visibility mismatch '+url)
                 for key in ('url','image','contentUrl'):
                     if isinstance(obj.get(key),str) and obj[key].startswith(B):link(obj[key],url)
         if p['path'].with_suffix('.md') in expected:
@@ -116,17 +125,17 @@ def main():
     technical=(R/'404.html').read_text()
     check('name="robots" content="noindex"' in technical,'404 must be noindex')
     redirects=[line.split() for line in (R/'_redirects').read_text().splitlines() if line.strip() and not line.startswith('#')]
-    expected_redirects=[['/docs/*','/404.html','404!'],['/scripts/*','/404.html','404!'],['/README.md','/404.html','404!']]
+    expected_redirects=[['/docs/*','/404.html','404!'],['/scripts/*','/404.html','404!'],['/README.md','/404.html','404!'],['/AGENTS.md','/404.html','404!'],['/DESIGN_SYSTEM.md','/404.html','404!']]
     for base in ('/realizacje/','/ru/realizacje/'):
         for suffix in ('','/','/index.html','/index.md'):
             target='/index.md' if suffix.endswith('.md') else '/'
             expected_redirects.append([base+'volkswagen-tiguan-pdr-przedni-prawy-blotnik'+suffix,base+'mazda-cx5-pdr-przedni-prawy-blotnik'+target,'301!'])
     check(redirects==expected_redirects,'Unexpected internal routing')
-    for local in ('index.html','ru/index.html'):
-        original=subprocess.check_output(['git','show','HEAD:'+local],cwd=R).decode()
-        current=(R/local).read_text()
-        integration=r'<script\s+async.*?</script>\s*<script>.*?</script>'
-        check(re.search(integration,original,re.S).group()==re.search(integration,current,re.S).group(),'Analytics changed '+local)
+    for p in pages:
+        script_sources=[n.attrs.get('src','') for n in p['tags'] if n.tag=='script']
+        check(script_sources.count('/js/analytics-consent.js')==1 and
+              not any('googletagmanager.com' in src for src in script_sources) and
+              'gtag("config"' not in p['source'], 'Analytics bypasses consent '+p['url'])
     requests.update(['/robots.txt','/sitemap.xml'])
     http=[]
     if args.http:
@@ -136,7 +145,7 @@ def main():
                 check(response.status==200 and response.url==args.http.rstrip('/')+path,'HTTP redirect/error '+path)
                 http.append({'path':path,'status':response.status})
     report={'counts':dict(counts),'errors':errors,'http':http,'external_urls':sorted(external),'schema':schema_rows,'browser':'No browser providers returned by cua.getState; desktop/mobile visual QA unavailable.'}
-    (R/'docs/ai-search-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    if not args.no_report:(R/'docs/ai-search-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({'counts':dict(counts),'errors':errors,'http_checks':len(http)},ensure_ascii=False,indent=2))
     return bool(errors)
 if __name__=='__main__':sys.exit(main())

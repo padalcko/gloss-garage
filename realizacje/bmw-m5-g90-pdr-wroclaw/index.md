@@ -19,7 +19,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiło BMW M5 generacji G90 z wgniecenie
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 Uszkodzenie znajdowało się w pobliżu charakterystycznego przetłoczenia karoserii. Naprawa takiego elementu wymaga precyzji, doświadczenia oraz odpowiedniej kontroli powierzchni za pomocą specjalistycznego oświetlenia PDR.
 
@@ -46,4 +46,4 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)

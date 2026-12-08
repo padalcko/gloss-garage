@@ -49,4 +49,4 @@ PDR не восстанавливает повреждённое лакокра�
 
 Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

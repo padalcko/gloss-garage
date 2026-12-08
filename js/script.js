@@ -81,3 +81,14 @@ if (leadForm && formStatus) {
   });
 
 }
+
+document.querySelectorAll("[data-load-map]").forEach(button => {
+  button.addEventListener("click", () => {
+    const preview = button.closest(".map-preview");
+    const frame = preview.nextElementSibling;
+    frame.src = frame.dataset.mapSrc;
+    frame.hidden = false;
+    preview.hidden = true;
+    frame.focus();
+  });
+});

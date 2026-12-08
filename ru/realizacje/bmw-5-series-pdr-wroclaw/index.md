@@ -91,4 +91,4 @@ Gloss Garage специализируется на удалении вмятин
 
 Нет. Метод PDR восстанавливает форму металла, но не устраняет сколы краски и глубокие царапины.
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

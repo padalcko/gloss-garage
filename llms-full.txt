@@ -29,9 +29,13 @@ Języki witryny: polski (główny), rosyjski (alternatywny).
 - [Instagram](https://www.instagram.com/pdr.glossgarage)
 - [Facebook](https://www.facebook.com/people/PDR_Wroclaw/100094086760978/)
 
-[Formularz kontaktowy i wycena ze zdjęć](https://gg-pdr.pl/#contact).
+[Formularz kontaktowy i wycena ze zdjęć](https://gg-pdr.pl/kontakt/) · [Контакты](https://gg-pdr.pl/ru/kontakt/).
 
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Wykonane naprawy](https://gg-pdr.pl/realizacje/)
+
+[Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
+
+[Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
 
 
 # Usługi Gloss Garage
@@ -77,6 +81,10 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [Volvo V40 – usuwanie rozległych wgnieceń tylnego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-v40-pdr/)
 - [Volvo XC90 – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/)
 
+[Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
+
+[Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
 
 # PDR — Paintless Dent Repair
 
@@ -91,8 +99,6 @@ Specjalizacja
 Specjalizujemy się w usuwaniu wgnieceń bez konieczności szpachlowania i lakierowania. Technologia PDR pozwala zachować oryginalną powłokę lakierniczą samochodu, jego wygląd oraz wartość rynkową.
 
 PDR polega na przywracaniu kształtu samej blachy. Odbicia linii lampy lub tablicy kontrolnej pomagają ocenić geometrię powierzchni. Stan lakieru, położenie i charakter deformacji decydują o możliwości naprawy; PDR nie zastępuje naprawy pękniętej powłoki lakierniczej.
-
-Przykłady napraw: [Audi A4](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) , [Toyota Corolla](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) , [Volkswagen Tiguan](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) , [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/) , [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) , [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) , [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) , [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) , [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) , [Mercedes-Benz GLE](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/) , [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) , [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) , [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) , [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) .
 
 ## Ocena, korzyści i ograniczenia
 
@@ -115,6 +121,10 @@ Nie. Pęknięcia lakieru, charakter deformacji lub utrudniony dostęp mogą ogra
 ### Czy lakier pozostaje oryginalny?
 
 Naprawa PDR nie wymaga nakładania nowego lakieru. Jeśli element ma fabryczną powłokę i kwalifikuje się do tej metody, można ją zachować.
+
+[Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
+
+[Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
 
 
 # Pytania o naprawę PDR w Gloss Garage
@@ -163,10 +173,14 @@ Wyślij kilka zdjęć wgniecenia z różnych perspektyw przez WhatsApp lub opisz
 
 Adres Gloss Garage to ul. Szkolna 55, Radwanice. Obsługujemy Wrocław i okolice. Telefon: +48 884 012 737; WhatsApp: +380 66 783 51 84.
 
+[Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
+
+[Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
 
 # Kontakt — Gloss Garage
 
-Źródło HTML: [Kontakt — Gloss Garage](https://gg-pdr.pl/#contact)
+Źródło HTML: [Kontakt — Gloss Garage](https://gg-pdr.pl/kontakt/)
 
 Język: Polski. HTML jest źródłem nadrzędnym.
 
@@ -187,7 +201,11 @@ Języki witryny: polski (główny), rosyjski (alternatywny).
 - [Instagram](https://www.instagram.com/pdr.glossgarage)
 - [Facebook](https://www.facebook.com/people/PDR_Wroclaw/100094086760978/)
 
-[Formularz kontaktowy i wycena ze zdjęć](https://gg-pdr.pl/#contact).
+[Formularz kontaktowy i wycena ze zdjęć](https://gg-pdr.pl/kontakt/) · [Контакты](https://gg-pdr.pl/ru/kontakt/).
+
+[Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
+
+[Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
 
 
 # Realizacje PDR — Gloss Garage
@@ -204,7 +222,7 @@ Problem: Wgniecenie prawego przedniego błotnika.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md).
 
 ## Audi Q8
 
@@ -212,7 +230,7 @@ Problem: Wgniecenie maski.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md).
 
 Czas naprawy: 40 min. Koszt naprawy: 300 zł.
 
@@ -222,7 +240,7 @@ Problem: Głębokie wgniecenie drzwi przy krawędzi elementu.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/index.md).
 
 Czas naprawy: 8 godz.. Koszt naprawy: 1200 zł.
 
@@ -232,7 +250,7 @@ Problem: Wgniecenie lewego tylnego błotnika.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/index.md).
 
 Czas naprawy: 20 min. Koszt naprawy: 100 zł.
 
@@ -242,7 +260,7 @@ Problem: Miejscowe wgniecenia karoserii.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/index.md).
 
 Czas naprawy: 1 godz.. Koszt naprawy: 400 zł.
 
@@ -252,7 +270,7 @@ Problem: Wgniecenie przedniego prawego błotnika.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md).
 
 ## Mazda CX-5
 
@@ -260,7 +278,7 @@ Problem: Głębokie wgniecenie prawego przedniego błotnika i przetłoczenia nad
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/index.md).
 
 Czas naprawy: 4 godz.. Koszt naprawy: 600 zł.
 
@@ -270,7 +288,7 @@ Problem: Miejscowe deformacje karoserii w okolicy tylnego błotnika.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md).
 
 Czas naprawy: 30 min. Koszt naprawy: 300 zł.
 
@@ -280,7 +298,7 @@ Problem: Wgniecenie karoserii w okolicy nadkola.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md).
 
 ## Mercedes-Benz V-Class
 
@@ -288,7 +306,7 @@ Problem: Miejscowe wgniecenie w obrębie przetłoczenia karoserii.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md).
 
 Czas naprawy: 1 godz.. Koszt naprawy: 300 zł.
 
@@ -298,7 +316,7 @@ Problem: Wgniecenie prawych przednich drzwi.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md).
 
 ## Volkswagen Tiguan
 
@@ -306,7 +324,7 @@ Problem: Wgniecenie prawego tylnego błotnika.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md).
 
 ## Volvo V40
 
@@ -314,7 +332,7 @@ Problem: Rozległa deformacja lewego tylnego błotnika.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-v40-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-v40-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/index.md).
 
 Czas naprawy: 3 godz.. Koszt naprawy: 800 zł.
 
@@ -324,9 +342,13 @@ Problem: Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia.
 
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
-[Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/).
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/index.md).
 
 Czas naprawy: 3 godz.. Koszt naprawy: 1000 zł.
+
+[Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
+
+[Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
 
 
 # Audi A4 — prawy przedni błotnik bez lakierowania
@@ -388,7 +410,7 @@ Krawędź prawego przedniego błotnika Audi A4 przy kole i połączeniu ze zderz
 
 Prawy przedni błotnik Audi A4 nad kołem, widok z niskiej perspektywy
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Audi Q8 – usuwanie wgniecenia maski metodą PDR we Wrocławiu
@@ -412,7 +434,7 @@ Precyzyjna naprawa bez lakierowania. Oryginalny lakier. Przywrócona geometria m
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 ## Wgniecenie maski Audi Q8 – na czym polegał problem?
 
@@ -485,7 +507,7 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # BMW Serii 5 – usuwanie głębokiego wgniecenia drzwi metodą PDR we Wrocławiu
@@ -581,7 +603,7 @@ Tak, jeżeli charakter deformacji i stan elementu pozwalają na zastosowanie tec
 
 Nie. Metoda PDR przywraca kształt blachy, ale nie uzupełnia ubytków lakieru ani nie usuwa głębokich zarysowań.
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # BMW M5 G90 – usuwanie wgniecenia bez lakierowania we Wrocławiu
@@ -605,7 +627,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiło BMW M5 generacji G90 z wgniecenie
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 Uszkodzenie znajdowało się w pobliżu charakterystycznego przetłoczenia karoserii. Naprawa takiego elementu wymaga precyzji, doświadczenia oraz odpowiedniej kontroli powierzchni za pomocą specjalistycznego oświetlenia PDR.
 
@@ -632,7 +654,7 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # BMW X4 – usuwanie wgnieceń bez lakierowania we Wrocławiu
@@ -656,7 +678,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 ## Na czym polegała naprawa BMW X4?
 
@@ -687,7 +709,7 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Mazda CX-5 – usuwanie wgniecenia przedniego prawego błotnika metodą PDR
@@ -745,7 +767,7 @@ Mazda CX-5 – odtworzona geometria przedniego prawego błotnika po naprawie PDR
 
 Mazda CX-5 – przedni prawy błotnik po naprawie PDR bez lakierowania, widok od strony reflektora
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Mazda CX-5 – usuwanie wgniecenia przedniego błotnika metodą PDR we Wrocławiu
@@ -769,7 +791,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiła Mazda CX-5 z głębokim wgnieceni
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 W przypadku tego rodzaju deformacji samo wyrównanie powierzchni blachy nie wystarcza. Konieczne jest precyzyjne odtworzenie linii nadwozia, zachowanie właściwego profilu błotnika oraz przywrócenie naturalnego przebiegu refleksów świetlnych na lakierze.
 
@@ -821,7 +843,7 @@ PO · 02
 
 PO · 03
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Mercedes-Benz EQS – usuwanie wgnieceń bez lakierowania we Wrocławiu
@@ -845,7 +867,7 @@ Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniece
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 ## Naprawa karoserii metodą PDR
 
@@ -886,7 +908,7 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Mercedes-Benz GLE – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu
@@ -928,7 +950,7 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Mercedes-Benz Klasy V – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu
@@ -952,7 +974,7 @@ Do serwisu Gloss Garage trafił Mercedes-Benz Klasy V z miejscowym wgnieceniem w
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 Uszkodzenia w takich miejscach wymagają szczególnej precyzji. Przywrócenie pierwotnego kształtu elementu wymaga nie tylko usunięcia wgniecenia, ale również dokładnego odtworzenia fabrycznej linii nadwozia.
 
@@ -978,7 +1000,7 @@ PRZED
 
 PO
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Toyota Corolla — naprawa prawych przednich drzwi PDR
@@ -1032,7 +1054,7 @@ Prawe przednie drzwi białej Toyoty Corolli z odbiciem pasów lampy PDR poniżej
 
 Zbliżenie prawych przednich drzwi Toyoty Corolli z załamaniem odbicia światła lampy PDR
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Volkswagen Tiguan — PDR prawego tylnego błotnika
@@ -1094,7 +1116,7 @@ Widok wzdłuż prawego boku Volkswagena Tiguana z odbiciami na tylnym błotniku
 
 Prawy tylny błotnik Volkswagena Tiguana nad kołem, widok ukośny przy tylnej lampie
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Volvo V40 – usuwanie rozległych wgnieceń tylnego błotnika metodą PDR we Wrocławiu
@@ -1118,7 +1140,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiło Volvo V40 z rozległym uszkodzeni
 - Technologia: PDR
 - Lakierowanie: Nie
 
-Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 Tego rodzaju uszkodzenia wymagają dużej precyzji, doświadczenia oraz odpowiedniej kontroli naprężeń blachy. Szczególnie istotne jest zachowanie prawidłowego profilu nadkola i odtworzenie oryginalnych linii nadwozia.
 
@@ -1157,7 +1179,7 @@ PO · 01 · przed ostatecznym montażem
 
 PO · 02 · przed ostatecznym montażem
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 
 # Volvo XC90 – usuwanie wgnieceń bez lakierowania we Wrocławiu
@@ -1222,7 +1244,170 @@ Gloss Garage specjalizuje się w usuwaniu wgnieceń bez lakierowania we Wrocław
 
 Każde uszkodzenie oceniamy indywidualnie.
 
-[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/#contact)
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+
+# Audi A4 — ремонт правого переднего крыла методом PDR
+
+Источник HTML: [Audi A4 — ремонт правого переднего крыла методом PDR](https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Audi A4
+- Повреждение / элемент кузова: Вмятина на правом переднем крыле
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+На чёрном Audi A4 мы удалили вмятину на правом переднем крыле методом PDR. Ремонт в Gloss Garage позволил восстановить форму поверхности без шпаклёвки и повторной покраски.
+
+## Детали выполненной работы
+
+- Время ремонта: —
+- Стоимость ремонта: —
+- Технология: PDR
+- Покраска: Нет
+
+## Повреждение переднего крыла
+
+Вмятина находилась на правом переднем крыле рядом с колесом. На чёрной краске отражения окружающих предметов и линий контрольного экрана помогают увидеть изменения формы поверхности. На фотографиях этот участок показан с разных ракурсов.
+
+## Что сделал Gloss Garage
+
+Мы удалили вмятину методом PDR, восстановив геометрию металла без нанесения нового слоя краски. Состояние лакокрасочного покрытия позволило обойтись без традиционного кузовного ремонта с покраской.
+
+## Почему подошёл метод PDR
+
+Такие повреждения часто поддаются ремонту без покраски, если покрытие сохранилось, а расположение и характер деформации позволяют применить PDR. Метод восстанавливает форму самого металла, а не выравнивает поверхность слоем шпаклёвки.
+
+## PDR или традиционный ремонт?
+
+Сохранение заводской краски избавляет от необходимости подбирать оттенок и уменьшает вмешательство в оригинальную отделку крыла. Во многих случаях меньший объём работ позволяет сократить стоимость и время ремонта. Возможность и преимущества PDR оцениваются после осмотра конкретного повреждения.
+
+## Результат
+
+Вмятина удалена без повторной покраски крыла. В галерее видны поверхность и отражения с разных сторон. Фотографии не обозначены как «до и после»: последовательность съёмки не подтверждена.
+
+## Фотографии
+
+![Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-540.webp)
+
+Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой
+
+![Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-02-540.webp)
+
+Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4
+
+![Край правого переднего крыла Audi A4 у колеса и стыка с бампером](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-03-540.webp)
+
+Край правого переднего крыла Audi A4 у колеса и стыка с бампером
+
+![Правое переднее крыло Audi A4 над колесом, вид снизу](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-04-540.webp)
+
+Правое переднее крыло Audi A4 над колесом, вид снизу
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Audi Q8 — удаление вмятины на капоте методом PDR во Вроцлаве
+
+Источник HTML: [Audi Q8 — удаление вмятины на капоте методом PDR во Вроцлаве](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Audi Q8
+- Повреждение / элемент кузова: Вмятина на капоте
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+Точный ремонт без покраски. Заводское покрытие сохранено. Геометрия капота восстановлена.
+
+## Детали выполненной работы
+
+- Время ремонта: 40 мин
+- Стоимость ремонта: 300 zł
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+## Вмятина на капоте Audi Q8 — в чём заключалась проблема?
+
+Повреждение представляло собой локальную деформацию металла.
+
+На первый взгляд вмятина могла показаться незначительной, однако при правильном освещении её форма становилась хорошо заметной.
+
+На фотографии до ремонта видно характерное искривление отражения световой линии. Именно такие отражения позволяют мастеру PDR определить расположение и форму повреждения, а также контролировать процесс восстановления поверхности.
+
+На чёрном глянцевом покрытии даже небольшие неровности особенно заметны, поэтому подобная работа требует высокой точности.
+
+## Как мы удалили вмятину без покраски?
+
+После оценки повреждения мастер Gloss Garage применил технологию Paintless Dent Repair (PDR).
+
+Этот метод позволяет восстанавливать форму металлических элементов кузова без традиционного шпаклевания и последующей покраски.
+
+В процессе ремонта мастер постепенно корректировал деформированный участок, контролируя поверхность по отражению специального освещения.
+
+Основная задача заключалась не просто в устранении видимой вмятины, а в восстановлении правильной геометрии капота с сохранением оригинального лакокрасочного покрытия.
+
+Результат выполненной работы представлен на фотографиях до и после ремонта.
+
+## Результат — капот Audi Q8 восстановлен без покраски
+
+Вмятина была успешно удалена, а поверхность капота приобрела правильную форму.
+
+На фотографии после ремонта больше не наблюдается характерного искривления световой линии, которое ранее указывало на место повреждения.
+
+При этом заводское лакокрасочное покрытие осталось нетронутым.
+
+**Результат работы:**
+- Локальная вмятина на капоте удалена.
+- Геометрия повреждённого участка восстановлена.
+- Заводское лакокрасочное покрытие сохранено.
+- Шпаклевание и повторная покраска не потребовались.
+- Внешний вид капота восстановлен без традиционного кузовного ремонта.
+
+## Почему владельцы премиальных автомобилей выбирают PDR?
+
+Для автомобилей премиального класса сохранение заводского лакокрасочного покрытия имеет особое значение.
+
+При традиционном кузовном ремонте повреждённый элемент может потребовать шпаклевания, подготовки поверхности, подбора цвета и повторной покраски.
+
+Технология PDR позволяет избежать этих операций, если характер повреждения и состояние покрытия допускают ремонт без покраски.
+
+Это особенно актуально для владельцев Audi, BMW, Mercedes-Benz, Porsche и других автомобилей, которые хотят сохранить оригинальное состояние кузова.
+
+## Gloss Garage — профессиональный PDR во Вроцлаве
+
+Gloss Garage специализируется на удалении вмятин без покраски во Вроцлаве и окрестностях.
+
+Мы работаем с повреждениями капотов, дверей, крыльев и других кузовных элементов. Устраняем парковочные вмятины, последствия небольших ударов и другие деформации, подходящие для ремонта по технологии PDR.
+
+Каждый автомобиль рассматриваем индивидуально, подбирая оптимальный способ восстановления повреждённого участка.
+
+## Обнаружили вмятину? Отправьте нам фотографию!
+
+Не каждое повреждение кузова требует покраски.
+
+Если на вашем автомобиле появилась вмятина на капоте, двери или крыле, обратитесь в Gloss Garage.
+
+**Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность удаления вмятины методом PDR и подготовим предварительную стоимость ремонта.**
+
+**Gloss Garage — PDR Wrocław. Профессиональное удаление вмятин без покраски.**
+
+## Фотографии
+
+![Audi Q8 — вмятина на капоте до удаления методом PDR в Gloss Garage Вроцлав](https://gg-pdr.pl/images/realizacje/audi-q8-wgniecenie-maski-przed-pdr-wroclaw-540.webp)
+
+ДО
+
+![Audi Q8 — капот после удаления вмятины без покраски в Gloss Garage Вроцлав](https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw-540.webp)
+
+ПОСЛЕ
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
 
 
 # BMW 5 серии – удаление глубокой вмятины двери методом PDR во Вроцлаве
@@ -1318,7 +1503,587 @@ Gloss Garage специализируется на удалении вмятин
 
 Нет. Метод PDR восстанавливает форму металла, но не устраняет сколы краски и глубокие царапины.
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# BMW M5 G90 – удаление вмятины без покраски во Вроцлаве
+
+Источник HTML: [BMW M5 G90 – удаление вмятины без покраски во Вроцлаве](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: BMW M5 G90
+- Повреждение / элемент кузова: Вмятина левого заднего крыла
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+В сервис Gloss Garage во Вроцлаве поступил BMW M5 поколения G90 с вмятиной на левом заднем крыле в районе колёсной арки.
+
+## Детали выполненной работы
+
+- Время ремонта: 20 мин
+- Стоимость ремонта: 100 zł
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+Повреждение располагалось рядом с характерным ребром кузова. Восстановление геометрии такого элемента требует высокой точности, опыта и постоянного контроля поверхности с помощью специализированного освещения PDR.
+
+Используя технологию Paintless Dent Repair (PDR), мы восстановили форму кузовного элемента без необходимости покраски и применения шпаклёвки.
+
+## Результат ремонта:
+
+- Удаление вмятины на заднем крыле.
+- Восстановление геометрии кузовного элемента.
+- Сохранение существующего лакокрасочного покрытия.
+- Ремонт без покраски.
+
+Для автомобилей премиального класса технология PDR особенно актуальна, поскольку позволяет сохранить оригинальность кузова и избежать ненужного вмешательства в лакокрасочное покрытие.
+
+Ищете профессиональное удаление вмятин без покраски во Вроцлаве? Отправьте фотографию повреждения через WhatsApp и получите предварительную оценку стоимости ремонта.
+
+## Фотографии
+
+![BMW M5 G90 – вмятина левого заднего крыла до PDR ремонта во Вроцлаве.](https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-before-540.webp)
+
+ДО
+
+![BMW M5 G90 – заднее крыло после удаления вмятины без покраски в Gloss Garage.](https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-after-540.webp)
+
+ПОСЛЕ
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# BMW X4 – удаление вмятин без покраски во Вроцлаве
+
+Источник HTML: [BMW X4 – удаление вмятин без покраски во Вроцлаве](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: BMW X4
+- Повреждение / элемент кузова: Локальные вмятины на кузове
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+В сервис Gloss Garage во Вроцлаве поступил автомобиль BMW X4 с локальными вмятинами на кузове. Деформации поверхности были особенно хорошо заметны при использовании профессионального диагностического освещения PDR.
+
+## Детали выполненной работы
+
+- Время ремонта: 1 час
+- Стоимость ремонта: 400 zł
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+## Как выполнялся ремонт BMW X4?
+
+Для устранения повреждений применялась технология PDR (Paintless Dent Repair). В процессе ремонта использовались специальное освещение и клеевая технология, позволяющая контролируемо вытягивать деформированный металл.
+
+Контроль отражения световых линий позволил постепенно восстановить правильную геометрию поверхности без необходимости повторной покраски.
+
+## Результат ремонта
+
+- Удаление локальных вмятин.
+- Восстановление геометрии поверхности.
+- Ремонт без шпаклёвки и повторной покраски.
+- Сохранение эстетического вида кузова BMW X4.
+
+На фотографиях до и после ремонта хорошо видна разница в отражении световых линий.
+
+## Удаление вмятин без покраски во Вроцлаве
+
+Если на вашем автомобиле появились вмятины, обратитесь в Gloss Garage. Отправьте фотографии повреждений через WhatsApp для предварительной оценки стоимости ремонта PDR.
+
+## Фотографии
+
+![BMW X4 до удаления вмятин методом PDR во Вроцлаве](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-before-540.webp)
+
+ДО
+
+![BMW X4 после удаления вмятин без покраски в Gloss Garage](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after-540.webp)
+
+ПОСЛЕ
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Mazda CX-5 — удаление вмятины переднего правого крыла методом PDR
+
+Источник HTML: [Mazda CX-5 — удаление вмятины переднего правого крыла методом PDR](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Mazda CX-5
+- Повреждение / элемент кузова: Вмятина переднего правого крыла
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+В сервис Gloss Garage поступила Mazda CX-5 с повреждением переднего правого крыла. На поверхности кузовного элемента находилась заметная вмятина, нарушавшая заводскую геометрию крыла.
+
+## Детали выполненной работы
+
+- Время ремонта: —
+- Стоимость ремонта: —
+- Технология: PDR
+- Покраска: Нет
+
+## Ремонт методом PDR
+
+Специалисты Gloss Garage выполнили восстановление методом PDR (Paintless Dent Repair) без необходимости окрашивания повреждённого элемента.
+
+## Результат ремонта
+
+В результате ремонта была восстановлена форма крыла с сохранением оригинального лакокрасочного покрытия автомобиля.
+
+## Фотографии
+
+![Mazda CX-5 — вмятина переднего правого крыла до ремонта PDR, вид над колесом](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-01-540.webp)
+
+Mazda CX-5 — вмятина переднего правого крыла до ремонта PDR, вид над колесом
+
+![Mazda CX-5 — переднее правое крыло до ремонта PDR, вид со стороны фары](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-02-540.webp)
+
+Mazda CX-5 — переднее правое крыло до ремонта PDR, вид со стороны фары
+
+![Mazda CX-5 — повреждение переднего правого крыла до ремонта PDR, крупный план у колёсной арки](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-03-540.webp)
+
+Mazda CX-5 — повреждение переднего правого крыла до ремонта PDR, крупный план у колёсной арки
+
+![Mazda CX-5 — переднее правое крыло после ремонта PDR, вид вдоль колёсной арки](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-04-540.webp)
+
+Mazda CX-5 — переднее правое крыло после ремонта PDR, вид вдоль колёсной арки
+
+![Mazda CX-5 — восстановленная геометрия переднего правого крыла после ремонта PDR, вид над колесом](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-05-540.webp)
+
+Mazda CX-5 — восстановленная геометрия переднего правого крыла после ремонта PDR, вид над колесом
+
+![Mazda CX-5 — переднее правое крыло после ремонта PDR без покраски, вид со стороны фары](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-06-540.webp)
+
+Mazda CX-5 — переднее правое крыло после ремонта PDR без покраски, вид со стороны фары
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Mazda CX-5 – удаление вмятины переднего крыла без покраски во Вроцлаве
+
+Источник HTML: [Mazda CX-5 – удаление вмятины переднего крыла без покраски во Вроцлаве](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Mazda CX-5
+- Повреждение / элемент кузова: Глубокая вмятина переднего правого крыла и ребра жёсткости над колёсной аркой
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+В сервис Gloss Garage во Вроцлаве поступил автомобиль Mazda CX-5 с глубокой вмятиной на переднем правом крыле. Повреждение также затронуло ребро жёсткости над колёсной аркой, что значительно усложняло восстановление кузовного элемента.
+
+## Детали выполненной работы
+
+- Время ремонта: 4 часа
+- Стоимость ремонта: 600 zł
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+При устранении подобных повреждений недостаточно просто выровнять поверхность металла. Необходимо точно восстановить линии кузова, профиль крыла и естественное отражение света на лакокрасочном покрытии.
+
+## Восстановление крыла по технологии PDR
+
+Для устранения повреждения была применена технология PDR (Paintless Dent Repair), позволяющая удалять вмятины без покраски автомобиля.
+
+Благодаря точной работе удалось восстановить геометрию крыла, вернуть первоначальную форму ребра жёсткости и сохранить существующее лакокрасочное покрытие.
+
+Ремонт выполнен без шпаклёвки, повторной покраски и замены повреждённого кузовного элемента.
+
+## Результат ремонта Mazda CX-5
+
+После завершения работ крыло восстановило правильную геометрию, а линия колёсной арки приобрела первоначальную форму.
+
+На фотографиях до и после ремонта хорошо видна разница в состоянии поверхности крыла и ранее деформированного ребра жёсткости.
+
+Данная работа демонстрирует возможности технологии PDR при устранении глубоких вмятин на сложных кузовных элементах, если состояние лакокрасочного покрытия и характер повреждения позволяют выполнить такой ремонт.
+
+## PDR во Вроцлаве – удаление вмятин без покраски
+
+Gloss Garage специализируется на профессиональном удалении вмятин без покраски во Вроцлаве. Мы устраняем парковочные повреждения, последствия града, вмятины на крыльях, дверях и других кузовных элементах.
+
+Если на вашем автомобиле появилась похожая вмятина, не спешите обращаться за традиционным кузовным ремонтом с покраской.
+
+**Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность ремонта по технологии PDR и предоставим предварительную стоимость работ.**
+
+## Фотографии
+
+![Переднее правое крыло Mazda CX-5 до ремонта PDR.](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-01-540.webp)
+
+ДО · 01
+
+![Глубокая вмятина на ребре жёсткости крыла Mazda CX-5.](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-02-540.webp)
+
+ДО · 02
+
+![Деформация крыла над колёсной аркой Mazda CX-5.](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-03-540.webp)
+
+ДО · 03
+
+![Mazda CX-5 после удаления вмятины без покраски.](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-04-540.webp)
+
+ПОСЛЕ · 01
+
+![Восстановленное ребро жёсткости крыла Mazda CX-5.](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-05-540.webp)
+
+ПОСЛЕ · 02
+
+![Колёсная арка Mazda CX-5 после ремонта PDR во Вроцлаве.](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-06-540.webp)
+
+ПОСЛЕ · 03
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Mercedes-Benz EQS – удаление вмятин без покраски во Вроцлаве
+
+Источник HTML: [Mercedes-Benz EQS – удаление вмятин без покраски во Вроцлаве](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Mercedes-Benz EQS
+- Повреждение / элемент кузова: Локальные вмятины кузова в области заднего крыла
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+Mercedes-Benz EQS относится к автомобилям премиального класса, внешний вид которых требует особого внимания. Даже небольшие деформации кузова становятся заметными на тёмном лакокрасочном покрытии.
+
+## Детали выполненной работы
+
+- Время ремонта: 30 мин
+- Стоимость ремонта: 300 zł
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+В сервис Gloss Garage во Вроцлаве поступил Mercedes-Benz EQS с локальными вмятинами на кузове.
+
+## Восстановление кузова по технологии PDR
+
+Для устранения повреждений использовалась технология PDR (Paintless Dent Repair), позволяющая восстановить геометрию кузовных элементов без повторной покраски.
+
+Особого внимания потребовала область заднего крыла. Сложная форма поверхности и тёмный цвет автомобиля требуют высокой точности при восстановлении металла.
+
+В процессе ремонта применялось специальное освещение PDR, позволяющее контролировать состояние поверхности и оценивать результат по отражению световых линий.
+
+## Результат ремонта Mercedes-Benz EQS
+
+- Удаление локальных вмятин.
+- Восстановление формы кузовного элемента.
+- Сохранение существующего лакокрасочного покрытия.
+- Ремонт без шпаклёвки и повторной покраски.
+
+На фотографиях до и после ремонта хорошо видна разница в отражении световых линий на поверхности кузова.
+
+## PDR во Вроцлаве – ремонт автомобилей премиального класса
+
+Gloss Garage специализируется на профессиональном удалении вмятин без покраски во Вроцлаве. Мы работаем с автомобилями различных марок, включая Mercedes-Benz и другие автомобили премиального сегмента.
+
+## Фотографии
+
+![Mercedes-Benz EQS – дополнительный снимок кузова при освещении лампой PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-01-540.webp)
+
+ДЕТАЛЬ · 01
+
+![Mercedes-Benz EQS – деталь поверхности кузова с отражением лампы PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-02-540.webp)
+
+ДЕТАЛЬ · 02
+
+![Mercedes-Benz EQS до ремонта PDR – вмятина возле заднего крыла](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-before-540.webp)
+
+ДО
+
+![Mercedes-Benz EQS после ремонта PDR – задняя часть кузова при освещении лампой](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after-540.webp)
+
+ПОСЛЕ
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Mercedes-Benz GLE – удаление вмятины без покраски методом PDR во Вроцлаве
+
+Источник HTML: [Mercedes-Benz GLE – удаление вмятины без покраски методом PDR во Вроцлаве](https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Mercedes-Benz GLE
+- Повреждение / элемент кузова: Вмятина кузова возле колёсной арки
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+В сервис Gloss Garage во Вроцлаве поступил Mercedes-Benz GLE с вмятиной кузова в области колёсной арки. Повреждение располагалось рядом с краем кузовного элемента, что требовало особой точности при выполнении ремонта.
+
+## Детали выполненной работы
+
+- Время ремонта: —
+- Стоимость ремонта: —
+- Технология: PDR
+- Покраска: Нет
+
+Применение технологии PDR (Paintless Dent Repair) позволило восстановить первоначальную форму поверхности без использования шпаклёвки и повторной окраски элемента.
+
+При ремонте автомобилей премиум-класса особенно важно сохранять оригинальное лакокрасочное покрытие и заводскую геометрию кузовных элементов. Технология PDR позволяет устранять подходящие для такого ремонта вмятины без вмешательства в лакокрасочное покрытие.
+
+В результате выполненных работ вмятина была устранена, а геометрия кузова восстановлена. Оставшаяся царапина лакокрасочного покрытия является отдельным повреждением, устранение которого не является результатом PDR-ремонта.
+
+Gloss Garage специализируется на профессиональном удалении вмятин без покраски во Вроцлаве. Мы работаем с автомобилями премиум-класса, устраняем парковочные вмятины, последствия небольших ударов и повреждения после града.
+
+## Фотографии
+
+![Mercedes-Benz GLE – вмятина возле колёсной арки до ремонта ПДР во Вроцлаве](https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-before-540.webp)
+
+ДО
+
+![Mercedes-Benz GLE после удаления вмятины без покраски в Gloss Garage во Вроцлаве](https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after-540.webp)
+
+ПОСЛЕ
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Mercedes-Benz V-Class – удаление вмятины без покраски во Вроцлаве
+
+Источник HTML: [Mercedes-Benz V-Class – удаление вмятины без покраски во Вроцлаве](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Mercedes-Benz V-Class
+- Повреждение / элемент кузова: Локальная вмятина в области ребра жёсткости кузовного элемента
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+В сервис Gloss Garage поступил Mercedes-Benz V-Class с локальной вмятиной в области ребра жёсткости кузовного элемента.
+
+## Детали выполненной работы
+
+- Время ремонта: 1 час
+- Стоимость ремонта: 300 zł
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+Ремонт подобных повреждений требует особой точности. Недостаточно просто устранить вмятину: необходимо восстановить первоначальную геометрию поверхности и заводскую линию кузова.
+
+Ремонт был выполнен по технологии PDR (Paintless Dent Repair) без покраски кузовного элемента. Профессиональное диагностическое освещение позволило контролировать геометрию поверхности в процессе работы и оценить конечный результат.
+
+Применение технологии PDR позволило восстановить форму кузова с сохранением оригинального лакокрасочного покрытия.
+
+## Удаление вмятин без покраски во Вроцлаве
+
+Gloss Garage специализируется на профессиональном удалении вмятин по технологии PDR, в том числе на автомобилях премиального класса.
+
+У вас похожее повреждение? Отправьте нам фотографии вмятины для предварительной оценки стоимости ремонта.
+
+Gloss Garage – профессиональный PDR-ремонт во Вроцлаве и окрестностях.
+
+## Фотографии
+
+![Mercedes-Benz V-Class – вмятина кузова до ремонта PDR во Вроцлаве](https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-przed-540.webp)
+
+ДО
+
+![Mercedes-Benz V-Class – результат удаления вмятины без покраски в Gloss Garage](https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-po-540.webp)
+
+ПОСЛЕ
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Toyota Corolla — удаление вмятины на правой передней двери
+
+Источник HTML: [Toyota Corolla — удаление вмятины на правой передней двери](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Toyota Corolla
+- Повреждение / элемент кузова: Вмятина на правой передней двери
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+Белая Toyota Corolla поступила в Gloss Garage с вмятиной на правой передней двери. Мы выполнили ремонт методом PDR. Фотографии с лампой показывают, как контролируют геометрию поверхности при такой работе.
+
+## Детали выполненной работы
+
+- Время ремонта: —
+- Стоимость ремонта: —
+- Технология: PDR
+- Покраска: Нет
+
+## Повреждение двери
+
+Вмятина находилась на правой передней двери под зеркалом. На светлой краске небольшие неровности не всегда заметны при обычном освещении. Отражение ровных световых полос помогает увидеть форму повреждённого участка.
+
+## Ремонт и контроль лампой PDR
+
+Мы удалили вмятину методом PDR. Специальная лампа создаёт на покрытии световые полосы: их изгибы и изменения ширины показывают углубления и небольшие перепады поверхности. Такое отражение позволяет мастеру контролировать геометрию металла точнее, чем при общем освещении.
+
+## Сохранение заводской краски
+
+Если состояние покрытия и характер вмятины позволяют применить PDR, дверь необязательно шпаклевать и красить. Это особенно актуально для владельцев, которые стремятся максимально сохранить заводскую отделку кузова.
+
+## Когда может понадобиться покраска
+
+PDR не восстанавливает повреждённое лакокрасочное покрытие. Трещины краски или особенности деформации могут потребовать другого способа ремонта. Поэтому сначала оценивают повреждение, а затем выбирают технологию.
+
+## Результат и фотографии
+
+Ремонт вмятины выполнен без повторной покраски двери. Два снимка с лампой иллюстрируют контроль геометрии. Мы не обозначаем их как «до» и «после», поскольку порядок съёмки не подтверждён.
+
+## Фотографии
+
+![Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-540.webp)
+
+Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом
+
+![Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-02-540.webp)
+
+Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Volkswagen Tiguan — ремонт правого заднего крыла PDR
+
+Источник HTML: [Volkswagen Tiguan — ремонт правого заднего крыла PDR](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Volkswagen Tiguan
+- Повреждение / элемент кузова: Вмятина на правом заднем крыле
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+На тёмно-сером Volkswagen Tiguan мы удалили вмятину на правом заднем крыле. Технология PDR позволила восстановить элемент без шпаклёвки и повторной покраски.
+
+## Детали выполненной работы
+
+- Время ремонта: —
+- Стоимость ремонта: —
+- Технология: PDR
+- Покраска: Нет
+
+## Повреждение рядом с задней аркой
+
+Вмятина находилась на правом заднем крыле. На снимках показан участок между задним фонарём, лючком топливного бака и колёсной аркой. Отражения света и окружающих предметов позволяют рассмотреть форму поверхности с разных сторон.
+
+## Что мы сделали
+
+Gloss Garage удалил вмятину методом PDR и восстановил геометрию панели без шпаклёвки и нанесения новой краски. В этой работе удалось сохранить оригинальное лакокрасочное покрытие.
+
+## Особенность заднего крыла
+
+Заднее крыло — элемент кузова, традиционный ремонт которого может потребовать более широкого вмешательства в отделку. Если краска сохранилась, стоит показать вмятину специалисту PDR до принятия решения о покраске.
+
+## Выбор между PDR и покраской
+
+При подходящем повреждении PDR позволяет избежать шпаклёвки и подбора оттенка новой краски. Сохранение заводского покрытия уменьшает объём вмешательства. Возможность ремонта зависит от расположения и характера вмятины: метод подходит не для каждого повреждения.
+
+## Результат: восстановленная форма панели
+
+Вмятина удалена методом PDR без повторной покраски. Правильная геометрия поверхности особенно важна на изгибах панели и у колёсной арки. В галерее представлены разные ракурсы участка, без неподтверждённых обозначений «до и после».
+
+## Фотографии
+
+![Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-540.webp)
+
+Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой
+
+![Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-02-540.webp)
+
+Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря
+
+![Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-03-540.webp)
+
+Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле
+
+![Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-04-540.webp)
+
+Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Volvo V40 – удаление сложных вмятин заднего крыла методом PDR во Вроцлаве
+
+Источник HTML: [Volvo V40 – удаление сложных вмятин заднего крыла методом PDR во Вроцлаве](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/)
+
+Язык: Русский. HTML — основной источник.
+
+- Автомобиль: Volvo V40
+- Повреждение / элемент кузова: Масштабная деформация заднего левого крыла
+- Метод: PDR — Paintless Dent Repair
+- Автор: Serhii Zadorozhnii
+- Исполнитель: Gloss Garage
+
+В сервис Gloss Garage во Вроцлаве поступил автомобиль Volvo V40 с масштабным повреждением заднего левого крыла. Деформация затронула значительную часть кузовного элемента, включая область колёсной арки и характерные линии кузова.
+
+## Детали выполненной работы
+
+- Время ремонта: 3 часа
+- Стоимость ремонта: 800 zł
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+Устранение подобных повреждений требует высокой точности, опыта и грамотной работы с напряжением металла. Особое внимание необходимо уделять восстановлению профиля колёсной арки и оригинальной геометрии кузовного элемента.
+
+Специалисты Gloss Garage применили технологию PDR (Paintless Dent Repair), позволяющую восстановить форму металла без необходимости окрашивания детали.
+
+## Выполненные работы:
+
+- Удаление масштабных вмятин заднего левого крыла.
+- Восстановление геометрии поверхности металла.
+- Восстановление профиля колёсной арки и линий кузова.
+- Сохранение оригинального лакокрасочного покрытия.
+
+На фотографиях до ремонта и после удаления вмятин хорошо видна разница в геометрии кузовного элемента и характере отражения света на его поверхности.
+
+Технология PDR позволяет устранять не только небольшие парковочные вмятины, но и более сложные деформации кузова, если состояние повреждённого элемента допускает применение данного метода.
+
+##
+
+Ищете профессиональное удаление вмятин без покраски во Вроцлаве? Обращайтесь в Gloss Garage. Отправьте фотографии повреждения через WhatsApp, и мы оценим возможность ремонта методом PDR и предоставим предварительную стоимость работ.
+
+## Фотографии
+
+![Volvo V40 – вмятина заднего левого крыла до ремонта PDR во Вроцлаве.](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-before-01-540.webp)
+
+ДО · 01
+
+![Volvo V40 – деформация заднего крыла и колёсной арки до ремонта.](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-before-02-540.webp)
+
+ДО · 02
+
+![Volvo V40 – заднее крыло после удаления вмятин методом PDR.](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-01-540.webp)
+
+ПОСЛЕ · 01 · до окончательной сборки
+
+![Volvo V40 – восстановленный профиль колёсной арки после ремонта PDR Gloss Garage.](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-02-540.webp)
+
+ПОСЛЕ · 02 · до окончательной сборки
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
 
 
 # Volvo XC90 – удаление вмятин без покраски во Вроцлаве
@@ -1383,4 +2148,455 @@ Gloss Garage специализируется на удалении вмятин
 
 Возможность ремонта каждого повреждения оценивается индивидуально.
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+
+# Gloss Garage — Pricing
+
+Official website: [https://gg-pdr.pl/](https://gg-pdr.pl/)
+
+Pricing pages:
+
+- [https://gg-pdr.pl/cennik/](https://gg-pdr.pl/cennik/)
+- [https://gg-pdr.pl/ru/cennik/](https://gg-pdr.pl/ru/cennik/)
+
+Currency: PLN
+
+## Polish
+
+- Usuwanie wgnieceń PDR: od 100 PLN.
+- Polerowanie lakieru: od 900 PLN.
+- Pranie i czyszczenie wnętrza samochodu: od 500 PLN.
+
+Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samochodu, charakteru uszkodzenia i zakresu prac.
+
+## Russian
+
+- Удаление вмятин PDR: от 100 PLN.
+- Полировка кузова: от 900 PLN.
+- Химчистка салона автомобиля: от 500 PLN.
+
+Указанные цены являются начальными. Окончательная стоимость зависит от состояния автомобиля, характера повреждения и объёма работ.
+
+## Documented repair examples
+
+| Samochód | Czas naprawy | Koszt |
+| --- | --- | --- |
+| [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) | 40 minut | 300 PLN |
+| [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) | 20 minut | 100 PLN |
+| [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) | 1 godzina | 300 PLN |
+| [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) | 4 godziny | 600 PLN |
+| [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) | 3 godziny | 800 PLN |
+| [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) | 1 godzina | 400 PLN |
+| [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) | 30 minut | 300 PLN |
+| [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 PLN |
+| [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 PLN |
+
+## Pricing limitations
+
+Starting prices are not fixed quotes.
+
+Documented repair prices apply to individual completed repairs and do not guarantee the same price for other vehicles.
+
+
+# Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?
+
+[HTML](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/)
+
+Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
+
+8 grudnia 2026 (2026-12-08)
+
+![Odbicie lampy PDR na karoserii Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-960.webp)
+
+Koszt usuwania wgnieceń metodą PDR we Wrocławiu w Gloss Garage zaczyna się od 100 zł. Ostateczna cena zależy od wielkości i głębokości uszkodzenia, jego lokalizacji, rodzaju elementu karoserii oraz czasu potrzebnego na przywrócenie prawidłowego kształtu powierzchni.
+
+Niewielkie wgniecenie można czasami usunąć w kilkadziesiąt minut. Bardziej wymagające uszkodzenia mogą oznaczać kilka godzin precyzyjnej pracy.
+
+Dlatego dwie pozornie podobne naprawy nie zawsze kosztują tyle samo.
+
+## Dlaczego nie każde wgniecenie kosztuje tyle samo?
+
+Klienci często przesyłają zdjęcie uszkodzenia i pytają, ile będzie kosztowała naprawa. To naturalne. Problem polega na tym, że sama średnica wgniecenia nie wystarcza do określenia ceny.
+
+Niewielkie, ale ostre uszkodzenie na przetłoczeniu drzwi może wymagać więcej pracy niż większe, płytkie wgniecenie na łatwo dostępnym fragmencie karoserii.
+
+Podczas wyceny zwracam uwagę przede wszystkim na:
+
+- Głębokość i kształt wgniecenia.
+- Lokalizację uszkodzenia.
+- Stan lakieru.
+- Dostęp do wewnętrznej strony elementu.
+- Rodzaj i właściwości materiału.
+- Stopień odkształcenia powierzchni.
+- Przewidywany czas potrzebny na naprawę.
+
+Dopiero po uwzględnieniu tych czynników można określić realny zakres pracy.
+
+## Rzeczywiste ceny napraw PDR w Gloss Garage
+
+Zamiast przedstawiać wyłącznie orientacyjne widełki cenowe, warto pokazać konkretne samochody, które zostały już naprawione.
+
+| Samochód | Czas naprawy | Koszt |
+| --- | --- | --- |
+| [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) | 20 minut | 100 zł |
+| [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) | 40 minut | 300 zł |
+| [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) | 30 minut | 300 zł |
+| [Mercedes-Benz Klasy V](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) | 1 godzina | 300 zł |
+| [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) | 1 godzina | 400 zł |
+| [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) | 4 godziny | 600 zł |
+| [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) | 3 godziny | 800 zł |
+| [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 zł |
+| [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 zł |
+
+Są to ceny rzeczywiście wykonanych napraw, a nie szacunkowe pakiety usług.
+
+Wśród powyższych przykładów koszt wynosił od 100 do 1200 zł, a czas pracy od 20 minut do 8 godzin. Nie oznacza to jednak, że 1200 zł jest maksymalną ceną naprawy PDR. Bardziej rozległe uszkodzenia mogą wymagać większego nakładu pracy.
+
+Każdy z tych samochodów stanowił osobny przypadek. Cena naprawy wynikała z charakteru konkretnego uszkodzenia, a nie wyłącznie z marki czy wartości pojazdu.
+
+Nie tworzyć nowych realizacji tylko na potrzeby artykułu.
+
+## Czy naprawa drogiego samochodu musi być droga?
+
+Nie zawsze.
+
+Dobrym przykładem jest BMW M5 G90, którego naprawa kosztowała 100 zł i trwała 20 minut.
+
+Z kolei naprawa innego BMW Serii 5 wymagała 8 godzin pracy i kosztowała 1200 zł.
+
+Różnica nie wynikała wyłącznie z klasy samochodu. Decydujące znaczenie miał zakres uszkodzenia oraz ilość pracy potrzebnej do odtworzenia prawidłowego kształtu karoserii.
+
+W PDR najważniejsze jest konkretne uszkodzenie.
+
+## Kiedy PDR pozwala uniknąć lakierowania?
+
+Technologia PDR, czyli Paintless Dent Repair, umożliwia przywrócenie kształtu odkształconego elementu bez konieczności nakładania nowej warstwy lakieru, jeśli charakter uszkodzenia na to pozwala.
+
+Metoda sprawdza się między innymi w przypadku:
+
+- Wgnieceń parkingowych.
+- Uszkodzeń po gradobiciu.
+- Wgnieceń powstałych po uderzeniu drzwiami innego samochodu.
+- Wybranych odkształceń błotników, drzwi, maski i innych elementów karoserii.
+
+Największą zaletą PDR jest możliwość zachowania istniejącego lakieru.
+
+Jeżeli jednak powłoka lakiernicza została uszkodzona, metal jest nadmiernie rozciągnięty lub dostęp do elementu uniemożliwia prawidłową naprawę, konieczna może być inna metoda albo połączenie kilku technologii.
+
+Nie każde uszkodzenie można naprawić wyłącznie metodą PDR.
+
+## Czy PDR jest tańsze od tradycyjnej naprawy blacharsko-lakierniczej?
+
+W wielu przypadkach tak.
+
+Jeżeli uszkodzenie kwalifikuje się do PDR, można uniknąć części prac związanych z przygotowaniem powierzchni, dobieraniem koloru i ponownym lakierowaniem elementu.
+
+Ma to znaczenie nie tylko dla kosztu naprawy, ale również dla zachowania oryginalnego lakieru samochodu.
+
+Nie oznacza to jednak, że PDR zawsze będzie najtańszym rozwiązaniem. Szczególnie wymagające wgniecenia mogą wymagać wielu godzin pracy specjalisty.
+
+Dlatego metodę naprawy należy dobierać do rzeczywistego stanu samochodu, a nie wyłącznie do ceny.
+
+## Ile trwa usuwanie wgnieceń bez lakierowania?
+
+Czas naprawy zależy od stopnia skomplikowania uszkodzenia.
+
+Wśród realizacji Gloss Garage znajdują się zarówno naprawy wykonane w 20–40 minut, jak i przypadki wymagające kilku godzin pracy.
+
+Przykładowo:
+
+- BMW M5 G90 — 20 minut.
+- Audi Q8 — 40 minut.
+- BMW X4 — 1 godzina.
+- Volvo XC90 — 3 godziny.
+- BMW Serii 5 — 8 godzin.
+
+Są to rzeczywiste czasy wykonanych prac. Nie należy traktować ich jako gwarantowanych terminów dla innych samochodów.
+
+## Jak przygotować zdjęcia do wyceny PDR?
+
+Dobre zdjęcia pozwalają wstępnie ocenić uszkodzenie jeszcze przed wizytą w warsztacie.
+
+Najlepiej przygotować:
+
+1. Zdjęcie całego uszkodzonego elementu.
+2. Zbliżenie wgniecenia.
+3. Zdjęcie wykonane pod kątem.
+4. Zdjęcie pokazujące odbicie światła na powierzchni lakieru.
+
+Jeżeli to możliwe, samochód powinien być czysty, a uszkodzenie dobrze oświetlone.
+
+Warto również podać markę i model samochodu.
+
+Na podstawie zdjęć można przygotować wstępną wycenę. W bardziej skomplikowanych przypadkach ostateczny koszt ustalamy po obejrzeniu samochodu.
+
+## Czy warto naprawić niewielkie wgniecenie przed sprzedażą samochodu?
+
+Niewielkie uszkodzenia karoserii mogą wpływać na pierwsze wrażenie potencjalnego kupującego.
+
+Jeżeli lakier pozostaje w dobrym stanie, naprawa PDR może poprawić wygląd samochodu bez konieczności ponownego lakierowania elementu.
+
+Nie oznacza to gwarantowanego wzrostu wartości pojazdu. Pozwala jednak usunąć widoczne uszkodzenie, zachowując istniejącą powłokę lakierniczą, jeśli jest to technicznie możliwe.
+
+## Najczęściej zadawane pytania
+
+### Ile kosztuje usunięcie małego wgniecenia we Wrocławiu?
+
+W Gloss Garage ceny usuwania wgnieceń metodą PDR zaczynają się od 100 zł. Ostateczna cena zależy od charakteru uszkodzenia.
+
+### Czy można wycenić naprawę PDR na podstawie zdjęcia?
+
+Tak. Zdjęcia wykonane z kilku kątów pozwalają przygotować wstępną wycenę. W przypadku trudniejszych uszkodzeń może być konieczna ocena samochodu na miejscu.
+
+### Czy każde wgniecenie można usunąć bez lakierowania?
+
+Nie. Możliwość wykonania naprawy zależy między innymi od stanu lakieru, stopnia odkształcenia metalu oraz dostępu do uszkodzonego elementu.
+
+### Ile trwa naprawa PDR?
+
+Wśród wykonanych przez Gloss Garage napraw znajdują się przypadki trwające od 20 minut do 8 godzin. Rzeczywisty czas zależy od konkretnego uszkodzenia.
+
+### Czy cena zależy od marki samochodu?
+
+Marka samochodu nie jest jedynym ani głównym kryterium wyceny. Znaczenie mają konstrukcja elementu, dostęp do uszkodzenia, jego charakter oraz wymagany nakład pracy.
+
+### Czy PDR pozwala zachować oryginalny lakier?
+
+Tak, jeżeli uszkodzenie kwalifikuje się do tej metody. Zachowanie istniejącej powłoki lakierniczej jest jedną z podstawowych zalet technologii PDR.
+
+## Podsumowanie
+
+Cena usuwania wgnieceń metodą PDR w Gloss Garage we Wrocławiu zaczyna się od 100 zł.
+
+W przypadku bardziej wymagających uszkodzeń koszt może być wyższy, ponieważ naprawa wymaga większej ilości czasu, odpowiednich narzędzi i precyzyjnej pracy.
+
+Najlepszym sposobem na poznanie rzeczywistej ceny jest przesłanie zdjęć konkretnego uszkodzenia.
+
+## Masz wgniecenie? Sprawdź, czy można je usunąć bez lakierowania.
+
+Prześlij zdjęcia samochodu do Gloss Garage. Ocenimy możliwość wykonania naprawy PDR i przedstawimy wstępną wycenę.
+
+[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+
+[Zobacz cennik](https://gg-pdr.pl/cennik/) · [Zobacz nasze realizacje PDR](https://gg-pdr.pl/realizacje/)
+
+
+# Сколько стоит удаление вмятин PDR во Вроцлаве?
+
+[HTML](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/)
+
+Serhii Zadorozhnii — Мастер PDR | Gloss Garage
+
+8 декабря 2026 (2026-12-08)
+
+![Отражение лампы PDR на кузове Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-960.webp)
+
+Стоимость удаления вмятин методом PDR во Вроцлаве в Gloss Garage начинается от 100 zł. Окончательная цена зависит от размера и глубины повреждения, его расположения, особенностей кузовного элемента и времени, необходимого для восстановления правильной формы поверхности.
+
+Небольшую вмятину иногда можно устранить за несколько десятков минут. Более сложные повреждения могут потребовать нескольких часов точной работы.
+
+Поэтому два внешне похожих повреждения не всегда имеют одинаковую стоимость ремонта.
+
+## Почему удаление разных вмятин стоит по-разному?
+
+Клиенты часто присылают фотографию повреждения и спрашивают, сколько будет стоить ремонт. Это вполне естественно. Однако одного размера вмятины недостаточно для определения стоимости.
+
+Небольшое, но глубокое повреждение на ребре жёсткости двери может потребовать больше работы, чем крупная неглубокая вмятина на доступном участке кузова.
+
+При оценке стоимости я обращаю внимание прежде всего на следующие факторы:
+
+- Глубину и форму вмятины.
+- Расположение повреждения.
+- Состояние лакокрасочного покрытия.
+- Доступ к внутренней стороне элемента.
+- Тип и свойства материала.
+- Степень деформации поверхности.
+- Предполагаемое время ремонта.
+
+Только после учёта этих факторов можно определить реальный объём необходимых работ.
+
+## Реальная стоимость ремонтов PDR в Gloss Garage
+
+Вместо условных ценовых диапазонов лучше рассмотреть конкретные автомобили, которые уже были отремонтированы в нашей мастерской.
+
+| Автомобиль | Время ремонта | Стоимость |
+| --- | --- | --- |
+| [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) | 20 минут | 100 zł |
+| [Audi Q8](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) | 40 минут | 300 zł |
+| [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) | 30 минут | 300 zł |
+| [Mercedes-Benz V-Class](https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/) | 1 час | 300 zł |
+| [BMW X4](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/) | 1 час | 400 zł |
+| [Mazda CX-5](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/) | 4 часа | 600 zł |
+| [Volvo V40](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/) | 3 часа | 800 zł |
+| [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) | 3 часа | 1000 zł |
+| [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) | 8 часов | 1200 zł |
+
+Это стоимость реально выполненных ремонтов, а не условные пакеты услуг.
+
+В приведённых примерах цена составляла от 100 до 1200 zł, а продолжительность работ — от 20 минут до 8 часов. При этом 1200 zł не является максимальной стоимостью ремонта PDR. Более масштабные повреждения могут потребовать большего объёма работ.
+
+Каждый автомобиль представлял собой отдельный случай. Стоимость определялась характером конкретного повреждения, а не только маркой или ценой автомобиля.
+
+## Обязательно ли ремонт дорогого автомобиля стоит дорого?
+
+Не всегда.
+
+Например, ремонт BMW M5 G90 обошёлся в 100 zł и занял 20 минут.
+
+В то же время восстановление другого автомобиля BMW 5 серии потребовало 8 часов работы и стоило 1200 zł.
+
+Разница объясняется не только классом автомобиля. Определяющее значение имели характер повреждения и объём работы, необходимый для восстановления правильной формы кузова.
+
+В технологии PDR основным объектом оценки является конкретное повреждение.
+
+## Когда PDR позволяет обойтись без покраски?
+
+PDR, или Paintless Dent Repair, представляет собой технологию восстановления формы деформированных кузовных элементов без нанесения нового слоя краски, если это позволяет характер повреждения.
+
+Метод применяется, в частности, при следующих повреждениях:
+
+- Парковочные вмятины.
+- Повреждения после града.
+- Вмятины от удара дверью другого автомобиля.
+- Некоторые деформации дверей, крыльев, капота и других кузовных элементов.
+
+Главное преимущество PDR заключается в возможности сохранения существующего лакокрасочного покрытия.
+
+Однако если краска повреждена, металл чрезмерно растянут или доступ к элементу не позволяет выполнить качественное восстановление, может потребоваться другой способ ремонта либо сочетание нескольких технологий.
+
+Не каждое повреждение можно устранить исключительно методом PDR.
+
+## Дешевле ли PDR традиционного кузовного ремонта с покраской?
+
+Во многих случаях да.
+
+Если повреждение подходит для ремонта методом PDR, можно избежать части работ, связанных с подготовкой поверхности, подбором цвета и повторным окрашиванием кузовного элемента.
+
+Это имеет значение как для стоимости ремонта, так и для сохранения оригинального лакокрасочного покрытия.
+
+Однако PDR не всегда является самым дешёвым вариантом. Особенно сложные повреждения могут потребовать многих часов работы специалиста.
+
+Поэтому выбирать способ восстановления необходимо с учётом реального состояния автомобиля, а не только стоимости услуги.
+
+## Сколько времени занимает удаление вмятин без покраски?
+
+Продолжительность ремонта зависит от сложности повреждения.
+
+Среди выполненных работ Gloss Garage есть как ремонты продолжительностью 20–40 минут, так и случаи, потребовавшие нескольких часов работы.
+
+Например:
+
+- BMW M5 G90 — 20 минут.
+- Audi Q8 — 40 минут.
+- BMW X4 — 1 час.
+- Volvo XC90 — 3 часа.
+- BMW 5 серии — 8 часов.
+
+Это фактическое время выполненных ремонтов. Его не следует воспринимать как гарантированный срок для других автомобилей.
+
+## Как правильно сделать фотографии для оценки стоимости PDR?
+
+Качественные фотографии позволяют предварительно оценить повреждение ещё до посещения мастерской.
+
+Желательно подготовить:
+
+1. Фотографию всего повреждённого элемента.
+2. Крупный план вмятины.
+3. Фотографию под углом.
+4. Фотографию, на которой видно отражение света на поверхности кузова.
+
+По возможности автомобиль должен быть чистым, а повреждение хорошо освещённым.
+
+Также желательно указать марку и модель автомобиля.
+
+На основании фотографий можно подготовить предварительную оценку. В более сложных случаях окончательная стоимость определяется после осмотра автомобиля.
+
+## Стоит ли удалять небольшие вмятины перед продажей автомобиля?
+
+Небольшие повреждения кузова могут влиять на первое впечатление потенциального покупателя.
+
+Если лакокрасочное покрытие находится в хорошем состоянии, ремонт методом PDR может улучшить внешний вид автомобиля без необходимости повторного окрашивания элемента.
+
+Это не гарантирует увеличения рыночной стоимости автомобиля. Однако позволяет устранить видимое повреждение и сохранить существующее лакокрасочное покрытие, если это технически возможно.
+
+## Часто задаваемые вопросы
+
+### Сколько стоит удалить небольшую вмятину во Вроцлаве?
+
+В Gloss Garage стоимость удаления вмятин методом PDR начинается от 100 zł. Окончательная цена зависит от характера повреждения.
+
+### Можно ли оценить стоимость ремонта PDR по фотографии?
+
+Да. Фотографии с нескольких ракурсов позволяют подготовить предварительную оценку. При более сложных повреждениях может потребоваться осмотр автомобиля.
+
+### Можно ли удалить любую вмятину без покраски?
+
+Нет. Возможность ремонта зависит от состояния лакокрасочного покрытия, степени деформации металла и доступа к повреждённому элементу.
+
+### Сколько времени занимает ремонт PDR?
+
+Среди выполненных Gloss Garage работ есть ремонты продолжительностью от 20 минут до 8 часов. Фактическое время зависит от конкретного повреждения.
+
+### Зависит ли цена от марки автомобиля?
+
+Марка автомобиля не является единственным или основным критерием оценки. Важны конструкция элемента, доступ к повреждению, его характер и необходимый объём работы.
+
+### Позволяет ли PDR сохранить заводскую краску?
+
+Да, если повреждение подходит для ремонта этим методом. Возможность сохранения существующего лакокрасочного покрытия является одним из основных преимуществ PDR.
+
+## Итоги
+
+Стоимость удаления вмятин методом PDR в Gloss Garage во Вроцлаве начинается от 100 zł.
+
+При более сложных повреждениях цена может быть выше, поскольку восстановление требует большего количества времени, соответствующих инструментов и точной работы специалиста.
+
+Лучший способ узнать реальную стоимость ремонта — отправить фотографии конкретного повреждения.
+
+## Обнаружили вмятину? Узнайте, можно ли удалить её без покраски.
+
+Отправьте фотографии автомобиля в Gloss Garage. Мы оценим возможность ремонта методом PDR и предоставим предварительную стоимость работ.
+
+[Отправить фотографии для оценки](https://wa.me/380667835184)
+
+[Посмотреть цены](https://gg-pdr.pl/ru/cennik/) · [Посмотреть наши работы PDR](https://gg-pdr.pl/ru/realizacje/)
+
+
+# Gloss Garage — Blog
+
+[Blog Gloss Garage – poradnik PDR](https://gg-pdr.pl/blog/)
+
+Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielęgnacji samochodu i rzeczywistych przypadkach z naszego warsztatu.
+
+[Блог Gloss Garage – всё о ремонте PDR](https://gg-pdr.pl/ru/blog/)
+
+Практическая информация об удалении вмятин без покраски, стоимости ремонта, уходе за автомобилем и реальных случаях из нашей мастерской.
+
+Autor: Serhii Zadorozhnii — Mistrz PDR / Мастер PDR, Gloss Garage.
+
+## Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?
+
+Ile kosztuje usuwanie wgnieceń bez lakierowania we Wrocławiu? Ceny PDR od 100 zł, rzeczywiste przykłady napraw i wskazówki mistrza Gloss Garage.
+
+2026-12-08 · [HTML](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/index.md)
+
+## Сколько стоит удаление вмятин PDR во Вроцлаве?
+
+Стоимость удаления вмятин без покраски во Вроцлаве от 100 zł. Реальные цены, продолжительность ремонтов и рекомендации мастера Gloss Garage.
+
+2026-12-08 · [HTML](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md)
+
+### Documented pricing
+
+PDR starting price: 100 PLN.
+
+Documented repair examples: 100–1200 PLN.
+
+Documented repair duration: 20–480 minutes.
+
+Prices and durations refer to individual completed repairs. Final quotes depend on damage characteristics and required work.
+
+PDR may preserve existing paint when the damage is suitable for the method.
+
+Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)

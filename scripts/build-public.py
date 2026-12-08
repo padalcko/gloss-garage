@@ -1,0 +1,231 @@
+"""Generate the shared pricing and blog pages and the homepage editorial sections."""
+import json
+import re
+from html import escape as E
+
+from public_content import PUBLIC, ARTICLES, article_routes, faq, repair_rows, sections
+from shared_chrome import (
+    ANALYTICS, AUTHOR, AUTHOR_ID, BASE, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP,
+    chrome, footer, get, home_source, language_links, path, section_cta, update_sitemap,
+)
+
+BLOG_LABEL = {'pl': 'Czytaj artykuł', 'ru': 'Читать статью'}
+
+
+def photo(variants, alt, sizes, eager=False):
+    first, largest = variants[0], variants[-1]
+    srcset = ', '.join(f'{image["file"]} {image["width"]}w' for image in variants)
+    loading = 'eager' if eager else 'lazy'
+    priority = ' fetchpriority="high"' if eager else ''
+    return f'<img src="{first["file"]}" srcset="{srcset}" sizes="{sizes}" width="{largest["width"]}" height="{largest["height"]}" alt="{E(alt)}" loading="{loading}" decoding="async"{priority}>'
+
+
+def article_card(article, lang, heading):
+    d = article[lang]
+    href = article_routes(article)[lang]
+    cover = photo(article['images'], d['alt'], '(min-width: 981px) 25vw, (min-width: 621px) 50vw, 100vw') if article.get('images') else ''
+    return (f'<article class="card blog-card">{cover}<{heading}>{E(d["h1"])}</{heading}>'
+            f'<p class="blog-card__meta"><time datetime="{article["published"]}">{E(d["date"])}</time> · {AUTHOR["name"]}</p>'
+            f'<p>{E(d["description"])}</p><a class="btn btn--black" href="{href}">{BLOG_LABEL[lang]}</a></article>')
+
+
+def intro(title, text=''):
+    lead = f'<p class="case-lead">{E(text)}</p>' if text else ''
+    return f'<section class="section"><div class="container case-heading"><h1>{E(title)}</h1>{lead}</div></section>'
+
+
+def action(href, label, style='red'):
+    return f'<a class="btn btn--{style}" href="{href}">{E(label)}</a>'
+
+
+def write_page(lang, translations, section, title, description, heading, content, graph, parents=(), image='/images/og-image.jpg', lastmod=None):
+    source = home_source(lang)
+    href = translations[lang]
+    url = BASE + href
+    crumbs = [(NAV[lang][0], path(lang)), *parents, (heading, href)]
+    trail = ''.join(f'<li><a href="{link}">{E(label)}</a></li>' for label, link in crumbs[:-1])
+    aria = 'Ścieżka nawigacji' if lang == 'pl' else 'Навигационная цепочка'
+    breadcrumb = f'<nav class="container case-breadcrumbs" aria-label="{aria}"><ol>{trail}<li aria-current="page">{E(heading)}</li></ol></nav>'
+    graph.append({'@type': 'BreadcrumbList', '@id': url + '#breadcrumbs', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i, 'name': label, 'item': BASE + link}
+        for i, (label, link) in enumerate(crumbs, 1)
+    ]})
+    graph[0]['breadcrumb'] = {'@id': url + '#breadcrumbs'}
+    meta = f'<title>{E(title)}</title><meta name="description" content="{E(description)}"><link rel="canonical" href="{url}">\n' + language_links(translations)
+    tags = {'type': 'article' if parents else 'website', 'title': title, 'description': description, 'url': url, 'image': BASE + image,
+            'locale': 'pl_PL' if lang == 'pl' else 'ru_RU', 'locale:alternate': 'ru_RU' if lang == 'pl' else 'pl_PL'}
+    meta += ''.join(f'<meta property="og:{key}" content="{E(value)}">\n' for key, value in tags.items())
+    meta += ''.join(f'<meta name="twitter:{key}" content="{E(tags[key])}">\n' for key in ('title', 'description', 'image'))
+    meta += '<meta name="twitter:card" content="summary_large_image">\n'
+    if lastmod:
+        meta += f'<meta property="article:modified_time" content="{lastmod}">\n'
+    head = re.sub(r'<!-- BEGIN GENERATED SEARCH -->.*?<!-- END GENERATED SEARCH -->\n?', '', source, flags=re.S)
+    fonts = get(r'<link rel="preconnect".*?</head>', head).removesuffix('</head>')
+    pagefooter = footer(lang, source)
+    mobile = get(r'<nav class="mobile-bottom-nav".*?</nav>', source)
+    schema = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', '\\u003c')
+    document = (f'<!doctype html>\n<html lang="{lang}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">\n{meta}'
+                '<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
+                f'{fonts}{ANALYTICS}{NAVIGATION}<script type="application/ld+json">{schema}</script></head>\n'
+                f'<body class="case-page modern-page">{chrome(lang, section, source, translations)}<main>{breadcrumb}{content}</main>{pagefooter}{mobile}</body></html>\n')
+    directory = ROOT / href.strip('/')
+    directory.mkdir(parents=True, exist_ok=True)
+    (directory / 'index.html').write_text(document)
+
+
+def page_entity(entity_type, href, title, description, lang):
+    url = BASE + href
+    return {'@type': entity_type, '@id': url + '#webpage', 'url': url, 'name': title, 'description': description,
+            'inLanguage': lang, 'isPartOf': {'@id': BASE + '/#website'}, 'publisher': {'@id': BASE + '/#business'}}
+
+
+def pricing_page(lang, translations):
+    d = PUBLIC[lang]['pricing']
+    page = page_entity('WebPage', translations[lang], d['title'], d['description'], lang)
+    cards, services = [], []
+    minimum = 'Od' if lang == 'pl' else 'От'
+    for (key, price), service in zip(PUBLIC['prices'].items(), d['services'], strict=True):
+        cards.append(f'<article class="card pricing-card"><h2>{E(service["name"])}</h2><p class="pricing-card__price">{minimum} {price} zł</p><p>{E(service["description"])}</p></article>')
+        services.append({'@type': 'Offer', 'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': price, 'priceCurrency': 'PLN'},
+                         'itemOffered': {'@type': 'Service', '@id': page['url'] + '#' + key, 'name': service['name'],
+                                         'description': service['description'], 'provider': {'@id': BASE + '/#business'}}})
+    catalog = {'@type': 'OfferCatalog', '@id': page['url'] + '#pricing', 'name': d['h1'], 'itemListElement': services}
+    page['mainEntity'] = {'@id': catalog['@id']}
+    content = (intro(d['h1'], d['intro']) + f'<section class="container"><div class="pricing-grid">{"".join(cards)}</div><p class="pricing-note">{E(d["note"])}</p></section>'
+               f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(d["estimate_title"])}</h2><p>{E(d["estimate_text"])}</p>'
+               f'<div class="case-actions">{action(WHATSAPP, d["estimate_label"])}{action(path(lang,"realizacje/"), d["cases_label"],"outline")}</div></div></section>')
+    write_page(lang, translations, 'cennik/', d['title'], d['description'], d['h1'], content, [page, catalog])
+
+
+def table(article, lang):
+    columns = article[lang]['table_headings']
+    header = ''.join(f'<th scope="col">{E(label)}</th>' for label in columns)
+    rows = []
+    for name, url, duration, cost in repair_rows(article, lang):
+        name = f'<a href="{url}">{E(name)}</a>' if url else E(name)
+        rows.append(f'<tr><th scope="row">{name}</th><td>{E(duration)}</td><td>{E(cost)}</td></tr>')
+    label = 'Przykłady napraw PDR' if lang == 'pl' else 'Примеры ремонта PDR'
+    return f'<div class="repair-table" role="region" aria-label="{label}" tabindex="0"><table><thead><tr>{header}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
+
+def article_html(article, lang):
+    output = []
+    faq_heading = {'pl': 'Najczęściej zadawane pytania', 'ru': 'Часто задаваемые вопросы'}[lang]
+    for block in sections(article, lang):
+        block = block.strip()
+        if not block:
+            continue
+        if block == '{{repair_examples}}':
+            output.append(table(article, lang))
+        elif block.startswith(('## ', '### ')):
+            level, text = block.split(' ', 1)
+            marker = ' id="article-faq"' if text == faq_heading else ''
+            output.append(f'<h{len(level)}{marker}>{E(text)}</h{len(level)}>')
+        elif block.startswith('- '):
+            output.append('<ul>' + ''.join(f'<li>{E(line[2:])}</li>' for line in block.splitlines()) + '</ul>')
+        elif block.startswith('1. '):
+            output.append('<ol>' + ''.join(f'<li>{E(line.split(". ", 1)[1])}</li>' for line in block.splitlines()) + '</ol>')
+        else:
+            output.append(f'<p>{E(block)}</p>')
+    return ''.join(output)
+
+
+def blog_article(lang, article):
+    d = article[lang]
+    translations = article_routes(article)
+    page = page_entity('WebPage', translations[lang], d['title'], d['description'], lang)
+    publisher = {'@id': BASE + '/#business'}
+    author = {'@type': 'Person', '@id': AUTHOR_ID, 'name': AUTHOR['name'], 'jobTitle': AUTHOR[lang], 'worksFor': publisher}
+    post = {'@type': 'BlogPosting', '@id': page['url'] + '#article', 'headline': d['h1'], 'description': d['description'],
+            'datePublished': article['published'], 'dateModified': article['modified'], 'inLanguage': lang,
+            'mainEntityOfPage': {'@id': page['@id']}, 'publisher': publisher, 'author': author}
+    questions = [{'@type': 'Question', 'name': question, 'acceptedAnswer': {'@type': 'Answer', 'text': answer}}
+                 for question, answer in faq(article, lang)]
+    graph = [page, post]
+    if questions:
+        graph.append({'@type': 'FAQPage', '@id': page['url'] + '#article-faq', 'inLanguage': lang, 'mainEntity': questions})
+    cover = ''
+    image = '/images/og-image.jpg'
+    if article.get('images'):
+        image = article['images'][-1]['file']
+        cover = f'<div class="article-cover">{photo(article["images"], d["alt"], "(min-width: 832px) 800px, 100vw", eager=True)}</div>'
+        post['image'] = {'@type': 'ImageObject', 'url': BASE + image}
+    cta_title, cta_text, cta, pricing, cases = d['cta']
+    byline = (f'<p class="article-byline"><strong>{AUTHOR["name"]}</strong><br>{AUTHOR[lang]} | Gloss Garage<br>'
+              f'<time datetime="{article["published"]}">{d["date"]}</time></p>')
+    content = (f'<section class="section"><div class="container case-heading"><h1>{E(d["h1"])}</h1>{byline}</div></section>'
+               f'<article class="container article-content">{cover}{article_html(article, lang)}</article>'
+               f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta_title)}</h2><p>{E(cta_text)}</p>'
+               f'<div class="case-actions">{action(WHATSAPP, cta)}{action(path(lang,"cennik/"), pricing,"outline")}</div>'
+               f'<p class="article-related"><a href="{path(lang,"realizacje/")}">{E(cases)}</a></p></div></section>')
+    write_page(lang, translations, f'blog/{d["slug"]}/', d['title'], d['description'], d['h1'], content, graph,
+               parents=[(NAV[lang][3], path(lang, 'blog/'))], image=image, lastmod=article['modified'])
+
+
+def homepage_hero(lang):
+    h = PUBLIC[lang]['hero']
+    image = photo(PUBLIC['hero_images'], h['alt'], '(min-width: 981px) min(100vw, 1293px), 100vw', eager=True)
+    stats = ''.join(f'<div><dt>{E(value)}</dt><dd>{E(label)}</dd></div>' for value, label in h['stats'])
+    first, second = h['h1']
+    return f'''<section class="home-hero">
+        <div class="home-hero__stage">
+          <div class="container home-hero__inner">
+            <div class="home-hero__copy">
+              <p class="home-hero__label">{E(h["eyebrow"])}</p>
+              <h1 class="home-hero__title"><span>{E(first)}</span> <span>{E(second)}</span> <span class="home-hero__accent">{E(h["accent"])}</span></h1>
+              <p class="home-hero__text">{E(h["description"])}</p>
+              <div class="home-hero__actions">{action(WHATSAPP,h["estimate"])}{action(path(lang,"realizacje/"),h["cases"],"outline")}</div>
+            </div>
+          </div>
+          <div class="home-hero__media">{image}</div>
+        </div>
+        <div class="home-hero__strip"><dl class="container home-hero__stats">{stats}</dl></div>
+      </section>'''
+
+
+def homepage(lang, articles):
+    target = ROOT / path(lang).strip('/') / 'index.html'
+    source = target.read_text()
+    source = re.sub(r'<section class="home-hero">.*?</section>', lambda _: homepage_hero(lang), source, count=1, flags=re.S)
+    title, lead, link = PUBLIC[lang]['latest_blog']
+    cards = ''.join(article_card(article, lang, 'h3') for article in articles[:4])
+    featured = (f'<section class="section home-list" id="latest-blog"><div class="container"><div class="section__head"><h2>{E(title)}</h2><p>{E(lead)}</p></div>'
+                f'<div class="home-list__grid home-list__grid--centered">{cards}</div>{section_cta(path(lang,"blog/"), link)}</div></section>')
+    source = re.sub(r'<section class="section home-list" id="latest-blog">.*?</section>\s*', '', source, flags=re.S)
+    source = source.replace('<section class="section pdr-faq" id="faq"', featured + '\n      <section class="section pdr-faq" id="faq"', 1)
+    target.write_text(source)
+
+
+def main():
+    prices = {lang: path(lang, 'cennik/') for lang in LANGUAGES}
+    blog = {lang: path(lang, 'blog/') for lang in LANGUAGES}
+    articles = sorted(ARTICLES.values(), key=lambda article: article['published'], reverse=True)
+    for lang in LANGUAGES:
+        homepage(lang, articles)
+        pricing_page(lang, prices)
+        title, description = PUBLIC[lang]['blog']
+        cards = ''.join(article_card(article, lang, 'h2') for article in articles)
+        graph = [page_entity('CollectionPage', blog[lang], title, description, lang)]
+        graph[0]['hasPart'] = [{'@id': BASE + article_routes(article)[lang] + '#article'} for article in articles]
+        write_page(lang, blog, 'blog/', title, description, title,
+                   intro(title, description) + f'<section class="section"><div class="container blog-grid">{cards}</div></section>', graph)
+        for article in articles:
+            blog_article(lang, article)
+    update_sitemap('PRICING AND BLOG', [(prices, PUBLIC['updated']), (blog, PUBLIC['updated']),
+                                        *((article_routes(article), article['modified']) for article in articles)])
+    error = ROOT / '404.html'
+    source = error.read_text()
+    home = home_source('pl')
+    source = re.sub(r'<header\b.*?</header>\s*|<nav class="mobile-bottom-nav".*?</nav>\s*', '', source, flags=re.S)
+    source = source.replace('<body>', '<body>\n' + chrome('pl', '', home, error=True))
+    source = source.replace('</body>', get(r'<nav class="mobile-bottom-nav".*?</nav>', home) + '\n</body>')
+    if NAVIGATION not in source:
+        source = source.replace('</head>', '<link rel="stylesheet" href="/styles/modernization.css">\n'
+                                '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">\n' +
+                                NAVIGATION + '\n</head>')
+    error.write_text(source)
+    print(f'Generated pricing, blog and {len(articles)} bilingual article(s)')
+
+
+if __name__ == '__main__':
+    main()

@@ -540,7 +540,7 @@
       "damage": "Локальные вмятины на кузове",
       "card_title": "BMW X4",
       "card_description": "Удаление вмятин без покраски",
-      "card_read": "Смотреть результат",
+
       "cta": "Отправить фото для оценки ремонта",
       "whatsapp": "Отправить фото для оценки ремонта"
     }
@@ -644,9 +644,8 @@
       "gallery": "Zdjęcia z realizacji",
       "damage": "Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia",
       "card_model": "VOLVO XC90",
-      "card_read": "ZOBACZ REALIZACJĘ",
+
       "duration": "3 godziny",
-      "author_title": "Majster PDR",
       "repair_details": {
         "title": "Szczegóły wykonanej pracy",
         "price_note": "Podana cena dotyczy tej konkretnej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia.",
@@ -690,9 +689,8 @@
       "gallery": "Фотографии работы",
       "damage": "Две глубокие вмятины крышки багажника в зоне ребра жёсткости",
       "card_model": "VOLVO XC90",
-      "card_read": "ПОСМОТРЕТЬ РАБОТУ",
+
       "duration": "3 часа",
-      "author_title": "Мастер PDR",
       "repair_details": {
         "title": "Детали выполненной работы",
         "price_note": "Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально и зависит от размера, глубины и расположения повреждения.",
@@ -756,9 +754,8 @@
       "gallery": "Zdjęcia z realizacji",
       "damage": "Głębokie wgniecenie drzwi przy krawędzi elementu",
       "card_model": "BMW SERII 5",
-      "card_read": "ZOBACZ REALIZACJĘ",
+
       "duration": "8 godzin",
-      "author_title": "Majster PDR",
       "repair_details": {
         "title": "Szczegóły wykonanej pracy",
         "price_note": "Podana cena dotyczy tej konkretnej realizacji. Koszt naprawy metodą PDR zależy od głębokości, wielkości i lokalizacji wgniecenia, a także od stopnia deformacji blachy.",
@@ -825,9 +822,8 @@
       "gallery": "Фотографии работы",
       "damage": "Глубокая вмятина возле края двери",
       "card_model": "BMW 5 СЕРИИ",
-      "card_read": "ПОСМОТРЕТЬ РАБОТУ",
+
       "duration": "8 часов",
-      "author_title": "Мастер PDR",
       "repair_details": {
         "title": "Детали выполненной работы",
         "price_note": "Указанная стоимость относится к данной конкретной работе. Цена ремонта методом PDR зависит от глубины, размера и расположения вмятины, а также степени деформации металла.",

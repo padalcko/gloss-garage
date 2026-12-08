@@ -57,4 +57,4 @@ Gloss Garage удалил вмятину методом PDR и восстано�
 
 Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём
 
-[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/#contact)
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)

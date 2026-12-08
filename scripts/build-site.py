@@ -3,5 +3,8 @@
 from pathlib import Path
 import subprocess,sys
 root=Path(__file__).resolve().parents[1]
-for script in ('build-cases.py','build-contact.py','build-ai-search.py','check-ai-search.py'):
-    subprocess.run([sys.executable,str(root/'scripts'/script)],cwd=root,check=True)
+for script in ('build-cases.py','build-contact.py','build-public.py','build-ai-search.py','check-ai-search.py'):
+    command = [sys.executable, str(root/'scripts'/script)]
+    if script == 'check-ai-search.py':
+        command.append('--no-report')
+    subprocess.run(command, cwd=root, check=True)
