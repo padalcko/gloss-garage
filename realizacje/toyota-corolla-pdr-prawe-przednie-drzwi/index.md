@@ -19,8 +19,6 @@ Biała Toyota Corolla trafiła do Gloss Garage z wgnieceniem na prawych przednic
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 

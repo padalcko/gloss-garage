@@ -582,6 +582,8 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md).
 
+Miejsce naprawy: Radwanice.
+
 ## Volvo V40
 
 Problem: Rozległa deformacja lewego tylnego błotnika.
@@ -636,8 +638,6 @@ W czarnym Audi A4 usunęliśmy wgniecenie na prawym przednim błotniku metodą P
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -709,6 +709,7 @@ Do Gloss Garage we Wrocławiu trafiło Audi Q8 z miejscowym wgnieceniem maski. N
 
 - Czas naprawy: 40 min
 - Koszt naprawy: 300 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -817,6 +818,7 @@ Prace trwały 8 godzin, a całkowity koszt naprawy wyniósł 1200 zł.
 
 - Czas naprawy: 8 godzin
 - Koszt naprawy: 1200 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -918,6 +920,7 @@ Wykorzystując technologię Paintless Dent Repair (PDR), przywróciliśmy prawid
 
 - Czas naprawy: 20 min
 - Koszt naprawy: 100 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -971,6 +974,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami
 
 - Czas naprawy: 1 godz.
 - Koszt naprawy: 400 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1031,8 +1035,6 @@ Do serwisu Gloss Garage trafiła Mazda CX-5 z uszkodzonym przednim prawym błotn
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1098,6 +1100,7 @@ W przypadku tego rodzaju deformacji samo wyrównanie powierzchni blachy nie wyst
 
 - Czas naprawy: 4 godz.
 - Koszt naprawy: 600 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1179,6 +1182,7 @@ Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniece
 
 - Czas naprawy: 30 min
 - Koszt naprawy: 300 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1256,8 +1260,6 @@ Gloss Garage specjalizuje się w profesjonalnym usuwaniu wgnieceń bez lakierowa
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1304,6 +1306,7 @@ Dzięki zastosowaniu technologii PDR przywrócono prawidłowy kształt karoserii
 
 - Czas naprawy: 1 godz.
 - Koszt naprawy: 300 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1353,8 +1356,6 @@ Biała Toyota Corolla trafiła do Gloss Garage z wgnieceniem na prawych przednic
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1405,14 +1406,13 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
 - Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
 - Element karoserii: tylny prawy błotnik
+- Miejsce naprawy: Radwanice
 - Data publikacji: 2026-10-05
 
 W ciemnoszarym Volkswagenie Tiguanie usunęliśmy wgniecenie na prawym tylnym błotniku. Technologia PDR pozwoliła naprawić element bez szpachli i ponownego lakierowania.
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1484,6 +1484,7 @@ W Gloss Garage zastosowaliśmy technologię PDR (Paintless Dent Repair), która 
 
 - Czas naprawy: 3 godz.
 - Koszt naprawy: 800 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1550,6 +1551,7 @@ Samochód trafił do Gloss Garage we Wrocławiu w celu usunięcia wgnieceń meto
 
 - Czas naprawy: 3 godziny
 - Koszt naprawy: 1000 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 
@@ -1616,8 +1618,6 @@ Każde uszkodzenie oceniamy indywidualnie.
 
 ## Детали выполненной работы
 
-- Время ремонта: —
-- Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
 
@@ -1689,6 +1689,7 @@ Audi Q8 — автомобиль, в котором важна каждая де
 
 - Время ремонта: 40 мин
 - Стоимость ремонта: 300 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -1801,6 +1802,7 @@ Gloss Garage специализируется на удалении вмятин
 
 - Время ремонта: 8 часов
 - Стоимость ремонта: 1200 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -1902,6 +1904,7 @@ Gloss Garage специализируется на удалении вмятин
 
 - Время ремонта: 20 мин
 - Стоимость ремонта: 100 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -1955,6 +1958,7 @@ Gloss Garage специализируется на удалении вмятин
 
 - Время ремонта: 1 час
 - Стоимость ремонта: 400 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -2015,8 +2019,6 @@ Gloss Garage специализируется на удалении вмятин
 
 ## Детали выполненной работы
 
-- Время ремонта: —
-- Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
 
@@ -2082,6 +2084,7 @@ Mazda CX-5 — переднее правое крыло после ремонт�
 
 - Время ремонта: 4 часа
 - Стоимость ремонта: 600 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -2167,6 +2170,7 @@ Mercedes-Benz EQS относится к автомобилям премиаль�
 
 - Время ремонта: 30 мин
 - Стоимость ремонта: 300 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -2244,8 +2248,6 @@ Gloss Garage специализируется на профессиональн�
 
 ## Детали выполненной работы
 
-- Время ремонта: —
-- Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
 
@@ -2292,6 +2294,7 @@ Gloss Garage специализируется на профессиональн�
 
 - Время ремонта: 1 час
 - Стоимость ремонта: 300 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -2341,8 +2344,6 @@ Gloss Garage – профессиональный PDR-ремонт во Вроц
 
 ## Детали выполненной работы
 
-- Время ремонта: —
-- Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
 
@@ -2393,14 +2394,13 @@ PDR не восстанавливает повреждённое лакокра�
 - Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
 - Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
 - Элемент кузова: заднее правое крыло
+- Место ремонта: Radwanice
 - Дата публикации: 2026-10-05
 
 На тёмно-сером Volkswagen Tiguan мы удалили вмятину на правом заднем крыле. Технология PDR позволила восстановить элемент без шпаклёвки и повторной покраски.
 
 ## Детали выполненной работы
 
-- Время ремонта: —
-- Стоимость ремонта: —
 - Технология: PDR
 - Покраска: Нет
 
@@ -2472,6 +2472,7 @@ Gloss Garage удалил вмятину методом PDR и восстано�
 
 - Время ремонта: 3 часа
 - Стоимость ремонта: 800 zł
+
 - Технология: PDR
 - Покраска: Нет
 
@@ -2538,6 +2539,7 @@ Gloss Garage удалил вмятину методом PDR и восстано�
 
 - Время ремонта: 3 часа
 - Стоимость ремонта: 1000 zł
+
 - Технология: PDR
 - Покраска: Нет
 

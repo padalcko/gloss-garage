@@ -23,6 +23,7 @@ Samochód trafił do Gloss Garage we Wrocławiu w celu usunięcia wgnieceń meto
 
 - Czas naprawy: 3 godziny
 - Koszt naprawy: 1000 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

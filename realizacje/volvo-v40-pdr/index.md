@@ -25,6 +25,7 @@ W Gloss Garage zastosowaliśmy technologię PDR (Paintless Dent Repair), która 
 
 - Czas naprawy: 3 godz.
 - Koszt naprawy: 800 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

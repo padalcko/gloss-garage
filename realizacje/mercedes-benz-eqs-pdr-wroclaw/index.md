@@ -21,6 +21,7 @@ Mercedes-Benz EQS to samochód klasy premium, w którym nawet niewielkie wgniece
 
 - Czas naprawy: 30 min
 - Koszt naprawy: 300 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

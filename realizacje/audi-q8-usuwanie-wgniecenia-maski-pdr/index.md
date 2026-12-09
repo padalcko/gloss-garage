@@ -25,6 +25,7 @@ Do Gloss Garage we Wrocławiu trafiło Audi Q8 z miejscowym wgnieceniem maski. N
 
 - Czas naprawy: 40 min
 - Koszt naprawy: 300 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

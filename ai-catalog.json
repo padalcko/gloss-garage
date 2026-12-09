@@ -17,7 +17,6 @@
     },
     "logo": "https://gg-pdr.pl/favicon.png",
     "telephone": "+48884012737",
-    "email": null,
     "service_area": [
       {
         "@type": "City",
@@ -546,7 +545,7 @@
       "repair_duration_minutes": null,
       "repair_price": null,
       "currency": null,
-      "city": null,
+      "city": "Radwanice",
       "publication_date": "2026-10-05",
       "technician_id": "serhii-zadorozhnii",
       "images": [

@@ -25,6 +25,7 @@ Wykorzystując technologię Paintless Dent Repair (PDR), przywróciliśmy prawid
 
 - Czas naprawy: 20 min
 - Koszt naprawy: 100 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

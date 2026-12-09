@@ -23,6 +23,7 @@ W przypadku tego rodzaju deformacji samo wyrównanie powierzchni blachy nie wyst
 
 - Czas naprawy: 4 godz.
 - Koszt naprawy: 600 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

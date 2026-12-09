@@ -20,6 +20,7 @@ Do serwisu Gloss Garage we Wrocławiu trafiło BMW X4 z miejscowymi wgnieceniami
 
 - Czas naprawy: 1 godz.
 - Koszt naprawy: 400 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

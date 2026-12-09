@@ -82,6 +82,7 @@
     }
   },
   "volkswagen-tiguan-pdr-prawy-tylny-blotnik": {
+    "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "tylny prawy błotnik",
       "ru": "заднее правое крыло"

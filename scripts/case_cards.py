@@ -19,13 +19,14 @@ def publication(row,lang):
 def repair_values(row,lang):
  minutes=row.get('repairDurationMinutes')
  cost=row.get('repairCostPLN')
- duration='—' if minutes is None else (f'{minutes // 60} godz.' if lang=='pl' else f'{minutes // 60} часа' if minutes // 60 in (3,4) else f'{minutes // 60} час') if minutes % 60==0 else f'{minutes} '+('min' if lang=='pl' else 'мин')
- return row[lang].get('duration',duration), '—' if cost is None else f'{cost} zł'
+ duration=None if minutes is None else ((f'{minutes // 60} godz.' if lang=='pl' else f'{minutes // 60} часа' if minutes // 60 in (3,4) else f'{minutes // 60} час') if minutes % 60==0 else f'{minutes} '+('min' if lang=='pl' else 'мин'))
+ return row[lang].get('duration',duration) if duration is not None else None, None if cost is None else f'{cost} zł'
 def repair_card(row,lang):
  duration,cost=repair_values(row,lang)
  labels=('Czas naprawy','Koszt') if lang=='pl' else ('Время ремонта','Стоимость')
  icons=("<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>","<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 10h18M6 6V4h13\"/></svg>")
- return '<div class="case-facts case-facts--card">'+''.join(f'<div class="case-fact">{icon}<span class="case-fact__text"><span class="case-fact__label">{label}</span><strong>{E(value)}</strong></span></div>' for icon,label,value in zip(icons,labels,(duration,cost)))+'</div>'
+ facts=''.join(f'<div class="case-fact">{icon}<span class="case-fact__text"><span class="case-fact__label">{label}</span><strong>{E(value)}</strong></span></div>' for icon,label,value in zip(icons,labels,(duration,cost)) if value is not None)
+ return '<div class="case-facts case-facts--card">'+facts+'</div>' if facts else ''
 def card_description(row,lang):
  damage=row[lang]['damage'].strip()
  return damage[0].upper()+damage[1:].rstrip('.')+'.'

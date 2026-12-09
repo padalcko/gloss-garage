@@ -25,6 +25,7 @@ Prace trwały 8 godzin, a całkowity koszt naprawy wyniósł 1200 zł.
 
 - Czas naprawy: 8 godzin
 - Koszt naprawy: 1200 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

@@ -285,7 +285,9 @@ def catalog(pages, business, company, resources):
                      **({'geo': {key: value for key, value in business['geo'].items() if key != '@type'}}
                         if business.get('geo') else {}),
                      'logo': business['logo'],
-                     'telephone': business['telephone'], 'email': business.get('email'), 'service_area': business['areaServed'],
+                     'telephone': business['telephone'],
+                     **({'email': business['email']} if business.get('email') else {}),
+                     'service_area': business['areaServed'],
                      'social_links': business['sameAs'], 'identifiers': {'NIP': company[1], 'REGON': company[2]},
                      'url': business['url']},
         'services': service_data,

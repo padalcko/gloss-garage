@@ -3,264 +3,307 @@
 /ai/about.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /ai/services.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /ai/pdr.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /ai/faq.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /ai/contact.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /ai/realizacje.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/>; rel="canonical"
 
 /realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/>; rel="canonical"
 
 /realizacje/bmw-5-series-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/>; rel="canonical"
 
 /realizacje/bmw-m5-g90-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/>; rel="canonical"
 
 /realizacje/bmw-x4-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/>; rel="canonical"
 
 /realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/>; rel="canonical"
 
 /realizacje/mazda-cx5-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/>; rel="canonical"
 
 /realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/>; rel="canonical"
 
 /realizacje/mercedes-benz-gle-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/>; rel="canonical"
 
 /realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/>; rel="canonical"
 
 /realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/>; rel="canonical"
 
 /realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/>; rel="canonical"
 
 /realizacje/volvo-v40-pdr/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/volvo-v40-pdr/>; rel="canonical"
 
 /realizacje/volvo-xc90-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/>; rel="canonical"
 
 /ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/>; rel="canonical"
 
 /ru/realizacje/bmw-5-series-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/bmw-m5-g90-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/bmw-x4-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/>; rel="canonical"
 
 /ru/realizacje/mazda-cx5-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/>; rel="canonical"
 
 /ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/>; rel="canonical"
 
 /ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/>; rel="canonical"
 
 /ru/realizacje/volvo-v40-pdr/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/>; rel="canonical"
 
 /ru/realizacje/volvo-xc90-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/>; rel="canonical"
 
 /ai/pricing.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /blog/pdr-a-wartosc-samochodu/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/>; rel="canonical"
 
 /ru/blog/pdr-i-stoimost-avtomobilya/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/>; rel="canonical"
 
 /blog/usuwanie-wgniecen-parkingowych-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/>; rel="canonical"
 
 /ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/>; rel="canonical"
 
 /blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/>; rel="canonical"
 
 /ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/>; rel="canonical"
 
 /blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/>; rel="canonical"
 
 /ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/>; rel="canonical"
 
 /blog/pdr-czy-lakierowanie/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/blog/pdr-czy-lakierowanie/>; rel="canonical"
 
 /ru/blog/pdr-ili-pokraska/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/>; rel="canonical"
 
 /blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/>; rel="canonical"
 
 /ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/>; rel="canonical"
 
 /ai/blog.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /o-nas/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/o-nas/>; rel="canonical"
 
 /ru/o-nas/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/o-nas/>; rel="canonical"
 
 /llms.txt
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, follow
 
 /ai-catalog.json
   Content-Type: application/json; charset=utf-8
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
 # END GENERATED AI HEADERS

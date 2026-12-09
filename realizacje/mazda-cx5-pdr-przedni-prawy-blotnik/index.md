@@ -19,8 +19,6 @@ Do serwisu Gloss Garage trafiła Mazda CX-5 z uszkodzonym przednim prawym błotn
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 

@@ -119,7 +119,13 @@ def build(pages):
         duration,cost=repair_values(d,lang)
         details_title=details['title'] if details else ('Детали выполненной работы' if ru else 'Szczegóły realizacji')
         text+='## '+details_title+'\n\n'
-        text+=f'- {"Время ремонта" if ru else "Czas naprawy"}: {duration}\n- {"Стоимость ремонта" if ru else "Koszt naprawy"}: {cost}'
+        facts=[]
+        if d.get('repairDurationMinutes') is not None:
+            facts.append(f'- {"Время ремонта" if ru else "Czas naprawy"}: {duration}')
+        if d.get('repairCostPLN') is not None:
+            facts.append(f'- {"Стоимость ремонта" if ru else "Koszt naprawy"}: {cost}')
+        text+='\n'.join(facts)
+        if facts:text+='\n'
         text+='\n- '+('Технология: PDR\n- Покраска: Нет' if ru else 'Technologia: PDR\n- Lakierowanie: Nie')+'\n\n'
         repair=node(p, **{'class':'container case-repair'})
         text+=''.join(markdown(paragraph,p['url']).strip()+'\n\n' for paragraph in repair.all('p'))
@@ -174,15 +180,13 @@ def build(pages):
         output[p['path']]=original.replace('</head>',block+'</head>',1)
     headers='# BEGIN GENERATED AI HEADERS\n'
     for path,(_,canonical) in resources.items():
-        headers+='\n/'+path+'\n  Content-Type: text/markdown; charset=utf-8\n  X-Content-Type-Options: nosniff\n'
-        # Full case documents are alternate representations; topical extracts are noindex supplements.
-        if path.startswith('ai/'):
-            headers+='  X-Robots-Tag: noindex\n'
-        else:
+        headers+='\n/'+path+'\n  Content-Type: text/markdown; charset=utf-8\n  X-Content-Type-Options: nosniff\n  X-Robots-Tag: noindex, follow\n'
+        # Only HTML page representations receive a canonical; /ai/* are technical resources.
+        if not path.startswith('ai/'):
             headers+='  Link: <'+canonical+'>; rel="canonical"\n'
     for name in ('llms.txt','llms-full.txt'):
-        headers+='\n/'+name+'\n  Content-Type: text/plain; charset=utf-8\n  X-Content-Type-Options: nosniff\n  X-Robots-Tag: noindex\n'
-    headers+='\n/ai-catalog.json\n  Content-Type: application/json; charset=utf-8\n  X-Content-Type-Options: nosniff\n'
+        headers+='\n/'+name+'\n  Content-Type: text/plain; charset=utf-8\n  X-Content-Type-Options: nosniff\n  X-Robots-Tag: noindex, follow\n'
+    headers+='\n/ai-catalog.json\n  Content-Type: application/json; charset=utf-8\n  X-Content-Type-Options: nosniff\n  X-Robots-Tag: noindex, follow\n'
     headers+='# END GENERATED AI HEADERS\n'
     h=ROOT/'_headers';existing=h.read_text() if h.exists() else ''
     pattern=r'# BEGIN GENERATED AI HEADERS.*?# END GENERATED AI HEADERS\n?'

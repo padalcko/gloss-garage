@@ -26,8 +26,6 @@ Gloss Garage specjalizuje się w profesjonalnym usuwaniu wgnieceń bez lakierowa
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 

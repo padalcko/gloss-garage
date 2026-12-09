@@ -231,6 +231,8 @@ All AI resources must remain synchronized with published content.
 
 HTML is the primary public content source.
 
+Keep technical routes, repair facts and generated AI resources synchronized from their existing route and content sources. Serve every generated Markdown file, including nested `index.md`, with `X-Robots-Tag: noindex, follow`; set an HTTP canonical only when that Markdown represents a corresponding HTML page, using that route's individual canonical. Keep `/ai/*`, `llms.txt`, `llms-full.txt` and `ai-catalog.json` available to crawlers and do not block them in `robots.txt`. Use only confirmed repair prices, durations and locations; keep unknown values null and omit them from visible output. Keep HTML, JSON-LD and the AI catalog factually aligned.
+
 Do not present unofficial AI conventions as guaranteed ranking mechanisms.
 
 ## Execution policy

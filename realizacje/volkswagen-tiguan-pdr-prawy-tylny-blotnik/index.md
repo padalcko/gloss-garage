@@ -12,14 +12,13 @@ Język: Polski. HTML jest źródłem nadrzędnym.
 - Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
 - Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
 - Element karoserii: tylny prawy błotnik
+- Miejsce naprawy: Radwanice
 - Data publikacji: 2026-10-05
 
 W ciemnoszarym Volkswagenie Tiguanie usunęliśmy wgniecenie na prawym tylnym błotniku. Technologia PDR pozwoliła naprawić element bez szpachli i ponownego lakierowania.
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 

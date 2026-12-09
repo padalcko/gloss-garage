@@ -1,8 +1,8 @@
 """Generate bilingual static case pages from existing site chrome and factual content."""
 import json,re
-from author_profile import PROFILE, author_avatar, author_name
+from author_profile import PROFILE, author_avatar, author_name, author_person
 from case_cards import COPY, IMAGES, ORDERED, VARIANTS, E, case_card, photo, publication, repair_values, route
-from shared_chrome import ANALYTICS, NAVIGATION, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, ROOT, chrome, footer, pdr_service_id, section_cta
+from shared_chrome import ANALYTICS, NAVIGATION, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, ROOT, business_entity, chrome, footer, home_source, pdr_service_id, section_cta
 from public_content import PUBLIC, CASES as DATA
 def author(lang):
  role=E(AUTHOR[lang])+' | Gloss Garage'
@@ -13,7 +13,7 @@ def repair_detail(row,lang,home):
  values=(duration,cost,'PDR','Nie' if lang=='pl' else 'Нет')
  details=row[lang].get('repair_details',{})
  title=details.get('title','Szczegóły realizacji' if lang=='pl' else 'Детали выполненной работы')
- body=f'<section class="container case-repair"><h2>{E(title)}</h2><dl class="case-facts case-facts--detail">'+''.join(f'<div><dt>{label}</dt><dd>{E(value)}</dd></div>' for label,value in zip(labels,values))+'</dl>'
+ body=f'<section class="container case-repair"><h2>{E(title)}</h2><dl class="case-facts case-facts--detail">'+''.join(f'<div><dt>{label}</dt><dd>{E(value)}</dd></div>' for label,value in zip(labels,values) if value is not None)+'</dl>'
  if details:
   body+=f'<p>{E(details["price_note"])}</p><p>{E(details["estimate_text"])} <a href="{home}#contact">{E(details["estimate_link"])}</a></p>'
  elif row.get('repairCostPLN') is not None:
@@ -64,6 +64,9 @@ for lang in COPY:
   schema={'@context':'https://schema.org','@graph':[page,{'@type':'BreadcrumbList','@id':url+'#breadcrumbs','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':u} for i,(t,u) in enumerate(crumbs)]}]}
   if slug:
    row=DATA[slug]
+   business=business_entity(home_source(lang))
+   service_entity={'@type':'Service','@id':pdr_service_id(lang),'url':BASE+('/ru/' if lang=='ru' else '/')+'#pdr','name':'PDR — Paintless Dent Repair','serviceType':'Удаление вмятин без покраски' if lang=='ru' else 'Usuwanie wgnieceń bez lakierowania','provider':{'@id':BUSINESS_ID},'areaServed':business.get('areaServed',[])}
+   schema['@graph'].extend([business,author_person(lang),service_entity])
    article_id=url+'#article'
    page['mainEntity']={'@id':article_id}
    article={'@type':'Article','@id':article_id,'headline':d['h1'],'description':d['description'],

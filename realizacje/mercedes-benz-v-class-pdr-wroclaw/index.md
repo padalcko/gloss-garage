@@ -26,6 +26,7 @@ Dzięki zastosowaniu technologii PDR przywrócono prawidłowy kształt karoserii
 
 - Czas naprawy: 1 godz.
 - Koszt naprawy: 300 zł
+
 - Technologia: PDR
 - Lakierowanie: Nie
 

@@ -19,8 +19,6 @@ W czarnym Audi A4 usunęliśmy wgniecenie na prawym przednim błotniku metodą P
 
 ## Szczegóły realizacji
 
-- Czas naprawy: —
-- Koszt naprawy: —
 - Technologia: PDR
 - Lakierowanie: Nie
 
