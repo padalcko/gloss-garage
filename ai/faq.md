@@ -42,7 +42,7 @@ Wyślij kilka zdjęć wgniecenia z różnych perspektyw przez WhatsApp lub opisz
 
 ## Gdzie znajduje się Gloss Garage?
 
-Adres Gloss Garage to ul. Szkolna 55, Radwanice. Obsługujemy Wrocław i okolice. Telefon: +48 884 012 737; WhatsApp: +380 66 783 51 84.
+Adres Gloss Garage to ul. Szkolna 40, Radwanice. Obsługujemy Wrocław i okolice. Telefon: +48 884 012 737; WhatsApp: +380 66 783 51 84.
 
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 

@@ -81,7 +81,7 @@ def main():
                 check(not any(k in obj for k in ('aggregateRating','review','price','openingHours','award','employee')),'Unsupported schema '+url)
                 if t=='AutoRepair':
                     check(obj['@id']==B+'/#business' and obj['url']==B+'/','Business identity '+url)
-                    check(obj['telephone']=='+48884012737' and obj['address']['addressLocality']=='Radwanice' and obj['address']['streetAddress']=='ul. Szkolna 55','NAP mismatch '+url)
+                    check(obj['telephone']=='+48884012737' and obj['address']['addressLocality']=='Radwanice' and obj['address']['streetAddress']=='ul. Szkolna 40','NAP mismatch '+url)
                     check(all(s in p['source'] for s in obj['sameAs']),'sameAs not visible '+url)
                 if t=='FAQPage':
                     actual=[(q['name'],q['acceptedAnswer']['text']) for q in obj['mainEntity']]

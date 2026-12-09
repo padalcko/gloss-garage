@@ -10,6 +10,58 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
+## Czy naprawa PDR wpływa na wartość rynkową samochodu?
+
+Sprawdź, jak usuwanie wgnieceń bez lakierowania wpływa na wartość samochodu, zachowanie fabrycznego lakieru i sprzedaż auta. Ekspert PDR z Wrocławia.
+
+2026-12-09 · [HTML](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/) · [Markdown](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/index.md)
+
+## Как ремонт PDR влияет на рыночную стоимость автомобиля?
+
+Узнайте, как удаление вмятин без покраски помогает сохранить заводское покрытие и подготовить автомобиль к продаже. Профессиональный PDR во Вроцлаве.
+
+2026-12-09 · [HTML](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/index.md)
+
+### Documented pricing
+
+PDR starting price: 100 PLN.
+
+Documented repair examples: 100–1000 PLN.
+
+Documented repair duration: 20–180 minutes.
+
+Prices and durations refer to individual completed repairs. Final quotes depend on damage characteristics and required work.
+
+PDR may preserve existing paint when the damage is suitable for the method.
+
+Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/)
+
+## Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu
+
+Wgniecenie po uderzeniu drzwiami na parkingu? Sprawdź, kiedy możliwa jest naprawa PDR, ile kosztuje i jak długo trwa. Gloss Garage, Radwanice koło Wrocławia.
+
+2026-12-09 · [HTML](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/index.md)
+
+## Удаление парковочных вмятин без покраски во Вроцлаве
+
+Вмятина после удара дверью на парковке? Узнайте стоимость, сроки и возможности ремонта PDR без покраски. Gloss Garage, Радванице возле Вроцлава.
+
+2026-12-09 · [HTML](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md)
+
+### Documented pricing
+
+PDR starting price: 100 PLN.
+
+Documented repair examples: 100–400 PLN.
+
+Documented repair duration: 20–60 minutes.
+
+Prices and durations refer to individual completed repairs. Final quotes depend on damage characteristics and required work.
+
+PDR may preserve existing paint when the damage is suitable for the method.
+
+Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/)
+
 ## Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?
 
 Jak wygląda naprawa samochodu po gradzie? Omawiamy wycenę, technologię PDR i najważniejsze informacje dla właścicieli pojazdów.

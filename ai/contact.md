@@ -8,7 +8,7 @@ Firma: Gloss Garage
 
 Witryna: [https://gg-pdr.pl/](https://gg-pdr.pl/)
 
-Adres: ul. Szkolna 55, Radwanice, Polska.
+Adres: ul. Szkolna 40, Radwanice, Polska.
 
 Obszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach.
 

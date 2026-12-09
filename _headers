@@ -175,6 +175,26 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex
 
+/blog/pdr-a-wartosc-samochodu/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/>; rel="canonical"
+
+/ru/blog/pdr-i-stoimost-avtomobilya/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/>; rel="canonical"
+
+/blog/usuwanie-wgniecen-parkingowych-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/>; rel="canonical"
+
+/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/>; rel="canonical"
+
 /blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff

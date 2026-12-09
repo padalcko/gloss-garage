@@ -54,12 +54,23 @@ def build(pages):
     discovery='[Cennik]('+BASE+'/cennik/) · [Цены]('+BASE+'/ru/cennik/) · [Blog]('+BASE+'/blog/) · [Блог]('+BASE+'/ru/blog/)'
     discovery+='\n\n[Pricing]('+BASE+'/ai/pricing.md) · [Blog index]('+BASE+'/ai/blog.md) · [AI catalog]('+BASE+'/ai-catalog.json)'
     summary=business['description']+'\n\nPDR — Paintless Dent Repair / usuwanie wgnieceń bez lakierowania.'
+    review_sections=[]
+    for locale, heading in (('pl','Opinie naszych klientów'),('ru','Отзывы наших клиентов')):
+        section=next(n for n in home['tags'] if n.attrs.get('id')=='reviews') if locale=='pl' else next(n for n in lookup[BASE+'/ru/']['tags'] if n.attrs.get('id')=='reviews')
+        lines=['## '+heading+'\n']
+        for card in section.all('article'):
+            name=next(card.all('strong')).text()
+            quote=next(card.all('blockquote')).text()
+            note=next((small.text() for small in card.all('small') if small.text()),'')
+            lines.append('### '+name+' · Google Maps · 5/5\n\n> '+quote.replace('\n','\n> ')+(('\n\n'+note) if note else ''))
+        review_sections.append('\n\n'.join(lines))
+    reviews_markdown='\n\n'.join(review_sections)
     contact=f"Firma: {business['name']}\n\nWitryna: [{BASE}/]({BASE}/)\n\nAdres: {business['address']['streetAddress']}, {business['address']['addressLocality']}, Polska.\n\nObszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach.\n\nTelefon: [{business['telephone']}](tel:{business['telephone']})\n\nWhatsApp: [{whatsapp}]({whatsapp})\n\nJęzyki witryny: polski (główny), rosyjski (alternatywny).\n\n"
     contact+='\n'.join(f'- [{"Instagram" if "instagram" in u else "Facebook"}]({u})' for u in social)
     contact+='\n\n[Formularz kontaktowy i wycena ze zdjęć]('+BASE+'/kontakt/) · [Контакты]('+BASE+'/ru/kontakt/).'
     add('ai/about.md','Gloss Garage — PDR, Wrocław i okolice',BASE+PROFILE_PATHS['pl'],
         summary+f'\n\n`{AUTHOR_ID}` → `{BUSINESS}` → `{pdr_service_id("pl")}` / `{pdr_service_id("ru")}`\n\n'
-        +contact+'\n\n[Usługi PDR]('+BASE+'/#pdr) · [Wykonane naprawy]('+BASE+'/realizacje/)\n\n'+discovery+'\n\n'+about_summary(),
+        +contact+'\n\n[Usługi PDR]('+BASE+'/#pdr) · [Wykonane naprawy]('+BASE+'/realizacje/)\n\n'+discovery+'\n\n'+reviews_markdown+'\n\n'+about_summary(),
         language='Polski / Русский')
     services=node(home,id='pdr')
     servicebody='Metoda wszystkich poniższych napraw: PDR (Paintless Dent Repair). Obszar: Wrocław i okolice.\n\n'
@@ -128,7 +139,8 @@ def build(pages):
         resources[target]=(title,canonical)
     company=[n.text() for n in node(home, **{'class':'footer__company'}).all('dd')]
     output[ROOT/'ai-catalog.json']=json.dumps(catalog(pages,business,company,resources),ensure_ascii=False,indent=2)+'\n'
-    llms='# Gloss Garage\n\n> '+summary.replace('\n\n',' ')+'\n\nAdres: ul. Szkolna 55, Radwanice, Polska. Obszar obsługi: Wrocław i okolice.\nJęzyki witryny: polski (główny) i rosyjski. Canonical website: '+BASE+'/.\nTelefon: '+business['telephone']+'. WhatsApp: '+whatsapp+'.\nHTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.\n\n## Główne strony\n\n'
+    address_text=business["address"]["streetAddress"]+", "+business["address"]["addressLocality"]+", Polska"
+    llms='# Gloss Garage\n\n> '+summary.replace('\n\n',' ')+'\n\nAdres: '+address_text+'. Obszar obsługi: Wrocław i okolice.\nJęzyki witryny: polski (główny) i rosyjski. Canonical website: '+BASE+'/.\nTelefon: '+business['telephone']+'. WhatsApp: '+whatsapp+'.\nHTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.\n\n## Główne strony\n\n'
     for title,url in [('Gloss Garage',BASE+'/'),('Usługi PDR — wgniecenia parkingowe, po gradobiciu, trudne elementy',BASE+'/#pdr'),('Realizacje',BASE+'/realizacje/'),('Kontakt i wycena',BASE+'/kontakt/'),('Контакты',BASE+'/ru/kontakt/'),('Cennik',BASE+'/cennik/'),('Цены',BASE+'/ru/cennik/'),('Blog',BASE+'/blog/'),('Блог',BASE+'/ru/blog/'),('FAQ',BASE+'/#faq'),('Русская версия',BASE+'/ru/')]:llms+='- ['+title+']('+url+')\n'
     llms+='\n## Realizacje\n\n'+''.join('- ['+p['title']+']('+p['url']+') · [Markdown]('+p['url']+'index.md)\n' for p in cases)
     llms+='\n## Artykuły / Статьи\n\n'+''.join('- ['+title+']('+canonical+') · [Markdown]('+BASE+'/'+target+')\n' for target,(title,canonical) in resources.items() if target.startswith(('blog/','ru/blog/')))

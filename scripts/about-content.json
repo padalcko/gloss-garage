@@ -76,7 +76,7 @@
       ]
     },
     "equipment": {
-      "title": "Profesjonalne narzędzia i technologie PDR",
+      "title": "Profesjonalne narzędzia PDR",
       "intro": [
         "Precyzyjna naprawa karoserii wymaga doświadczenia, cierpliwości i odpowiedniego wyposażenia. W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.",
         "Mój warsztat wyposażony jest w specjalistyczne haki i dźwignie PDR, systemy klejowe, młotki do precyzyjnej korekty powierzchni oraz pięć profesjonalnych lamp PDR.",
@@ -248,7 +248,7 @@
       ]
     },
     "equipment": {
-      "title": "Профессиональные инструменты и технологии PDR",
+      "title": "Профессиональные инструменты PDR",
       "intro": [
         "Точное восстановление кузова требует опыта, терпения и профессионального оборудования. В своей ежедневной работе я использую инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO.",
         "Моя мастерская оснащена специализированными крючками и рычагами PDR, клеевыми системами, молотками для точной коррекции поверхности и пятью профессиональными лампами PDR.",
@@ -350,7 +350,7 @@
         ],
         [
           "Где находится Gloss Garage?",
-          "Gloss Garage находится по адресу: ul. Szkolna 55, Radwanice, рядом с Вроцлавом. Мы специализируемся на профессиональном удалении вмятин без покраски методом PDR. Контактные данные, карту проезда и возможность записаться на ремонт вы найдёте на странице [Контакты](@page:kontakt/)."
+          "Gloss Garage находится по адресу: ul. Szkolna 40, Radwanice, рядом с Вроцлавом. Мы специализируемся на профессиональном удалении вмятин без покраски методом PDR. Контактные данные, карту проезда и возможность записаться на ремонт вы найдёте на странице [Контакты](@page:kontakt/)."
         ],
         [
           "Сколько стоит удаление вмятины?",

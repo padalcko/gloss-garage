@@ -82,14 +82,67 @@ if (leadForm && formStatus) {
 
 }
 
-document.querySelectorAll("[data-load-map]").forEach(button => {
-  button.addEventListener("click", () => {
-    const map = button.closest(".location-map");
-    const preview = map.querySelector("[data-map-preview]");
-    const frame = map.querySelector("iframe[data-map-src]");
+const mapsConsentKey = "gg-google-maps-choice";
+document.querySelectorAll(".location-map").forEach(map => {
+  const preview = map.querySelector("[data-map-preview]");
+  const frame = map.querySelector("iframe[data-map-src]");
+  const status = map.querySelector("[data-map-status]");
+  const choices = map.querySelector("[data-map-choices]");
+  const change = map.querySelector("[data-map-reopen]");
+  const manage = map.querySelector("[data-map-manage]");
+  if (!preview || !frame || !status || !choices || !change || !manage) return;
+
+  const loadMap = () => {
     frame.src = frame.dataset.mapSrc;
     frame.hidden = false;
     preview.hidden = true;
-    frame.focus();
+    manage.hidden = false;
+  };
+  const showChoices = () => {
+    frame.removeAttribute("src");
+    frame.hidden = true;
+    manage.hidden = true;
+    preview.hidden = false;
+    status.textContent = status.dataset.mapNotice;
+    choices.hidden = false;
+    change.hidden = true;
+  };
+  const denyMap = () => {
+    try { localStorage.setItem(mapsConsentKey, "deny"); } catch {}
+    frame.removeAttribute("src");
+    frame.hidden = true;
+    manage.hidden = true;
+    preview.hidden = false;
+    status.textContent = status.dataset.mapDenied;
+    choices.hidden = true;
+    change.hidden = false;
+  };
+
+  let choice = null;
+  try { choice = localStorage.getItem(mapsConsentKey); } catch {}
+  if (choice === "allow") {
+    loadMap();
+  } else if (choice === "deny") {
+    status.textContent = status.dataset.mapDenied;
+    choices.hidden = true;
+    change.hidden = false;
+  }
+
+  map.addEventListener("click", event => {
+    const button = event.target.closest("[data-map-choice]");
+    if (button) {
+      if (button.dataset.mapChoice === "allow") {
+        try { localStorage.setItem(mapsConsentKey, "allow"); } catch {}
+        loadMap();
+      } else {
+        denyMap();
+      }
+      return;
+    }
+    if (event.target.closest("[data-map-reopen]")) {
+      showChoices();
+      return;
+    }
+    if (event.target.closest("[data-map-manage]")) showChoices();
   });
 });

@@ -2,7 +2,7 @@
 
 > Gloss Garage — profesjonalne usuwanie wgnieceń bez lakierowania metodą PDR we Wrocławiu i okolicach. PDR — Paintless Dent Repair / usuwanie wgnieceń bez lakierowania.
 
-Adres: ul. Szkolna 55, Radwanice, Polska. Obszar obsługi: Wrocław i okolice.
+Adres: ul. Szkolna 40, Radwanice, Polska. Obszar obsługi: Wrocław i okolice.
 Języki witryny: polski (główny) i rosyjski. Canonical website: https://gg-pdr.pl/.
 Telefon: +48884012737. WhatsApp: https://wa.me/380667835184.
 HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.
@@ -54,6 +54,10 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 
 ## Artykuły / Статьи
 
+- [Czy naprawa PDR wpływa na wartość rynkową samochodu?](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/) · [Markdown](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/index.md)
+- [Как ремонт PDR влияет на рыночную стоимость автомобиля?](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/index.md)
+- [Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/index.md)
+- [Удаление парковочных вмятин без покраски во Вроцлаве](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md)
 - [Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md)
 - [Удаление вмятин после града: что необходимо знать?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md)
 - [Czy każde wgniecenie można usunąć bez lakierowania?](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/) · [Markdown](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md)

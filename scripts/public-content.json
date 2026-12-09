@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "prices": {
     "pdr": 100,
     "paint-polishing": 900,
@@ -333,13 +333,198 @@
           "height": 540
         }
       ]
+    },
+    "pdr-car-value": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09",
+      "topic": "PDR and vehicle resale value",
+      "about": [
+        "Paintless Dent Repair",
+        "Automotive resale value"
+      ],
+      "examples": [
+        "bmw-m5-g90-pdr-wroclaw",
+        "audi-q8-usuwanie-wgniecenia-maski-pdr",
+        "mercedes-benz-eqs-pdr-wroclaw",
+        "bmw-x4-pdr-wroclaw",
+        "volvo-xc90-pdr-wroclaw"
+      ],
+      "images": [
+        {
+          "file": "/images/pdr-pricing-480.webp",
+          "width": 480,
+          "height": 270
+        },
+        {
+          "file": "/images/pdr-pricing-768.webp",
+          "width": 768,
+          "height": 432
+        },
+        {
+          "file": "/images/pdr-pricing-960.webp",
+          "width": 960,
+          "height": 540
+        }
+      ],
+      "pl": {
+        "slug": "pdr-a-wartosc-samochodu",
+        "title": "Czy naprawa PDR wpływa na wartość samochodu? | Gloss Garage",
+        "description": "Sprawdź, jak usuwanie wgnieceń bez lakierowania wpływa na wartość samochodu, zachowanie fabrycznego lakieru i sprzedaż auta. Ekspert PDR z Wrocławia.",
+        "h1": "Czy naprawa PDR wpływa na wartość rynkową samochodu?",
+        "card_description": "Sprawdź, jak usuwanie wgnieceń bez lakierowania wpływa na wartość samochodu, zachowanie fabrycznego lakieru i sprzedaż auta. Ekspert PDR z Wrocławia.",
+        "date": "9 grudnia 2026",
+        "alt": "Odbicie lampy PDR na karoserii Mercedes-Benz EQS",
+        "body": "**Czy naprawa PDR wpływa na wartość rynkową samochodu?**\n\nProfesjonalne usuwanie wgnieceń metodą PDR pozwala przywrócić estetyczny wygląd karoserii bez konieczności lakierowania i stosowania szpachli. Jeżeli uszkodzenie kwalifikuje się do tej technologii, zachowanie oryginalnej powłoki lakierniczej może pomóc utrzymać wartość rynkową samochodu i zwiększyć jego atrakcyjność podczas sprzedaży.\n\nW Gloss Garage w Radwanicach koło Wrocławia zajmuję się profesjonalnym usuwaniem wgnieceń bez lakierowania od 2020 roku. Z doświadczenia wiem, że nawet niewielkie uszkodzenie karoserii może mieć znaczenie dla osoby zainteresowanej zakupem używanego samochodu.\n\n## W skrócie\n\n- PDR pozwala zachować fabryczną powłokę lakierniczą, jeżeli jej stan umożliwia wykonanie naprawy.\n- Naprawa nie wymaga stosowania szpachli ani ponownego lakierowania.\n- Usunięcie widocznych wgnieceń może poprawić atrakcyjność samochodu podczas sprzedaży.\n- [Koszt naprawy PDR](@article:pdr-pricing) w Gloss Garage [zaczyna się od 100 zł](@page:cennik/).\n- Ostateczny wpływ naprawy na cenę samochodu zależy od jego stanu, historii, wieku i sytuacji rynkowej.\n\n## Dlaczego oryginalny lakier ma znaczenie?\n\nPodczas zakupu samochodu używanego wielu klientów zwraca uwagę na stan karoserii, historię napraw oraz grubość powłoki lakierniczej.\n\nDodatkowa warstwa lakieru może skłonić kupującego do zadawania pytań o wcześniejsze uszkodzenia. Nie oznacza to automatycznie, że samochód uczestniczył w poważnym wypadku. Jednak brak informacji o zakresie naprawy może utrudnić negocjacje.\n\nZachowanie fabrycznego lakieru jest szczególnie istotne w przypadku:\n\n- stosunkowo nowych samochodów;\n- pojazdów klasy premium;\n- samochodów leasingowanych;\n- aut przygotowywanych do sprzedaży;\n- pojazdów z dobrze udokumentowaną historią serwisową;\n- samochodów kolekcjonerskich.\n\nMetoda PDR pozwala usunąć odpowiednie wgniecenia bez ingerencji w powłokę lakierniczą, dzięki czemu nie ma potrzeby ponownego lakierowania naprawianego elementu.\n\n## [PDR a tradycyjna naprawa blacharsko-lakiernicza](@article:pdr-vs-painting)\n\nW przypadku klasycznej naprawy uszkodzonego elementu może być konieczne szlifowanie powierzchni, zastosowanie materiałów wypełniających i ponowne lakierowanie.\n\nPDR polega na kontrolowanym przywracaniu kształtu blachy przy użyciu specjalistycznych narzędzi.\n\n| Cecha | Naprawa PDR | Naprawa tradycyjna |\n|---|---|---|\n| Fabryczny lakier | Zachowany przy odpowiednim uszkodzeniu | Może wymagać odnowienia |\n| Szpachla | Nie jest stosowana | Może być stosowana |\n| Lakierowanie | Nie jest wymagane | Może być wymagane |\n| Czas naprawy | Często od kilkudziesięciu minut do kilku godzin | Zależny od zakresu prac |\n| Koszt | Zależny od rodzaju wgniecenia | Zależny od zakresu naprawy |\n| Uszkodzenia lakieru | PDR nie usuwa uszkodzeń lakierniczych | Możliwe odtworzenie powłoki |\n\nNie każde uszkodzenie można naprawić metodą PDR. Wybór technologii powinien wynikać z oceny stanu lakieru, konstrukcji elementu oraz stopnia deformacji blachy.\n\n## Czy niewielkie wgniecenie może obniżyć cenę samochodu?\n\nNiewielkie wgniecenie nie musi wpływać na sprawność techniczną samochodu, ale może pogorszyć jego wygląd i pierwsze wrażenie podczas oględzin.\n\nKupujący często wykorzystują widoczne uszkodzenia jako argument podczas negocjowania ceny.\n\nDotyczy to szczególnie wgnieceń na drzwiach, błotnikach, masce i innych dobrze widocznych elementach karoserii.\n\nUsunięcie takich uszkodzeń przed sprzedażą może poprawić prezentację samochodu na zdjęciach ogłoszeniowych i podczas bezpośrednich oględzin.\n\nNie można jednak zagwarantować konkretnego wzrostu wartości pojazdu. Każdy samochód należy oceniać indywidualnie.\n\n## Ile kosztuje przywrócenie estetycznego wyglądu samochodu?\n\nCena usuwania wgnieceń bez lakierowania w Gloss Garage zaczyna się od 100 zł.\n\n[Poniższe przykłady pochodzą z rzeczywistych realizacji naszego warsztatu.](@page:realizacje/)\n\n| Samochód | Czas naprawy | Koszt |\n|---|---:|---:|\n| [BMW M5 G90](@case:bmw-m5-g90-pdr-wroclaw) | 20 minut | 100 zł |\n| [Audi Q8](@case:audi-q8-usuwanie-wgniecenia-maski-pdr) | 40 minut | 300 zł |\n| [Mercedes-Benz EQS](@case:mercedes-benz-eqs-pdr-wroclaw) | 30 minut | 300 zł |\n| [BMW X4](@case:bmw-x4-pdr-wroclaw) | 1 godzina | 400 zł |\n| [Volvo XC90](@case:volvo-xc90-pdr-wroclaw) | 3 godziny | 1000 zł |\n\nSą to rzeczywiste koszty konkretnych napraw, a nie uniwersalny cennik dla poszczególnych modeli samochodów.\n\nNa ostateczną cenę wpływają między innymi wielkość wgniecenia, jego głębokość, lokalizacja, rodzaj materiału oraz dostęp do uszkodzonego miejsca.\n\nW niektórych przypadkach stosunkowo niewielki koszt naprawy może być uzasadniony poprawą wyglądu samochodu przed sprzedażą.\n\n## PDR w samochodach klasy premium\n\n![BMW M5 G90 – wgniecenie lewego tylnego błotnika przed naprawą PDR we Wrocławiu.](/images/realizacje/bmw-m5-g90-pdr-wroclaw-before.webp)\n\nW przypadku samochodów takich marek jak BMW, Mercedes-Benz, Audi czy Volvo zachowanie oryginalnej powłoki lakierniczej może mieć szczególne znaczenie dla właściciela.\n\nNowoczesne samochody wykorzystują różne materiały oraz skomplikowane konstrukcje elementów karoserii. Dlatego profesjonalna naprawa wymaga odpowiedniego wyposażenia, doświadczenia i indywidualnego podejścia.\n\nW Gloss Garage korzystam ze specjalistycznych narzędzi PDR, systemów klejowych oraz profesjonalnego oświetlenia, które pozwala kontrolować kształt naprawianej powierzchni.\n\nKażde uszkodzenie oceniam indywidualnie, niezależnie od marki i wartości samochodu.\n\n## Czy warto usunąć wgniecenia przed sprzedażą samochodu?\n\nPrzed wystawieniem samochodu na sprzedaż warto ocenić jego stan wizualny.\n\nProfesjonalne przygotowanie może obejmować:\n\n1. Usunięcie wgnieceń metodą PDR.\n2. Polerowanie lakieru.\n3. Czyszczenie wnętrza.\n4. Przygotowanie aktualnych zdjęć samochodu.\n5. Uporządkowanie dokumentacji serwisowej.\n\nZakres prac powinien być dostosowany do wartości samochodu i przewidywanych kosztów przygotowania.\n\nCelem nie jest ukrywanie historii pojazdu, lecz przywrócenie jego estetycznego wyglądu przy zachowaniu możliwie największej części oryginalnych elementów.\n\n## Opinia eksperta Gloss Garage\n\nW swojej pracy staram się zachować oryginalny lakier wszędzie tam, gdzie stan uszkodzenia pozwala na zastosowanie technologii PDR. Nie zawsze konieczna jest klasyczna naprawa blacharsko-lakiernicza. Wiele wgnieceń można usunąć bez lakierowania, przywracając estetyczny wygląd elementu.\n\nKażdy samochód traktuję indywidualnie, a przed rozpoczęciem pracy oceniam możliwość wykonania naprawy i jej przewidywany koszt.\n\n[Serhii Zadorozhnii](@page:o-nas/) — Mistrz PDR, Gloss Garage.\n\n## Najczęściej zadawane pytania\n\n### Czy PDR zwiększa wartość samochodu?\n\nPDR może poprawić stan wizualny samochodu i jego atrakcyjność podczas sprzedaży. Nie gwarantuje jednak określonego wzrostu wartości rynkowej.\n\n### Czy po naprawie PDR samochód zachowuje oryginalny lakier?\n\nTak, jeżeli uszkodzenie kwalifikuje się do naprawy PDR. Technologia ta nie wymaga ponownego lakierowania elementu.\n\n### Czy miernik lakieru wykryje naprawę PDR?\n\nPrawidłowo wykonana naprawa PDR nie dodaje nowej warstwy lakieru ani szpachli. Sam pomiar grubości lakieru nie pozwala więc wiarygodnie stwierdzić, czy wykonano taką naprawę.\n\n### Czy warto wykonać PDR przed sprzedażą samochodu?\n\nW wielu przypadkach tak. Usunięcie widocznych wgnieceń może poprawić wygląd samochodu i ograniczyć liczbę argumentów kupującego podczas negocjacji.\n\n### Ile kosztuje usuwanie wgnieceń przed sprzedażą samochodu?\n\nCeny w Gloss Garage zaczynają się od 100 zł. Dokładna wycena zależy od liczby, wielkości i lokalizacji uszkodzeń.\n\n### Czy każde wgniecenie można usunąć bez lakierowania?\n\nNie. Możliwość wykonania naprawy zależy między innymi od stanu lakieru, stopnia deformacji blachy oraz konstrukcji elementu.\n\n### Gdzie wykonać naprawę PDR we Wrocławiu i okolicach?\n\nGloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. Warsztat specjalizuje się w profesjonalnym usuwaniu wgnieceń bez lakierowania.",
+        "cta": [
+          "Przygotowujesz samochód do sprzedaży?",
+          "[Skontaktuj się z Gloss Garage](@page:kontakt/) i prześlij zdjęcia uszkodzeń. Ocenimy możliwość wykonania naprawy PDR oraz jej przewidywany koszt.",
+          "Wyślij zdjęcia do wyceny"
+        ],
+        "cta_buttons": [
+          {
+            "label": "Wyślij zdjęcia do wyceny",
+            "target": "whatsapp"
+          },
+          {
+            "label": "Zobacz nasze realizacje",
+            "target": "realizacje"
+          },
+          {
+            "label": "Sprawdź cennik",
+            "target": "cennik"
+          }
+        ]
+      },
+      "ru": {
+        "slug": "pdr-i-stoimost-avtomobilya",
+        "title": "Как ремонт PDR влияет на стоимость автомобиля? | Gloss Garage",
+        "description": "Узнайте, как удаление вмятин без покраски помогает сохранить заводское покрытие и подготовить автомобиль к продаже. Профессиональный PDR во Вроцлаве.",
+        "h1": "Как ремонт PDR влияет на рыночную стоимость автомобиля?",
+        "card_description": "Узнайте, как удаление вмятин без покраски помогает сохранить заводское покрытие и подготовить автомобиль к продаже. Профессиональный PDR во Вроцлаве.",
+        "date": "9 декабря 2026",
+        "alt": "Отражение лампы PDR на кузове Mercedes-Benz EQS",
+        "body": "**Как ремонт PDR влияет на рыночную стоимость автомобиля?**\n\nПрофессиональное удаление вмятин методом PDR позволяет восстановить эстетичный внешний вид кузова без покраски и применения шпаклёвки. Если повреждение подходит для такого ремонта, сохранение оригинального лакокрасочного покрытия может помочь сохранить рыночную стоимость автомобиля и повысить его привлекательность при продаже.\n\nВ мастерской Gloss Garage в Радванице возле Вроцлава я профессионально занимаюсь удалением вмятин без покраски с 2020 года. По своему опыту знаю, что даже небольшое повреждение кузова может иметь значение для потенциального покупателя автомобиля.\n\n## Коротко о главном\n\n- PDR позволяет сохранить заводское лакокрасочное покрытие, если его состояние допускает такой ремонт.\n- При ремонте не используются шпаклёвка и повторная покраска.\n- Удаление видимых вмятин может повысить привлекательность автомобиля при продаже.\n- [Стоимость PDR в Gloss Garage](@article:pdr-pricing) [начинается от 100 злотых](@page:cennik/).\n- Влияние ремонта на рыночную стоимость зависит от состояния, возраста, истории автомобиля и ситуации на рынке.\n\n## Почему важно сохранять заводское лакокрасочное покрытие?\n\nПри покупке подержанного автомобиля многие покупатели обращают внимание на состояние кузова, историю ремонтов и толщину лакокрасочного покрытия.\n\nДополнительный слой краски может вызвать вопросы о предыдущих повреждениях. Это не обязательно означает, что автомобиль участвовал в серьёзной аварии. Однако отсутствие информации о характере ремонта может усложнить переговоры.\n\nСохранение заводского покрытия особенно актуально для:\n\n- относительно новых автомобилей;\n- автомобилей премиального класса;\n- лизинговых автомобилей;\n- автомобилей, подготовленных к продаже;\n- транспортных средств с документированной историей обслуживания;\n- коллекционных автомобилей.\n\nТехнология PDR позволяет устранять подходящие повреждения без необходимости повторной покраски кузовного элемента.\n\n## [PDR и традиционный кузовной ремонт](@article:pdr-vs-painting)\n\nПри классическом кузовном ремонте может потребоваться шлифовка поверхности, применение выравнивающих материалов и последующая покраска.\n\nТехнология PDR основана на контролируемом восстановлении формы металла с помощью специализированных инструментов.\n\n| Характеристика | Ремонт PDR | Традиционный ремонт |\n|---|---|---|\n| Заводская краска | Сохраняется при подходящем повреждении | Может потребоваться восстановление |\n| Шпаклёвка | Не используется | Может использоваться |\n| Покраска | Не требуется | Может потребоваться |\n| Продолжительность | Часто от нескольких десятков минут до нескольких часов | Зависит от объёма работ |\n| Стоимость | Зависит от характера вмятины | Зависит от объёма ремонта |\n| Повреждение краски | PDR не восстанавливает повреждённую краску | Возможно восстановление покрытия |\n\nНе каждое повреждение можно устранить методом PDR. Выбор технологии зависит от состояния лакокрасочного покрытия, конструкции кузовного элемента и степени деформации металла.\n\n## Может ли небольшая вмятина снизить стоимость автомобиля?\n\nНебольшая вмятина может не влиять на техническую исправность автомобиля, но ухудшать его внешний вид и первое впечатление при осмотре.\n\nПокупатели нередко используют видимые повреждения кузова как аргумент для снижения цены.\n\nОсобенно это касается вмятин на дверях, крыльях, капоте и других хорошо заметных элементах кузова.\n\nУдаление подобных повреждений перед продажей может улучшить внешний вид автомобиля на фотографиях объявления и при непосредственном осмотре.\n\nОднако гарантировать конкретное увеличение стоимости невозможно. Каждый автомобиль необходимо оценивать индивидуально.\n\n## Сколько стоит восстановление внешнего вида автомобиля?\n\nСтоимость удаления вмятин без покраски в Gloss Garage начинается от 100 злотых.\n\n[Ниже приведены реальные примеры выполненных ремонтов.](@page:realizacje/)\n\n| Автомобиль | Время ремонта | Стоимость |\n|---|---:|---:|\n| [BMW M5 G90](@case:bmw-m5-g90-pdr-wroclaw) | 20 минут | 100 PLN |\n| [Audi Q8](@case:audi-q8-usuwanie-wgniecenia-maski-pdr) | 40 минут | 300 PLN |\n| [Mercedes-Benz EQS](@case:mercedes-benz-eqs-pdr-wroclaw) | 30 минут | 300 PLN |\n| [BMW X4](@case:bmw-x4-pdr-wroclaw) | 1 час | 400 PLN |\n| [Volvo XC90](@case:volvo-xc90-pdr-wroclaw) | 3 часа | 1000 PLN |\n\nЭто фактическая стоимость конкретных ремонтов, а не фиксированные цены для соответствующих моделей автомобилей.\n\nОкончательная стоимость зависит от размера, глубины и расположения вмятины, материала кузова и доступности повреждённого участка.\n\nВ некоторых случаях относительно небольшие затраты на ремонт могут быть оправданы улучшением внешнего вида автомобиля перед продажей.\n\n## PDR для автомобилей премиального класса\n\n![BMW M5 G90 – вмятина левого заднего крыла до PDR ремонта во Вроцлаве.](/images/realizacje/bmw-m5-g90-pdr-wroclaw-before.webp)\n\nДля владельцев BMW, Mercedes-Benz, Audi и Volvo сохранение оригинального лакокрасочного покрытия может иметь особое значение.\n\nСовременные автомобили имеют сложную конструкцию кузовных элементов и используют различные материалы. Поэтому профессиональный ремонт требует соответствующего оборудования, опыта и индивидуального подхода.\n\nВ Gloss Garage я использую специализированные инструменты PDR, клеевые системы и профессиональное освещение, позволяющее контролировать форму восстанавливаемой поверхности.\n\nКаждое повреждение оценивается индивидуально, независимо от марки и стоимости автомобиля.\n\n## Стоит ли удалять вмятины перед продажей автомобиля?\n\nПеред размещением объявления о продаже рекомендуется оценить внешний вид автомобиля.\n\nПрофессиональная подготовка может включать:\n\n1. Удаление вмятин методом PDR.\n2. Полировку лакокрасочного покрытия.\n3. Чистку салона.\n4. Подготовку актуальных фотографий автомобиля.\n5. Подготовку документации об обслуживании.\n\nОбъём работ следует определять с учётом стоимости автомобиля и предполагаемых расходов на подготовку.\n\nЦель такой подготовки заключается не в сокрытии истории автомобиля, а в восстановлении его эстетичного внешнего вида с максимальным сохранением оригинальных элементов.\n\n## Мнение эксперта Gloss Garage\n\nВ своей работе я стараюсь сохранять оригинальное лакокрасочное покрытие везде, где состояние повреждения позволяет использовать технологию PDR. Классический кузовной ремонт с покраской необходим далеко не всегда. Многие вмятины можно удалить без покраски, восстановив эстетичный внешний вид элемента.\n\nКаждый автомобиль я оцениваю индивидуально, определяя возможность ремонта и его предполагаемую стоимость до начала работ.\n\n[Serhii Zadorozhnii](@page:o-nas/) — Мастер PDR, Gloss Garage.\n\n## Часто задаваемые вопросы\n\n### Увеличивает ли PDR стоимость автомобиля?\n\nPDR может улучшить внешний вид автомобиля и повысить его привлекательность при продаже. Однако конкретное увеличение рыночной стоимости не гарантируется.\n\n### Сохраняется ли заводская краска после PDR?\n\nДа, если повреждение подходит для ремонта методом PDR. Эта технология не требует повторной покраски элемента.\n\n### Может ли толщиномер обнаружить ремонт PDR?\n\nПравильно выполненный ремонт PDR не добавляет новых слоёв краски или шпаклёвки. Поэтому одного измерения толщины покрытия недостаточно, чтобы достоверно определить факт такого ремонта.\n\n### Стоит ли делать PDR перед продажей автомобиля?\n\nВо многих случаях да. Удаление заметных вмятин может улучшить внешний вид автомобиля и уменьшить количество аргументов покупателя при обсуждении цены.\n\n### Сколько стоит удаление вмятин перед продажей?\n\nЦены в Gloss Garage начинаются от 100 злотых. Точная стоимость зависит от количества, размера и расположения повреждений.\n\n### Можно ли удалить любую вмятину без покраски?\n\nНет. Возможность ремонта зависит от состояния краски, степени деформации металла и конструкции кузовного элемента.\n\n### Где выполнить ремонт PDR во Вроцлаве и окрестностях?\n\nGloss Garage находится по адресу: ul. Szkolna 55, Radwanice, рядом с Вроцлавом. Мастерская специализируется на профессиональном удалении вмятин без покраски.",
+        "cta": [
+          "Готовите автомобиль к продаже?",
+          "[Свяжитесь с Gloss Garage](@page:kontakt/) и отправьте фотографии повреждений. Мы оценим возможность ремонта методом PDR и его предполагаемую стоимость.",
+          "Отправить фотографии для оценки"
+        ],
+        "cta_buttons": [
+          {
+            "label": "Отправить фотографии для оценки",
+            "target": "whatsapp"
+          },
+          {
+            "label": "Посмотреть наши работы",
+            "target": "realizacje"
+          },
+          {
+            "label": "Посмотреть цены",
+            "target": "cennik"
+          }
+        ]
+      }
+    },
+    "parking-dent-pdr": {
+      "published": "2026-12-09",
+      "modified": "2026-12-09",
+      "topic": "Parking dent removal with PDR",
+      "about": [
+        "Paintless Dent Repair",
+        "Parking damage"
+      ],
+      "examples": [
+        "bmw-m5-g90-pdr-wroclaw",
+        "mercedes-benz-eqs-pdr-wroclaw",
+        "audi-q8-usuwanie-wgniecenia-maski-pdr",
+        "mercedes-benz-v-class-pdr-wroclaw",
+        "bmw-x4-pdr-wroclaw"
+      ],
+      "images": [
+        {
+          "file": "/images/pdr-vs-painting-480.webp",
+          "width": 480,
+          "height": 270
+        },
+        {
+          "file": "/images/pdr-vs-painting-768.webp",
+          "width": 768,
+          "height": 432
+        },
+        {
+          "file": "/images/pdr-vs-painting-960.webp",
+          "width": 960,
+          "height": 540
+        }
+      ],
+      "pl": {
+        "slug": "usuwanie-wgniecen-parkingowych-wroclaw",
+        "title": "Usuwanie wgnieceń parkingowych bez lakierowania Wrocław | Gloss Garage",
+        "description": "Wgniecenie po uderzeniu drzwiami na parkingu? Sprawdź, kiedy możliwa jest naprawa PDR, ile kosztuje i jak długo trwa. Gloss Garage, Radwanice koło Wrocławia.",
+        "h1": "Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu",
+        "card_description": "Wgniecenie po uderzeniu drzwiami na parkingu? Sprawdź, kiedy możliwa jest naprawa PDR, ile kosztuje i jak długo trwa. Gloss Garage, Radwanice koło Wrocławia.",
+        "date": "9 grudnia 2026",
+        "alt": "Ręce technika z narzędziem PDR przy białych drzwiach samochodu",
+        "body": "**Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu**\n\nWgniecenia parkingowe należą do typowych uszkodzeń karoserii samochodowej. Mogą powstać wskutek uderzenia drzwiami sąsiedniego pojazdu, kontaktu z wózkiem sklepowym lub niewielkiej kolizji podczas parkowania.\n\nJeżeli powłoka lakiernicza nie została uszkodzona, a deformacja blachy pozwala na zastosowanie technologii PDR, wiele takich wgnieceń można usunąć bez lakierowania.\n\nW Gloss Garage w Radwanicach koło Wrocławia [ceny napraw PDR zaczynają się od 100 zł](@page:cennik/). Niewielkie uszkodzenia mogą być naprawiane w ciągu kilkudziesięciu minut, natomiast bardziej skomplikowane wymagają odpowiednio więcej czasu.\n\n## W skrócie\n\n- Wgniecenia parkingowe często powstają na drzwiach i błotnikach.\n- PDR pozwala usunąć odpowiednie uszkodzenia bez szpachlowania i lakierowania.\n- Cena naprawy zaczyna się od 100 zł.\n- Czas naprawy zależy od wielkości, lokalizacji i głębokości uszkodzenia.\n- Zdjęcia wgniecenia pomagają we wstępnej ocenie możliwości naprawy.\n- Gloss Garage znajduje się w Radwanicach koło Wrocławia.\n\n## Jak powstają wgniecenia parkingowe?\n\nNajczęstsze przyczyny takich uszkodzeń to:\n\n- uderzenie drzwiami sąsiedniego samochodu;\n- kontakt z wózkiem sklepowym;\n- nieostrożne parkowanie;\n- kontakt z niewielką przeszkodą;\n- przypadkowe uderzenie przedmiotem;\n- niewielka kolizja przy niskiej prędkości.\n\nUszkodzenie może mieć postać niewielkiego punktowego wgniecenia, podłużnej deformacji lub załamania powierzchni blachy.\n\nNawet niewielkie wgniecenie może być dobrze widoczne na błyszczącym lakierze, szczególnie w świetle słonecznym.\n\n## Kiedy wgniecenie parkingowe można usunąć metodą PDR?\n\nMożliwość wykonania naprawy zależy od kilku czynników.\n\n### Stan lakieru\n\nJeżeli lakier nie jest pęknięty ani odpryśnięty, szanse na wykonanie naprawy bez lakierowania mogą być większe.\n\n### Głębokość i kształt wgniecenia\n\nNiewielkie, łagodne deformacje często są łatwiejsze do usunięcia niż ostre i głębokie załamania.\n\n### Lokalizacja uszkodzenia\n\nWgniecenia znajdujące się na przetłoczeniach, krawędziach lub w miejscach wzmocnień konstrukcyjnych mogą wymagać bardziej skomplikowanej pracy.\n\n### Dostęp do uszkodzonego miejsca\n\nW zależności od konstrukcji elementu stosuje się narzędzia działające od wewnętrznej strony blachy lub odpowiednie techniki klejowe.\n\n### Rodzaj materiału\n\nElementy stalowe i aluminiowe wymagają odpowiednio dobranych technik pracy.\n\nOstateczną decyzję o możliwości wykonania naprawy podejmuję po ocenie konkretnego uszkodzenia.\n\n## Jak przebiega usuwanie wgniecenia parkingowego?\n\nProfesjonalna naprawa PDR składa się z kilku etapów.\n\n1. Ocena uszkodzenia i stanu lakieru.\n2. Dobór odpowiedniej techniki naprawy.\n3. Ustawienie specjalistycznego oświetlenia PDR.\n4. Stopniowe przywracanie właściwego kształtu blachy.\n5. Precyzyjna korekta powierzchni.\n6. Kontrola efektu końcowego.\n\nW Gloss Garage korzystam ze specjalistycznych narzędzi, systemów klejowych oraz pięciu profesjonalnych lamp PDR.\n\nOdpowiednie oświetlenie pozwala obserwować deformacje powierzchni i kontrolować postęp naprawy.\n\n## Ile kosztuje usunięcie wgniecenia parkingowego?\n\nCena naprawy PDR w Gloss Garage zaczyna się od 100 zł.\n\nNie istnieje jedna cena odpowiednia dla wszystkich wgnieceń. Nawet podobne wizualnie uszkodzenia mogą wymagać różnego zakresu pracy.\n\nNa koszt wpływają:\n\n- wielkość i głębokość wgniecenia;\n- lokalizacja uszkodzenia;\n- liczba wgnieceń;\n- konstrukcja elementu;\n- rodzaj materiału;\n- dostęp do wewnętrznej strony blachy;\n- stopień skomplikowania naprawy.\n\n[Poniżej przedstawiamy przykłady rzeczywistych napraw PDR wykonanych w Gloss Garage.](@page:realizacje/)\n\n| Samochód | Czas naprawy | Koszt |\n|---|---:|---:|\n| [BMW M5 G90](@case:bmw-m5-g90-pdr-wroclaw) | 20 minut | 100 zł |\n| [Mercedes-Benz EQS](@case:mercedes-benz-eqs-pdr-wroclaw) | 30 minut | 300 zł |\n| [Audi Q8](@case:audi-q8-usuwanie-wgniecenia-maski-pdr) | 40 minut | 300 zł |\n| [Mercedes-Benz V-Class](@case:mercedes-benz-v-class-pdr-wroclaw) | 1 godzina | 300 zł |\n| [BMW X4](@case:bmw-x4-pdr-wroclaw) | 1 godzina | 400 zł |\n\nPrzykłady pokazują rzeczywiste koszty i czasy napraw PDR. Nie oznacza to, że wszystkie wymienione uszkodzenia powstały na parkingu.\n\n![BMW Serii 5 przed naprawą PDR – głębokie wgniecenie drzwi przy krawędzi elementu widoczne w świetle lampy diagnostycznej.](/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp)\n\nDokładna wycena jest ustalana indywidualnie.\n\n## Ile czasu zajmuje naprawa?\n\nNiewielkie wgniecenie może zostać usunięte w ciągu kilkudziesięciu minut.\n\nBardziej wymagające uszkodzenia mogą wymagać kilku godzin pracy, szczególnie gdy znajdują się na przetłoczeniach, w pobliżu krawędzi elementu lub w miejscach o ograniczonym dostępie.\n\nCzas naprawy zależy od rzeczywistego stanu uszkodzenia, a nie wyłącznie od modelu samochodu.\n\n## Dlaczego nie warto usuwać wgnieceń samodzielnie?\n\nW internecie można znaleźć wiele metod samodzielnego usuwania wgnieceń przy użyciu przyssawek, gorącej wody lub prostych zestawów naprawczych.\n\nNieumiejętne zastosowanie takich metod może doprowadzić do dodatkowej deformacji blachy, uszkodzenia lakieru lub utrudnienia późniejszej profesjonalnej naprawy.\n\nSzczególnie ostrożnie należy podchodzić do uszkodzeń na przetłoczeniach, elementach aluminiowych i powierzchniach wcześniej lakierowanych.\n\nPrzed rozpoczęciem samodzielnej naprawy warto skonsultować uszkodzenie ze specjalistą PDR.\n\n## Co zrobić po zauważeniu wgniecenia na parkingu?\n\nJeżeli zauważysz nowe uszkodzenie samochodu:\n\n1. Zrób zdjęcia całego uszkodzonego elementu.\n2. Wykonaj zdjęcia wgniecenia z kilku różnych kątów.\n3. Sprawdź, czy lakier nie jest pęknięty lub odpryśnięty.\n4. Jeżeli to możliwe, udokumentuj okoliczności powstania szkody.\n5. Nie próbuj samodzielnie wypychać blachy.\n6. Prześlij zdjęcia do warsztatu PDR w celu wstępnej oceny.\n\nJeżeli uszkodzenie może być przedmiotem roszczenia ubezpieczeniowego, zachowaj dokumentację i przed naprawą sprawdź wymagania ubezpieczyciela.\n\n## Jak zrobić zdjęcia wgniecenia do wyceny?\n\nDo wstępnej oceny najlepiej przesłać kilka fotografii:\n\n- zdjęcie całego elementu karoserii;\n- zdjęcie uszkodzenia z bliska;\n- zdjęcie wykonane pod kątem;\n- zdjęcie pokazujące odbicie światła na powierzchni;\n- zdjęcie z widoczną lokalizacją wgniecenia względem krawędzi elementu.\n\nW wiadomości warto podać markę i model samochodu oraz informację o ewentualnych uszkodzeniach lakieru.\n\nZdjęcia pomagają we wstępnej ocenie, jednak ostateczna możliwość naprawy i jej koszt mogą wymagać bezpośrednich oględzin.\n\n## Opinia eksperta Gloss Garage\n\nWgniecenia parkingowe często wyglądają niegroźnie, ale ich naprawa może wymagać dużej precyzji. Znaczenie ma nie tylko rozmiar uszkodzenia, lecz również jego położenie, kształt i stan lakieru.\n\nW swojej pracy dobieram technikę indywidualnie do każdego samochodu. Najważniejszym celem jest przywrócenie prawidłowego kształtu elementu przy [zachowaniu oryginalnej powłoki lakierniczej](@article:pdr-car-value), jeżeli stan uszkodzenia na to pozwala.\n\n[Serhii Zadorozhnii](@page:o-nas/) — Mistrz PDR, Gloss Garage.\n\n## Najczęściej zadawane pytania\n\n### Ile kosztuje usunięcie wgniecenia parkingowego?\n\nCeny w Gloss Garage zaczynają się od 100 zł. Dokładny koszt zależy od charakteru i lokalizacji uszkodzenia.\n\n### Czy można usunąć wgniecenie po uderzeniu drzwiami?\n\nW wielu przypadkach tak. Możliwość zastosowania PDR zależy od stanu lakieru, głębokości deformacji i konstrukcji elementu.\n\n### Czy naprawa wymaga lakierowania drzwi?\n\nJeżeli uszkodzenie kwalifikuje się do PDR, ponowne lakierowanie nie jest konieczne.\n\n### Ile trwa usuwanie niewielkiego wgniecenia?\n\nNiektóre niewielkie wgniecenia można usunąć w ciągu kilkudziesięciu minut. Bardziej skomplikowane uszkodzenia wymagają więcej czasu.\n\n### Czy można naprawić wgniecenie na przetłoczeniu?\n\nW wielu przypadkach jest to możliwe, jednak takie uszkodzenia wymagają indywidualnej oceny i odpowiedniej techniki.\n\n### Czy mogę otrzymać wycenę na podstawie zdjęć?\n\nZdjęcia pozwalają na wstępną ocenę uszkodzenia. Ostateczna wycena może wymagać bezpośrednich oględzin samochodu.\n\n### Gdzie usunąć wgniecenie parkingowe we Wrocławiu?\n\nGloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia i specjalizuje się w usuwaniu wgnieceń bez lakierowania.",
+        "cta": [
+          "Masz wgniecenie po uderzeniu drzwiami na parkingu?",
+          "Nie zawsze konieczna jest kosztowna naprawa z lakierowaniem. [Prześlij zdjęcia uszkodzenia do Gloss Garage](@page:kontakt/), aby uzyskać wstępną ocenę możliwości naprawy PDR.",
+          "Wyślij zdjęcia do wyceny"
+        ],
+        "cta_buttons": [
+          {
+            "label": "Wyślij zdjęcia do wyceny",
+            "target": "whatsapp"
+          },
+          {
+            "label": "Sprawdź cennik PDR",
+            "target": "cennik"
+          },
+          {
+            "label": "Zobacz realizacje",
+            "target": "realizacje"
+          }
+        ]
+      },
+      "ru": {
+        "slug": "udalenie-parkovochnyh-vmyatin-wroclaw",
+        "title": "Удаление парковочных вмятин без покраски во Вроцлаве | Gloss Garage",
+        "description": "Вмятина после удара дверью на парковке? Узнайте стоимость, сроки и возможности ремонта PDR без покраски. Gloss Garage, Радванице возле Вроцлава.",
+        "h1": "Удаление парковочных вмятин без покраски во Вроцлаве",
+        "card_description": "Вмятина после удара дверью на парковке? Узнайте стоимость, сроки и возможности ремонта PDR без покраски. Gloss Garage, Радванице возле Вроцлава.",
+        "date": "9 декабря 2026",
+        "alt": "Руки мастера с инструментом PDR у белой двери автомобиля",
+        "body": "**Удаление парковочных вмятин без покраски во Вроцлаве**\n\nПарковочные вмятины относятся к типичным повреждениям автомобильного кузова. Они могут возникать вследствие удара дверью соседнего автомобиля, контакта с магазинной тележкой или небольшого столкновения во время парковки.\n\nЕсли лакокрасочное покрытие не повреждено, а деформация металла позволяет применить технологию PDR, многие такие вмятины можно удалить без покраски.\n\nВ мастерской Gloss Garage в Радванице возле Вроцлава [стоимость ремонта PDR начинается от 100 злотых](@page:cennik/). Некоторые небольшие повреждения можно устранить за несколько десятков минут, тогда как более сложные требуют дополнительного времени.\n\n## Коротко о главном\n\n- Парковочные вмятины часто появляются на дверях и крыльях.\n- PDR позволяет устранять подходящие повреждения без шпаклёвки и покраски.\n- Стоимость ремонта начинается от 100 злотых.\n- Продолжительность ремонта зависит от размера, глубины и расположения повреждения.\n- Фотографии помогают предварительно оценить возможность ремонта.\n- Gloss Garage находится в Радванице возле Вроцлава.\n\n## Как появляются парковочные вмятины?\n\nНаиболее распространённые причины таких повреждений:\n\n- удар дверью соседнего автомобиля;\n- контакт с магазинной тележкой;\n- неосторожная парковка;\n- контакт с небольшим препятствием;\n- случайный удар предметом;\n- небольшое столкновение на низкой скорости.\n\nПовреждение может представлять собой небольшую точечную вмятину, продолговатую деформацию или залом поверхности металла.\n\nДаже небольшая вмятина может быть хорошо заметна на глянцевом покрытии, особенно при солнечном освещении.\n\n## Когда парковочную вмятину можно удалить методом PDR?\n\nВозможность выполнения ремонта зависит от нескольких факторов.\n\n### Состояние лакокрасочного покрытия\n\nЕсли на краске нет трещин и сколов, вероятность выполнения ремонта без покраски может быть выше.\n\n### Глубина и форма вмятины\n\nНебольшие плавные деформации часто проще устранить, чем глубокие повреждения с острыми заломами.\n\n### Расположение повреждения\n\nВмятины на рёбрах жёсткости, краях элементов и в местах конструктивных усилений могут требовать более сложного ремонта.\n\n### Доступ к повреждённому участку\n\nВ зависимости от конструкции элемента используются инструменты, воздействующие на металл с внутренней стороны, или соответствующие клеевые технологии.\n\n### Материал кузова\n\nСтальные и алюминиевые элементы требуют применения подходящих техник ремонта.\n\nОкончательное решение о возможности выполнения ремонта принимается после оценки конкретного повреждения.\n\n## Как происходит удаление парковочной вмятины?\n\nПрофессиональный ремонт PDR включает несколько этапов.\n\n1. Оценка повреждения и состояния краски.\n2. Выбор подходящей технологии ремонта.\n3. Установка специализированного освещения PDR.\n4. Постепенное восстановление правильной формы металла.\n5. Точная коррекция поверхности.\n6. Контроль конечного результата.\n\nВ Gloss Garage я использую специализированные инструменты, клеевые системы и пять профессиональных ламп PDR.\n\nПравильно установленное освещение позволяет наблюдать деформации поверхности и контролировать процесс ремонта.\n\n## Сколько стоит удаление парковочной вмятины?\n\nСтоимость ремонта PDR в Gloss Garage начинается от 100 злотых.\n\nЕдиной цены для всех вмятин не существует. Даже визуально похожие повреждения могут требовать разного объёма работы.\n\nНа стоимость влияют:\n\n- размер и глубина вмятины;\n- расположение повреждения;\n- количество вмятин;\n- конструкция элемента;\n- материал кузова;\n- доступ к внутренней стороне металла;\n- сложность ремонта.\n\n[Ниже представлены реальные примеры ремонтов PDR, выполненных в Gloss Garage.](@page:realizacje/)\n\n| Автомобиль | Время ремонта | Стоимость |\n|---|---:|---:|\n| [BMW M5 G90](@case:bmw-m5-g90-pdr-wroclaw) | 20 минут | 100 PLN |\n| [Mercedes-Benz EQS](@case:mercedes-benz-eqs-pdr-wroclaw) | 30 минут | 300 PLN |\n| [Audi Q8](@case:audi-q8-usuwanie-wgniecenia-maski-pdr) | 40 минут | 300 PLN |\n| [Mercedes-Benz V-Class](@case:mercedes-benz-v-class-pdr-wroclaw) | 1 час | 300 PLN |\n| [BMW X4](@case:bmw-x4-pdr-wroclaw) | 1 час | 400 PLN |\n\nПримеры демонстрируют фактическую стоимость и продолжительность выполненных ремонтов PDR. Это не означает, что все перечисленные повреждения возникли на парковке.\n\n![BMW 5 серии до ремонта PDR – глубокая вмятина возле края двери в отражении света диагностической лампы.](/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp)\n\nТочная стоимость определяется индивидуально.\n\n## Сколько времени занимает ремонт?\n\nНекоторые небольшие вмятины можно устранить за несколько десятков минут.\n\nБолее сложные повреждения могут требовать нескольких часов работы, особенно если они расположены на рёбрах жёсткости, возле краёв элемента или в местах с ограниченным доступом.\n\nПродолжительность ремонта зависит от фактического характера повреждения, а не только от модели автомобиля.\n\n## Почему не стоит удалять вмятины самостоятельно?\n\nВ интернете можно найти множество способов самостоятельного удаления вмятин с помощью присосок, горячей воды или простых ремонтных комплектов.\n\nНеумелое применение таких методов может привести к дополнительной деформации металла, повреждению лакокрасочного покрытия или усложнению последующего профессионального ремонта.\n\nОсобую осторожность следует проявлять при повреждениях на рёбрах жёсткости, алюминиевых элементах и ранее окрашенных поверхностях.\n\nПеред самостоятельным ремонтом рекомендуется проконсультироваться со специалистом PDR.\n\n## Что делать, если вы обнаружили вмятину после парковки?\n\nЕсли вы заметили новое повреждение автомобиля:\n\n1. Сфотографируйте весь повреждённый элемент.\n2. Сделайте фотографии вмятины с нескольких ракурсов.\n3. Проверьте наличие трещин и сколов краски.\n4. По возможности зафиксируйте обстоятельства возникновения повреждения.\n5. Не пытайтесь самостоятельно выдавливать металл.\n6. Отправьте фотографии в мастерскую PDR для предварительной оценки.\n\nЕсли повреждение может стать предметом страхового возмещения, сохраните документацию и уточните требования страховой компании до начала ремонта.\n\n## Как правильно сфотографировать вмятину для оценки стоимости?\n\nДля предварительной оценки желательно отправить несколько фотографий:\n\n- фотографию всего кузовного элемента;\n- фотографию повреждения крупным планом;\n- фотографию под углом;\n- фотографию с отражением света на поверхности;\n- фотографию, показывающую расположение вмятины относительно края элемента.\n\nВ сообщении желательно указать марку и модель автомобиля, а также наличие видимых повреждений краски.\n\nФотографии помогают предварительно оценить повреждение, однако окончательная стоимость и возможность ремонта могут потребовать непосредственного осмотра автомобиля.\n\n## Мнение эксперта Gloss Garage\n\nПарковочные вмятины часто выглядят незначительными, но их устранение может требовать высокой точности. Важен не только размер повреждения, но и его расположение, форма и состояние лакокрасочного покрытия.\n\nВ своей работе я индивидуально подбираю технологию ремонта для каждого автомобиля. Основная задача заключается в восстановлении правильной формы элемента [с сохранением оригинального лакокрасочного покрытия](@article:pdr-car-value), если состояние повреждения это позволяет.\n\n[Serhii Zadorozhnii](@page:o-nas/) — Мастер PDR, Gloss Garage.\n\n## Часто задаваемые вопросы\n\n### Сколько стоит удаление парковочной вмятины?\n\nСтоимость ремонта в Gloss Garage начинается от 100 злотых. Точная цена зависит от характера и расположения повреждения.\n\n### Можно ли удалить вмятину после удара дверью?\n\nВо многих случаях да. Возможность применения PDR зависит от состояния краски, глубины деформации и конструкции элемента.\n\n### Нужно ли красить дверь после ремонта PDR?\n\nЕсли повреждение подходит для ремонта методом PDR, повторная покраска не требуется.\n\n### Сколько времени занимает удаление небольшой вмятины?\n\nНекоторые небольшие вмятины можно удалить за несколько десятков минут. Более сложные повреждения требуют дополнительного времени.\n\n### Можно ли удалить вмятину на ребре жёсткости?\n\nВо многих случаях это возможно, однако такие повреждения требуют индивидуальной оценки и применения подходящей технологии.\n\n### Можно ли получить оценку стоимости по фотографиям?\n\nФотографии позволяют предварительно оценить повреждение. Для окончательной оценки может потребоваться непосредственный осмотр автомобиля.\n\n### Где удалить парковочную вмятину во Вроцлаве?\n\nGloss Garage находится по адресу: ul. Szkolna 55, Radwanice, рядом с Вроцлавом. Мастерская специализируется на профессиональном удалении вмятин без покраски.",
+        "cta": [
+          "Обнаружили вмятину после удара дверью на парковке?",
+          "Далеко не всегда требуется дорогостоящий ремонт с покраской. [Отправьте фотографии повреждения в Gloss Garage](@page:kontakt/) для предварительной оценки возможности ремонта методом PDR.",
+          "Отправить фотографии для оценки"
+        ],
+        "cta_buttons": [
+          {
+            "label": "Отправить фотографии для оценки",
+            "target": "whatsapp"
+          },
+          {
+            "label": "Посмотреть цены PDR",
+            "target": "cennik"
+          },
+          {
+            "label": "Посмотреть выполненные работы",
+            "target": "realizacje"
+          }
+        ]
+      }
     }
   },
   "pl": {
     "home_page_name": "Usuwanie wgnieceń bez lakierowania – PDR Wrocław",
     "hero": {
       "eyebrow": "GLOSS GARAGE · WROCŁAW",
-      "h1": ["Usuwanie wgnieceń", "bez lakierowania"],
+      "h1": [
+        "Usuwanie wgnieceń",
+        "bez lakierowania"
+      ],
       "accent": "PDR Wrocław",
       "description": "Precyzyjna naprawa karoserii z zachowaniem oryginalnego lakieru.",
       "estimate": "Wyceń naprawę",
@@ -404,7 +589,10 @@
     "home_page_name": "Удаление вмятин без покраски – PDR во Вроцлаве",
     "hero": {
       "eyebrow": "GLOSS GARAGE · WROCŁAW",
-      "h1": ["Удаление вмятин", "без покраски"],
+      "h1": [
+        "Удаление вмятин",
+        "без покраски"
+      ],
       "accent": "PDR во Вроцлаве",
       "description": "Точное восстановление кузова с сохранением оригинального лакокрасочного покрытия.",
       "estimate": "Оценить ремонт",

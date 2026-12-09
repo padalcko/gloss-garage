@@ -14,7 +14,7 @@ Firma: Gloss Garage
 
 Witryna: [https://gg-pdr.pl/](https://gg-pdr.pl/)
 
-Adres: ul. Szkolna 55, Radwanice, Polska.
+Adres: ul. Szkolna 40, Radwanice, Polska.
 
 Obszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach.
 
@@ -35,6 +35,96 @@ Języki witryny: polski (główny), rosyjski (alternatywny).
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
 
+## Opinie naszych klientów
+
+### Rafał Zalewski · Google Maps · 5/5
+
+> Super robota! Nikt w okolicy nie chciał się nawet podjąć naprawy, jak zobaczył auto, które było dosłownie ZOMBARDOWANE przez grad a fachowiec z Gloss Garage uporał się z tym bez problemu 😍 Cena bardzo atrakcyjna, jak na wrocławskie standardy a jakość usługi na najwyższym poziomie. Dziękuję za uratowanie auta, polecam i z radością wystawiam 5 gwiazdek! Życzę samych sukcesów.
+
+### Hlib Shepeliev · Google Maps · 5/5
+
+> Po prostu TOP! Serhii jest mistrzem w swoim fachu! Polecam wszystkim.
+
+Tłumaczenie
+
+### Maksym Stoliarov · Google Maps · 5/5
+
+> Serdecznie dziękuję Serhiiemu za pracę. Naprawiał moje Audi Q5. Samochód został uszkodzony przez grad. Idealne połączenie ceny i jakości pracy. Serdecznie dziękuję.
+
+Tłumaczenie
+
+### Svitlana · Google Maps · 5/5
+
+> Skorzystałam z usługi usuwania wgnieceń i jestem bardzo zadowolona 😊 Wszystko zostało wykonane bardzo starannie i profesjonalnie, z indywidualnym podejściem, aby rezultat był zgodny z oczekiwaniami…
+
+Tłumaczenie · Fragment opinii
+
+### Igor · Google Maps · 5/5
+
+> Dobry serwis! Szybko i solidnie! Indywidualne podejście!
+
+Tłumaczenie
+
+### Костя Ворон · Google Maps · 5/5
+
+> Szybko i solidnie. Polecam.
+
+Tłumaczenie
+
+### Натали Чернова · Google Maps · 5/5
+
+> Polecam👍
+
+Fragment opinii
+
+### Oleksandr · Google Maps · 5/5
+
+> Bardzo szybko usunięto dwa wgniecenia na dachu mojego samochodu, które powstały po upadku kasztanów. Wszystko odbyło się bez lakierowania i szpachlowania. Naprawa zajęła zaledwie 3 godziny, a jej koszt wyniósł 400 zł. Jestem bardzo zadowolony z efektu. Dziękuję za szybką reakcję, profesjonalizm i świetnie wykonaną pracę. Zdecydowanie polecam!
+
+## Отзывы наших клиентов
+
+### Rafał Zalewski · Google Maps · 5/5
+
+> Отличная работа! Никто поблизости не хотел браться за ремонт автомобиля, буквально разбомбленного градом, а мастер Gloss Garage справился без проблем 😍 Цена очень привлекательная по меркам Вроцлава, качество на высшем уровне. Спасибо за спасение автомобиля, рекомендую и с радостью ставлю 5 звёзд! Желаю успехов.
+
+Перевод
+
+### Hlib Shepeliev · Google Maps · 5/5
+
+> Просто ТОП! Сергей мастер, своего дела! Всем рекомендую
+
+### Maksym Stoliarov · Google Maps · 5/5
+
+> Искренне благодарю Сергея за работу. Он ремонтировал мой Audi Q5. Автомобиль был повреждён градом. Идеальное сочетание цены и качества работы. Большое спасибо.
+
+Перевод
+
+### Svitlana · Google Maps · 5/5
+
+> Воспользовалась услугой удаления вмятин и очень довольна 😊 Всё было сделано очень тщательно и профессионально, с индивидуальным подходом, чтобы результат соответствовал ожиданиям…
+
+Перевод · Фрагмент отзыва
+
+### Igor · Google Maps · 5/5
+
+> Хороший сервис ! Быстро и качественно ! Индивидуальный подход !
+
+### Костя Ворон · Google Maps · 5/5
+
+> Быстро и качественно. Рекомендую.
+
+### Натали Чернова · Google Maps · 5/5
+
+> Рекомендую 👍
+
+Фрагмент отзыва
+
+### Oleksandr · Google Maps · 5/5
+
+> Очень быстро удалили две вмятины на крыше моего автомобиля, появившиеся после падения каштанов. Всё без покраски и шпаклёвки. Ремонт занял всего 3 часа и стоил 400 злотых. Очень доволен результатом. Спасибо за оперативность, профессионализм и отличную работу. Однозначно рекомендую!
+
+Перевод
+
 ## Poznaj Gloss Garage
 
 [Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji](https://gg-pdr.pl/o-nas/) · [Markdown](https://gg-pdr.pl/o-nas/index.md)
@@ -45,7 +135,7 @@ Serhii Zadorozhnii jest specjalistą PDR, który od 2020 roku zajmuje się profe
 
 [Serhii Zadorozhnii, mistrz PDR w warsztacie Gloss Garage w Radwanicach koło Wrocławia](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
 
-### Profesjonalne narzędzia i technologie PDR
+### Profesjonalne narzędzia PDR
 
 Precyzyjna naprawa karoserii wymaga doświadczenia, cierpliwości i odpowiedniego wyposażenia. W swojej codziennej pracy korzystam z profesjonalnych narzędzi takich producentów jak Milwaukee, A1 Tools, Dentcraft oraz KECO.
 
@@ -108,7 +198,7 @@ Serhii Zadorozhnii — специалист PDR, который с 2020 года
 
 [Serhii Zadorozhnii, мастер PDR в автосервисе Gloss Garage в Радванице рядом с Вроцлавом](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
 
-### Профессиональные инструменты и технологии PDR
+### Профессиональные инструменты PDR
 
 Точное восстановление кузова требует опыта, терпения и профессионального оборудования. В своей ежедневной работе я использую инструменты таких производителей, как Milwaukee, A1 Tools, Dentcraft и KECO.
 
@@ -145,7 +235,7 @@ Serhii Zadorozhnii — специалист PDR, который с 2020 года
 
 **Где находится Gloss Garage?**
 
-Gloss Garage находится по адресу: ul. Szkolna 55, Radwanice, рядом с Вроцлавом. Мы специализируемся на профессиональном удалении вмятин без покраски методом PDR. Контактные данные, карту проезда и возможность записаться на ремонт вы найдёте на странице [Контакты](https://gg-pdr.pl/ru/kontakt/).
+Gloss Garage находится по адресу: ul. Szkolna 40, Radwanice, рядом с Вроцлавом. Мы специализируемся на профессиональном удалении вмятин без покраски методом PDR. Контактные данные, карту проезда и возможность записаться на ремонт вы найдёте на странице [Контакты](https://gg-pdr.pl/ru/kontakt/).
 
 **Сколько стоит удаление вмятины?**
 

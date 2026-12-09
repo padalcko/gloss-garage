@@ -1,5 +1,6 @@
 """Generate the new AI resources from the same data used by the public pages."""
 import json
+import re
 
 from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS
 from case_cards import ORDERED
@@ -48,7 +49,8 @@ def article_facts(article):
 
 
 def article_markdown(text, lang):
-    return article_inline(text, lang, lambda label, href: md_link(label, BASE + href))
+    rendered = article_inline(text, lang, lambda label, href: md_link(label, BASE + href))
+    return re.sub(r'\]\((/images/[^)]+)\)', lambda match: '](' + BASE + match.group(1) + ')', rendered)
 
 
 def editorial_links(article, lang):
@@ -177,7 +179,12 @@ def new_resources():
                         f'`{pdr_service_id(lang)}`\n\n{profile_link} — {AUTHOR[lang]} | Gloss Garage\n\n'
                         f'{data["date"]} ({article["published"]})')
             cta_title, cta_text, cta, *extra = data['cta']
-            closing = [f'## {cta_title}', article_markdown(cta_text, lang), md_link(cta, WHATSAPP)]
+            closing = [f'## {cta_title}', article_markdown(cta_text, lang)]
+            if data.get('cta_buttons'):
+                targets = {'whatsapp': WHATSAPP, 'realizacje': BASE + path(lang, 'realizacje/'), 'cennik': BASE + path(lang, 'cennik/')}
+                closing.extend(md_link(button['label'], targets[button['target']]) for button in data['cta_buttons'])
+            else:
+                closing.append(md_link(cta, WHATSAPP))
             if extra:
                 pricing_label, cases_label = extra
                 closing.append(md_link(pricing_label, BASE + path(lang, 'cennik/')) + ' · ' + md_link(cases_label, BASE + path(lang, 'realizacje/')))
@@ -275,7 +282,8 @@ def catalog(pages, business, company, resources):
         'schema_version': '1.0', 'updated_at': PUBLIC['updated'], 'website': BASE + '/', 'languages': list(LANGUAGES),
         'business': {'id': business['@id'], 'name': business['name'], 'legal_name': company[0],
                      'address': {key: value for key, value in business['address'].items() if key != '@type'},
-                     'geo': {key: value for key, value in business['geo'].items() if key != '@type'},
+                     **({'geo': {key: value for key, value in business['geo'].items() if key != '@type'}}
+                        if business.get('geo') else {}),
                      'logo': business['logo'],
                      'telephone': business['telephone'], 'email': business.get('email'), 'service_area': business['areaServed'],
                      'social_links': business['sameAs'], 'identifiers': {'NIP': company[1], 'REGON': company[2]},

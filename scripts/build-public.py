@@ -1,10 +1,10 @@
 """Generate the shared pricing and blog pages and the homepage editorial sections."""
 import json
 import re
-from html import escape as E
+from html import escape as E, unescape
 
 from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS, author_avatar, author_name, author_person
-from case_cards import ORDERED, case_card
+from case_cards import IMAGES, ORDERED, case_card
 from location_map import HOME_EMBED, HOME_TITLE, render_location_map
 from public_content import PUBLIC, ARTICLES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
 from shared_chrome import (
@@ -13,6 +13,32 @@ from shared_chrome import (
 )
 
 BLOG_LABEL = {'pl': 'Czytaj artykuł', 'ru': 'Читать статью'}
+REVIEWS = json.loads((ROOT / 'scripts/reviews-content.json').read_text())
+BRAND_LOGOS = (
+    ('Milwaukee', 'milwaukee-logo.svg'),
+    ('A-1 Tool', 'a1-tool-logo.svg'),
+    ('Dentcraft', 'dentcraft-logo.svg'),
+    ('KECO', 'keco-logo.svg'),
+)
+ABOUT_ICONS = {
+    'paintbrush': '<path d="m17 3 4 4L10 18l-4-4L17 3Z"/><path d="m6 14 4 4c-2.1 3.8-5.8 4.1-8 2 0-2.5 1.6-4.8 4-6Z"/>',
+    'layers': '<path d="m12 2 8 4-8 4-8-4 8-4Z"/><path d="m4 10 8 4 8-4"/><path d="m4 14 8 4 8-4"/>',
+    'shield-check': '<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/>',
+    'scan-search': '<path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="11" cy="11" r="3"/><path d="m16 16-2.2-2.2"/>',
+    'calculator': '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M8 10h.01M12 10h.01M8 14h.01M12 14h.01M8 18h.01M12 18h.01"/>',
+    'wrench': '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.1-3.1a6 6 0 0 1-7.9 7.9l-7 7a2.1 2.1 0 0 1-3-3l7-7a6 6 0 0 1 7.9-7.9l-3.1 3.1Z"/>',
+    'clipboard-check': '<rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14H4V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
+}
+REVIEWS_LABEL = {'pl': 'Opinie naszych klientów', 'ru': 'Отзывы наших клиентов'}
+REVIEWS_CTA = {
+    'pl': 'Zobacz wszystkie opinie w Google',
+    'ru': 'Все отзывы в Google',
+}
+READ_MORE = {'pl': 'Czytaj więcej', 'ru': 'Читать полностью'}
+PREVIOUS = {'pl': 'Poprzednie opinie', 'ru': 'Предыдущие отзывы'}
+NEXT = {'pl': 'Następne opinie', 'ru': 'Следующие отзывы'}
+CLOSE = {'pl': 'Zamknij', 'ru': 'Закрыть'}
+REVIEWS_URL = ('https://www.google.com/maps/place/PDR+Gloss+Garage/@51.0435085,17.1110256,17z/data=!4m8!3m7!1s0x470fdd3747204c3d:0x936f829b79a43aa3!8m2!3d51.0435085!4d17.1110256!9m1!1b1!16s%2Fg%2F11w9y2j07d')
 
 
 def photo(variants, alt, sizes, eager=False):
@@ -66,6 +92,7 @@ def write_page(lang, translations, section, title, description, heading, content
         meta += f'<meta property="article:modified_time" content="{lastmod}">\n'
     head = re.sub(r'<!-- BEGIN GENERATED SEARCH -->.*?<!-- END GENERATED SEARCH -->\n?', '', source, flags=re.S)
     fonts = get(r'<link rel="preconnect".*?</head>', head).removesuffix('</head>')
+    fonts = fonts.replace('<link rel="stylesheet" href="/styles/reviews.css">', '')
     pagefooter = footer(lang, source)
     mobile = get(r'<nav class="mobile-bottom-nav".*?</nav>', source)
     schema = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', '\\u003c')
@@ -146,12 +173,22 @@ def article_html(article, lang):
                 section_heading = text
             marker = ' id="article-faq"' if text == FAQ_TITLES[lang] else ''
             output.append(f'<h{len(level)}{marker}>{E(text)}</h{len(level)}>')
+        elif block.startswith('!['):
+            match = re.fullmatch(r'!\[(.*?)\]\((/[^\s)]+)\)', block)
+            if match:
+                alt, src = match.groups()
+                image = IMAGES.get(src.lstrip('/'))
+                dimensions = f' width="{image["width"]}" height="{image["height"]}"' if image else ''
+                output.append(f'<figure class="article-content__figure"><img class="article-content__inline-image" src="{E(src)}"{dimensions} alt="{E(alt)}" loading="lazy" decoding="async"></figure>')
+            else:
+                output.append(f'<p>{inline_html(block, lang)}</p>')
         elif block.startswith('- '):
             output.append('<ul>' + ''.join(f'<li>{inline_html(line[2:], lang)}</li>' for line in block.splitlines()) + '</ul>')
         elif block.startswith('1. '):
             output.append('<ol>' + ''.join(f'<li>{inline_html(line.split(". ", 1)[1], lang)}</li>' for line in block.splitlines()) + '</ol>')
         else:
-            output.append(f'<p>{inline_html(block, lang)}</p>')
+            bold = re.fullmatch(r'\*\*(.+?)\*\*', block, re.S)
+            output.append(f'<p><strong>{E(bold.group(1))}</strong></p>' if bold else f'<p>{inline_html(block, lang)}</p>')
     return ''.join(output)
 
 
@@ -180,6 +217,14 @@ def blog_article(lang, article):
         post['image'] = {'@type': 'ImageObject', 'url': BASE + image}
     cta_title, cta_text, cta, *extra = d['cta']
     pricing_action = cases_link = ''
+    if d.get('cta_buttons'):
+        buttons = []
+        for index, button in enumerate(d['cta_buttons']):
+            target = button['target']
+            href = WHATSAPP if target == 'whatsapp' else path(lang, target + '/')
+            buttons.append(action(href, button['label'], 'red' if index == 0 else 'outline'))
+        pricing_action = ''.join(buttons)
+        extra = []
     if extra:
         pricing, cases = extra
         pricing_action = action(path(lang,"cennik/"), pricing,"outline")
@@ -201,6 +246,22 @@ def paragraphs(texts):
 def about_cards(items, icons=()):
     return ''.join(f'<article class="card">{f"""<i class="fas fa-{icons[i]}" aria-hidden="true"></i>""" if icons else ""}'
                    f'<h3>{E(title)}</h3>{paragraphs(texts)}</article>' for i, (title, *texts) in enumerate(items))
+
+
+def about_detail_cards(items, kind):
+    icons = ('paintbrush', 'layers', 'shield-check') if kind == 'principles' else ('scan-search', 'calculator', 'wrench', 'clipboard-check')
+    cards = []
+    for index, (title, text) in enumerate(items):
+        icon = f'<svg class="about-page__line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{ABOUT_ICONS[icons[index]]}</svg>'
+        if kind == 'process':
+            title = re.sub(r'^\d{2}\.\s*', '', title)
+            top = f'<div class="about-page__step-top">{icon}<span class="about-page__step-number">{index + 1:02}</span></div>'
+            card_class = 'about-page__process-card'
+        else:
+            top = icon
+            card_class = 'about-page__principle-card'
+        cards.append(f'<article class="card {card_class}">{top}<h3>{E(title)}</h3><p>{E(text)}</p></article>')
+    return ''.join(cards)
 
 
 def about_section(title, body):
@@ -228,7 +289,7 @@ def about_page(lang, articles):
     blog_url = path(lang, 'blog/')
     byline = f'<p class="about-page__name"><strong>{AUTHOR["name"]}</strong><br>{AUTHOR[lang]} | Gloss Garage</p>'
     picture = photo(PROFILE['images'], data['alt'], '(min-width: 981px) min(45vw, 525px), 100vw', eager=True)
-    stats = ''.join(f'<div><dt>{E(label)}</dt><dd>{E(value)}</dd></div>' for value, label in hero['facts'])
+    stats = ''.join(f'<div class="about-page__fact"><dd>{E(value)}</dd><dt>{E(label)}</dt></div>' for value, label in hero['facts'])
     content = (f'<section class="section about-page__intro"><div class="container"><div class="about-page__hero">'
                f'<div class="about-page__heading"><p class="section__label">{E(hero["eyebrow"])}</p><h1>{E(hero["h1"])}</h1></div>'
                f'<div class="about-page__portrait">{picture}</div><div class="about-page__bio">{byline}{paragraphs(hero["intro"])}'
@@ -237,7 +298,7 @@ def about_page(lang, articles):
     approach = data['approach']
     content += about_section(approach['title'], f'<div class="about-page__copy">{paragraphs(approach["paragraphs"])}</div>')
     equipment = data['equipment']
-    brands = ''.join(f'<li class="card">{E(brand)}</li>' for brand in PROFILE['brands'])
+    brands = ''.join(f'<li class="card about-page__brand"><img src="/images/tool-brands/{filename}" width="160" height="48" alt="{E(name)}" loading="lazy" decoding="async"></li>' for name, filename in BRAND_LOGOS)
     equipment_body = (f'<div class="about-page__copy">{paragraphs(equipment["intro"])}</div>'
                       f'<div class="about-page__grid">{about_cards(equipment["features"], ("wrench", "grip", "lightbulb", "hammer"))}</div>'
                       f'<div class="about-page__copy"><h3>{E(equipment["brands_title"])}</h3></div>'
@@ -246,7 +307,7 @@ def about_page(lang, articles):
     content += about_section(equipment['title'], equipment_body)
     for key in ('principles', 'process'):
         section = data[key]
-        content += about_section(section['title'], f'<div class="about-page__grid about-page__grid--{key}">{about_cards(section["items"])}</div>')
+        content += about_section(section['title'], f'<div class="about-page__grid about-page__grid--{key}">{about_detail_cards(section["items"], key)}</div>')
     cases = ''.join(case_card(slug, row, lang, compact=True) for slug, row in [item for item in ORDERED if item[1].get('publicationDate')][:4])
     latest = ''.join(article_card(article, lang, 'h3') for article in [item for item in articles if item.get('author', AUTHOR['name']) == AUTHOR['name']][:3])
     for key, route, cards, grid in (('cases', case_url, cases, 'case-cards home-list__grid'), ('blog', blog_url, latest, 'home-list__grid about-page__blog')):
@@ -302,6 +363,37 @@ def homepage(lang, articles):
                 f'<div class="home-list__grid home-list__grid--centered">{cards}</div>{section_cta(path(lang,"blog/"), link)}</div></section>')
     source = re.sub(r'<section class="section home-list" id="latest-blog">.*?</section>\s*', '', source, flags=re.S)
     source = source.replace('<section class="section pdr-faq" id="faq"', featured + '\n      <section class="section pdr-faq" id="faq"', 1)
+    source = re.sub(r'<section class="section gg-reviews" id="reviews".*?</section>\s*', '', source, flags=re.S)
+    review_cards = ''
+    for raw_card in REVIEWS[lang]:
+        quote = re.search(r'<blockquote>(.*?)</blockquote>', raw_card, re.S)
+        plain_quote = unescape(re.sub(r'<[^>]+>', '', quote.group(1))) if quote else ''
+        if len(plain_quote) > 210:
+            name = re.search(r'<strong>(.*?)</strong>', raw_card, re.S)
+            label = f'{READ_MORE[lang]}: {unescape(name.group(1))}' if name else READ_MORE[lang]
+            button = (f'<button class="gg-review-more" type="button" data-review-more '
+                      f'aria-haspopup="dialog" aria-controls="review-dialog" aria-label="{E(label)}">{READ_MORE[lang]}</button>')
+            raw_card = raw_card.replace('</article>', button + '</article>')
+        review_cards += raw_card
+    review_label = REVIEWS_LABEL[lang]
+    review_cards = (f'<section class="section gg-reviews" id="reviews" aria-labelledby="reviews-title"><div class="container">'
+                    f'<div class="section__head"><h2 id="reviews-title">{review_label}</h2></div>'
+                    f'<div class="gg-reviews-carousel"><button class="gg-reviews-arrow gg-reviews-arrow--prev" type="button" data-review-prev aria-label="{PREVIOUS[lang]}" disabled>‹</button>'
+                    f'<div class="gg-reviews-track" tabindex="0" aria-label="{review_label}">{review_cards}</div>'
+                    f'<button class="gg-reviews-arrow gg-reviews-arrow--next" type="button" data-review-next aria-label="{NEXT[lang]}">›</button></div>'
+                    f'<div class="gg-reviews-indicators" data-review-indicators role="group" aria-label="{review_label}"></div>'
+                    f'<dialog class="gg-review-dialog" id="review-dialog" aria-labelledby="review-dialog-title"><div class="gg-review-dialog__head"><h3 id="review-dialog-title"></h3>'
+                    f'<button class="gg-review-dialog__close" type="button" data-review-close aria-label="{CLOSE[lang]}">×</button></div><blockquote id="review-dialog-text"></blockquote></dialog>'
+                    f'<div class="home-list__cta"><a class="btn btn--red gg-reviews-google" href="{REVIEWS_URL}" target="_blank" rel="noopener noreferrer">{REVIEWS_CTA[lang]}</a></div>'
+                    f'</div></section>')
+    case_end = re.search(r'<section class="section home-list" id="latest-cases">.*?</section>', source, re.S)
+    if not case_end:
+        raise ValueError(f'Missing latest cases section in {lang} homepage')
+    source = source[:case_end.end()] + '\n      ' + review_cards + source[case_end.end():]
+    if '/styles/reviews.css' not in source:
+        source = source.replace('</head>', '<link rel="stylesheet" href="/styles/reviews.css">\n</head>', 1)
+    if '/js/reviews.js' not in source:
+        source = source.replace('</body>', '<script src="/js/reviews.js" defer></script>\n</body>', 1)
     source = re.sub(r'(<section class="map"[^>]*>).*?(</section>)',
                     lambda m: m[1] + '\n        ' + render_location_map(lang, HOME_EMBED, HOME_TITLE[lang], show_directions=True) + '\n      ' + m[2],
                     source, count=1, flags=re.S)

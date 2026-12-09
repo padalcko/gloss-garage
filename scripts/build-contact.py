@@ -1,7 +1,7 @@
 """Generate contact pages using the current localized home page components."""
 from pathlib import Path
 import re, json, html
-from location_map import CONTACT_EMBED, DIRECTIONS_URL, render_location_map
+from location_map import ADDRESS, CONTACT_EMBED, DIRECTIONS_URL, render_location_map
 from shared_chrome import ROOT, BASE, ANALYTICS, NAVIGATION, chrome, footer
 copy={
 'pl': dict(title='Kontakt | Gloss Garage – PDR Wrocław', desc='Skontaktuj się z Gloss Garage we Wrocławiu. Usuwanie wgnieceń bez lakierowania metodą PDR. Sprawdź adres serwisu, telefon i wyślij zdjęcia uszkodzenia.', h1='Kontakt', home='Strona główna', crumb='Ścieżka nawigacji', brand='Gloss Garage – PDR Wrocław', intro=['Masz wgniecenie na karoserii samochodu? Skontaktuj się z Gloss Garage we Wrocławiu. Specjalizujemy się w usuwaniu wgnieceń bez lakierowania metodą PDR, naprawie uszkodzeń parkingowych oraz wgnieceń powstałych w wyniku gradobicia.','Prześlij nam zdjęcia uszkodzenia lub odwiedź nasz serwis. Pomożemy ocenić możliwości naprawy i ustalić dalsze szczegóły.'], details='Dane kontaktowe', address='Adres serwisu', phone='Telefon', map='Jak do nas trafić?', maptext='Odwiedź Gloss Garage we Wrocławiu. Skorzystaj z poniższej mapy, aby sprawdzić lokalizację naszego serwisu i wyznaczyć trasę dojazdu.', map_title='Mapa dojazdu do Gloss Garage w Radwanicach', route='Wyznacz trasę', contact='Skontaktuj się z nami', formtext=['Chcesz poznać możliwości naprawy wgniecenia bez lakierowania? Skorzystaj z formularza kontaktowego lub prześlij zdjęcia uszkodzenia przez WhatsApp.','Skontaktujemy się z Tobą, aby omówić szczegóły naprawy.']),
@@ -31,7 +31,7 @@ for lang,c in copy.items():
  body=f'''<nav class="container case-breadcrumbs" aria-label="{c['crumb']}"><ol><li><a href="{home}">{c['home']}</a></li><li aria-current="page">{c['h1']}</li></ol></nav>
  <section class="contact-intro"><div class="container"><h1>{c['h1']}</h1><p class="contact-intro__brand"><strong>{c['brand']}</strong></p>{ps(c['intro'])}</div></section>
  <section class="contact-section"><div class="container"><div class="contact-cards">
- <article class="contact-card">{pin}<div><h3>{c['address']}</h3><p>ul. Szkolna 55<br>55-010 Radwanice, Polska</p></div></article>
+ <article class="contact-card">{pin}<div><h3>{c['address']}</h3><p>{html.escape(ADDRESS)}</p></div></article>
  <article class="contact-card">{phone}<div><h3>{c['phone']}</h3><a href="tel:+48884012737">+48 884 012 737</a></div></article>
  <article class="contact-card">{message}<div><h3>WhatsApp</h3><a href="https://wa.me/380667835184" target="_blank" rel="noopener noreferrer">+380 66 783 51 84</a><p>{c['photo']}</p></div></article></div>
  </div></section>
