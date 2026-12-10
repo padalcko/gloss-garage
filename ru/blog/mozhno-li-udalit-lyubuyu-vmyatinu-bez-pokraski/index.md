@@ -32,7 +32,7 @@
 
 Типичные области применения технологии:
 
-- Парковочные вмятины.
+- [Парковочные вмятины](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/).
 - Повреждения от удара дверью.
 - [Вмятины после града](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/).
 - Неглубокие деформации капота и крыши.

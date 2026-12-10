@@ -140,6 +140,8 @@ Jeżeli lakier pozostaje w dobrym stanie, naprawa PDR może poprawić wygląd sa
 
 Nie oznacza to gwarantowanego wzrostu wartości pojazdu. Pozwala jednak usunąć widoczne uszkodzenie, zachowując istniejącą powłokę lakierniczą, jeśli jest to technicznie możliwe.
 
+Sposób oceny zależy również od rodzaju szkody: zobacz, jak oceniamy [wgniecenia parkingowe](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) oraz [uszkodzenia po gradobiciu](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/).
+
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje usunięcie małego wgniecenia we Wrocławiu?

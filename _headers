@@ -203,6 +203,30 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
 
+/blog/ile-trwa-usuwanie-wgniecen-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/>; rel="canonical"
+
+/ru/blog/skolko-vremeni-zanimaet-remont-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/>; rel="canonical"
+
+/blog/jak-zrobic-zdjecia-do-wyceny-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/>; rel="canonical"
+
+/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/>; rel="canonical"
+
 /blog/pdr-a-wartosc-samochodu/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff

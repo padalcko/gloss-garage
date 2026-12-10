@@ -176,7 +176,7 @@ def new_resources():
             cover = f'![{data["alt"]}]({BASE}{article["images"][-1]["file"]})' if article.get('images') else ''
             profile_link = md_link(AUTHOR['name'], BASE + PROFILE_PATHS[lang])
             metadata = (f'{md_link("HTML", canonical)}\n\n`{canonical}#article` · `{AUTHOR_ID}` · `{BUSINESS_ID}` · '
-                        f'`{pdr_service_id(lang)}`\n\n{profile_link} — {AUTHOR[lang]} | Gloss Garage\n\n'
+                        f'`{pdr_service_id(lang)}`\n\n{profile_link} — {data.get("author_role", AUTHOR[lang])} | Gloss Garage\n\n'
                         f'{data["date"]} ({article["published"]})')
             cta_title, cta_text, cta, *extra = data['cta']
             closing = [f'## {cta_title}', article_markdown(cta_text, lang)]

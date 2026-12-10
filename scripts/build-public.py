@@ -229,7 +229,7 @@ def blog_article(lang, article):
         pricing, cases = extra
         pricing_action = action(path(lang,"cennik/"), pricing,"outline")
         cases_link = f'<p class="article-related"><a href="{path(lang,"realizacje/")}">{E(cases)}</a></p>'
-    byline = (f'<div class="article-byline author-profile">{author_avatar(lang)}<p><strong>{author_name(lang)}</strong><br>{AUTHOR[lang]} | Gloss Garage<br>'
+    byline = (f'<div class="article-byline author-profile">{author_avatar(lang)}<p><strong>{author_name(lang)}</strong><br>{E(d.get("author_role", AUTHOR[lang]))} | Gloss Garage<br>'
               f'<time datetime="{article["published"]}">{d["date"]}</time></p></div>')
     content = (f'<section class="section"><div class="container case-heading"><h1>{E(d["h1"])}</h1>{byline}</div></section>'
                f'<article class="container article-content">{cover}{article_html(article, lang)}</article>'

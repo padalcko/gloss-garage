@@ -291,31 +291,59 @@
   <!-- PRICING AND BLOG START -->
   <url>
     <loc>https://gg-pdr.pl/cennik/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/cennik/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/cennik/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/cennik/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/cennik/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/cennik/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/cennik/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/cennik/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/</loc>
@@ -333,42 +361,42 @@
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
@@ -389,14 +417,14 @@
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />

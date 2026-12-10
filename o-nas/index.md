@@ -132,12 +132,12 @@ Chcę, aby właściciele samochodów wiedzieli, na czym polega technologia PDR, 
 
 Na blogu Gloss Garage wyjaśniam możliwości i ograniczenia usuwania wgnieceń bez lakierowania, porównuję technologie naprawy oraz przedstawiam praktyczne informacje dotyczące pielęgnacji i napraw karoserii.
 
+- [Ile trwa usuwanie wgnieceń metodą PDR?](https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
+  Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 godzin oraz czynniki wpływające na czas usuwania wgnieceń.
+- [Jak zrobić zdjęcia do wyceny naprawy PDR?](https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
+  Jak sfotografować wgniecenie, aby uzyskać wstępną wycenę PDR? Praktyczna instrukcja przygotowania zdjęć uszkodzonego samochodu.
 - [Czy naprawa PDR wpływa na wartość rynkową samochodu?](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/) · 9 grudnia 2026 · Serhii Zadorozhnii
   Sprawdź, jak usuwanie wgnieceń bez lakierowania wpływa na wartość samochodu, zachowanie fabrycznego lakieru i sprzedaż auta. Ekspert PDR z Wrocławia.
-- [Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · 9 grudnia 2026 · Serhii Zadorozhnii
-  Wgniecenie po uderzeniu drzwiami na parkingu? Sprawdź, kiedy możliwa jest naprawa PDR, ile kosztuje i jak długo trwa. Gloss Garage, Radwanice koło Wrocławia.
-- [Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · 8 grudnia 2026 · Serhii Zadorozhnii
-  Jak wygląda naprawa samochodu po gradzie? Omawiamy wycenę, technologię PDR i najważniejsze informacje dla właścicieli pojazdów.
 
 [Przejdź do bloga](https://gg-pdr.pl/blog/)
 

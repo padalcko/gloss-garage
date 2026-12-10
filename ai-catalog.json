@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "website": "https://gg-pdr.pl/",
   "languages": [
     "pl",
@@ -110,9 +110,19 @@
       "title": "Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?"
     },
     {
+      "url": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/",
+      "language": "pl",
+      "title": "Ile trwa usuwanie wgnieceń metodą PDR?"
+    },
+    {
       "url": "https://gg-pdr.pl/blog/",
       "language": "pl",
       "title": "Blog Gloss Garage – poradnik PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/",
+      "language": "pl",
+      "title": "Jak zrobić zdjęcia do wyceny naprawy PDR?"
     },
     {
       "url": "https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/",
@@ -127,12 +137,12 @@
     {
       "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/",
       "language": "pl",
-      "title": "Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu"
+      "title": "Wgniecenie parkingowe – jak usunąć je bez lakierowania?"
     },
     {
       "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/",
       "language": "pl",
-      "title": "Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?"
+      "title": "Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?"
     },
     {
       "url": "https://gg-pdr.pl/cennik/",
@@ -239,6 +249,11 @@
       "title": "Блог Gloss Garage – всё о ремонте PDR"
     },
     {
+      "url": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/",
+      "language": "ru",
+      "title": "Как правильно сделать фотографии для оценки стоимости ремонта PDR?"
+    },
+    {
       "url": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/",
       "language": "ru",
       "title": "Можно ли удалить любую вмятину без покраски?"
@@ -259,14 +274,19 @@
       "title": "Сколько стоит удаление вмятин PDR во Вроцлаве?"
     },
     {
+      "url": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/",
+      "language": "ru",
+      "title": "Сколько времени занимает удаление вмятин методом PDR?"
+    },
+    {
       "url": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/",
       "language": "ru",
-      "title": "Удаление парковочных вмятин без покраски во Вроцлаве"
+      "title": "Парковочная вмятина: как устранить её без покраски?"
     },
     {
       "url": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/",
       "language": "ru",
-      "title": "Удаление вмятин после града: что необходимо знать?"
+      "title": "Удаление вмятин после града: когда стоит выбрать PDR?"
     },
     {
       "url": "https://gg-pdr.pl/ru/cennik/",
@@ -1463,20 +1483,102 @@
   ],
   "articles": [
     {
+      "id": "pdr-repair-duration",
+      "title_pl": "Ile trwa usuwanie wgnieceń metodą PDR?",
+      "title_ru": "Сколько времени занимает удаление вмятин методом PDR?",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/#article",
+        "ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/#article"
+      },
+      "summary_pl": "Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 godzin oraz czynniki wpływające na czas usuwania wgnieceń.",
+      "summary_ru": "Сколько времени занимает удаление вмятин без покраски? Реальные примеры ремонта от 20 минут до 8 часов в Gloss Garage под Вроцлавом.",
+      "url_pl": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-10",
+      "date_modified": "2026-12-10",
+      "topic": "PDR repair duration",
+      "key_facts": {
+        "pdr_price_from": 100,
+        "currency": "PLN",
+        "documented_repair_price_range": [
+          100,
+          1200
+        ],
+        "documented_repair_duration_minutes": [
+          20,
+          480
+        ],
+        "examples_are_individual_completed_repairs": true,
+        "final_quote_depends_on_damage_and_required_work": true,
+        "pdr_may_preserve_paint_when_damage_is_suitable": true
+      },
+      "related_realization_ids": [
+        "bmw-m5-g90-pdr-wroclaw",
+        "mercedes-benz-eqs-pdr-wroclaw",
+        "audi-q8-usuwanie-wgniecenia-maski-pdr",
+        "mercedes-benz-v-class-pdr-wroclaw",
+        "bmw-x4-pdr-wroclaw",
+        "volvo-v40-pdr",
+        "volvo-xc90-pdr-wroclaw",
+        "mazda-cx5-pdr-wroclaw",
+        "bmw-5-series-pdr-wroclaw"
+      ],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/index.md"
+      }
+    },
+    {
+      "id": "pdr-photo-estimate",
+      "title_pl": "Jak zrobić zdjęcia do wyceny naprawy PDR?",
+      "title_ru": "Как правильно сделать фотографии для оценки стоимости ремонта PDR?",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/#article",
+        "ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/#article"
+      },
+      "summary_pl": "Jak sfotografować wgniecenie, aby uzyskać wstępną wycenę PDR? Praktyczna instrukcja przygotowania zdjęć uszkodzonego samochodu.",
+      "summary_ru": "Как правильно сфотографировать вмятину для предварительной оценки стоимости PDR? Практическая инструкция от Gloss Garage.",
+      "url_pl": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-10",
+      "date_modified": "2026-12-10",
+      "topic": "Photographs for preliminary PDR assessment",
+      "key_facts": {
+        "statements": [
+          "Three or four clear photographs from different angles help with preliminary assessment.",
+          "Photos should show the entire affected panel, a close-up and reflections at an angle.",
+          "Photographic assessment does not guarantee a final price; an inspection may be necessary."
+        ]
+      },
+      "related_realization_ids": [],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/index.md"
+      }
+    },
+    {
       "id": "hail-damage-pdr",
-      "title_pl": "Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?",
-      "title_ru": "Удаление вмятин после града: что необходимо знать?",
+      "title_pl": "Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?",
+      "title_ru": "Удаление вмятин после града: когда стоит выбрать PDR?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/#article",
         "ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/#article"
       },
-      "summary_pl": "Samochód uszkodzony przez grad? Dowiedz się, jak wygląda naprawa PDR, od czego zależy koszt i kiedy można uniknąć lakierowania.",
-      "summary_ru": "Ремонт автомобиля после града без покраски. Особенности технологии PDR, оценка стоимости, сроки и страхование AC во Вроцлаве.",
+      "summary_pl": "Dowiedz się, kiedy można naprawić samochód po gradobiciu bez lakierowania, jak wygląda wycena PDR i od czego zależy koszt naprawy.",
+      "summary_ru": "Когда возможен ремонт автомобиля после града без покраски? Особенности диагностики, оценки стоимости и технологии PDR во Вроцлаве.",
       "url_pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
-      "date_modified": "2026-12-08",
+      "date_modified": "2026-12-10",
       "topic": "Paintless repair of hail damage",
       "key_facts": {
         "statements": [
@@ -1511,7 +1613,7 @@
       "url_ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
-      "date_modified": "2026-12-08",
+      "date_modified": "2026-12-10",
       "topic": "PDR eligibility and limitations",
       "key_facts": {
         "statements": [
@@ -1591,7 +1693,7 @@
       "url_ru": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
-      "date_modified": "2026-12-08",
+      "date_modified": "2026-12-10",
       "topic": "Paintless Dent Repair pricing",
       "key_facts": {
         "pdr_price_from": 100,
@@ -1675,30 +1777,30 @@
     },
     {
       "id": "parking-dent-pdr",
-      "title_pl": "Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu",
-      "title_ru": "Удаление парковочных вмятин без покраски во Вроцлаве",
+      "title_pl": "Wgniecenie parkingowe – jak usunąć je bez lakierowania?",
+      "title_ru": "Парковочная вмятина: как устранить её без покраски?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/#article",
         "ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/#article"
       },
-      "summary_pl": "Wgniecenie po uderzeniu drzwiami na parkingu? Sprawdź, kiedy możliwa jest naprawa PDR, ile kosztuje i jak długo trwa. Gloss Garage, Radwanice koło Wrocławia.",
-      "summary_ru": "Вмятина после удара дверью на парковке? Узнайте стоимость, сроки и возможности ремонта PDR без покраски. Gloss Garage, Радванице возле Вроцлава.",
+      "summary_pl": "Wgniecenie parkingowe? Sprawdź możliwości naprawy bez lakierowania, rzeczywiste ceny PDR i sposób uzyskania wyceny w Gloss Garage pod Wrocławiem.",
+      "summary_ru": "Парковочная вмятина? Узнайте, когда возможен ремонт без покраски, сколько стоит PDR и как получить оценку в Gloss Garage под Вроцлавом.",
       "url_pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-09",
-      "date_modified": "2026-12-09",
+      "date_modified": "2026-12-10",
       "topic": "Parking dent removal with PDR",
       "key_facts": {
         "pdr_price_from": 100,
         "currency": "PLN",
         "documented_repair_price_range": [
           100,
-          400
+          600
         ],
         "documented_repair_duration_minutes": [
           20,
-          60
+          240
         ],
         "examples_are_individual_completed_repairs": true,
         "final_quote_depends_on_damage_and_required_work": true,
@@ -1706,10 +1808,10 @@
       },
       "related_realization_ids": [
         "bmw-m5-g90-pdr-wroclaw",
-        "mercedes-benz-eqs-pdr-wroclaw",
         "audi-q8-usuwanie-wgniecenia-maski-pdr",
-        "mercedes-benz-v-class-pdr-wroclaw",
-        "bmw-x4-pdr-wroclaw"
+        "mercedes-benz-eqs-pdr-wroclaw",
+        "bmw-x4-pdr-wroclaw",
+        "mazda-cx5-pdr-wroclaw"
       ],
       "related_service_ids": [
         "pdr"
@@ -1775,6 +1877,8 @@
         "bmw-5-series-pdr-wroclaw"
       ],
       "related_article_ids": [
+        "pdr-repair-duration",
+        "pdr-photo-estimate",
         "hail-damage-pdr",
         "pdr-limitations",
         "pdr-vs-painting",
@@ -1961,6 +2065,26 @@
       "canonical_source": "https://gg-pdr.pl/cennik/"
     },
     {
+      "title": "Ile trwa usuwanie wgnieceń metodą PDR?",
+      "url": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/"
+    },
+    {
+      "title": "Сколько времени занимает удаление вмятин методом PDR?",
+      "url": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/"
+    },
+    {
+      "title": "Jak zrobić zdjęcia do wyceny naprawy PDR?",
+      "url": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/"
+    },
+    {
+      "title": "Как правильно сделать фотографии для оценки стоимости ремонта PDR?",
+      "url": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/"
+    },
+    {
       "title": "Czy naprawa PDR wpływa na wartość rynkową samochodu?",
       "url": "https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/index.md",
       "canonical_source": "https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/"
@@ -1971,22 +2095,22 @@
       "canonical_source": "https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/"
     },
     {
-      "title": "Usuwanie wgnieceń parkingowych bez lakierowania we Wrocławiu",
+      "title": "Wgniecenie parkingowe – jak usunąć je bez lakierowania?",
       "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/"
     },
     {
-      "title": "Удаление парковочных вмятин без покраски во Вроцлаве",
+      "title": "Парковочная вмятина: как устранить её без покраски?",
       "url": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/"
     },
     {
-      "title": "Usuwanie wgnieceń po gradobiciu – co warto wiedzieć?",
+      "title": "Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?",
       "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/"
     },
     {
-      "title": "Удаление вмятин после града: что необходимо знать?",
+      "title": "Удаление вмятин после града: когда стоит выбрать PDR?",
       "url": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/"
     },

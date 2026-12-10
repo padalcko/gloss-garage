@@ -32,7 +32,7 @@ W przypadku PDR nie chodzi wyłącznie o wypchnięcie blachy. Konieczne jest pre
 
 Do typowych zastosowań technologii należą:
 
-- Wgniecenia parkingowe.
+- [Wgniecenia parkingowe](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/).
 - Uszkodzenia po uderzeniu drzwiami.
 - [Wgniecenia po gradobiciu](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/).
 - Płytkie deformacje maski i dachu.
