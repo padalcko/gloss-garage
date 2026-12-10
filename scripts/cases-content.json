@@ -918,5 +918,105 @@
         ]
       ]
     }
+  },
+  "mercedes-glb-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "repairAddress": "Szkolna 40, Radwanice",
+    "damageLocation": {
+      "pl": "boczna część dachu przy relingu i górnej krawędzi drzwi",
+      "ru": "боковая часть крыши возле рейлинга и верхней кромки двери"
+    },
+    "repairDurationMinutes": 120,
+    "repairCostPLN": 800,
+    "publicationDate": "2026-12-10",
+    "author": "Serhii Zadorozhnii",
+    "car": "Mercedes-Benz GLB",
+    "cover": 2,
+    "article": true,
+    "location": "Radwanice",
+    "country": "PL",
+    "damageCount": 1,
+    "complexity": "high",
+    "damage": "dent near roof rail",
+    "result": "paintless dent removal",
+    "related": [
+      "mercedes-benz-eqs-pdr-wroclaw"
+    ],
+    "pl": {
+      "title": "Mercedes GLB – usuwanie wgniecenia przy relingu | PDR Wrocław",
+      "description": "Usuwanie trudnego wgniecenia przy relingu dachowym Mercedes GLB metodą PDR. Czas naprawy 2 godziny, koszt 800 zł. Gloss Garage Wrocław.",
+      "h1": "Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR",
+      "lead": "W serwisie Gloss Garage w okolicach Wrocławia wykonaliśmy skomplikowaną naprawę PDR samochodu Mercedes-Benz GLB. Usunięcie jednego wgniecenia znajdującego się w bocznej części dachu, bezpośrednio przy relingu dachowym, zajęło 2 godziny i kosztowało 800 zł. Naprawę wykonano bez konieczności lakierowania elementu.",
+      "sections": [
+        [
+          "Charakterystyka uszkodzenia",
+          "Wgniecenie znajdowało się w wyjątkowo wymagającym miejscu – pomiędzy relingiem dachowym a górną krawędzią drzwi.\n\nPomimo stosunkowo niewielkich rozmiarów uszkodzenia jego lokalizacja oraz geometria odkształcenia znacznie utrudniały przeprowadzenie naprawy.\n\nBoczna część dachu należy do obszarów, w których możliwości dostępu do odkształconego elementu są często ograniczone. Przywrócenie pierwotnego kształtu powierzchni wymaga w takich przypadkach szczególnej precyzji i doświadczenia specjalisty PDR."
+        ],
+        [
+          "Dlaczego usunięcie jednego wgniecenia kosztowało 800 zł?",
+          "Cena naprawy PDR nie zależy wyłącznie od wielkości wgniecenia ani liczby uszkodzeń. Bardzo istotne znaczenie mają lokalizacja deformacji, geometria elementu oraz możliwość dostępu do uszkodzonej powierzchni.\n\nW przypadku Mercedes-Benz GLB na koszt naprawy wpłynęły:\n\n- wyjątkowo trudna lokalizacja wgniecenia przy relingu dachowym;\n- ograniczone możliwości dostępu do uszkodzonego obszaru;\n- złożona geometria odkształcenia;\n- konieczność wykonania dużej ilości precyzyjnej pracy w obrębie jednego uszkodzenia;\n- czas potrzebny na stopniowe przywrócenie prawidłowego kształtu powierzchni.\n\nW praktyce usunięcie jednego niewielkiego wgniecenia w trudno dostępnym miejscu może wymagać więcej pracy niż naprawa kilku większych uszkodzeń na łatwo dostępnej powierzchni drzwi lub maski.\n\nW tym przypadku specjalista PDR poświęcił dwie godziny na precyzyjną pracę nad jednym uszkodzeniem.\n\nWięcej informacji o czynnikach wpływających na koszt usuwania wgnieceń znajdziesz w naszym [poradniku dotyczącym wyceny napraw PDR](@article:pdr-price-factors)."
+        ],
+        [
+          "Efekt naprawy",
+          "Dzięki zastosowaniu technologii PDR oraz specjalistycznego oświetlenia kontrolnego przywrócono prawidłową geometrię powierzchni bez konieczności lakierowania elementu.\n\nDokumentacja fotograficzna przed i po naprawie pozwala ocenić rzeczywisty efekt wykonanej pracy."
+        ],
+        [
+          "Parametry realizacji",
+          "- Samochód: Mercedes-Benz GLB.\n- Uszkodzenie: wgniecenie przy relingu dachowym.\n- Liczba wgnieceń: 1.\n- Technologia: PDR.\n- Czas naprawy: 2 godziny.\n- Koszt naprawy: 800 zł.\n- Stopień trudności: wysoki.\n- Rezultat: usunięcie wgniecenia bez lakierowania.\n\nPodana cena dotyczy konkretnej realizacji. Koszt każdej naprawy PDR ustalany jest indywidualnie, z uwzględnieniem charakteru uszkodzenia, jego lokalizacji oraz przewidywanego czasu pracy."
+        ],
+        [
+          "Usuwanie trudnych wgnieceń bez lakierowania – Wrocław i okolice",
+          "Masz wgniecenie na dachu, przy relingu, na słupku lub w innym trudno dostępnym miejscu?\n\nSkontaktuj się z Gloss Garage i prześlij zdjęcia uszkodzenia. Ocenimy możliwość wykonania naprawy metodą PDR oraz przygotujemy indywidualną wycenę.\n\nGloss Garage – profesjonalne usuwanie wgnieceń bez lakierowania we Wrocławiu i okolicach.\n\nMiejsce naprawy: Gloss Garage, Szkolna 40, Radwanice. Sprawdź [cennik](@page:cennik/), poznaj [usługi PDR](@page:#pdr), zobacz [pozostałe realizacje](@page:realizacje/) lub [skontaktuj się z nami](@page:kontakt/)."
+        ]
+      ],
+      "alts": [
+        "Wgniecenie przy relingu dachowym Mercedes-Benz GLB przed naprawą PDR.",
+        "Mercedes-Benz GLB po usunięciu wgniecenia przy relingu dachowym bez lakierowania."
+      ],
+      "captions": [
+        "PRZED",
+        "PO"
+      ],
+      "damage": "Trudne wgniecenie przy relingu dachowym",
+      "duration": "2 godziny"
+    },
+    "ru": {
+      "title": "Mercedes GLB – удаление вмятины на крыше | PDR Вроцлав",
+      "description": "Удаление сложной вмятины возле рейлинга крыши Mercedes GLB без покраски. Время ремонта 2 часа, стоимость 800 zł. Gloss Garage Вроцлав.",
+      "h1": "Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR",
+      "lead": "В сервисе Gloss Garage недалеко от Вроцлава выполнен сложный кузовной ремонт автомобиля Mercedes-Benz GLB по технологии PDR. Удаление одной вмятины, расположенной в боковой части крыши непосредственно возле рейлинга, заняло 2 часа и стоило 800 злотых. Ремонт выполнен без необходимости покраски кузовного элемента.",
+      "sections": [
+        [
+          "Характеристика повреждения",
+          "Вмятина находилась в особо сложном для ремонта месте — между рейлингом крыши и верхней кромкой двери.\n\nНесмотря на относительно небольшие размеры повреждения, его расположение и геометрия деформации значительно усложняли выполнение ремонта.\n\nБоковая часть крыши относится к участкам кузова, где возможности доступа к деформированному элементу зачастую ограничены. Восстановление первоначальной формы поверхности в таких случаях требует высокой точности и профессионального опыта мастера PDR."
+        ],
+        [
+          "Почему удаление одной вмятины стоило 800 злотых?",
+          "Стоимость ремонта методом PDR зависит не только от размеров вмятины или количества повреждений. Большое значение имеют расположение деформации, геометрия кузовного элемента и возможность доступа к повреждённой поверхности.\n\nВ случае Mercedes-Benz GLB на стоимость ремонта повлияли:\n\n- особо сложное расположение вмятины возле рейлинга крыши;\n- ограниченные возможности доступа к повреждённому участку;\n- сложная геометрия деформации;\n- необходимость выполнения большого объёма точной работы над одним повреждением;\n- время, необходимое для постепенного восстановления правильной формы поверхности.\n\nНа практике удаление одной небольшой вмятины в труднодоступном месте может потребовать значительно больше работы, чем устранение нескольких крупных повреждений на доступной поверхности двери или капота.\n\nВ данном случае мастер PDR потратил два часа на точную работу над одной вмятиной.\n\nПодробнее о факторах, влияющих на стоимость удаления вмятин, читайте в нашем [руководстве по оценке стоимости ремонта PDR](@article:pdr-price-factors)."
+        ],
+        [
+          "Результат ремонта",
+          "Благодаря применению технологии PDR и профессионального контрольного освещения была восстановлена правильная геометрия поверхности без необходимости покраски кузовного элемента.\n\nФотографии до и после ремонта позволяют оценить фактический результат выполненной работы."
+        ],
+        [
+          "Параметры выполненного ремонта",
+          "- Автомобиль: Mercedes-Benz GLB.\n- Повреждение: вмятина возле рейлинга крыши.\n- Количество вмятин: 1.\n- Технология: PDR.\n- Время ремонта: 2 часа.\n- Стоимость ремонта: 800 злотых.\n- Уровень сложности: высокий.\n- Результат: удаление вмятины без покраски.\n\nУказанная стоимость относится к конкретному ремонту. Цена каждой работы по технологии PDR определяется индивидуально с учётом характера повреждения, его расположения и предполагаемой продолжительности ремонта."
+        ],
+        [
+          "Удаление сложных вмятин без покраски во Вроцлаве и окрестностях",
+          "На крыше, возле рейлинга, на стойке или другом труднодоступном участке вашего автомобиля появилась вмятина?\n\nОбратитесь в Gloss Garage и отправьте фотографии повреждения. Мы оценим возможность выполнения ремонта по технологии PDR и подготовим индивидуальное предложение.\n\nGloss Garage — профессиональное удаление вмятин без покраски во Вроцлаве и окрестностях.\n\nМесто ремонта: Gloss Garage, Szkolna 40, Radwanice. Посмотрите [цены](@page:cennik/), узнайте об [услугах PDR](@page:#pdr), изучите [другие работы](@page:realizacje/) или [свяжитесь с нами](@page:kontakt/)."
+        ]
+      ],
+      "alts": [
+        "Вмятина возле рейлинга крыши Mercedes-Benz GLB до ремонта PDR.",
+        "Mercedes-Benz GLB после удаления вмятины возле рейлинга крыши без покраски."
+      ],
+      "captions": [
+        "ДО",
+        "ПОСЛЕ"
+      ],
+      "damage": "Сложная вмятина возле рейлинга крыши",
+      "duration": "2 часа"
+    }
   }
 }

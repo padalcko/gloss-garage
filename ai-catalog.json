@@ -125,6 +125,11 @@
       "title": "Jak zrobić zdjęcia do wyceny naprawy PDR?"
     },
     {
+      "url": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/",
+      "language": "pl",
+      "title": "Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?"
+    },
+    {
       "url": "https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/",
       "language": "pl",
       "title": "Czy naprawa PDR wpływa na wartość rynkową samochodu?"
@@ -224,6 +229,11 @@
       "title": "Mercedes-Benz Klasy V – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu"
     },
     {
+      "url": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
+      "language": "pl",
+      "title": "Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR"
+    },
+    {
       "url": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "language": "pl",
       "title": "Toyota Corolla — naprawa prawych przednich drzwi PDR"
@@ -257,6 +267,11 @@
       "url": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/",
       "language": "ru",
       "title": "Можно ли удалить любую вмятину без покраски?"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/",
+      "language": "ru",
+      "title": "От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?"
     },
     {
       "url": "https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/",
@@ -366,6 +381,11 @@
       "url": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
       "language": "ru",
       "title": "Mercedes-Benz V-Class – удаление вмятины без покраски во Вроцлаве"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "language": "ru",
+      "title": "Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR"
     },
     {
       "url": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
@@ -1479,9 +1499,131 @@
         "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/index.md",
         "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/index.md"
       }
+    },
+    {
+      "id": "mercedes-glb-pdr-wroclaw",
+      "vehicle_make": "Mercedes-Benz",
+      "vehicle_model": "GLB",
+      "vehicle_name": "Mercedes-Benz GLB",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/#article",
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/#article"
+      },
+      "service": "pdr",
+      "damage_location": {
+        "pl": "boczna część dachu przy relingu i górnej krawędzi drzwi",
+        "ru": "боковая часть крыши возле рейлинга и верхней кромки двери"
+      },
+      "damage_description": {
+        "pl": "Trudne wgniecenie przy relingu dachowym",
+        "ru": "Сложная вмятина возле рейлинга крыши"
+      },
+      "repair_method": "Paintless Dent Repair",
+      "repair_result": {
+        "pl": "Dzięki zastosowaniu technologii PDR oraz specjalistycznego oświetlenia kontrolnego przywrócono prawidłową geometrię powierzchni bez konieczności lakierowania elementu.",
+        "ru": "Благодаря применению технологии PDR и профессионального контрольного освещения была восстановлена правильная геометрия поверхности без необходимости покраски кузовного элемента."
+      },
+      "repair_duration_minutes": 120,
+      "repair_price": 800,
+      "currency": "PLN",
+      "city": "Radwanice",
+      "publication_date": "2026-12-10",
+      "technician_id": "serhii-zadorozhnii",
+      "images": [
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Wgniecenie przy relingu dachowym Mercedes-Benz GLB przed naprawą PDR.",
+            "ru": "Вмятина возле рейлинга крыши Mercedes-Benz GLB до ремонта PDR."
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Mercedes-Benz GLB po usunięciu wgniecenia przy relingu dachowym bez lakierowania.",
+            "ru": "Mercedes-Benz GLB после удаления вмятины возле рейлинга крыши без покраски."
+          },
+          "phase": "after"
+        }
+      ],
+      "localized_content": {
+        "pl": {
+          "title": "Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR",
+          "damage_description": "Trudne wgniecenie przy relingu dachowym"
+        },
+        "ru": {
+          "title": "Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR",
+          "damage_description": "Сложная вмятина возле рейлинга крыши"
+        }
+      },
+      "url_pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
+      "url_ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/index.md",
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md"
+      },
+      "damage_count": 1,
+      "complexity": "high",
+      "damage": "dent near roof rail",
+      "result": "paintless dent removal",
+      "repair_address": "Szkolna 40, Radwanice"
     }
   ],
   "articles": [
+    {
+      "id": "pdr-price-factors",
+      "title_pl": "Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?",
+      "title_ru": "От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/#article",
+        "ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/#article"
+      },
+      "summary_pl": "Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.",
+      "summary_ru": "От чего зависит цена удаления вмятин без покраски: материал кузова, доступ, плёнка PPF и сложность ремонта. Реальный пример Mercedes GLB за 800 zł.",
+      "url_pl": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-10",
+      "date_modified": "2026-12-10",
+      "topic": "Technical factors in PDR repair pricing",
+      "key_facts": {
+        "pdr_price_from": 100,
+        "currency": "PLN",
+        "documented_repair_price_range": [
+          100,
+          1200
+        ],
+        "documented_repair_duration_minutes": [
+          20,
+          480
+        ],
+        "examples_are_individual_completed_repairs": true,
+        "final_quote_depends_on_damage_and_required_work": true,
+        "pdr_may_preserve_paint_when_damage_is_suitable": true
+      },
+      "related_realization_ids": [
+        "bmw-m5-g90-pdr-wroclaw",
+        "audi-q8-usuwanie-wgniecenia-maski-pdr",
+        "mercedes-benz-eqs-pdr-wroclaw",
+        "bmw-x4-pdr-wroclaw",
+        "mazda-cx5-pdr-wroclaw",
+        "mercedes-glb-pdr-wroclaw",
+        "volvo-xc90-pdr-wroclaw",
+        "bmw-5-series-pdr-wroclaw"
+      ],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md"
+      }
+    },
     {
       "id": "pdr-repair-duration",
       "title_pl": "Ile trwa usuwanie wgnieceń metodą PDR?",
@@ -1719,7 +1861,8 @@
         "mazda-cx5-pdr-wroclaw",
         "volvo-v40-pdr",
         "volvo-xc90-pdr-wroclaw",
-        "bmw-5-series-pdr-wroclaw"
+        "bmw-5-series-pdr-wroclaw",
+        "mercedes-glb-pdr-wroclaw"
       ],
       "related_service_ids": [
         "pdr"
@@ -1874,9 +2017,11 @@
         "bmw-x4-pdr-wroclaw",
         "mercedes-benz-eqs-pdr-wroclaw",
         "volvo-xc90-pdr-wroclaw",
-        "bmw-5-series-pdr-wroclaw"
+        "bmw-5-series-pdr-wroclaw",
+        "mercedes-glb-pdr-wroclaw"
       ],
       "related_article_ids": [
+        "pdr-price-factors",
         "pdr-repair-duration",
         "pdr-photo-estimate",
         "hail-damage-pdr",
@@ -1970,6 +2115,11 @@
       "canonical_source": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/"
     },
     {
+      "title": "Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR",
+      "url": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
+    },
+    {
       "title": "Toyota Corolla — naprawa prawych przednich drzwi PDR",
       "url": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
       "canonical_source": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
@@ -2040,6 +2190,11 @@
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/"
     },
     {
+      "title": "Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR",
+      "url": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/"
+    },
+    {
       "title": "Toyota Corolla — удаление вмятины на правой передней двери",
       "url": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
@@ -2063,6 +2218,16 @@
       "title": "Gloss Garage — Pricing",
       "url": "https://gg-pdr.pl/ai/pricing.md",
       "canonical_source": "https://gg-pdr.pl/cennik/"
+    },
+    {
+      "title": "Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?",
+      "url": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/"
+    },
+    {
+      "title": "От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?",
+      "url": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/"
     },
     {
       "title": "Ile trwa usuwanie wgnieceń metodą PDR?",

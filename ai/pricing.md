@@ -17,6 +17,8 @@ Currency: PLN
 
 Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samochodu, charakteru uszkodzenia i zakresu prac.
 
+[Dowiedz się, od czego zależy ostateczna cena naprawy PDR.](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/)
+
 ## Russian
 
 - Удаление вмятин PDR: от 100 PLN.
@@ -24,6 +26,8 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 - Химчистка салона автомобиля: от 500 PLN.
 
 Указанные цены являются начальными. Окончательная стоимость зависит от состояния автомобиля, характера повреждения и объёма работ.
+
+[Узнайте, от чего зависит окончательная стоимость ремонта PDR.](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/)
 
 ## Documented repair examples
 
@@ -38,6 +42,7 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 | [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) | 30 minut | 300 PLN |
 | [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 PLN |
 | [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 PLN |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) | 2 godziny | 800 PLN |
 
 ## Pricing limitations
 

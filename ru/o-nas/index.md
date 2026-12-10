@@ -119,10 +119,10 @@ Milwaukee · A1 Tools · Dentcraft · KECO
 
 Посмотрите выполненные работы Gloss Garage, фотографии до и после ремонта, продолжительность и стоимость выполненных работ.
 
+- [Mercedes-Benz GLB](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) · 2026-12-10 · 2 часа · 800 zł
 - [BMW 5 СЕРИИ](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) · 2026-12-08 · 8 часов · 1200 zł
 - [VOLVO XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · 2026-12-08 · 3 часа · 1000 zł
 - [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · 2026-11-30 · 30 минут · 300 zł
-- [BMW X4](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/) · 2026-11-30 · 1 час · 400 zł
 
 [Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/)
 
@@ -132,12 +132,12 @@ Milwaukee · A1 Tools · Dentcraft · KECO
 
 В блоге Gloss Garage я рассказываю о возможностях и ограничениях удаления вмятин без покраски, сравниваю технологии ремонта и делюсь практической информацией о восстановлении и уходе за кузовом автомобиля.
 
+- [От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · 10 декабря 2026 · Serhii Zadorozhnii
+  От чего зависит цена удаления вмятин без покраски: материал кузова, доступ, плёнка PPF и сложность ремонта. Реальный пример Mercedes GLB за 800 zł.
 - [Сколько времени занимает удаление вмятин методом PDR?](https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/) · 10 декабря 2026 · Serhii Zadorozhnii
   Сколько времени занимает удаление вмятин без покраски? Реальные примеры ремонта от 20 минут до 8 часов в Gloss Garage под Вроцлавом.
 - [Как правильно сделать фотографии для оценки стоимости ремонта PDR?](https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/) · 10 декабря 2026 · Serhii Zadorozhnii
   Как правильно сфотографировать вмятину для предварительной оценки стоимости PDR? Практическая инструкция от Gloss Garage.
-- [Как ремонт PDR влияет на рыночную стоимость автомобиля?](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/) · 9 декабря 2026 · Serhii Zadorozhnii
-  Узнайте, как удаление вмятин без покраски помогает сохранить заводское покрытие и подготовить автомобиль к продаже. Профессиональный PDR во Вроцлаве.
 
 [Перейти в блог](https://gg-pdr.pl/ru/blog/)
 

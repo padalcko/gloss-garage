@@ -10,6 +10,32 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
+## Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?
+
+Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.
+
+2026-12-10 · [HTML](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · [Markdown](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/index.md)
+
+## От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?
+
+От чего зависит цена удаления вмятин без покраски: материал кузова, доступ, плёнка PPF и сложность ремонта. Реальный пример Mercedes GLB за 800 zł.
+
+2026-12-10 · [HTML](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Markdown](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md)
+
+### Documented pricing
+
+PDR starting price: 100 PLN.
+
+Documented repair examples: 100–1200 PLN.
+
+Documented repair duration: 20–480 minutes.
+
+Prices and durations refer to individual completed repairs. Final quotes depend on damage characteristics and required work.
+
+PDR may preserve existing paint when the damage is suitable for the method.
+
+Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
+
 ## Ile trwa usuwanie wgnieceń metodą PDR?
 
 Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 godzin oraz czynniki wpływające na czas usuwania wgnieceń.
@@ -141,7 +167,7 @@ Wyjaśniamy możliwości i ograniczenia PDR oraz czynniki decydujące o skuteczn
 
 2026-12-08 · [HTML](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/) · [Markdown](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md)
 
-Powiązane materiały: [Wgniecenie parkingowe – jak usunąć je bez lakierowania?](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · [Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · [PDR czy lakierowanie? Którą metodę naprawy wybrać?](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/) · [Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
+Powiązane materiały: [Wgniecenie parkingowe – jak usunąć je bez lakierowania?](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · [Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · [PDR czy lakierowanie? Którą metodę naprawy wybrać?](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/) · [Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · [Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
 
 ## Можно ли удалить любую вмятину без покраски?
 
@@ -149,7 +175,7 @@ Powiązane materiały: [Wgniecenie parkingowe – jak usunąć je bez lakierowan
 
 2026-12-08 · [HTML](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Markdown](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md)
 
-Связанные материалы: [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/)
+Связанные материалы: [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/)
 
 ### Key facts
 
@@ -209,4 +235,4 @@ Prices and durations refer to individual completed repairs. Final quotes depend 
 
 PDR may preserve existing paint when the damage is suitable for the method.
 
-Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
+Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/), [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)

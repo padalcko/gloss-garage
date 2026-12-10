@@ -9,7 +9,7 @@ from site_content import Parser, markdown, clean
 from ai_public import about_resources, about_summary, catalog, md_link, new_resources
 from author_profile import PROFILE, PROFILE_PATHS
 from case_cards import repair_values, route
-from public_content import CASES, PUBLIC
+from public_content import CASES, PUBLIC, article_inline
 from shared_chrome import AUTHOR, AUTHOR_ID, BUSINESS_ID as BUSINESS, business_entity, pdr_service_id
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://gg-pdr.pl'
@@ -129,7 +129,7 @@ def build(pages):
         text+='\n- '+('Технология: PDR\n- Покраска: Нет' if ru else 'Technologia: PDR\n- Lakierowanie: Nie')+'\n\n'
         repair=node(p, **{'class':'container case-repair'})
         text+=''.join(markdown(paragraph,p['url']).strip()+'\n\n' for paragraph in repair.all('p'))
-        sections='\n\n'.join(('## '+h+'\n\n' if h else '')+section.strip() for h,section in copy['sections'])
+        sections='\n\n'.join(('## '+h+'\n\n' if h else '')+article_inline(section.strip(),lang,lambda label,url:f'[{label}]({BASE+url})') for h,section in copy['sections'])
         gallery='## '+copy.get('gallery','Фотографии' if ru else 'Zdjęcia')+'\n\n'+'\n\n'.join(markdown(n,p['url']) for n in p['tree'].all('figure'))
         text+=gallery+'\n\n'+sections
         if copy.get('answers'):

@@ -1494,5 +1494,73 @@
         "bytes": 85948
       }
     ]
+  },
+  {
+    "original": "photo_2026-12-10 17.52.47.jpeg",
+    "slug": "mercedes-glb-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 142995,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 22136
+      },
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 40590
+      },
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 69940
+      },
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 105996
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-10 17.52.50.jpeg",
+    "slug": "mercedes-glb-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 140174,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 21802
+      },
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 42292
+      },
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 71520
+      },
+      {
+        "file": "images/realizacje/mercedes-glb-pdr-roof-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 104482
+      }
+    ]
   }
 ]

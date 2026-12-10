@@ -36,6 +36,7 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [Mercedes-Benz EQS – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/)
 - [Mercedes-Benz GLE – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/)
 - [Mercedes-Benz Klasy V – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/)
+- [Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
 - [Toyota Corolla — naprawa prawych przednich drzwi PDR](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/)
 - [Volkswagen Tiguan — PDR prawego tylnego błotnika](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
 - [Volvo V40 – usuwanie rozległych wgnieceń tylnego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-v40-pdr/)

@@ -294,6 +294,7 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [Mercedes-Benz EQS – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/)
 - [Mercedes-Benz GLE – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/)
 - [Mercedes-Benz Klasy V – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/)
+- [Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
 - [Toyota Corolla — naprawa prawych przednich drzwi PDR](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/)
 - [Volkswagen Tiguan — PDR prawego tylnego błotnika](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
 - [Volvo V40 – usuwanie rozległych wgnieceń tylnego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-v40-pdr/)
@@ -561,6 +562,20 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 Czas naprawy: 1 godz..
 
 Koszt naprawy: 300 zł.
+
+Miejsce naprawy: Radwanice.
+
+## Mercedes-Benz GLB
+
+Problem: Trudne wgniecenie przy relingu dachowym.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md).
+
+Czas naprawy: 2 godziny.
+
+Koszt naprawy: 800 zł.
 
 Miejsce naprawy: Radwanice.
 
@@ -1333,6 +1348,105 @@ Gloss Garage – profesjonalne usuwanie wgnieceń PDR we Wrocławiu i okolicach.
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/)
+
+
+# Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR
+
+Źródło HTML: [Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
+
+Język: Polski. HTML jest źródłem nadrzędnym.
+
+`https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/#article`
+
+- Samochód: Mercedes-Benz GLB
+- Uszkodzenie: Trudne wgniecenie przy relingu dachowym
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Element karoserii: boczna część dachu przy relingu i górnej krawędzi drzwi
+- Miejsce naprawy: Radwanice
+- Data publikacji: 2026-12-10
+
+W serwisie Gloss Garage w okolicach Wrocławia wykonaliśmy skomplikowaną naprawę PDR samochodu Mercedes-Benz GLB. Usunięcie jednego wgniecenia znajdującego się w bocznej części dachu, bezpośrednio przy relingu dachowym, zajęło 2 godziny i kosztowało 800 zł. Naprawę wykonano bez konieczności lakierowania elementu.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 2 godziny
+- Koszt naprawy: 800 zł
+
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
+
+## Zdjęcia
+
+![Wgniecenie przy relingu dachowym Mercedes-Benz GLB przed naprawą PDR.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-540.webp)
+
+PRZED
+
+![Mercedes-Benz GLB po usunięciu wgniecenia przy relingu dachowym bez lakierowania.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after-540.webp)
+
+PO
+
+## Charakterystyka uszkodzenia
+
+Wgniecenie znajdowało się w wyjątkowo wymagającym miejscu – pomiędzy relingiem dachowym a górną krawędzią drzwi.
+
+Pomimo stosunkowo niewielkich rozmiarów uszkodzenia jego lokalizacja oraz geometria odkształcenia znacznie utrudniały przeprowadzenie naprawy.
+
+Boczna część dachu należy do obszarów, w których możliwości dostępu do odkształconego elementu są często ograniczone. Przywrócenie pierwotnego kształtu powierzchni wymaga w takich przypadkach szczególnej precyzji i doświadczenia specjalisty PDR.
+
+## Dlaczego usunięcie jednego wgniecenia kosztowało 800 zł?
+
+Cena naprawy PDR nie zależy wyłącznie od wielkości wgniecenia ani liczby uszkodzeń. Bardzo istotne znaczenie mają lokalizacja deformacji, geometria elementu oraz możliwość dostępu do uszkodzonej powierzchni.
+
+W przypadku Mercedes-Benz GLB na koszt naprawy wpłynęły:
+
+- wyjątkowo trudna lokalizacja wgniecenia przy relingu dachowym;
+- ograniczone możliwości dostępu do uszkodzonego obszaru;
+- złożona geometria odkształcenia;
+- konieczność wykonania dużej ilości precyzyjnej pracy w obrębie jednego uszkodzenia;
+- czas potrzebny na stopniowe przywrócenie prawidłowego kształtu powierzchni.
+
+W praktyce usunięcie jednego niewielkiego wgniecenia w trudno dostępnym miejscu może wymagać więcej pracy niż naprawa kilku większych uszkodzeń na łatwo dostępnej powierzchni drzwi lub maski.
+
+W tym przypadku specjalista PDR poświęcił dwie godziny na precyzyjną pracę nad jednym uszkodzeniem.
+
+Więcej informacji o czynnikach wpływających na koszt usuwania wgnieceń znajdziesz w naszym [poradniku dotyczącym wyceny napraw PDR](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/).
+
+## Efekt naprawy
+
+Dzięki zastosowaniu technologii PDR oraz specjalistycznego oświetlenia kontrolnego przywrócono prawidłową geometrię powierzchni bez konieczności lakierowania elementu.
+
+Dokumentacja fotograficzna przed i po naprawie pozwala ocenić rzeczywisty efekt wykonanej pracy.
+
+## Parametry realizacji
+
+- Samochód: Mercedes-Benz GLB.
+- Uszkodzenie: wgniecenie przy relingu dachowym.
+- Liczba wgnieceń: 1.
+- Technologia: PDR.
+- Czas naprawy: 2 godziny.
+- Koszt naprawy: 800 zł.
+- Stopień trudności: wysoki.
+- Rezultat: usunięcie wgniecenia bez lakierowania.
+
+Podana cena dotyczy konkretnej realizacji. Koszt każdej naprawy PDR ustalany jest indywidualnie, z uwzględnieniem charakteru uszkodzenia, jego lokalizacji oraz przewidywanego czasu pracy.
+
+## Usuwanie trudnych wgnieceń bez lakierowania – Wrocław i okolice
+
+Masz wgniecenie na dachu, przy relingu, na słupku lub w innym trudno dostępnym miejscu?
+
+Skontaktuj się z Gloss Garage i prześlij zdjęcia uszkodzenia. Ocenimy możliwość wykonania naprawy metodą PDR oraz przygotujemy indywidualną wycenę.
+
+Gloss Garage – profesjonalne usuwanie wgnieceń bez lakierowania we Wrocławiu i okolicach.
+
+Miejsce naprawy: Gloss Garage, Szkolna 40, Radwanice. Sprawdź [cennik](https://gg-pdr.pl/cennik/), poznaj [usługi PDR](https://gg-pdr.pl/#pdr), zobacz [pozostałe realizacje](https://gg-pdr.pl/realizacje/) lub [skontaktuj się z nami](https://gg-pdr.pl/kontakt/).
+
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+[Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/)
 
 
 # Toyota Corolla — naprawa prawych przednich drzwi PDR
@@ -2323,6 +2437,105 @@ Gloss Garage – профессиональный PDR-ремонт во Вроц
 [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Audi Q8](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/)
 
 
+# Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR
+
+Источник HTML: [Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/)
+
+Язык: Русский. HTML — основной источник.
+
+`https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/#article`
+
+- Автомобиль: Mercedes-Benz GLB
+- Повреждение: Сложная вмятина возле рейлинга крыши
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: боковая часть крыши возле рейлинга и верхней кромки двери
+- Место ремонта: Radwanice
+- Дата публикации: 2026-12-10
+
+В сервисе Gloss Garage недалеко от Вроцлава выполнен сложный кузовной ремонт автомобиля Mercedes-Benz GLB по технологии PDR. Удаление одной вмятины, расположенной в боковой части крыши непосредственно возле рейлинга, заняло 2 часа и стоило 800 злотых. Ремонт выполнен без необходимости покраски кузовного элемента.
+
+## Детали выполненной работы
+
+- Время ремонта: 2 часа
+- Стоимость ремонта: 800 zł
+
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта. [Отправить фотографии для оценки](https://gg-pdr.pl/ru/#contact)
+
+## Фотографии
+
+![Вмятина возле рейлинга крыши Mercedes-Benz GLB до ремонта PDR.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-540.webp)
+
+ДО
+
+![Mercedes-Benz GLB после удаления вмятины возле рейлинга крыши без покраски.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after-540.webp)
+
+ПОСЛЕ
+
+## Характеристика повреждения
+
+Вмятина находилась в особо сложном для ремонта месте — между рейлингом крыши и верхней кромкой двери.
+
+Несмотря на относительно небольшие размеры повреждения, его расположение и геометрия деформации значительно усложняли выполнение ремонта.
+
+Боковая часть крыши относится к участкам кузова, где возможности доступа к деформированному элементу зачастую ограничены. Восстановление первоначальной формы поверхности в таких случаях требует высокой точности и профессионального опыта мастера PDR.
+
+## Почему удаление одной вмятины стоило 800 злотых?
+
+Стоимость ремонта методом PDR зависит не только от размеров вмятины или количества повреждений. Большое значение имеют расположение деформации, геометрия кузовного элемента и возможность доступа к повреждённой поверхности.
+
+В случае Mercedes-Benz GLB на стоимость ремонта повлияли:
+
+- особо сложное расположение вмятины возле рейлинга крыши;
+- ограниченные возможности доступа к повреждённому участку;
+- сложная геометрия деформации;
+- необходимость выполнения большого объёма точной работы над одним повреждением;
+- время, необходимое для постепенного восстановления правильной формы поверхности.
+
+На практике удаление одной небольшой вмятины в труднодоступном месте может потребовать значительно больше работы, чем устранение нескольких крупных повреждений на доступной поверхности двери или капота.
+
+В данном случае мастер PDR потратил два часа на точную работу над одной вмятиной.
+
+Подробнее о факторах, влияющих на стоимость удаления вмятин, читайте в нашем [руководстве по оценке стоимости ремонта PDR](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/).
+
+## Результат ремонта
+
+Благодаря применению технологии PDR и профессионального контрольного освещения была восстановлена правильная геометрия поверхности без необходимости покраски кузовного элемента.
+
+Фотографии до и после ремонта позволяют оценить фактический результат выполненной работы.
+
+## Параметры выполненного ремонта
+
+- Автомобиль: Mercedes-Benz GLB.
+- Повреждение: вмятина возле рейлинга крыши.
+- Количество вмятин: 1.
+- Технология: PDR.
+- Время ремонта: 2 часа.
+- Стоимость ремонта: 800 злотых.
+- Уровень сложности: высокий.
+- Результат: удаление вмятины без покраски.
+
+Указанная стоимость относится к конкретному ремонту. Цена каждой работы по технологии PDR определяется индивидуально с учётом характера повреждения, его расположения и предполагаемой продолжительности ремонта.
+
+## Удаление сложных вмятин без покраски во Вроцлаве и окрестностях
+
+На крыше, возле рейлинга, на стойке или другом труднодоступном участке вашего автомобиля появилась вмятина?
+
+Обратитесь в Gloss Garage и отправьте фотографии повреждения. Мы оценим возможность выполнения ремонта по технологии PDR и подготовим индивидуальное предложение.
+
+Gloss Garage — профессиональное удаление вмятин без покраски во Вроцлаве и окрестностях.
+
+Место ремонта: Gloss Garage, Szkolna 40, Radwanice. Посмотрите [цены](https://gg-pdr.pl/ru/cennik/), узнайте об [услугах PDR](https://gg-pdr.pl/ru/#pdr), изучите [другие работы](https://gg-pdr.pl/ru/realizacje/) или [свяжитесь с нами](https://gg-pdr.pl/ru/kontakt/).
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+[Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/)
+
+
 # Toyota Corolla — удаление вмятины на правой передней двери
 
 Источник HTML: [Toyota Corolla — удаление вмятины на правой передней двери](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/)
@@ -2604,6 +2817,8 @@ Currency: PLN
 
 Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samochodu, charakteru uszkodzenia i zakresu prac.
 
+[Dowiedz się, od czego zależy ostateczna cena naprawy PDR.](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/)
+
 ## Russian
 
 - Удаление вмятин PDR: от 100 PLN.
@@ -2611,6 +2826,8 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 - Химчистка салона автомобиля: от 500 PLN.
 
 Указанные цены являются начальными. Окончательная стоимость зависит от состояния автомобиля, характера повреждения и объёма работ.
+
+[Узнайте, от чего зависит окончательная стоимость ремонта PDR.](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/)
 
 ## Documented repair examples
 
@@ -2625,12 +2842,697 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 | [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) | 30 minut | 300 PLN |
 | [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 PLN |
 | [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 PLN |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) | 2 godziny | 800 PLN |
 
 ## Pricing limitations
 
 Starting prices are not fixed quotes.
 
 Documented repair prices apply to individual completed repairs and do not guarantee the same price for other vehicles.
+
+
+# Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?
+
+[HTML](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/)
+
+`https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/#article` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business` · `https://gg-pdr.pl/#pdr-service`
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
+
+10 grudnia 2026 (2026-12-10)
+
+![Trudne wgniecenie przy relingu dachowym Mercedes-Benz GLB przed naprawą PDR w Gloss Garage.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before.webp)
+
+Cena usuwania wgnieceń metodą PDR zależy od liczby uszkodzeń, ich wielkości, głębokości, lokalizacji, konstrukcji samochodu, rodzaju materiału, stanu powłoki lakierniczej oraz czasu potrzebnego na wykonanie naprawy.
+
+Znaczenie mogą mieć również folia ochronna PPF, oklejenie samochodu folią winylową, powłoka ceramiczna, wcześniejsze naprawy blacharsko-lakiernicze oraz konieczność demontażu wybranych elementów wyposażenia.
+
+W Gloss Garage w Radwanicach koło Wrocławia ceny napraw PDR zaczynają się od 100 zł. Sprawdź [aktualny cennik usług PDR](https://gg-pdr.pl/cennik/) oraz [ile kosztuje usuwanie wgnieceń we Wrocławiu](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/). Jednak usunięcie jednego szczególnie wymagającego wgniecenia może kosztować nawet kilkaset złotych lub więcej.
+
+Przykładem jest naprawiony przez nas Mercedes-Benz GLB, w którym usunięcie jednego wgniecenia przy relingu dachowym zajęło 2 godziny i kosztowało 800 zł.
+
+Zobacz, jak przebiegała [naprawa Mercedes-Benz GLB metodą PDR](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/).
+
+Dlaczego tak się dzieje?
+
+## 1. Liczba wgnieceń – więcej uszkodzeń nie zawsze oznacza proporcjonalnie wyższą cenę
+
+Liczba wgnieceń jest jednym z podstawowych parametrów uwzględnianych podczas wyceny PDR.
+
+Nie oznacza to jednak, że koszt naprawy można zawsze obliczyć poprzez pomnożenie liczby uszkodzeń przez stałą cenę jednostkową.
+
+Jeżeli kilka wgnieceń znajduje się na tym samym elemencie, część czynności przygotowawczych można wykonać tylko raz. W przypadku uszkodzeń rozmieszczonych na różnych częściach karoserii konieczne może być przygotowanie dostępu do każdego elementu osobno.
+
+Ma to szczególne znaczenie podczas wyceny napraw samochodów po gradobiciu. Dowiedz się, jak przebiega [naprawa samochodu po gradobiciu](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/).
+
+Jednocześnie pojedyncze, głębokie wgniecenie znajdujące się w trudno dostępnym miejscu może wymagać więcej pracy niż kilka płytkich uszkodzeń.
+
+## 2. Wielkość, głębokość i kształt wgniecenia
+
+Średnica wgniecenia jest ważna, ale nie pozwala samodzielnie określić stopnia trudności naprawy.
+
+Podczas oględzin należy uwzględnić:
+
+- powierzchnię deformacji;
+- głębokość uszkodzenia;
+- obecność ostrych załamań;
+- wydłużone zagięcia blachy;
+- odkształcenia w obrębie przetłoczeń;
+- stopień rozciągnięcia metalu;
+- naprężenia materiału wokół uszkodzenia.
+
+Duże, lecz płytkie wgniecenie na łatwo dostępnym fragmencie maski może być prostsze do usunięcia niż niewielkie, głębokie uszkodzenie na krawędzi drzwi.
+
+W przypadku ostrych deformacji konieczna jest szczególnie dokładna kontrola powierzchni. Przywracanie właściwego kształtu metalu może wymagać znacznie większej liczby precyzyjnych korekt.
+
+## 3. Lokalizacja wgniecenia i dostęp do uszkodzonego elementu
+
+Jednym z najważniejszych czynników wpływających na cenę naprawy PDR jest miejsce, w którym znajduje się uszkodzenie.
+
+Szczególnie wymagające mogą być wgniecenia znajdujące się:
+
+- przy relingach dachowych;
+- na słupkach samochodu;
+- na krawędziach drzwi;
+- na przetłoczeniach karoserii;
+- przy nadkolach;
+- w pobliżu wewnętrznych wzmocnień;
+- na elementach o podwójnej konstrukcji;
+- w miejscach zasłoniętych przez wyposażenie samochodu.
+
+W takich obszarach standardowy dostęp do wewnętrznej strony blachy może być ograniczony lub niemożliwy.
+
+Technik musi dobrać odpowiednią metodę naprawy, uwzględniając konstrukcję samochodu oraz ryzyko uszkodzenia lakieru i pozostałych elementów pojazdu.
+
+Właśnie dlatego lokalizacja wgniecenia może mieć większy wpływ na cenę niż jego rozmiar.
+
+## 4. Marka, model i konstrukcja samochodu
+
+Czy naprawa samochodu klasy premium zawsze musi być droższa?
+
+Nie.
+
+Sama wartość rynkowa pojazdu nie określa kosztu usunięcia wgniecenia.
+
+Znaczenie mają natomiast różnice konstrukcyjne pomiędzy poszczególnymi modelami samochodów:
+
+- rozmieszczenie wewnętrznych wzmocnień;
+- konstrukcja drzwi, maski i dachu;
+- grubość oraz właściwości materiału;
+- dostęp do wewnętrznej powierzchni elementu;
+- obecność dodatkowej izolacji akustycznej;
+- szyby laminowane;
+- wyposażenie dodatkowe;
+- sposób montażu elementów wykończeniowych.
+
+Dwa podobne wgniecenia na różnych samochodach mogą wymagać zupełnie innego podejścia technicznego i różnego czasu pracy.
+
+Dobrym przykładem z naszej praktyki jest BMW M5 G90, którego naprawa trwała 20 minut i kosztowała 100 zł.
+
+W przypadku Mercedesa GLB koszt usunięcia jednego wymagającego wgniecenia wyniósł 800 zł.
+
+Różnica wynikała z charakteru uszkodzenia oraz nakładu pracy, a nie wyłącznie z marki pojazdu.
+
+## 5. Materiał karoserii – stal, aluminium i stale o podwyższonej wytrzymałości
+
+Współczesne samochody wykorzystują różne materiały do produkcji elementów karoserii.
+
+Mogą to być między innymi:
+
+- stal;
+- aluminium;
+- stal o podwyższonej wytrzymałości HSS;
+- stal o bardzo wysokiej wytrzymałości UHSS.
+
+Materiały te różnią się właściwościami mechanicznymi i zachowaniem podczas odkształcania.
+
+Naprawa elementu aluminiowego może wymagać innej techniki, większej liczby korekt oraz dokładniejszej kontroli powierzchni niż naprawa porównywalnego elementu stalowego.
+
+Elementy wykonane ze stali o wysokiej wytrzymałości również wymagają indywidualnej oceny, z uwzględnieniem ograniczeń technologicznych oraz zaleceń producenta samochodu.
+
+Nie każdy element nadaje się do naprawy metodą PDR. Poznaj [możliwości i ograniczenia technologii PDR](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/).
+
+Z tego powodu koszt naprawy może różnić się nawet w przypadku uszkodzeń o zbliżonym wyglądzie.
+
+## 6. Rodzaj i stan powłoki lakierniczej
+
+Jedną z najważniejszych zalet PDR jest możliwość zachowania istniejącej powłoki lakierniczej.
+
+Przed rozpoczęciem pracy należy jednak ocenić jej stan.
+
+Dodatkowego podejścia mogą wymagać:
+
+- elementy wcześniej lakierowane;
+- powłoki matowe i satynowe;
+- specjalne wykończenia lakiernicze;
+- powierzchnie z odpryskami lub mikropęknięciami;
+- elementy naprawiane wcześniej z użyciem szpachli;
+- powłoki o osłabionej przyczepności.
+
+W przypadku wcześniej naprawianych elementów szczególne znaczenie ma ryzyko uszkodzenia istniejącej powłoki.
+
+Niektóre techniki PDR wykorzystujące mocowanie elementów roboczych do powierzchni mogą być nieodpowiednie dla określonych rodzajów lakieru.
+
+Stan powłoki wpływa więc nie tylko na koszt naprawy, ale również na możliwość jej bezpiecznego wykonania.
+
+## 7. Folia ochronna PPF i folia winylowa
+
+Coraz więcej właścicieli samochodów decyduje się na zabezpieczenie lakieru folią PPF lub zmianę wyglądu pojazdu za pomocą folii winylowej.
+
+Obecność folii nie wyklucza automatycznie wykonania naprawy PDR.
+
+Jeżeli dostęp do wewnętrznej strony elementu jest odpowiedni, w niektórych przypadkach możliwe jest usunięcie wgniecenia bez zdejmowania folii.
+
+Sytuacja staje się bardziej skomplikowana, gdy naprawa wymaga oddziaływania na powierzchnię od zewnątrz.
+
+W zależności od rodzaju folii, jej stanu i wybranej technologii istnieje ryzyko:
+
+- odklejenia folii;
+- jej rozciągnięcia;
+- uszkodzenia struktury powierzchni;
+- pogorszenia wyglądu naprawianego obszaru.
+
+W niektórych przypadkach konieczne może być usunięcie folii z danego elementu i jej późniejsza wymiana.
+
+Takie dodatkowe czynności mogą zwiększyć całkowity koszt przywrócenia samochodu do właściwego stanu. Koszt wymiany folii powinien być ustalany oddzielnie od podstawowej naprawy PDR, jeśli jest ona konieczna.
+
+Dlatego przed wyceną warto poinformować technika, że samochód posiada zabezpieczenie PPF lub oklejenie winylowe.
+
+## 8. Czy powłoka ceramiczna wpływa na cenę PDR?
+
+Powłoka ceramiczna nie oznacza automatycznie wyższej ceny naprawy.
+
+Może jednak wpływać na dobór technologii, zwłaszcza gdy konieczne jest wykorzystanie technik wymagających odpowiedniej przyczepności do zewnętrznej powierzchni elementu.
+
+W zależności od rodzaju zabezpieczenia i zakresu naprawy może być potrzebne dodatkowe przygotowanie powierzchni lub późniejsze odtworzenie zabezpieczenia.
+
+Decyzja powinna być podejmowana indywidualnie po ocenie samochodu.
+
+## 9. Demontaż elementów i dodatkowe czynności
+
+Nie zawsze można rozpocząć właściwą naprawę bez wcześniejszego przygotowania samochodu.
+
+W zależności od konstrukcji pojazdu oraz miejsca uszkodzenia konieczny może być demontaż:
+
+- tapicerki drzwi;
+- fragmentów podsufitki;
+- osłon wewnętrznych;
+- nadkoli;
+- elementów bagażnika;
+- listew wykończeniowych;
+- innych elementów ograniczających dostęp.
+
+Czynności te wymagają dodatkowego czasu i powinny być wykonywane zgodnie z wymaganiami producenta pojazdu.
+
+W razie potrzeby należy również uwzględnić odtworzenie zabezpieczeń oraz czynności związane z prawidłowym ponownym montażem wyposażenia.
+
+Wycena naprawy powinna obejmować rzeczywiście niezbędny zakres prac, a nie tylko czas poświęcony bezpośrednio na korygowanie wgniecenia.
+
+## 10. Wcześniejsze naprawy i nieudane próby usunięcia wgniecenia
+
+Samochód, który był już wcześniej naprawiany, może wymagać dodatkowej oceny.
+
+Dotyczy to zarówno wcześniejszych napraw blacharsko-lakierniczych, jak i nieudanych prób samodzielnego usunięcia wgniecenia.
+
+Nieprawidłowo przeprowadzona naprawa może doprowadzić do powstania dodatkowych nierówności, miejscowych wypukłości, uszkodzenia lakieru lub zwiększenia obszaru deformacji.
+
+Usunięcie takich następstw może być bardziej pracochłonne niż naprawa pierwotnego uszkodzenia.
+
+W niektórych sytuacjach wcześniejsza ingerencja może również ograniczyć możliwość uzyskania pełnego efektu metodą PDR.
+
+## 11. Czas pracy i stopień skomplikowania naprawy
+
+Czas potrzebny na wykonanie naprawy jest jednym z kluczowych elementów wyceny.
+
+Nie oznacza to jednak, że wszystkie naprawy można rozliczać według identycznej stawki godzinowej.
+
+Znaczenie mają również:
+
+- poziom skomplikowania uszkodzenia;
+- wymagane doświadczenie technika;
+- dobór odpowiedniej metody;
+- zakres przygotowania samochodu;
+- dodatkowe czynności;
+- ryzyko związane z charakterem naprawy.
+
+W przypadku technologii PDR klient płaci za przywrócenie właściwego kształtu karoserii, a nie wyłącznie za liczbę wgnieceń lub czas spędzony przy samochodzie.
+
+## 12. Rzeczywisty przykład: Mercedes-Benz GLB – jedno wgniecenie, 2 godziny pracy i 800 zł
+
+W Gloss Garage wykonaliśmy naprawę Mercedes-Benz GLB, w którym uszkodzenie znajdowało się w bocznej części dachu, bezpośrednio przy relingu dachowym.
+
+Było to pojedyncze wgniecenie o stosunkowo niewielkiej powierzchni, ale bardzo wymagającej lokalizacji.
+
+Największym wyzwaniem było precyzyjne przywrócenie geometrii elementu w miejscu o ograniczonym dostępie i skomplikowanym kształcie powierzchni.
+
+Naprawa wymagała około dwóch godzin dokładnej pracy nad jednym uszkodzeniem.
+
+Parametry wykonanej naprawy:
+
+| Parametr | Wartość |
+|---|---|
+| Samochód | Mercedes-Benz GLB |
+| Liczba wgnieceń | 1 |
+| Lokalizacja | Boczna część dachu przy relingu |
+| Technologia | PDR |
+| Czas naprawy | 2 godziny |
+| Rzeczywisty koszt | 800 zł |
+| Stopień trudności | Wysoki |
+| Rezultat | Usunięcie wgniecenia bez lakierowania |
+
+![Wgniecenie przy relingu dachowym Mercedes-Benz GLB przed naprawą PDR.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before.webp)
+
+![Mercedes-Benz GLB po usunięciu wgniecenia przy relingu dachowym bez lakierowania.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp)
+
+[Zobacz pełną realizację naprawy Mercedes-Benz GLB wraz ze zdjęciami przed i po naprawie.](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
+
+Ten przypadek pokazuje, dlaczego kosztu naprawy nie można określić wyłącznie na podstawie liczby lub wielkości wgnieceń.
+
+## 13. Porównanie rzeczywistych napraw PDR w Gloss Garage
+
+| Samochód | Czas naprawy | Koszt |
+| --- | --- | --- |
+| [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) | 20 minut | 100 zł |
+| [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) | 40 minut | 300 zł |
+| [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) | 30 minut | 300 zł |
+| [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) | 1 godzina | 400 zł |
+| [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/) | 4 godziny | 600 zł |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) | 2 godziny | 800 zł |
+| [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 zł |
+| [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 zł |
+
+Wszystkie przedstawione wartości dotyczą rzeczywiście wykonanych napraw w Gloss Garage. Zobacz [rzeczywiste realizacje PDR](https://gg-pdr.pl/realizacje/).
+
+Porównanie pokazuje, że czas pracy, marka samochodu oraz wielkość uszkodzenia nie są samodzielnymi i wystarczającymi kryteriami określenia ceny.
+
+Nie należy traktować tych wartości jako uniwersalnego cennika napraw poszczególnych modeli samochodów.
+
+## 14. Jak przygotować samochód do wyceny naprawy PDR?
+
+Aby umożliwić przygotowanie możliwie dokładnej wstępnej wyceny, warto przesłać:
+
+1. Zdjęcie całego uszkodzonego elementu.
+2. Zbliżenie wgniecenia.
+3. Zdjęcia wykonane pod różnymi kątami.
+4. Zdjęcie pokazujące odbicie światła na powierzchni.
+5. Markę, model i rok produkcji samochodu.
+6. Informację o folii PPF, folii winylowej lub powłoce ceramicznej.
+7. Informację o wcześniejszych naprawach i lakierowaniu elementu, jeżeli są znane.
+
+W przypadku szczególnie wymagających uszkodzeń ostateczna cena może zostać ustalona po bezpośrednich oględzinach samochodu.
+
+## Najczęściej zadawane pytania
+
+### Czy cena PDR zależy od liczby wgnieceń?
+
+Tak, ale liczba uszkodzeń jest tylko jednym z czynników. Znaczenie mają również lokalizacja, głębokość, materiał i czas potrzebny na wykonanie naprawy.
+
+### Czy małe wgniecenie może kosztować 800 zł?
+
+Tak. Przykładem jest naprawiony w Gloss Garage Mercedes-Benz GLB. Usunięcie jednego wgniecenia przy relingu dachowym zajęło dwie godziny i kosztowało 800 zł.
+
+### Czy aluminium jest droższe w naprawie PDR?
+
+Może być. Aluminium zachowuje się inaczej niż stal podczas przywracania kształtu, co może zwiększać stopień trudności oraz czas naprawy.
+
+### Czy samochód z folią PPF można naprawić bez lakierowania?
+
+W wielu przypadkach tak. Możliwość zachowania folii zależy od lokalizacji uszkodzenia, dostępu do elementu oraz wymaganej techniki naprawy.
+
+### Czy folię PPF trzeba zawsze zdejmować przed naprawą?
+
+Nie. Konieczność usunięcia folii zależy od konkretnego uszkodzenia, rodzaju folii i technologii naprawy.
+
+### Czy powłoka ceramiczna zwiększa koszt PDR?
+
+Nie zawsze. Może jednak wymagać dodatkowego przygotowania powierzchni lub zastosowania odpowiedniej techniki.
+
+### Czy naprawa samochodu klasy premium zawsze kosztuje więcej?
+
+Nie. Cena zależy przede wszystkim od konstrukcji elementu, charakteru uszkodzenia, dostępności oraz nakładu pracy.
+
+### Czy wcześniejsze lakierowanie utrudnia naprawę PDR?
+
+Może utrudniać. Stan wcześniej nałożonej powłoki wpływa na wybór bezpiecznej technologii naprawy.
+
+### Czy można ustalić dokładną cenę naprawy na podstawie zdjęcia?
+
+Zdjęcia pozwalają przygotować wstępną wycenę. W przypadku skomplikowanych uszkodzeń może być konieczna bezpośrednia ocena samochodu.
+
+### Od jakiej kwoty zaczynają się ceny PDR w Gloss Garage?
+
+Ceny usuwania wgnieceń metodą PDR w Gloss Garage zaczynają się od 100 zł. Ostateczny koszt ustalamy indywidualnie.
+
+## Podsumowanie
+
+Profesjonalna wycena naprawy PDR uwzględnia znacznie więcej informacji niż samą liczbę i wielkość wgnieceń.
+
+Konstrukcja samochodu, materiał karoserii, lokalizacja uszkodzenia, stan lakieru, dodatkowe zabezpieczenia powierzchni oraz czas pracy mogą znacząco wpływać na ostateczny koszt.
+
+Dlatego dwa pozornie identyczne uszkodzenia mogą mieć zupełnie różne ceny naprawy.
+
+## Potrzebujesz wyceny naprawy PDR we Wrocławiu?
+
+Prześlij zdjęcia uszkodzenia do [Gloss Garage](https://gg-pdr.pl/kontakt/). Ocenimy możliwość usunięcia wgniecenia bez lakierowania i przedstawimy indywidualną wycenę.
+
+Gloss Garage – ul. Szkolna 40, Radwanice koło Wrocławia.
+
+[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+
+
+# От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?
+
+[HTML](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/)
+
+`https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/#article` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business` · `https://gg-pdr.pl/ru/#pdr-service`
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
+
+10 декабря 2026 (2026-12-10)
+
+![Сложная вмятина возле рейлинга крыши Mercedes-Benz GLB до ремонта PDR в Gloss Garage.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before.webp)
+
+Стоимость удаления вмятин по технологии PDR зависит от количества повреждений, их размеров, глубины, расположения, конструкции автомобиля, материала кузова, состояния лакокрасочного покрытия и времени, необходимого для выполнения ремонта.
+
+Дополнительное значение могут иметь защитная плёнка PPF, виниловая оклейка, керамическое покрытие, предыдущие кузовные ремонты и необходимость демонтажа отдельных элементов автомобиля.
+
+В сервисе Gloss Garage в Радванице рядом с Вроцлавом цены на ремонт PDR начинаются от 100 злотых. Посмотрите [актуальные цены на услуги PDR](https://gg-pdr.pl/ru/cennik/) и узнайте, [сколько стоит удаление вмятин во Вроцлаве](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/). Однако устранение одной особенно сложной вмятины может стоить несколько сотен злотых и более.
+
+Примером является отремонтированный нами Mercedes-Benz GLB, удаление одной вмятины возле рейлинга крыши которого заняло 2 часа и стоило 800 злотых.
+
+Посмотрите, как проходил [ремонт Mercedes-Benz GLB методом PDR](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/).
+
+Почему так происходит?
+
+## 1. Количество вмятин
+
+Количество повреждений является одним из основных параметров оценки стоимости ремонта PDR.
+
+Однако стоимость ремонта не всегда можно определить простым умножением количества вмятин на фиксированную цену.
+
+Если несколько повреждений находятся на одном кузовном элементе, часть подготовительных операций можно выполнить один раз. Если повреждения расположены на разных элементах, может потребоваться отдельная подготовка каждого участка.
+
+Это особенно актуально при [ремонте автомобилей после града](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/).
+
+При этом одна глубокая вмятина в труднодоступном месте может потребовать больше работы, чем несколько поверхностных повреждений.
+
+## 2. Размер, глубина и форма повреждения
+
+Диаметр вмятины не позволяет самостоятельно определить сложность ремонта.
+
+При оценке учитываются:
+
+- площадь деформации;
+- глубина повреждения;
+- наличие острых заломов;
+- вытянутые складки металла;
+- повреждения на рёбрах кузова;
+- степень растяжения металла;
+- напряжение материала вокруг повреждения.
+
+Большая, но неглубокая вмятина на доступном участке капота может быть проще в ремонте, чем небольшое глубокое повреждение на кромке двери.
+
+Восстановление сложной деформации требует особенно точного контроля поверхности и большого количества последовательных корректировок.
+
+## 3. Расположение вмятины и доступ к повреждению
+
+Одним из важнейших факторов, влияющих на стоимость PDR, является расположение повреждения.
+
+Особенно сложными могут быть вмятины:
+
+- возле рейлингов крыши;
+- на стойках автомобиля;
+- на кромках дверей;
+- на рёбрах кузова;
+- возле колёсных арок;
+- в области внутренних усилителей;
+- на элементах с двойной конструкцией;
+- в местах, закрытых дополнительным оборудованием.
+
+Доступ к внутренней поверхности металла в таких местах может быть существенно ограничен.
+
+Мастер должен подобрать подходящую технологию с учётом конструкции автомобиля и риска повреждения лакокрасочного покрытия.
+
+Поэтому расположение вмятины иногда имеет большее значение для формирования цены, чем её размер.
+
+## 4. Марка, модель и конструкция автомобиля
+
+Означает ли высокая стоимость автомобиля, что ремонт PDR обязательно будет дорогим?
+
+Нет.
+
+Значение имеет не столько рыночная стоимость автомобиля, сколько его конструктивные особенности:
+
+- расположение внутренних усилителей;
+- конструкция дверей, капота и крыши;
+- толщина и свойства материала;
+- доступ к внутренней стороне кузовного элемента;
+- дополнительная шумоизоляция;
+- ламинированные стёкла;
+- дополнительное оборудование;
+- особенности крепления элементов отделки.
+
+Две похожие вмятины на разных автомобилях могут потребовать совершенно разных технических решений и разного количества времени.
+
+Например, ремонт BMW M5 G90 в Gloss Garage занял 20 минут и стоил 100 злотых.
+
+Удаление одной сложной вмятины на Mercedes-Benz GLB стоило 800 злотых.
+
+Разница была обусловлена характером повреждения и объёмом работы, а не только маркой автомобиля.
+
+## 5. Материал кузова: сталь и алюминий
+
+При производстве современных автомобилей используются различные материалы:
+
+- сталь;
+- алюминий;
+- высокопрочная сталь HSS;
+- сверхвысокопрочная сталь UHSS.
+
+Эти материалы по-разному реагируют на деформацию и восстановление формы.
+
+Ремонт алюминиевого элемента может потребовать другой технологии, большего количества корректировок и более точного контроля поверхности по сравнению с аналогичным стальным элементом.
+
+При работе с высокопрочными сталями необходимо учитывать технические ограничения и рекомендации производителя автомобиля.
+
+Не каждый кузовной элемент подходит для восстановления методом PDR. Узнайте о [возможностях и ограничениях технологии PDR](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/).
+
+Поэтому даже внешне похожие повреждения могут иметь разную стоимость ремонта.
+
+## 6. Тип и состояние лакокрасочного покрытия
+
+Основное преимущество PDR заключается в возможности сохранения существующего лакокрасочного покрытия.
+
+Однако перед выполнением ремонта необходимо оценить его состояние.
+
+Особого подхода могут требовать:
+
+- ранее окрашенные элементы;
+- матовые и сатиновые покрытия;
+- специальные лакокрасочные покрытия;
+- поверхности со сколами и микротрещинами;
+- участки, ранее ремонтировавшиеся с использованием шпаклёвки;
+- покрытия с ослабленной адгезией.
+
+При выполнении некоторых технологий PDR важно учитывать риск повреждения ранее нанесённого покрытия.
+
+Предыдущая покраска не всегда исключает возможность ремонта, но может ограничивать выбор безопасного метода.
+
+## 7. Защитная плёнка PPF и виниловая оклейка
+
+Наличие защитной или декоративной плёнки не исключает возможность выполнения ремонта PDR.
+
+Если имеется подходящий доступ к внутренней стороне кузовного элемента, в некоторых случаях можно устранить вмятину без удаления плёнки.
+
+Ситуация усложняется, когда необходимо воздействовать на деформированный металл с внешней стороны.
+
+В зависимости от типа плёнки и используемой технологии могут возникать риски:
+
+- отклеивания;
+- растяжения;
+- повреждения структуры плёнки;
+- ухудшения внешнего вида поверхности.
+
+В отдельных случаях может потребоваться снятие плёнки с повреждённого элемента и её последующая замена.
+
+Это способно увеличить общую стоимость восстановления автомобиля. При необходимости стоимость замены плёнки должна рассчитываться отдельно от основного ремонта PDR.
+
+Поэтому при обращении в сервис необходимо сообщить о наличии PPF или виниловой оклейки.
+
+## 8. Влияние керамического покрытия на стоимость ремонта
+
+Керамическое покрытие не означает автоматического увеличения стоимости PDR.
+
+Однако оно может влиять на выбор технологии, особенно при использовании методов, требующих хорошей адгезии к внешней поверхности элемента.
+
+В некоторых случаях может потребоваться дополнительная подготовка поверхности или последующее восстановление защитного покрытия.
+
+Необходимость дополнительных операций определяется индивидуально.
+
+## 9. Демонтаж элементов автомобиля
+
+Для получения доступа к повреждённому участку иногда необходимо выполнить частичный демонтаж:
+
+- обшивки дверей;
+- отдельных элементов потолка;
+- внутренних защитных панелей;
+- подкрылков;
+- элементов багажника;
+- декоративных накладок;
+- других препятствующих доступу деталей.
+
+Такие операции требуют дополнительного времени и должны выполняться в соответствии с требованиями производителя автомобиля.
+
+При необходимости учитывается восстановление защитных покрытий и правильная обратная установка демонтированных элементов.
+
+Поэтому стоимость ремонта включает не только непосредственное удаление вмятины, но и действительно необходимые подготовительные и завершающие работы.
+
+## 10. Предыдущий ремонт и неудачные попытки удаления вмятин
+
+Ранее отремонтированные кузовные элементы могут потребовать дополнительной оценки.
+
+Неудачная попытка самостоятельного удаления вмятины способна привести к появлению дополнительных неровностей, локальных выпуклостей, повреждений лакокрасочного покрытия и увеличению площади деформации.
+
+Исправление последствий неправильного ремонта может оказаться сложнее первоначального устранения повреждения.
+
+В некоторых случаях предыдущее вмешательство ограничивает возможность получения полноценного результата методом PDR.
+
+## 11. Время работы и сложность ремонта
+
+Время, необходимое для восстановления формы кузовного элемента, является одним из основных факторов формирования цены.
+
+Однако стоимость ремонта не всегда определяется одинаковой почасовой ставкой.
+
+Дополнительно учитываются:
+
+- сложность повреждения;
+- необходимый опыт мастера;
+- подходящая технология;
+- подготовка автомобиля;
+- дополнительные операции;
+- особенности и риски конкретного ремонта.
+
+Клиент оплачивает профессиональное восстановление геометрии кузова, а не только количество удалённых вмятин или время работы мастера.
+
+## 12. Реальный пример: Mercedes-Benz GLB – одна вмятина, 2 часа работы и 800 злотых
+
+В сервисе Gloss Garage был выполнен ремонт Mercedes-Benz GLB, повреждение которого находилось в боковой части крыши непосредственно возле рейлинга.
+
+Это была одна относительно небольшая вмятина, расположенная в особенно сложном для ремонта месте.
+
+Основная трудность заключалась в необходимости точного восстановления геометрии кузовного элемента при ограниченном доступе и сложной форме поверхности.
+
+Мастер потратил около двух часов на точную работу над одним повреждением.
+
+| Параметр | Значение |
+|---|---|
+| Автомобиль | Mercedes-Benz GLB |
+| Количество вмятин | 1 |
+| Расположение | Боковая часть крыши возле рейлинга |
+| Технология | PDR |
+| Продолжительность | 2 часа |
+| Фактическая стоимость | 800 злотых |
+| Сложность | Высокая |
+| Результат | Удаление вмятины без покраски |
+
+![Вмятина возле рейлинга крыши Mercedes-Benz GLB до ремонта PDR.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before.webp)
+
+![Mercedes-Benz GLB после удаления вмятины возле рейлинга крыши без покраски.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp)
+
+[Посмотрите полную реализацию ремонта Mercedes-Benz GLB с фотографиями до и после.](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/)
+
+Этот пример показывает, почему стоимость ремонта нельзя определять исключительно по количеству и размеру вмятин.
+
+## 13. Сравнение реальной стоимости ремонтов PDR в Gloss Garage
+
+| Автомобиль | Время ремонта | Стоимость |
+| --- | --- | --- |
+| [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) | 20 минут | 100 zł |
+| [Audi Q8](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) | 40 минут | 300 zł |
+| [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) | 30 минут | 300 zł |
+| [BMW X4](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/) | 1 час | 400 zł |
+| [Mazda CX-5](https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/) | 4 часа | 600 zł |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) | 2 часа | 800 zł |
+| [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) | 3 часа | 1000 zł |
+| [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) | 8 часов | 1200 zł |
+
+Все приведённые значения относятся к действительно выполненным ремонтам в Gloss Garage. Посмотрите [реальные работы PDR](https://gg-pdr.pl/ru/realizacje/).
+
+Сравнение показывает, что ни марка автомобиля, ни время ремонта, ни количество вмятин по отдельности не позволяют определить окончательную цену.
+
+Указанные суммы не являются универсальным прайс-листом для этих моделей автомобилей.
+
+## 14. Как получить предварительную оценку стоимости ремонта PDR?
+
+Для подготовки предварительной оценки желательно предоставить:
+
+1. Фотографию всего повреждённого элемента.
+2. Фотографию вмятины крупным планом.
+3. Фотографии с разных ракурсов.
+4. Фотографию с отражением света на поверхности кузова.
+5. Марку, модель и год выпуска автомобиля.
+6. Информацию о наличии PPF, виниловой плёнки или керамического покрытия.
+7. Информацию о предыдущих ремонтах и покраске элемента, если она известна.
+
+Для особо сложных повреждений окончательная цена может быть определена после непосредственного осмотра автомобиля.
+
+## Часто задаваемые вопросы
+
+### Зависит ли стоимость PDR от количества вмятин?
+
+Да, но количество повреждений является лишь одним из факторов. Также учитываются глубина, расположение, материал кузова и необходимое время работы.
+
+### Может ли удаление маленькой вмятины стоить 800 злотых?
+
+Да. Примером является Mercedes-Benz GLB, удаление одной сложной вмятины возле рейлинга которого заняло два часа и стоило 800 злотых.
+
+### Дороже ли ремонт алюминиевого кузова?
+
+В некоторых случаях да. Особенности алюминия могут увеличивать сложность и продолжительность ремонта.
+
+### Можно ли выполнить PDR на автомобиле с плёнкой PPF?
+
+Во многих случаях можно. Возможность сохранения плёнки зависит от расположения повреждения, доступа к элементу и необходимой технологии ремонта.
+
+### Всегда ли необходимо снимать плёнку PPF перед ремонтом?
+
+Нет. Необходимость снятия определяется индивидуально с учётом характера повреждения, состояния плёнки и выбранного метода ремонта.
+
+### Увеличивает ли керамическое покрытие стоимость ремонта?
+
+Не всегда. Однако оно может потребовать дополнительной подготовки поверхности или выбора соответствующей технологии.
+
+### Всегда ли ремонт премиального автомобиля стоит дороже?
+
+Нет. Стоимость зависит прежде всего от конструкции кузовного элемента, характера повреждения и объёма необходимых работ.
+
+### Влияет ли предыдущая покраска на возможность ремонта PDR?
+
+Да. Состояние ранее нанесённого покрытия может влиять на выбор безопасной технологии восстановления.
+
+### Можно ли определить точную цену ремонта по фотографии?
+
+Фотографии позволяют подготовить предварительную оценку. Для сложных повреждений может потребоваться непосредственный осмотр автомобиля.
+
+### От какой суммы начинается стоимость ремонта PDR в Gloss Garage?
+
+Стоимость удаления вмятин методом PDR начинается от 100 злотых. Окончательная цена определяется индивидуально.
+
+## Заключение
+
+Профессиональная оценка стоимости PDR учитывает гораздо больше параметров, чем размер и количество вмятин.
+
+Конструкция автомобиля, материал кузова, расположение повреждения, состояние лакокрасочного покрытия, защитные плёнки и необходимое время работы могут существенно влиять на окончательную стоимость.
+
+Именно поэтому два внешне похожих повреждения могут иметь совершенно разные цены ремонта.
+
+## Нужна оценка стоимости удаления вмятин во Вроцлаве?
+
+Отправьте фотографии повреждения в [Gloss Garage](https://gg-pdr.pl/ru/kontakt/). Мы оценим возможность восстановления кузова без покраски и подготовим индивидуальное предложение.
+
+Gloss Garage – ul. Szkolna 40, Radwanice, рядом с Вроцлавом.
+
+[Отправить фотографии для оценки](https://wa.me/380667835184)
 
 
 # Ile trwa usuwanie wgnieceń metodą PDR?
@@ -4405,6 +5307,8 @@ Wewnętrzne wzmocnienia, konstrukcja drzwi oraz inne elementy samochodu mogą ut
 
 W zależności od sytuacji technik może zastosować inną metodę pracy lub rozważyć częściowy demontaż wyposażenia.
 
+Sprawdź, [jak materiał karoserii i dostęp do uszkodzenia wpływają na cenę naprawy PDR](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/).
+
 ### Wcześniejsze naprawy lakiernicze
 
 Element, który był wcześniej lakierowany lub naprawiany z użyciem szpachli, może wymagać dodatkowej ostrożności.
@@ -4561,6 +5465,8 @@ PDR восстанавливает форму элемента, но не вос
 Внутренние усилители, конструкция дверей и другие элементы автомобиля могут затруднять доступ к деформированной поверхности.
 
 В зависимости от ситуации мастер может использовать другую технику работы или рассмотреть частичный демонтаж оборудования.
+
+Узнайте, [как материал кузова и доступ к повреждению влияют на стоимость ремонта PDR](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/).
 
 ### Предыдущий кузовной ремонт
 
@@ -4971,6 +5877,8 @@ Podczas wyceny zwracam uwagę przede wszystkim na:
 
 Dopiero po uwzględnieniu tych czynników można określić realny zakres pracy.
 
+Szczegółowo omawiamy te zagadnienia w [artykule o czynnikach wpływających na cenę naprawy PDR](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/), w tym znaczeniu folii PPF, materiału karoserii i konstrukcji samochodu.
+
 ## Rzeczywiste ceny napraw PDR w Gloss Garage
 
 Zamiast przedstawiać wyłącznie orientacyjne widełki cenowe, warto pokazać konkretne samochody, które zostały już naprawione.
@@ -4986,14 +5894,13 @@ Zamiast przedstawiać wyłącznie orientacyjne widełki cenowe, warto pokazać k
 | [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) | 3 godziny | 800 zł |
 | [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 zł |
 | [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 zł |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) | 2 godziny | 800 zł |
 
 Są to ceny rzeczywiście wykonanych napraw, a nie szacunkowe pakiety usług.
 
 Wśród powyższych przykładów koszt wynosił od 100 do 1200 zł, a czas pracy od 20 minut do 8 godzin. Nie oznacza to jednak, że 1200 zł jest maksymalną ceną naprawy PDR. Bardziej rozległe uszkodzenia mogą wymagać większego nakładu pracy.
 
 Każdy z tych samochodów stanowił osobny przypadek. Cena naprawy wynikała z charakteru konkretnego uszkodzenia, a nie wyłącznie z marki czy wartości pojazdu.
-
-Nie tworzyć nowych realizacji tylko na potrzeby artykułu.
 
 ## Czy naprawa drogiego samochodu musi być droga?
 
@@ -5158,6 +6065,8 @@ Prześlij zdjęcia samochodu do Gloss Garage. Ocenimy możliwość wykonania nap
 
 Только после учёта этих факторов можно определить реальный объём необходимых работ.
 
+Подробнее эти вопросы рассмотрены в нашей [статье о факторах формирования стоимости PDR](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/), включая влияние защитных плёнок, материала кузова и конструкции автомобиля.
+
 ## Реальная стоимость ремонтов PDR в Gloss Garage
 
 Вместо условных ценовых диапазонов лучше рассмотреть конкретные автомобили, которые уже были отремонтированы в нашей мастерской.
@@ -5173,6 +6082,7 @@ Prześlij zdjęcia samochodu do Gloss Garage. Ocenimy możliwość wykonania nap
 | [Volvo V40](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/) | 3 часа | 800 zł |
 | [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) | 3 часа | 1000 zł |
 | [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) | 8 часов | 1200 zł |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) | 2 часа | 800 zł |
 
 Это стоимость реально выполненных ремонтов, а не условные пакеты услуг.
 
@@ -5319,6 +6229,32 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
+## Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?
+
+Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.
+
+2026-12-10 · [HTML](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · [Markdown](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/index.md)
+
+## От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?
+
+От чего зависит цена удаления вмятин без покраски: материал кузова, доступ, плёнка PPF и сложность ремонта. Реальный пример Mercedes GLB за 800 zł.
+
+2026-12-10 · [HTML](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Markdown](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md)
+
+### Documented pricing
+
+PDR starting price: 100 PLN.
+
+Documented repair examples: 100–1200 PLN.
+
+Documented repair duration: 20–480 minutes.
+
+Prices and durations refer to individual completed repairs. Final quotes depend on damage characteristics and required work.
+
+PDR may preserve existing paint when the damage is suitable for the method.
+
+Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
+
 ## Ile trwa usuwanie wgnieceń metodą PDR?
 
 Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 godzin oraz czynniki wpływające na czas usuwania wgnieceń.
@@ -5450,7 +6386,7 @@ Wyjaśniamy możliwości i ograniczenia PDR oraz czynniki decydujące o skuteczn
 
 2026-12-08 · [HTML](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/) · [Markdown](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md)
 
-Powiązane materiały: [Wgniecenie parkingowe – jak usunąć je bez lakierowania?](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · [Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · [PDR czy lakierowanie? Którą metodę naprawy wybrać?](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/) · [Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
+Powiązane materiały: [Wgniecenie parkingowe – jak usunąć je bez lakierowania?](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · [Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · [PDR czy lakierowanie? Którą metodę naprawy wybrać?](https://gg-pdr.pl/blog/pdr-czy-lakierowanie/) · [Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · [Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?](https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
 
 ## Можно ли удалить любую вмятину без покраски?
 
@@ -5458,7 +6394,7 @@ Powiązane materiały: [Wgniecenie parkingowe – jak usunąć je bez lakierowan
 
 2026-12-08 · [HTML](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Markdown](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md)
 
-Связанные материалы: [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/)
+Связанные материалы: [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/)
 
 ### Key facts
 
@@ -5518,7 +6454,7 @@ Prices and durations refer to individual completed repairs. Final quotes depend 
 
 PDR may preserve existing paint when the damage is suitable for the method.
 
-Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
+Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/), [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
 
 
 # Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji
@@ -5642,10 +6578,10 @@ Najlepszym sposobem na ocenę jakości pracy są rzeczywiste efekty napraw.
 
 Zobacz realizacje Gloss Garage, zdjęcia przed i po naprawie, czas wykonania oraz koszt poszczególnych prac.
 
+- [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) · 2026-12-10 · 2 godziny · 800 zł
 - [BMW SERII 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) · 2026-12-08 · 8 godzin · 1200 zł
 - [VOLVO XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) · 2026-12-08 · 3 godziny · 1000 zł
 - [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · 2026-11-30 · 30 minut · 300 zł
-- [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/) · 2026-11-30 · 1 godzina · 400 zł
 
 [Zobacz wszystkie realizacje](https://gg-pdr.pl/realizacje/)
 
@@ -5655,12 +6591,12 @@ Chcę, aby właściciele samochodów wiedzieli, na czym polega technologia PDR, 
 
 Na blogu Gloss Garage wyjaśniam możliwości i ograniczenia usuwania wgnieceń bez lakierowania, porównuję technologie naprawy oraz przedstawiam praktyczne informacje dotyczące pielęgnacji i napraw karoserii.
 
+- [Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
+  Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.
 - [Ile trwa usuwanie wgnieceń metodą PDR?](https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
   Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 godzin oraz czynniki wpływające na czas usuwania wgnieceń.
 - [Jak zrobić zdjęcia do wyceny naprawy PDR?](https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
   Jak sfotografować wgniecenie, aby uzyskać wstępną wycenę PDR? Praktyczna instrukcja przygotowania zdjęć uszkodzonego samochodu.
-- [Czy naprawa PDR wpływa na wartość rynkową samochodu?](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/) · 9 grudnia 2026 · Serhii Zadorozhnii
-  Sprawdź, jak usuwanie wgnieceń bez lakierowania wpływa na wartość samochodu, zachowanie fabrycznego lakieru i sprzedaż auta. Ekspert PDR z Wrocławia.
 
 [Przejdź do bloga](https://gg-pdr.pl/blog/)
 
@@ -5824,10 +6760,10 @@ Milwaukee · A1 Tools · Dentcraft · KECO
 
 Посмотрите выполненные работы Gloss Garage, фотографии до и после ремонта, продолжительность и стоимость выполненных работ.
 
+- [Mercedes-Benz GLB](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) · 2026-12-10 · 2 часа · 800 zł
 - [BMW 5 СЕРИИ](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) · 2026-12-08 · 8 часов · 1200 zł
 - [VOLVO XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · 2026-12-08 · 3 часа · 1000 zł
 - [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · 2026-11-30 · 30 минут · 300 zł
-- [BMW X4](https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/) · 2026-11-30 · 1 час · 400 zł
 
 [Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/)
 
@@ -5837,12 +6773,12 @@ Milwaukee · A1 Tools · Dentcraft · KECO
 
 В блоге Gloss Garage я рассказываю о возможностях и ограничениях удаления вмятин без покраски, сравниваю технологии ремонта и делюсь практической информацией о восстановлении и уходе за кузовом автомобиля.
 
+- [От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · 10 декабря 2026 · Serhii Zadorozhnii
+  От чего зависит цена удаления вмятин без покраски: материал кузова, доступ, плёнка PPF и сложность ремонта. Реальный пример Mercedes GLB за 800 zł.
 - [Сколько времени занимает удаление вмятин методом PDR?](https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/) · 10 декабря 2026 · Serhii Zadorozhnii
   Сколько времени занимает удаление вмятин без покраски? Реальные примеры ремонта от 20 минут до 8 часов в Gloss Garage под Вроцлавом.
 - [Как правильно сделать фотографии для оценки стоимости ремонта PDR?](https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/) · 10 декабря 2026 · Serhii Zadorozhnii
   Как правильно сфотографировать вмятину для предварительной оценки стоимости PDR? Практическая инструкция от Gloss Garage.
-- [Как ремонт PDR влияет на рыночную стоимость автомобиля?](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/) · 9 декабря 2026 · Serhii Zadorozhnii
-  Узнайте, как удаление вмятин без покраски помогает сохранить заводское покрытие и подготовить автомобиль к продаже. Профессиональный PDR во Вроцлаве.
 
 [Перейти в блог](https://gg-pdr.pl/ru/blog/)
 

@@ -90,6 +90,12 @@
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/>; rel="canonical"
 
+/realizacje/mercedes-glb-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/>; rel="canonical"
+
 /realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -174,6 +180,12 @@
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/>; rel="canonical"
 
+/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/>; rel="canonical"
+
 /ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -202,6 +214,18 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
+
+/blog/od-czego-zalezy-cena-naprawy-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/>; rel="canonical"
+
+/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/>; rel="canonical"
 
 /blog/ile-trwa-usuwanie-wgniecen-pdr/index.md
   Content-Type: text/markdown; charset=utf-8

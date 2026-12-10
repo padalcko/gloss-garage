@@ -3,7 +3,7 @@ import json,re
 from author_profile import PROFILE, author_avatar, author_name, author_person
 from case_cards import COPY, IMAGES, ORDERED, VARIANTS, E, case_card, photo, publication, repair_values, route
 from shared_chrome import ANALYTICS, NAVIGATION, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, ROOT, business_entity, chrome, footer, home_source, pdr_service_id, section_cta
-from public_content import PUBLIC, CASES as DATA
+from public_content import PUBLIC, CASES as DATA, article_inline
 def author(lang):
  role=E(AUTHOR[lang])+' | Gloss Garage'
  return f'<div class="container case-author author-profile">{author_avatar(lang)}<div><p><strong>{author_name(lang)}</strong></p><p>{role}</p></div></div>'
@@ -20,9 +20,9 @@ def repair_detail(row,lang,home):
   explanation='Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.' if lang=='pl' else 'Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта.'
   body+=f'<p>{explanation} <a href="{home}#contact">'+('Wyślij zdjęcia do wyceny' if lang=='pl' else 'Отправить фотографии для оценки')+'</a></p>'
  return body+'</section>'
-def paragraphs(text):
+def paragraphs(text,lang):
  # Supplied copy uses paragraphs, strong emphasis and result lists only.
- def inline(value):return re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',E(value))
+ def inline(value):return article_inline(value,lang,lambda label,url:f'<a href="{E(url)}">{E(label)}</a>',lambda part:re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',E(part)))
  blocks=[]
  for block in text.split('\n\n'):
   lines=block.splitlines(); items=[line[2:] for line in lines if line.startswith('- ')]
@@ -76,13 +76,19 @@ for lang in COPY:
    if row.get('publicationDate'):
     article['datePublished']=row['publicationDate']
     article['dateModified']=row.get('modified') or row['publicationDate']
+   if row.get('damageCount') is not None:
+    article['mentions']={'@type':'Vehicle','name':row['car'],'brand':row['car'].split(' ',1)[0],'model':row['car'].split(' ',1)[1],
+                         'additionalProperty':[{'@type':'PropertyValue','name':key,'value':value} for key,value in {
+                          'damage':row.get('damage'),'damage_count':row['damageCount'],'repair_duration_minutes':row.get('repairDurationMinutes'),
+                          'repair_price':row.get('repairCostPLN'),'currency':'PLN','complexity':row.get('complexity'),'result':row.get('result'),
+                          'repair_address':row.get('repairAddress')}.items() if value is not None]}
    schema['@graph'].append(article)
   body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+('Wrocław i okolice' if lang=='pl' else 'Вроцлав и окрестности')+f'</p><h1>{E(d["h1"])}</h1>'+(publication(DATA[slug],lang) if slug else '')+f'<p class="case-lead">{E(d["lead"])}</p></div></section>'
   if slug:
-   if d.get('intro'):body+='<div class="container case-copy">'+paragraphs(d['intro'])+'</div>'
+   if d.get('intro'):body+='<div class="container case-copy">'+paragraphs(d['intro'],lang)+'</div>'
    body+=repair_detail(DATA[slug],lang,home)
    body+=f'<section class="section gallery"><div class="container"><h2>{E(d.get("gallery",c["gallery"]))}</h2><div class="case-gallery">'+''.join('<figure>'+photo(slug,n,lang)+f'<figcaption>{E(d.get("captions",d["alts"])[n-1])}</figcaption></figure>' for n,alt in enumerate(d['alts'],1))+'</div></div></section>'
-   body+='<div class="section"><div class="container case-copy">'+''.join(f'<section><h2>{E(h)}</h2>{paragraphs(p)}</section>' for h,p in d['sections'])+'</div></div>'
+   body+='<div class="section"><div class="container case-copy">'+''.join(f'<section><h2>{E(h)}</h2>{paragraphs(p,lang)}</section>' for h,p in d['sections'])+'</div></div>'
    body+=author(lang)
   else:
    body+='<section class="section gallery" aria-label="'+c['label']+'"><div class="container case-cards">'
@@ -106,7 +112,7 @@ for lang in COPY:
 p=ROOT/'sitemap.xml';s=p.read_text();s=re.sub(r'\s*<!-- PDR CASES START -->.*?<!-- PDR CASES END -->\s*','\n',s,flags=re.S)
 entries='\n  <!-- PDR CASES START -->\n'
 for row in seo:
- lastmod=f'    <lastmod>{PROFILE["published"]}</lastmod>\n' if row['url'] not in (BASE+route('pl'),BASE+route('ru')) else ''
+ lastmod=f'    <lastmod>{max(PROFILE["published"], DATA[row["url"].rstrip("/").split("/")[-1]].get("publicationDate", PROFILE["published"]))}</lastmod>\n' if row['url'] not in (BASE+route('pl'),BASE+route('ru')) else ''
  entries+='  <url>\n    <loc>'+row['url']+'</loc>\n'+lastmod+''.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{u}" />\n' for l,u in row['hreflang'].items())+'  </url>\n'
 entries+='  <!-- PDR CASES END -->\n';p.write_text(s.replace('</urlset>',entries+'</urlset>'))
 print('Generated',len(seo),'pages')

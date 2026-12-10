@@ -34,6 +34,8 @@
 
 Только после учёта этих факторов можно определить реальный объём необходимых работ.
 
+Подробнее эти вопросы рассмотрены в нашей [статье о факторах формирования стоимости PDR](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/), включая влияние защитных плёнок, материала кузова и конструкции автомобиля.
+
 ## Реальная стоимость ремонтов PDR в Gloss Garage
 
 Вместо условных ценовых диапазонов лучше рассмотреть конкретные автомобили, которые уже были отремонтированы в нашей мастерской.
@@ -49,6 +51,7 @@
 | [Volvo V40](https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/) | 3 часа | 800 zł |
 | [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) | 3 часа | 1000 zł |
 | [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/) | 8 часов | 1200 zł |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) | 2 часа | 800 zł |
 
 Это стоимость реально выполненных ремонтов, а не условные пакеты услуг.
 

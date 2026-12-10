@@ -136,6 +136,20 @@ Koszt naprawy: 300 zł.
 
 Miejsce naprawy: Radwanice.
 
+## Mercedes-Benz GLB
+
+Problem: Trudne wgniecenie przy relingu dachowym.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md).
+
+Czas naprawy: 2 godziny.
+
+Koszt naprawy: 800 zł.
+
+Miejsce naprawy: Radwanice.
+
 ## Toyota Corolla
 
 Problem: Wgniecenie prawych przednich drzwi.

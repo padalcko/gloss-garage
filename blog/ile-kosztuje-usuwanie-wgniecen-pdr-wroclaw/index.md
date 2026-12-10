@@ -34,6 +34,8 @@ Podczas wyceny zwracam uwagę przede wszystkim na:
 
 Dopiero po uwzględnieniu tych czynników można określić realny zakres pracy.
 
+Szczegółowo omawiamy te zagadnienia w [artykule o czynnikach wpływających na cenę naprawy PDR](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/), w tym znaczeniu folii PPF, materiału karoserii i konstrukcji samochodu.
+
 ## Rzeczywiste ceny napraw PDR w Gloss Garage
 
 Zamiast przedstawiać wyłącznie orientacyjne widełki cenowe, warto pokazać konkretne samochody, które zostały już naprawione.
@@ -49,14 +51,13 @@ Zamiast przedstawiać wyłącznie orientacyjne widełki cenowe, warto pokazać k
 | [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/) | 3 godziny | 800 zł |
 | [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 zł |
 | [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 zł |
+| [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) | 2 godziny | 800 zł |
 
 Są to ceny rzeczywiście wykonanych napraw, a nie szacunkowe pakiety usług.
 
 Wśród powyższych przykładów koszt wynosił od 100 do 1200 zł, a czas pracy od 20 minut do 8 godzin. Nie oznacza to jednak, że 1200 zł jest maksymalną ceną naprawy PDR. Bardziej rozległe uszkodzenia mogą wymagać większego nakładu pracy.
 
 Każdy z tych samochodów stanowił osobny przypadek. Cena naprawy wynikała z charakteru konkretnego uszkodzenia, a nie wyłącznie z marki czy wartości pojazdu.
-
-Nie tworzyć nowych realizacji tylko na potrzeby artykułu.
 
 ## Czy naprawa drogiego samochodu musi być droga?
 

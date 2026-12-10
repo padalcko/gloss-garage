@@ -180,6 +180,18 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
+    "title": "Mercedes GLB – usuwanie wgniecenia przy relingu | PDR Wrocław",
+    "description": "Usuwanie trudnego wgniecenia przy relingu dachowym Mercedes GLB metodą PDR. Czas naprawy 2 godziny, koszt 800 zł. Gloss Garage Wrocław.",
+    "canonical": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -358,5 +370,17 @@
       "x-default": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+    "title": "Mercedes GLB – удаление вмятины на крыше | PDR Вроцлав",
+    "description": "Удаление сложной вмятины возле рейлинга крыши Mercedes GLB без покраски. Время ремонта 2 часа, стоимость 800 zł. Gloss Garage Вроцлав.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp"
   }
 ]

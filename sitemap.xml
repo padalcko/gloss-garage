@@ -168,6 +168,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
   </url>
   <url>
+    <loc>https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+  </url>
+  <url>
     <loc>https://gg-pdr.pl/ru/realizacje/</loc>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/" />
@@ -271,6 +278,13 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
   </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+  </url>
   <!-- PDR CASES END -->
 
   <!-- CONTACT PAGES START -->
@@ -316,6 +330,20 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/</loc>

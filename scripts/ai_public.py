@@ -148,6 +148,8 @@ def new_resources():
         ('ru', 'Russian', 'от', 'Указанные цены являются начальными. Окончательная стоимость зависит от состояния автомобиля, характера повреждения и объёма работ.'),
     ):
         pricing.extend([f'## {language}', '\n'.join(f'- {s["name_"+lang]}: {prefix} {s["price_from"]} PLN.' for s in service_data), note])
+        if PUBLIC[lang]['pricing'].get('estimate_article'):
+            pricing.append(article_markdown(PUBLIC[lang]['pricing']['estimate_article'], lang))
     prices = [
         [md_link(row['pl'].get('car', row['car']), BASE + CASE_ROUTES[slug]['pl']),
          minutes_label(row['repairDurationMinutes'], 'pl'), f'{row["repairCostPLN"]} PLN']
@@ -266,6 +268,9 @@ def catalog(pages, business, company, resources):
                              'publication_date': row['publicationDate'], 'technician_id': AUTHOR_KEY,
                              'images': images, 'localized_content': localized, 'url_pl': urls['pl'], 'url_ru': urls['ru'],
                              'markdown_urls': {lang: url + 'index.md' for lang, url in urls.items()}})
+        for source,target in (('damageCount','damage_count'),('complexity','complexity'),('damage','damage'),('result','result'),('repairAddress','repair_address')):
+            if row.get(source) is not None:
+                realizations[-1][target]=row[source]
     articles = []
     for key, article in ARTICLES.items():
         urls = {lang: BASE + href for lang, href in article_routes(article).items()}

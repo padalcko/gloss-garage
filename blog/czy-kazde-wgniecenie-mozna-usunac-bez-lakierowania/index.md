@@ -66,6 +66,8 @@ Wewnętrzne wzmocnienia, konstrukcja drzwi oraz inne elementy samochodu mogą ut
 
 W zależności od sytuacji technik może zastosować inną metodę pracy lub rozważyć częściowy demontaż wyposażenia.
 
+Sprawdź, [jak materiał karoserii i dostęp do uszkodzenia wpływają na cenę naprawy PDR](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/).
+
 ### Wcześniejsze naprawy lakiernicze
 
 Element, który był wcześniej lakierowany lub naprawiany z użyciem szpachli, może wymagać dodatkowej ostrożności.

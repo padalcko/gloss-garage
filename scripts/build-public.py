@@ -4,7 +4,7 @@ import re
 from html import escape as E, unescape
 
 from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS, author_avatar, author_name, author_person
-from case_cards import IMAGES, ORDERED, case_card
+from case_cards import IMAGES, ORDERED, VARIANTS, case_card
 from location_map import HOME_EMBED, HOME_TITLE, render_location_map
 from public_content import PUBLIC, ARTICLES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
 from shared_chrome import (
@@ -53,9 +53,9 @@ def article_card(article, lang, heading):
     d = article[lang]
     href = article_routes(article)[lang]
     cover = photo(article['images'], d['alt'], '(min-width: 981px) 25vw, (min-width: 621px) 50vw, 100vw') if article.get('images') else ''
-    return (f'<article class="card blog-card">{cover}<{heading}>{E(d["h1"])}</{heading}>'
+    return (f'<article class="card blog-card">{cover}<{heading} class="blog-card__title">{E(d.get("card_title", d["h1"]))}</{heading}>'
             f'<p class="blog-card__meta"><time datetime="{article["published"]}">{E(d["date"])}</time> · {AUTHOR["name"]}</p>'
-            f'<p>{E(d.get("card_description", d["description"]))}</p><a class="btn btn--black" href="{href}">{BLOG_LABEL[lang]}</a></article>')
+            f'<p class="blog-card__description">{E(d.get("card_description", d["description"]))}</p><a class="btn btn--black" href="{href}">{BLOG_LABEL[lang]}</a></article>')
 
 
 def intro(title, text=''):
@@ -125,7 +125,7 @@ def pricing_page(lang, translations):
     page['mainEntity'] = {'@id': catalog['@id']}
     content = (intro(d['h1'], d['intro']) + f'<section class="container"><div class="pricing-grid">{"".join(cards)}</div><p class="pricing-note">{E(d["note"])}</p></section>'
                f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(d["estimate_title"])}</h2><p>{E(d["estimate_text"])}</p>'
-               f'<div class="case-actions">{action(WHATSAPP, d["estimate_label"])}{action(path(lang,"realizacje/"), d["cases_label"],"outline")}</div></div></section>')
+               + (f'<p>{inline_html(d["estimate_article"], lang)}</p>' if d.get('estimate_article') else '') + f'<div class="case-actions">{action(WHATSAPP, d["estimate_label"])}{action(path(lang,"realizacje/"), d["cases_label"],"outline")}</div></div></section>')
     write_page(lang, translations, 'cennik/', d['title'], d['description'], d['h1'], content, [page, catalog])
 
 
@@ -179,7 +179,13 @@ def article_html(article, lang):
                 alt, src = match.groups()
                 image = IMAGES.get(src.lstrip('/'))
                 dimensions = f' width="{image["width"]}" height="{image["height"]}"' if image else ''
-                output.append(f'<figure class="article-content__figure"><img class="article-content__inline-image" src="{E(src)}"{dimensions} alt="{E(alt)}" loading="lazy" decoding="async"></figure>')
+                variants = next((items for items in VARIANTS.values() if any('/' + item['file'] == src for item in items)), None)
+                if variants:
+                    variants = [dict(item, file='/' + item['file']) for item in variants]
+                    image_html = photo(variants, alt, '(min-width: 832px) 800px, 100vw').replace('<img ', '<img class="article-content__inline-image" ')
+                else:
+                    image_html = f'<img class="article-content__inline-image" src="{E(src)}"{dimensions} alt="{E(alt)}" loading="lazy" decoding="async">'
+                output.append(f'<figure class="article-content__figure">{image_html}</figure>')
             else:
                 output.append(f'<p>{inline_html(block, lang)}</p>')
         elif block.startswith('- '):
@@ -213,7 +219,10 @@ def blog_article(lang, article):
     image = '/images/og-image.jpg'
     if article.get('images'):
         image = article['images'][-1]['file']
-        cover = f'<div class="article-cover">{photo(article["images"], d["alt"], "(min-width: 832px) 800px, 100vw", eager=True)}</div>'
+        cover_image = photo(article['images'], d['alt'], '(min-width: 832px) 800px, 100vw', eager=True)
+        if article['images'][-1]['height'] > article['images'][-1]['width']:
+            cover_image = cover_image.replace('<img ', '<img style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover" ')
+        cover = f'<div class="article-cover">{cover_image}</div>'
         post['image'] = {'@type': 'ImageObject', 'url': BASE + image}
     cta_title, cta_text, cta, *extra = d['cta']
     pricing_action = cases_link = ''
