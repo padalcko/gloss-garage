@@ -4526,7 +4526,7 @@ PDR может улучшить внешний вид автомобиля и п
 
 ### Где выполнить ремонт PDR во Вроцлаве и окрестностях?
 
-Gloss Garage находится по адресу: ul. Szkolna 55, Radwanice, рядом с Вроцлавом. Мастерская специализируется на профессиональном удалении вмятин без покраски.
+Gloss Garage находится по адресу: ul. Szkolna 40, 55-010 Radwanice, рядом с Вроцлавом. Мастерская специализируется на профессиональном удалении вмятин без покраски.
 
 ## Готовите автомобиль к продаже?
 
@@ -6819,3 +6819,113 @@ Gloss Garage находится по адресу: ul. Szkolna 40, Radwanice, р
 Serhii Zadorozhnii — Мастер PDR | Gloss Garage
 
 [Оценить ремонт по фото](https://wa.me/380667835184) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)
+
+
+# Polityka prywatności i plików cookies
+
+Źródło HTML: [Polityka prywatności i plików cookies](https://gg-pdr.pl/polityka-prywatnosci/)
+
+Język: Polski. HTML jest źródłem nadrzędnym.
+
+## Administrator danych
+
+Administratorem danych osobowych jest Serhii Zadorozhnii, prowadzący działalność pod nazwą Gloss Garage, ul. Szkolna 40, 55-010 Radwanice, Polska. NIP: 8961657679, REGON: 542830905. Kontakt: [+48 884 012 737](tel:+48884012737) .
+
+## Dane, cele i podstawy prawne
+
+Formularz obejmuje imię, numer telefonu, adres e-mail i treść wiadomości. Dane służą przyjęciu i obsłudze zapytania, kontaktowi, wstępnej ocenie możliwości i kosztu naprawy oraz uzgodnieniu dalszych działań. Podanie danych jest dobrowolne, ale bez danych kontaktowych nie będziemy mogli odpowiedzieć. Zdjęcia uszkodzenia można przekazać dobrowolnie innym kanałem; formularz ich nie wymaga.
+
+Odpowiedź na zapytanie przed zawarciem umowy opiera się na art. 6 ust. 1 lit. b RODO. Dalsza dokumentacja sprawy lub obrona roszczeń może opierać się na prawnie uzasadnionym interesie administratora, art. 6 ust. 1 lit. f RODO. Dane są przetwarzane rzetelnie, w określonych celach i w zakresie niezbędnym.
+
+## Cookies, pamięć lokalna i Google Analytics
+
+Niezbędne mechanizmy techniczne umożliwiają działanie strony. Wybór analityki i osobny wybór mapy są zapisywane w pamięci lokalnej przeglądarki. Wybory te są niezależne.
+
+Google Analytics 4, identyfikator G-GPXSKXM487, jest ładowany dopiero po zgodzie na analitykę. Przed zgodą ustawienia Google Consent Mode v2 mają wartość denied; po zgodzie aktywowane jest wyłącznie analytics_storage, a ustawienia reklamowe pozostają denied. Zgodę można cofnąć w ustawieniach prywatności w stopce. Skrypt zatrzymuje dalszy pomiar i usuwa dostępne cookies _ga. Okres ważności cookies Google oraz konfigurację retencji w GA4 należy potwierdzić w panelu usługi.
+
+Podstawą analityki i zapisu/odczytu opcjonalnych informacji na urządzeniu jest zgoda (art. 6 ust. 1 lit. a RODO i art. 399 Prawa komunikacji elektronicznej). Zgoda jest dobrowolna i odwoływalna.
+
+## Google Maps i pozostałe usługi
+
+Mapa Google jest osadzona jako iframe, ale ładuje się dopiero po osobnej zgodzie na mapę. Odmowa nie ogranicza dostępu do adresu ani odnośnika do trasy. Po aktywacji Google może otrzymać dane techniczne, w tym adres IP i informacje o przeglądarce.
+
+Strona ładuje czcionki Google Fonts i bibliotekę Font Awesome z cdnjs.cloudflare.com. Formularz wysyła dane do usługi n8n Cloud używanej do obsługi zgłoszeń. Na stronie są też odnośniki do WhatsApp, Instagramu, Facebooka oraz Google Maps i opinii. Po przejściu do tych serwisów zastosowanie mają ich zasady.
+
+## Odbiorcy i przekazywanie danych
+
+Dostęp do danych mogą uzyskać administrator oraz podmioty techniczne w zakresie niezbędnym do działania witryny, formularza i wybranych usług zewnętrznych. Konkretni hostingodawcy, podwykonawcy i miejsca przetwarzania danych formularza oraz analityki nie są wskazani w konfiguracji repozytorium i wymagają potwierdzenia na podstawie umów. Nie można z samego kodu ustalić, czy dane są przekazywane poza EOG. Jeśli tak, administrator powinien podać podstawę i gwarancje transferu.
+
+## Okres przechowywania
+
+Repozytorium nie określa czasu przechowywania zgłoszeń w usłudze n8n Cloud, poczcie lub systemach obsługi ani retencji logów serwerowych. Dane będą przechowywane przez czas obsługi zapytania, a następnie przez okres wynikający z uzasadnionego celu lub obowiązku prawnego; konkretne okresy i kryteria wymagają zatwierdzenia przez administratora. Dane analityczne podlegają ustawieniom Google Analytics, które należy zweryfikować w panelu.
+
+## Prawa osób
+
+Przysługują prawa dostępu do danych i kopii, sprostowania, usunięcia, ograniczenia, przenoszenia, sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie oraz cofnięcia zgody. Prawa z art. 12–22 RODO podlegają warunkom tych przepisów. Wniosek można złożyć pod numerem [+48 884 012 737](tel:+48884012737) . Można też wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych (UODO).
+
+## Marketing i decyzje automatyczne
+
+Konfiguracja strony nie zawiera newslettera ani systemu marketingowego. Dane formularza nie są przekazywane do Google Analytics, GTM ani analitycznego dataLayer. Kontaktów nie używamy do marketingu bez odrębnej zgody. Kod strony nie realizuje automatycznego podejmowania decyzji ani profilowania wywołującego skutki prawne lub podobnie istotne skutki.
+
+## Aktualizacja
+
+Data ostatniej aktualizacji: 11 grudnia 2026 r.
+
+## Zarządzanie ustawieniami prywatności
+
+Ustawienia analityki można otworzyć przyciskiem „Ustawienia prywatności” w stopce. Zgodę na Google Maps zmienia się osobno w bloku mapy.
+
+
+# Политика конфиденциальности и файлов cookies
+
+Источник HTML: [Политика конфиденциальности и файлов cookies](https://gg-pdr.pl/ru/polityka-prywatnosci/)
+
+Язык: Русский. HTML — основной источник.
+
+## Оператор персональных данных
+
+Оператор — Serhii Zadorozhnii, ведущий деятельность под названием Gloss Garage, ul. Szkolna 40, 55-010 Radwanice, Польша. NIP: 8961657679, REGON: 542830905. Контакт: [+48 884 012 737](tel:+48884012737) .
+
+## Данные, цели и правовые основания
+
+Форма запрашивает имя, телефон, адрес электронной почты и текст сообщения. Данные нужны для получения и обработки обращения, связи с отправителем, предварительной оценки возможности и стоимости ремонта и согласования дальнейших действий. Предоставление данных добровольно, но без контактных данных ответить не получится. Фотографии повреждения можно передать добровольно другим способом; форма их не требует.
+
+Ответ на запрос до заключения договора основан на ст. 6(1)(b) GDPR. Последующее документирование обращения или защита требований может основываться на законном интересе оператора по ст. 6(1)(f) GDPR. Данные обрабатываются добросовестно, для определенных целей и в необходимом объеме.
+
+## Cookies, локальное хранилище и Google Analytics
+
+Технические механизмы необходимы для работы сайта. Выбор аналитики и отдельный выбор карты сохраняются в локальном хранилище браузера. Эти настройки независимы.
+
+Google Analytics 4, идентификатор G-GPXSKXM487, загружается только после согласия на аналитику. До согласия параметры Google Consent Mode v2 имеют значение denied; после согласия включается только analytics_storage, рекламные параметры остаются denied. Согласие можно отозвать через настройки конфиденциальности внизу страницы. Скрипт прекращает дальнейший сбор и удаляет доступные cookies _ga. Сроки cookies Google и срок хранения в GA4 необходимо проверить в панели сервиса.
+
+Основание аналитики и записи/чтения необязательной информации на устройстве — согласие (ст. 6(1)(a) GDPR и ст. 399 Закона о электронных коммуникациях Польши). Согласие добровольно и может быть отозвано.
+
+## Google Maps и другие сервисы
+
+Карта Google встроена через iframe, но загружается только после отдельного согласия на карту. Отказ не ограничивает доступ к адресу или ссылке для построения маршрута. После активации Google может получить технические данные, включая IP-адрес и сведения о браузере.
+
+Сайт загружает шрифты Google Fonts и библиотеку Font Awesome с cdnjs.cloudflare.com. Форма отправляет данные в сервис n8n Cloud для обработки обращений. Также размещены ссылки на WhatsApp, Instagram, Facebook, Google Maps и отзывы. После перехода применяются правила соответствующих сервисов.
+
+## Получатели и передача данных
+
+Доступ к данным могут получить оператор и технические поставщики в объеме, необходимом для работы сайта, формы и выбранных внешних сервисов. Конкретные хостинг-провайдеры, субподрядчики и места обработки данных формы и аналитики не указаны в конфигурации репозитория и требуют проверки по договорам. По одному коду нельзя установить, передаются ли данные за пределы ЕЭЗ. Если передаются, оператору следует указать основание и гарантии.
+
+## Срок хранения
+
+В репозитории не указаны сроки хранения обращений в сервисе n8n Cloud, почте или системах обработки, а также журналов сервера. Данные хранятся столько, сколько требуется для обработки обращения, а затем согласно обоснованной цели или закону; конкретные сроки и критерии должен утвердить оператор. Аналитические данные хранятся согласно настройкам Google Analytics, которые нужно проверить в панели.
+
+## Права пользователей
+
+Вы имеете право на доступ к данным и их копии, исправление, удаление, ограничение, переносимость, возражение против обработки на основании законного интереса и отзыв согласия. Права по ст. 12–22 GDPR действуют в пределах условий этих статей. Запрос можно направить по телефону [+48 884 012 737](tel:+48884012737) . Вы также можете подать жалобу Председателю Управления по защите персональных данных Польши (UODO).
+
+## Маркетинг и автоматизированные решения
+
+В конфигурации сайта нет рассылки или маркетинговой системы. Данные формы не передаются в Google Analytics, GTM или аналитический dataLayer. Контактные данные не используются для маркетинга без отдельного согласия. Код сайта не выполняет автоматизированные решения или профилирование с юридическими или аналогичными существенными последствиями.
+
+## Обновление
+
+Дата последнего обновления: 11 декабря 2026 г.
+
+## Управление настройками конфиденциальности
+
+Настройки аналитики можно открыть кнопкой «Настройки конфиденциальности» внизу страницы. Согласие на Google Maps меняется отдельно в блоке карты.

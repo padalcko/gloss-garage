@@ -5,30 +5,42 @@
   let choice;
   let loaded = false;
   try { choice = localStorage.getItem(storageKey); } catch {}
-  window["ga-disable-" + id] = choice !== "allow";
+
+  // Consent Mode defaults are queued locally; no Google request occurs until opt-in.
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  window.gtag = window.gtag || gtag;
+  gtag("consent", "default", {
+    analytics_storage: "denied", ad_storage: "denied",
+    ad_user_data: "denied", ad_personalization: "denied"
+  });
+  window["ga-disable-" + id] = true;
 
   function enableAnalytics() {
     window["ga-disable-" + id] = false;
+    gtag("consent", "update", {
+      analytics_storage: "granted", ad_storage: "denied",
+      ad_user_data: "denied", ad_personalization: "denied"
+    });
     if (loaded) return;
     loaded = true;
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
     gtag("js", new Date());
-    gtag("config", id);
+    gtag("config", id, { allow_google_signals: false, allow_ad_personalization_signals: false });
     const script = document.createElement("script");
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
     document.head.append(script);
   }
-
   if (choice === "allow") enableAnalytics();
+
   const panel = document.createElement("aside");
   panel.className = "analytics-consent";
+  panel.setAttribute("role", "dialog");
   panel.setAttribute("aria-labelledby", "analytics-choice-title");
   panel.hidden = true;
   panel.innerHTML = ru
-    ? '<div><strong id="analytics-choice-title">Настройки аналитики</strong><p>Google Analytics использует необязательные cookies для статистики посещений. Вы можете изменить выбор внизу любой страницы, в разделе «Настройки аналитики».</p></div><div class="analytics-consent__actions"><button type="button" class="btn btn--outline" data-choice="deny">Отклонить</button><button type="button" class="btn btn--black" data-choice="allow">Разрешить аналитику</button></div>'
-    : '<div><strong id="analytics-choice-title">Ustawienia analityki</strong><p>Google Analytics używa opcjonalnych plików cookie do statystyk odwiedzin. Możesz zmienić wybór w stopce, w ustawieniach analityki.</p></div><div class="analytics-consent__actions"><button type="button" class="btn btn--outline" data-choice="deny">Odrzuć</button><button type="button" class="btn btn--black" data-choice="allow">Zezwól na analitykę</button></div>';
+    ? '<div><strong id="analytics-choice-title">Конфиденциальность и файлы cookies</strong><p>Сайт использует необходимые технические механизмы, а с вашего согласия — Google Analytics и аналитические файлы cookies. Данные, отправленные через контактную форму, используются для обработки запросов. Мы не используем контактные данные в маркетинговых целях без отдельного согласия.</p><a href="/ru/polityka-prywatnosci/">Политика конфиденциальности и cookies</a></div><div class="analytics-consent__actions"><button type="button" class="btn btn--black" data-choice="deny">Отклонить</button><button type="button" class="btn btn--black" data-choice="allow">Разрешить аналитику</button></div>'
+    : '<div><strong id="analytics-choice-title">Prywatność i pliki cookies</strong><p>Serwis korzysta z niezbędnych mechanizmów technicznych oraz, za Twoją zgodą, z Google Analytics i analitycznych plików cookies. Dane przesłane za pomocą formularza kontaktowego wykorzystujemy do obsługi zapytań. Nie wykorzystujemy danych kontaktowych do celów marketingowych bez odrębnej zgody.</p><a href="/polityka-prywatnosci/">Polityka prywatności i cookies</a></div><div class="analytics-consent__actions"><button type="button" class="btn btn--black" data-choice="deny">Odrzuć</button><button type="button" class="btn btn--black" data-choice="allow">Akceptuj analitykę</button></div>';
   document.body.append(panel);
   const settings = document.querySelector("[data-analytics-settings]");
   if (settings) {
@@ -43,20 +55,19 @@
     if (!button) return;
     choice = button.dataset.choice;
     try { localStorage.setItem(storageKey, choice); } catch {}
-    if (choice === "allow") {
-      enableAnalytics();
-    } else {
+    if (choice === "allow") enableAnalytics();
+    else {
       window["ga-disable-" + id] = true;
-      for (const cookie of document.cookie.split(";")) {
-        const name = cookie.split("=")[0].trim();
+      gtag("consent", "update", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+      for (const item of document.cookie.split(";")) {
+        const name = item.split("=")[0].trim();
         if (!/^_ga(?:_|$)/.test(name)) continue;
-        document.cookie = name + "=; Max-Age=0; Path=/";
-        document.cookie = name + "=; Max-Age=0; Path=/; Domain=gg-pdr.pl";
+        document.cookie = `${name}=; Max-Age=0; Path=/`;
+        document.cookie = `${name}=; Max-Age=0; Path=/; Domain=gg-pdr.pl`;
       }
     }
-    const restoreFocus = panel.contains(document.activeElement);
     panel.hidden = true;
-    if (restoreFocus && settings) settings.focus();
+    if (settings) settings.focus();
   });
   if (!choice) panel.hidden = false;
 })();

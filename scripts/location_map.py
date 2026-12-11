@@ -1,10 +1,10 @@
 """Consent-aware Google Maps embeds and the current workshop address."""
 from html import escape
 
-ADDRESS = 'ul. Szkolna 40, Radwanice, Polska'
-ADDRESS_QUERY = 'Szkolna%2040%2C%20Radwanice%2C%20Polska'
+ADDRESS = 'ul. Szkolna 40, 55-010 Radwanice, Polska'
+ADDRESS_QUERY = 'ul.%20Szkolna%2040%2C%2055-010%20Radwanice%2C%20Polska'
 DIRECTIONS_URL = f'https://www.google.com/maps/dir/?api=1&destination={ADDRESS_QUERY}'
-MAP_QUERY = 'https://maps.google.com/maps?q=Szkolna%2040%2C%20Radwanice%2C%20Polska&t=&z=16&ie=UTF8&iwloc=&output=embed'
+MAP_QUERY = 'https://maps.google.com/maps?q=' + ADDRESS_QUERY + '&t=&z=16&ie=UTF8&iwloc=&output=embed'
 CONTACT_EMBED = MAP_QUERY
 HOME_EMBED = MAP_QUERY
 HOME_TITLE = {

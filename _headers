@@ -340,6 +340,18 @@
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/o-nas/>; rel="canonical"
 
+/polityka-prywatnosci/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/polityka-prywatnosci/>; rel="canonical"
+
+/ru/polityka-prywatnosci/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/polityka-prywatnosci/>; rel="canonical"
+
 /llms.txt
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff

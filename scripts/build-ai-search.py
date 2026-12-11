@@ -143,11 +143,22 @@ def build(pages):
     for target,title,canonical,body in (*new_resources(),*about_resources()):
         output[ROOT/target]=clean('# '+title+'\n\n'+body)
         resources[target]=(title,canonical)
+    for p in (page for page in pages if urlsplit(page['url']).path in ('/polityka-prywatnosci/','/ru/polityka-prywatnosci/')):
+        text='# '+p['title']+'\n\n'+('Źródło HTML' if p['lang']=='pl' else 'Источник HTML')+': ['+p['title']+']('+p['url']+')\n\n'
+        text+=('Język: Polski. HTML jest źródłem nadrzędnym.' if p['lang']=='pl' else 'Язык: Русский. HTML — основной источник.')+'\n\n'
+        for section in p['tree'].all('section'):
+            if section.attrs.get('class') != 'container article-content':continue
+            heading=next(section.all('h2'),None)
+            if heading:text+='## '+heading.text()+'\n\n'
+            text+='\n\n'.join(markdown(node,p['url']) for node in section.all('p'))+'\n\n'
+        resource=str(p['path'].with_suffix('.md').relative_to(ROOT))
+        output[p['path'].with_suffix('.md')]=clean(text)
+        resources[resource]=(p['title'],p['url'])
     company=[n.text() for n in node(home, **{'class':'footer__company'}).all('dd')]
     output[ROOT/'ai-catalog.json']=json.dumps(catalog(pages,business,company,resources),ensure_ascii=False,indent=2)+'\n'
-    address_text=business["address"]["streetAddress"]+", "+business["address"]["addressLocality"]+", Polska"
+    address_text=business["address"]["streetAddress"]+", "+business["address"].get("postalCode","")+" "+business["address"]["addressLocality"]+", Polska"
     llms='# Gloss Garage\n\n> '+summary.replace('\n\n',' ')+'\n\nAdres: '+address_text+'. Obszar obsługi: Wrocław i okolice.\nJęzyki witryny: polski (główny) i rosyjski. Canonical website: '+BASE+'/.\nTelefon: '+business['telephone']+'. WhatsApp: '+whatsapp+'.\nHTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.\n\n## Główne strony\n\n'
-    for title,url in [('Gloss Garage',BASE+'/'),('Usługi PDR — wgniecenia parkingowe, po gradobiciu, trudne elementy',BASE+'/#pdr'),('Realizacje',BASE+'/realizacje/'),('Kontakt i wycena',BASE+'/kontakt/'),('Контакты',BASE+'/ru/kontakt/'),('Cennik',BASE+'/cennik/'),('Цены',BASE+'/ru/cennik/'),('Blog',BASE+'/blog/'),('Блог',BASE+'/ru/blog/'),('FAQ',BASE+'/#faq'),('Русская версия',BASE+'/ru/')]:llms+='- ['+title+']('+url+')\n'
+    for title,url in [('Gloss Garage',BASE+'/'),('Usługi PDR — wgniecenia parkingowe, po gradobiciu, trudne elementy',BASE+'/#pdr'),('Realizacje',BASE+'/realizacje/'),('Kontakt i wycena',BASE+'/kontakt/'),('Контакты',BASE+'/ru/kontakt/'),('Cennik',BASE+'/cennik/'),('Цены',BASE+'/ru/cennik/'),('Polityka prywatności i cookies',BASE+'/polityka-prywatnosci/'),('Политика конфиденциальности и cookies',BASE+'/ru/polityka-prywatnosci/'),('Blog',BASE+'/blog/'),('Блог',BASE+'/ru/blog/'),('FAQ',BASE+'/#faq'),('Русская версия',BASE+'/ru/')]:llms+='- ['+title+']('+url+')\n'
     llms+='\n## Realizacje\n\n'+''.join('- ['+p['title']+']('+p['url']+') · [Markdown]('+p['url']+'index.md)\n' for p in cases)
     llms+='\n## Artykuły / Статьи\n\n'+''.join('- ['+title+']('+canonical+') · [Markdown]('+BASE+'/'+target+')\n' for target,(title,canonical) in resources.items() if target.startswith(('blog/','ru/blog/')))
     llms+='\n## '+AUTHOR['name']+'\n\n'+PROFILE['pl']['person_description']+f'\n\n`{AUTHOR_ID}` → `{BUSINESS}` → `{pdr_service_id("pl")}` / `{pdr_service_id("ru")}`\n\n'

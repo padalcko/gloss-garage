@@ -47,12 +47,14 @@ def get(pattern, source):
 
 def footer(lang, source):
     markup = get(r'<footer\b.*?</footer>', source)
-    label = 'Ustawienia analityki' if lang == 'pl' else 'Настройки аналитики'
+    label = 'Ustawienia prywatności' if lang == 'pl' else 'Настройки конфиденциальности'
     settings = f'<button type="button" class="analytics-settings" data-analytics-settings hidden>{label}</button>'
-    previous_copyright = r'<p>© (\d{4} Gloss Garage)(?:<button\b[^>]*data-analytics-settings[^>]*>[^<]*</button>)?</p>'
+    policy_label = 'Polityka prywatności i cookies' if lang == 'pl' else 'Политика конфиденциальности и cookies'
+    policy_path = '/polityka-prywatnosci/' if lang == 'pl' else '/ru/polityka-prywatnosci/'
+    previous_copyright = r'<p class="footer__copyright">.*?</p>'
     return re.sub(previous_copyright, lambda m: (
         '<p class="footer__copyright"><span>©</span><span class="footer__copyright-text">'
-        f'<span>{m[1]}</span>{settings}</span></p>'
+        f'<span>2026 Gloss Garage</span><a href="{policy_path}">{policy_label}</a>{settings}</span></p>'
     ), markup, count=1)
 
 

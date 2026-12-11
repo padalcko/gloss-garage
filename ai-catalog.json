@@ -13,6 +13,7 @@
     "address": {
       "streetAddress": "ul. Szkolna 40",
       "addressLocality": "Radwanice",
+      "postalCode": "55-010",
       "addressCountry": "PL"
     },
     "logo": "https://gg-pdr.pl/favicon.png",
@@ -174,6 +175,11 @@
       "publication_date": "2026-12-08"
     },
     {
+      "url": "https://gg-pdr.pl/polityka-prywatnosci/",
+      "language": "pl",
+      "title": "Polityka prywatności i plików cookies"
+    },
+    {
       "url": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
       "language": "pl",
       "title": "Audi A4 — prawy przedni błotnik bez lakierowania"
@@ -326,6 +332,11 @@
       "schema_id": "https://gg-pdr.pl/ru/o-nas/#webpage",
       "author_id": "serhii-zadorozhnii",
       "publication_date": "2026-12-08"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/polityka-prywatnosci/",
+      "language": "ru",
+      "title": "Политика конфиденциальности и файлов cookies"
     },
     {
       "url": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
@@ -2323,6 +2334,16 @@
       "title": "Gloss Garage – опыт, точность и любовь к автомобилям",
       "url": "https://gg-pdr.pl/ru/o-nas/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/o-nas/"
+    },
+    {
+      "title": "Polityka prywatności i plików cookies",
+      "url": "https://gg-pdr.pl/polityka-prywatnosci/index.md",
+      "canonical_source": "https://gg-pdr.pl/polityka-prywatnosci/"
+    },
+    {
+      "title": "Политика конфиденциальности и файлов cookies",
+      "url": "https://gg-pdr.pl/ru/polityka-prywatnosci/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/polityka-prywatnosci/"
     },
     {
       "url": "https://gg-pdr.pl/llms.txt"

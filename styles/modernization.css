@@ -340,6 +340,8 @@
   font: inherit; letter-spacing: inherit; text-align: inherit; text-transform: none;
   padding: 0; margin: 0;
 }
+.footer__copyright-text > a { color: inherit; text-decoration: none; }
+.footer__copyright-text > a:is(:hover, :focus-visible) { text-decoration: underline; }
 @media (min-width: 621px) {
   .footer__copyright .analytics-settings {
     border-inline-start: 1px solid rgb(255 255 255 / 24%);
@@ -354,7 +356,8 @@
 }
 .analytics-consent p { font-size: 14px; line-height: 1.5; margin-top: 5px; }
 .analytics-consent__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.analytics-consent .btn { min-height: 44px; padding: 8px 12px; white-space: normal; }
+.analytics-consent .btn { flex: 1 1 160px; min-height: 44px; padding: 8px 12px; white-space: normal; }
+.form__privacy { font-size: 13px; line-height: 1.5; margin: 0; }
 @media (min-width: 621px) { .analytics-consent { bottom: 12px; } }
 @media (prefers-reduced-motion: reduce) {
   .header__nav a span::after { transition: none; }

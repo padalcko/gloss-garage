@@ -475,4 +475,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/o-nas/" />
   </url>
   <!-- ABOUT PAGES END -->
+
+  <!-- PRIVACY START -->
+  <url>
+    <loc>https://gg-pdr.pl/polityka-prywatnosci/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/polityka-prywatnosci/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+  </url>
+  <!-- PRIVACY END -->
 </urlset>

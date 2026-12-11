@@ -2,7 +2,7 @@
 
 > Gloss Garage — profesjonalne usuwanie wgnieceń bez lakierowania metodą PDR we Wrocławiu i okolicach. PDR — Paintless Dent Repair / usuwanie wgnieceń bez lakierowania.
 
-Adres: ul. Szkolna 40, Radwanice, Polska. Obszar obsługi: Wrocław i okolice.
+Adres: ul. Szkolna 40, 55-010 Radwanice, Polska. Obszar obsługi: Wrocław i okolice.
 Języki witryny: polski (główny) i rosyjski. Canonical website: https://gg-pdr.pl/.
 Telefon: +48884012737. WhatsApp: https://wa.me/380667835184.
 HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.
@@ -16,6 +16,8 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 - [Контакты](https://gg-pdr.pl/ru/kontakt/)
 - [Cennik](https://gg-pdr.pl/cennik/)
 - [Цены](https://gg-pdr.pl/ru/cennik/)
+- [Polityka prywatności i cookies](https://gg-pdr.pl/polityka-prywatnosci/)
+- [Политика конфиденциальности и cookies](https://gg-pdr.pl/ru/polityka-prywatnosci/)
 - [Blog](https://gg-pdr.pl/blog/)
 - [Блог](https://gg-pdr.pl/ru/blog/)
 - [FAQ](https://gg-pdr.pl/#faq)
