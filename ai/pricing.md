@@ -33,6 +33,7 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 
 | Samochód | Czas naprawy | Koszt |
 | --- | --- | --- |
+| [Audi Q7](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/) | 15 minut | 200 PLN |
 | [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) | 40 minut | 300 PLN |
 | [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) | 20 minut | 100 PLN |
 | [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/) | 1 godzina | 300 PLN |
@@ -43,6 +44,8 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 | [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/) | 3 godziny | 1000 PLN |
 | [BMW Serii 5](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/) | 8 godzin | 1200 PLN |
 | [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) | 2 godziny | 800 PLN |
+| [Audi A6](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) | 5 minut | 100 PLN |
+| [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) | 3 godziny | 800 PLN |
 
 ## Pricing limitations
 

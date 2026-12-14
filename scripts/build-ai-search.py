@@ -19,7 +19,7 @@ BEGIN='<!-- BEGIN GENERATED SEARCH -->'; END='<!-- END GENERATED SEARCH -->'
 def discover():
     pages=[]
     for path in sorted(ROOT.rglob('*.html')):
-        if any(x.startswith('.') for x in path.relative_to(ROOT).parts):continue
+        if any(x.startswith('.') or x == 'dist' for x in path.relative_to(ROOT).parts):continue
         source=path.read_text(); tree=Parser(source).root;tags=list(tree.all())
         meta={n.attrs.get('name',n.attrs.get('property')):n.attrs.get('content','') for n in tags if n.tag=='meta'}
         if 'noindex' in meta.get('robots',''):continue

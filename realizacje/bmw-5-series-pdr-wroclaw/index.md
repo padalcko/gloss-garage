@@ -31,7 +31,9 @@ Prace trwały 8 godzin, a całkowity koszt naprawy wyniósł 1200 zł.
 
 Podana cena dotyczy tej konkretnej realizacji. Koszt naprawy metodą PDR zależy od głębokości, wielkości i lokalizacji wgniecenia, a także od stopnia deformacji blachy.
 
-Prześlij zdjęcia uszkodzenia, aby otrzymać indywidualną wycenę. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
+Prześlij zdjęcia uszkodzenia, aby otrzymać indywidualną wycenę.
+
+[Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 ## Zdjęcia z realizacji
 

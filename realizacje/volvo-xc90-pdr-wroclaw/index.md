@@ -29,7 +29,9 @@ Samochód trafił do Gloss Garage we Wrocławiu w celu usunięcia wgnieceń meto
 
 Podana cena dotyczy tej konkretnej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia.
 
-Prześlij zdjęcia uszkodzenia, aby otrzymać bezpłatną wycenę naprawy. [Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
+Prześlij zdjęcia uszkodzenia, aby otrzymać bezpłatną wycenę naprawy.
+
+[Wyślij zdjęcia do wyceny](https://gg-pdr.pl/#contact)
 
 ## Zdjęcia z realizacji
 

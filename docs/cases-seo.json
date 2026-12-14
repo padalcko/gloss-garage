@@ -9,7 +9,19 @@
       "ru": "https://gg-pdr.pl/ru/realizacje/",
       "x-default": "https://gg-pdr.pl/realizacje/"
     },
-    "og_image": "https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-1086.webp"
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
+    "title": "Audi Q7 – naprawa PDR w 15 minut, 200 zł | Gloss Garage",
+    "description": "Usuwanie wgniecenia Audi Q7 bez lakierowania. Czas naprawy 15 minut, koszt 200 zł. Zobacz efekt przed i po naprawie PDR we Wrocławiu.",
+    "canonical": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
   },
   {
     "url": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
@@ -192,6 +204,30 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
+    "title": "Audi A6 – PDR w 5 minut za 100 zł | Wrocław",
+    "description": "Usuwanie wgniecenia Audi A6 metodą PDR w Gloss Garage pod Wrocławiem. Czas naprawy 5 minut, koszt 100 zł. Zobacz zdjęcia przed i po.",
+    "canonical": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
+    "title": "Renault – naprawa błotnika PDR Wrocław | Gloss Garage",
+    "description": "Naprawa głębokiego wgniecenia błotnika Renault metodą PDR. Czas naprawy 3 godziny, koszt 800 zł. Gloss Garage – Wrocław, Radwanice.",
+    "canonical": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -201,7 +237,19 @@
       "ru": "https://gg-pdr.pl/ru/realizacje/",
       "x-default": "https://gg-pdr.pl/realizacje/"
     },
-    "og_image": "https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-1086.webp"
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+    "title": "Audi Q7 – ремонт PDR за 15 минут, 200 zł | Gloss Garage",
+    "description": "Удаление вмятины Audi Q7 без покраски во Вроцлаве. Время ремонта 15 минут, стоимость 200 злотых. Фотографии до и после.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
   },
   {
     "url": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
@@ -382,5 +430,29 @@
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+    "title": "Audi A6 – удаление вмятины за 5 минут | PDR Вроцлав",
+    "description": "Удаление вмятины Audi A6 без покраски в Gloss Garage. Ремонт за 5 минут, стоимость 100 PLN. Фотографии до и после. PDR Вроцлав.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+    "title": "Renault — ремонт крыла PDR во Вроцлаве | Gloss Garage",
+    "description": "Удаление глубокой вмятины крыла Renault без покраски. Ремонт PDR за 3 часа, стоимость 800 PLN. Gloss Garage, Вроцлав.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp"
   }
 ]

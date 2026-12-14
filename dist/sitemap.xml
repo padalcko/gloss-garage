@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+
+  <url>
+
+    <loc>https://gg-pdr.pl/</loc>
+
+    <changefreq>weekly</changefreq>
+
+    <priority>1.0</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="pl"
+      href="https://gg-pdr.pl/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://gg-pdr.pl/ru/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://gg-pdr.pl/"
+    />
+
+  </url>
+
+
+  <url>
+
+    <loc>https://gg-pdr.pl/ru/</loc>
+
+    <changefreq>weekly</changefreq>
+
+    <priority>0.9</priority>
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="pl"
+      href="https://gg-pdr.pl/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="ru"
+      href="https://gg-pdr.pl/ru/"
+    />
+
+    <xhtml:link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://gg-pdr.pl/"
+    />
+
+  </url>
+
+  <!-- PDR CASES START -->
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/volvo-v40-pdr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volvo-v40-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volvo-v40-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volvo-v40-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volvo-v40-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+  </url>
+  <!-- PDR CASES END -->
+
+  <!-- CONTACT PAGES START -->
+  <url>
+    <loc>https://gg-pdr.pl/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/kontakt/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/kontakt/" />
+  </url>
+  <!-- CONTACT PAGES END -->
+
+  <!-- PRICING AND BLOG START -->
+  <url>
+    <loc>https://gg-pdr.pl/cennik/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/cennik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/cennik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/cennik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/cennik/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/cennik/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/cennik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/cennik/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/pdr-czy-lakierowanie/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/" />
+  </url>
+  <!-- PRICING AND BLOG END -->
+
+  <!-- ABOUT PAGES START -->
+  <url>
+    <loc>https://gg-pdr.pl/o-nas/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/o-nas/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/o-nas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/o-nas/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/o-nas/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/o-nas/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/o-nas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/o-nas/" />
+  </url>
+  <!-- ABOUT PAGES END -->
+
+  <!-- PRIVACY START -->
+  <url>
+    <loc>https://gg-pdr.pl/polityka-prywatnosci/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/polityka-prywatnosci/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/polityka-prywatnosci/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/polityka-prywatnosci/" />
+  </url>
+  <!-- PRIVACY END -->
+</urlset>

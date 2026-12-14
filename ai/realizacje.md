@@ -18,6 +18,34 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 Miejsce naprawy: Radwanice.
 
+## Audi A6
+
+Problem: Miejscowe wgniecenie karoserii Audi A6.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/index.md).
+
+Czas naprawy: 5 min.
+
+Koszt naprawy: 100 zł.
+
+Miejsce naprawy: Radwanice.
+
+## Audi Q7
+
+Problem: Miejscowe wgniecenie górnej części prawego tylnego błotnika przy tylnym słupku nadwozia.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/index.md).
+
+Czas naprawy: 15 min.
+
+Koszt naprawy: 200 zł.
+
+Miejsce naprawy: Radwanice.
+
 ## Audi Q8
 
 Problem: Wgniecenie maski.
@@ -145,6 +173,20 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md).
 
 Czas naprawy: 2 godziny.
+
+Koszt naprawy: 800 zł.
+
+Miejsce naprawy: Radwanice.
+
+## Renault
+
+Problem: Głębokie wgniecenie przedniego prawego błotnika z deformacją przetłoczenia i geometrii nadkola.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/index.md).
+
+Czas naprawy: 3 godz..
 
 Koszt naprawy: 800 zł.
 

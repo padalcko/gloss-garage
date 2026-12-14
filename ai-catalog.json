@@ -141,6 +141,11 @@
       "title": "PDR czy lakierowanie? Którą metodę naprawy wybrać?"
     },
     {
+      "url": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/",
+      "language": "pl",
+      "title": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy"
+    },
+    {
       "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/",
       "language": "pl",
       "title": "Wgniecenie parkingowe – jak usunąć je bez lakierowania?"
@@ -183,6 +188,16 @@
       "url": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
       "language": "pl",
       "title": "Audi A4 — prawy przedni błotnik bez lakierowania"
+    },
+    {
+      "url": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
+      "language": "pl",
+      "title": "Audi A6 – usuwanie wgniecenia metodą PDR w 5 minut"
+    },
+    {
+      "url": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
+      "language": "pl",
+      "title": "Audi Q7 – usuwanie wgniecenia bez lakierowania w 15 minut"
     },
     {
       "url": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
@@ -240,6 +255,11 @@
       "title": "Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR"
     },
     {
+      "url": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
+      "language": "pl",
+      "title": "Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR"
+    },
+    {
       "url": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "language": "pl",
       "title": "Toyota Corolla — naprawa prawych przednich drzwi PDR"
@@ -288,6 +308,11 @@
       "url": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/",
       "language": "ru",
       "title": "PDR или покраска? Какой способ ремонта кузова выбрать?"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/",
+      "language": "ru",
+      "title": "PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт"
     },
     {
       "url": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/",
@@ -342,6 +367,16 @@
       "url": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
       "language": "ru",
       "title": "Audi A4 — ремонт правого переднего крыла методом PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "language": "ru",
+      "title": "Audi A6 – удаление вмятины методом PDR за 5 минут"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "language": "ru",
+      "title": "Audi Q7 – удаление вмятины без покраски за 15 минут"
     },
     {
       "url": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
@@ -399,6 +434,11 @@
       "title": "Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR"
     },
     {
+      "url": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "language": "ru",
+      "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR"
+    },
+    {
       "url": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "language": "ru",
       "title": "Toyota Corolla — удаление вмятины на правой передней двери"
@@ -420,6 +460,74 @@
     }
   ],
   "realizations": [
+    {
+      "id": "audi-q7-pdr-wroclaw",
+      "vehicle_make": "Audi",
+      "vehicle_model": "Q7",
+      "vehicle_name": "Audi Q7",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/#article",
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/#article"
+      },
+      "service": "pdr",
+      "damage_location": {
+        "pl": "górna część prawego tylnego błotnika przy tylnym słupku nadwozia",
+        "ru": "верхняя часть правого заднего крыла возле задней стойки кузова"
+      },
+      "damage_description": {
+        "pl": "Miejscowe wgniecenie górnej części prawego tylnego błotnika przy tylnym słupku nadwozia",
+        "ru": "Локальная вмятина в верхней части правого заднего крыла возле задней стойки кузова"
+      },
+      "repair_method": "Paintless Dent Repair",
+      "repair_result": null,
+      "repair_duration_minutes": 15,
+      "repair_price": 200,
+      "currency": "PLN",
+      "city": "Radwanice",
+      "publication_date": "2026-12-14",
+      "technician_id": "serhii-zadorozhnii",
+      "images": [
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Audi Q7 – wgniecenie tylnego błotnika przed naprawą PDR.",
+            "ru": "Audi Q7 – вмятина заднего крыла до ремонта PDR."
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-02-960.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Audi Q7 – tylny błotnik po usunięciu wgniecenia bez lakierowania.",
+            "ru": "Audi Q7 – заднее крыло после удаления вмятины без покраски."
+          },
+          "phase": "after"
+        }
+      ],
+      "localized_content": {
+        "pl": {
+          "title": "Audi Q7 – usuwanie wgniecenia bez lakierowania w 15 minut",
+          "damage_description": "Miejscowe wgniecenie górnej części prawego tylnego błotnika przy tylnym słupku nadwozia"
+        },
+        "ru": {
+          "title": "Audi Q7 – удаление вмятины без покраски за 15 минут",
+          "damage_description": "Локальная вмятина в верхней части правого заднего крыла возле задней стойки кузова"
+        }
+      },
+      "url_pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
+      "url_ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/index.md",
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/index.md"
+      },
+      "damage_count": 1,
+      "damage": "Miejscowe wgniecenie górnej części prawego tylnego błotnika przy tylnej słupku nadwozia",
+      "repair_address": "ul. Szkolna 40, Radwanice, Wrocław"
+    },
     {
       "id": "audi-a4-pdr-przedni-prawy-blotnik",
       "vehicle_make": "Audi",
@@ -1583,6 +1691,164 @@
       "damage": "dent near roof rail",
       "result": "paintless dent removal",
       "repair_address": "Szkolna 40, Radwanice"
+    },
+    {
+      "id": "audi-a6-pdr-wroclaw",
+      "vehicle_make": "Audi",
+      "vehicle_model": "A6",
+      "vehicle_name": "Audi A6",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/#article",
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/#article"
+      },
+      "service": "pdr",
+      "damage_location": null,
+      "damage_description": {
+        "pl": "Miejscowe wgniecenie karoserii Audi A6",
+        "ru": "Локальная вмятина кузова Audi A6"
+      },
+      "repair_method": "Paintless Dent Repair",
+      "repair_result": null,
+      "repair_duration_minutes": 5,
+      "repair_price": 100,
+      "currency": "PLN",
+      "city": "Radwanice",
+      "publication_date": "2026-12-14",
+      "technician_id": "serhii-zadorozhnii",
+      "images": [
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-before.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Wgniecenie karoserii Audi A6 przed naprawą PDR w Gloss Garage pod Wrocławiem",
+            "ru": "Вмятина кузова Audi A6 до ремонта PDR в сервисе Gloss Garage под Вроцлавом"
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Karoseria Audi A6 po usunięciu wgniecenia bez lakierowania metodą PDR",
+            "ru": "Кузов Audi A6 после удаления вмятины без покраски методом PDR"
+          },
+          "phase": "after"
+        }
+      ],
+      "localized_content": {
+        "pl": {
+          "title": "Audi A6 – usuwanie wgniecenia metodą PDR w 5 minut",
+          "damage_description": "Miejscowe wgniecenie karoserii Audi A6"
+        },
+        "ru": {
+          "title": "Audi A6 – удаление вмятины методом PDR за 5 минут",
+          "damage_description": "Локальная вмятина кузова Audi A6"
+        }
+      },
+      "url_pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
+      "url_ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/index.md",
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/index.md"
+      },
+      "damage_count": 1,
+      "repair_address": "ul. Szkolna 40, Radwanice"
+    },
+    {
+      "id": "renault-pdr-wroclaw",
+      "vehicle_make": "Renault",
+      "vehicle_model": null,
+      "vehicle_name": "Renault",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/#article",
+        "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/#article"
+      },
+      "service": "pdr",
+      "damage_location": {
+        "pl": "przedni prawy błotnik",
+        "ru": "переднее правое крыло"
+      },
+      "damage_description": {
+        "pl": "Głębokie wgniecenie przedniego prawego błotnika z deformacją przetłoczenia i geometrii nadkola",
+        "ru": "Глубокая вмятина переднего правого крыла с деформацией ребра жёсткости и геометрии колёсной арки"
+      },
+      "repair_method": "Paintless Dent Repair",
+      "repair_result": {
+        "pl": "Przywrócono kształt przedniego błotnika bez jego wymiany i ponownego lakierowania.",
+        "ru": "Восстановлена форма переднего крыла без его замены и повторной покраски."
+      },
+      "repair_duration_minutes": 180,
+      "repair_price": 800,
+      "currency": "PLN",
+      "city": "Radwanice",
+      "publication_date": "2026-12-14",
+      "technician_id": "serhii-zadorozhnii",
+      "images": [
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Głębokie wgniecenie przedniego prawego błotnika Renault przed naprawą PDR – widok z przodu",
+            "ru": "Глубокая вмятина переднего правого крыла Renault до ремонта PDR – вид спереди"
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-02.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Głębokie wgniecenie przedniego prawego błotnika Renault przed naprawą PDR – zbliżenie",
+            "ru": "Глубокая вмятина переднего правого крыла Renault до ремонта PDR – крупный план"
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-after-01.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Przedni prawy błotnik Renault po naprawie PDR – widok okolicy nadkola",
+            "ru": "Переднее правое крыло Renault после ремонта PDR – вид возле колёсной арки"
+          },
+          "phase": "after"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-after-02.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Przedni prawy błotnik Renault po przywróceniu kształtu metodą PDR",
+            "ru": "Переднее правое крыло Renault после восстановления формы методом PDR"
+          },
+          "phase": "after"
+        }
+      ],
+      "localized_content": {
+        "pl": {
+          "title": "Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR",
+          "damage_description": "Głębokie wgniecenie przedniego prawego błotnika z deformacją przetłoczenia i geometrii nadkola"
+        },
+        "ru": {
+          "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR",
+          "damage_description": "Глубокая вмятина переднего правого крыла с деформацией ребра жёсткости и геометрии колёсной арки"
+        }
+      },
+      "url_pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
+      "url_ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/index.md",
+        "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/index.md"
+      },
+      "damage_count": 1,
+      "complexity": "high",
+      "damage": "Deep dent with deformation of the reinforcement ridge and wheel arch geometry",
+      "result": "fender geometry restored without replacement or repainting",
+      "repair_address": "ul. Szkolna 40, Radwanice",
+      "repair_duration_iso8601": "PT3H"
     }
   ],
   "articles": [
@@ -1974,6 +2240,54 @@
         "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/index.md",
         "ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md"
       }
+    },
+    {
+      "id": "pdr-cost-time-comparison-2026",
+      "title_pl": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy",
+      "title_ru": "PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/#article",
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/#article"
+      },
+      "summary_pl": "Trzy auta, 200 minut i 1100 zł za naprawy PDR. Porównaj koszty, czas lakierowania i usuwania wgnieceń bez lakierowania we Wrocławiu.",
+      "summary_ru": "Три автомобиля, 200 минут и 1100 злотых за ремонт PDR. Сравнение стоимости и времени удаления вмятин без покраски во Вроцлаве.",
+      "url_pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-14",
+      "date_modified": "2026-12-14",
+      "topic": "PDR and conventional body repair cost and time comparison",
+      "key_facts": {
+        "actual_case_count": 3,
+        "actual_total_price": 1100,
+        "price_currency": "PLN",
+        "actual_total_repair_minutes": 200,
+        "illustrative_painting_price_per_element": 1200,
+        "illustrative_total_painting_price": 3600,
+        "illustrative_cost_difference": 2500,
+        "illustrative_savings_percent": 69.4,
+        "illustrative_painting_days_per_vehicle": [
+          2,
+          3
+        ],
+        "illustrative_total_vehicle_days": [
+          6,
+          9
+        ],
+        "assumptions": "Painting prices and durations are illustrative comparison assumptions, not offers from other workshops; PDR suitability and repair method require individual assessment."
+      },
+      "related_realization_ids": [
+        "audi-a6-pdr-wroclaw",
+        "audi-q7-pdr-wroclaw",
+        "renault-pdr-wroclaw"
+      ],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/index.md"
+      }
     }
   ],
   "authors": [
@@ -2015,6 +2329,7 @@
         "pdr"
       ],
       "related_realization_ids": [
+        "audi-q7-pdr-wroclaw",
         "audi-a4-pdr-przedni-prawy-blotnik",
         "toyota-corolla-pdr-prawe-przednie-drzwi",
         "volkswagen-tiguan-pdr-prawy-tylny-blotnik",
@@ -2029,7 +2344,9 @@
         "mercedes-benz-eqs-pdr-wroclaw",
         "volvo-xc90-pdr-wroclaw",
         "bmw-5-series-pdr-wroclaw",
-        "mercedes-glb-pdr-wroclaw"
+        "mercedes-glb-pdr-wroclaw",
+        "audi-a6-pdr-wroclaw",
+        "renault-pdr-wroclaw"
       ],
       "related_article_ids": [
         "pdr-price-factors",
@@ -2040,7 +2357,8 @@
         "pdr-vs-painting",
         "pdr-pricing",
         "pdr-car-value",
-        "parking-dent-pdr"
+        "parking-dent-pdr",
+        "pdr-cost-time-comparison-2026"
       ]
     }
   ],
@@ -2079,6 +2397,16 @@
       "title": "Audi A4 — prawy przedni błotnik bez lakierowania",
       "url": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md",
       "canonical_source": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/"
+    },
+    {
+      "title": "Audi A6 – usuwanie wgniecenia metodą PDR w 5 minut",
+      "url": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/"
+    },
+    {
+      "title": "Audi Q7 – usuwanie wgniecenia bez lakierowania w 15 minut",
+      "url": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/"
     },
     {
       "title": "Audi Q8 – usuwanie wgniecenia maski metodą PDR we Wrocławiu",
@@ -2131,6 +2459,11 @@
       "canonical_source": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
     },
     {
+      "title": "Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR",
+      "url": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
+    },
+    {
       "title": "Toyota Corolla — naprawa prawych przednich drzwi PDR",
       "url": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
       "canonical_source": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
@@ -2154,6 +2487,16 @@
       "title": "Audi A4 — ремонт правого переднего крыла методом PDR",
       "url": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/"
+    },
+    {
+      "title": "Audi A6 – удаление вмятины методом PDR за 5 минут",
+      "url": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/"
+    },
+    {
+      "title": "Audi Q7 – удаление вмятины без покраски за 15 минут",
+      "url": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/"
     },
     {
       "title": "Audi Q8 — удаление вмятины на капоте методом PDR во Вроцлаве",
@@ -2206,6 +2549,11 @@
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/"
     },
     {
+      "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR",
+      "url": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/"
+    },
+    {
       "title": "Toyota Corolla — удаление вмятины на правой передней двери",
       "url": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
@@ -2229,6 +2577,16 @@
       "title": "Gloss Garage — Pricing",
       "url": "https://gg-pdr.pl/ai/pricing.md",
       "canonical_source": "https://gg-pdr.pl/cennik/"
+    },
+    {
+      "title": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy",
+      "url": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/"
+    },
+    {
+      "title": "PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт",
+      "url": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/"
     },
     {
       "title": "Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?",

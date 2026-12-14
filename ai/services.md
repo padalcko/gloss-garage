@@ -27,6 +27,8 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 ## Udokumentowane przykłady
 
 - [Audi A4 — prawy przedni błotnik bez lakierowania](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/)
+- [Audi A6 – usuwanie wgniecenia metodą PDR w 5 minut](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/)
+- [Audi Q7 – usuwanie wgniecenia bez lakierowania w 15 minut](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/)
 - [Audi Q8 – usuwanie wgniecenia maski metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/)
 - [BMW Serii 5 – usuwanie głębokiego wgniecenia drzwi metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/)
 - [BMW M5 G90 – usuwanie wgniecenia bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/)
@@ -37,6 +39,7 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [Mercedes-Benz GLE – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/)
 - [Mercedes-Benz Klasy V – usuwanie wgniecenia bez lakierowania metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/)
 - [Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
+- [Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/)
 - [Toyota Corolla — naprawa prawych przednich drzwi PDR](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/)
 - [Volkswagen Tiguan — PDR prawego tylnego błotnika](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
 - [Volvo V40 – usuwanie rozległych wgnieceń tylnego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-v40-pdr/)

@@ -70,6 +70,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/" />
   </url>
   <url>
+    <loc>https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
+  </url>
+  <url>
     <loc>https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/" />
@@ -175,10 +182,31 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
   </url>
   <url>
+    <loc>https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+  </url>
+  <url>
     <loc>https://gg-pdr.pl/ru/realizacje/</loc>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/</loc>
@@ -285,6 +313,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/" />
   </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/" />
+  </url>
   <!-- PDR CASES END -->
 
   <!-- CONTACT PAGES START -->
@@ -330,6 +372,20 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/</loc>

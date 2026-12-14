@@ -33,6 +33,27 @@
   }
   if (choice === "allow") enableAnalytics();
 
+  // Match the existing opt-in and stop sending immediately after opt-out.
+  function trackContactEvent(eventName) {
+    if (choice !== "allow" || !loaded) return;
+    try {
+      gtag("event", eventName, { send_to: id });
+    } catch {
+      // Analytics must not interfere with contacting the workshop.
+    }
+  }
+
+  window.ggTrackLead = () => trackContactEvent("generate_lead");
+  document.addEventListener("click", event => {
+    const link = event.target?.closest?.("a[href]");
+    if (!link) return;
+    if (link.protocol === "tel:") trackContactEvent("phone_click");
+    else if (link.protocol === "https:" &&
+      (link.hostname === "wa.me" || link.hostname === "api.whatsapp.com")) {
+      trackContactEvent("whatsapp_click");
+    }
+  });
+
   const panel = document.createElement("aside");
   panel.className = "analytics-consent";
   panel.setAttribute("role", "dialog");

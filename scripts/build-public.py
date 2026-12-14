@@ -6,7 +6,7 @@ from html import escape as E, unescape
 from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS, author_avatar, author_name, author_person
 from case_cards import IMAGES, ORDERED, VARIANTS, case_card
 from location_map import HOME_EMBED, HOME_TITLE, render_location_map
-from public_content import PUBLIC, ARTICLES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
+from public_content import PUBLIC, ARTICLES, CASE_ROUTES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
 from shared_chrome import (
     ANALYTICS, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP,
     business_entity, chrome, footer, get, home_source, language_links, path, pdr_service_id, section_cta, update_sitemap,
@@ -159,12 +159,18 @@ def editorial_table(block, lang, label):
 def article_html(article, lang):
     output = []
     section_heading = article[lang]['h1']
-    for block in sections(article, lang):
+    blocks = sections(article, lang)
+    for index, block in enumerate(blocks):
         block = block.strip()
         if not block:
             continue
         if block == '{{repair_examples}}':
             output.append(repair_table(article, lang))
+        elif block == '{{comparison_stats}}':
+            facts = article[lang]['comparison_stats']
+            output.append('<dl class="about-page__facts">' + ''.join(
+                f'<div><dt>{E(label)}</dt><dd>{E(value)}</dd></div>' for label, value in facts
+            ) + '</dl>')
         elif block.startswith('| '):
             output.append(editorial_table(block, lang, section_heading))
         elif block.startswith(('## ', '### ')):
@@ -185,13 +191,20 @@ def article_html(article, lang):
                     image_html = photo(variants, alt, '(min-width: 832px) 800px, 100vw').replace('<img ', '<img class="article-content__inline-image" ')
                 else:
                     image_html = f'<img class="article-content__inline-image" src="{E(src)}"{dimensions} alt="{E(alt)}" loading="lazy" decoding="async">'
-                output.append(f'<figure class="article-content__figure">{image_html}</figure>')
+                caption = ''
+                if index + 1 < len(blocks) and blocks[index + 1].startswith('{{caption:'):
+                    caption = blocks[index + 1][10:-2]
+                    blocks[index + 1] = ''
+                caption_html = f'<figcaption>{E(caption)}</figcaption>' if caption else ''
+                output.append(f'<figure class="article-content__figure">{image_html}{caption_html}</figure>')
             else:
                 output.append(f'<p>{inline_html(block, lang)}</p>')
         elif block.startswith('- '):
             output.append('<ul>' + ''.join(f'<li>{inline_html(line[2:], lang)}</li>' for line in block.splitlines()) + '</ul>')
         elif block.startswith('1. '):
             output.append('<ol>' + ''.join(f'<li>{inline_html(line.split(". ", 1)[1], lang)}</li>' for line in block.splitlines()) + '</ol>')
+        elif block.startswith('{{caption:'):
+            output.append(f'<p class="article-image-caption">{E(block[10:-2])}</p>')
         else:
             bold = re.fullmatch(r'\*\*(.+?)\*\*', block, re.S)
             output.append(f'<p><strong>{E(bold.group(1))}</strong></p>' if bold else f'<p>{inline_html(block, lang)}</p>')
@@ -210,6 +223,8 @@ def blog_article(lang, article):
     if article.get('about'):
         post['articleSection'] = 'PDR'
         post['about'].extend({'@type': 'Thing', 'name': name} for name in article['about'])
+    if article.get('examples'):
+        post['mentions'] = [{'@id': BASE + CASE_ROUTES[slug][lang] + '#article'} for slug in article['examples']]
     questions = [{'@type': 'Question', 'name': question, 'acceptedAnswer': {'@type': 'Answer', 'text': answer}}
                  for question, answer in faq(article, lang)]
     graph = [page, post]
@@ -221,8 +236,8 @@ def blog_article(lang, article):
         image = article['images'][-1]['file']
         cover_image = photo(article['images'], d['alt'], '(min-width: 832px) 800px, 100vw', eager=True)
         if article['images'][-1]['height'] > article['images'][-1]['width']:
-            cover_image = cover_image.replace('<img ', '<img style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover" ')
-        cover = f'<div class="article-cover">{cover_image}</div>'
+            cover_image = cover_image.replace('<img ', '<img style="display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain" ')
+        cover = f'<div class="article-cover" style="aspect-ratio:auto">{cover_image}</div>' if article.get('preserve_cover_ratio') else f'<div class="article-cover">{cover_image}</div>'
         post['image'] = {'@type': 'ImageObject', 'url': BASE + image}
     cta_title, cta_text, cta, *extra = d['cta']
     pricing_action = cases_link = ''
@@ -240,8 +255,10 @@ def blog_article(lang, article):
         cases_link = f'<p class="article-related"><a href="{path(lang,"realizacje/")}">{E(cases)}</a></p>'
     byline = (f'<div class="article-byline author-profile">{author_avatar(lang)}<p><strong>{author_name(lang)}</strong><br>{E(d.get("author_role", AUTHOR[lang]))} | Gloss Garage<br>'
               f'<time datetime="{article["published"]}">{d["date"]}</time></p></div>')
+    sources = ''.join(f'<li><a href="{E(item["url"])}" rel="noopener">{E(item["title"])}</a><p>{E(item["note"])}</p></li>' for item in d.get('sources', []))
+    source_section = (f'<section class="article-sources"><h2>{"Źródła i założenia porównania" if lang == "pl" else "Источники и допущения сравнения"}</h2><ul>{sources}</ul></section>' if sources else '')
     content = (f'<section class="section"><div class="container case-heading"><h1>{E(d["h1"])}</h1>{byline}</div></section>'
-               f'<article class="container article-content">{cover}{article_html(article, lang)}</article>'
+               f'<article class="container article-content">{cover}{article_html(article, lang)}{source_section}</article>'
                f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta_title)}</h2><p>{inline_html(cta_text, lang)}</p>'
                f'<div class="case-actions">{action(WHATSAPP, cta)}{pricing_action}</div>{cases_link}</div></section>')
     write_page(lang, translations, f'blog/{d["slug"]}/', d['title'], d['description'], d['h1'], content, graph,

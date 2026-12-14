@@ -34,6 +34,8 @@ def services():
 
 def article_facts(article):
     if 'key_facts' in article:
+        if isinstance(article['key_facts'], dict):
+            return article['key_facts']
         return {'statements': article['key_facts']}
     examples = [CASES[key] for key in article['examples'] if key in CASES and CASES[key].get('publicationDate')]
     prices = [row['repairCostPLN'] for row in examples if row.get('repairCostPLN') is not None]
@@ -175,6 +177,15 @@ def new_resources():
             if '{{repair_examples}}' in article_body:
                 display_rows = ([md_link(name, url), duration, price] for name, url, duration, price in repair_rows(article, lang))
                 article_body = article_body.replace('{{repair_examples}}', table(data['table_headings'], display_rows))
+            if '{{comparison_stats}}' in article_body:
+                article_body = article_body.replace('{{comparison_stats}}', table(
+                    ['Wskaźnik', 'Wartość'] if lang == 'pl' else ['Показатель', 'Значение'],
+                    ([label, value] for label, value in data['comparison_stats'])))
+            article_body = re.sub(r'\{\{caption:(.*?)\}\}', r'**\1**', article_body)
+            if data.get('sources'):
+                sources_md = '\n\n## ' + ('Źródła i założenia porównania' if lang == 'pl' else 'Источники и допущения сравнения') + '\n\n'
+                sources_md += '\n\n'.join(f'- [{item["title"]}]({item["url"]}) — {item["note"]}' for item in data['sources'])
+                article_body += sources_md
             cover = f'![{data["alt"]}]({BASE}{article["images"][-1]["file"]})' if article.get('images') else ''
             profile_link = md_link(AUTHOR['name'], BASE + PROFILE_PATHS[lang])
             metadata = (f'{md_link("HTML", canonical)}\n\n`{canonical}#article` · `{AUTHOR_ID}` · `{BUSINESS_ID}` · '
@@ -197,6 +208,9 @@ def new_resources():
             yield href.lstrip('/') + 'index.md', data['h1'], canonical, '\n\n'.join(filter(None, (metadata, cover, article_body, article_end)))
         if 'statements' in facts:
             blog.extend(['### Key facts', '\n'.join('- ' + item for item in facts['statements'])])
+            continue
+        if 'actual_case_count' in facts:
+            blog.extend(['### Structured comparative facts', '\n'.join(f'- {key}: {value}' for key, value in facts.items())])
             continue
         cost = '–'.join(map(str, facts['documented_repair_price_range'])) if facts['documented_repair_price_range'] else None
         minutes = '–'.join(map(str, facts['documented_repair_duration_minutes'])) if facts['documented_repair_duration_minutes'] else None
@@ -235,7 +249,8 @@ def catalog(pages, business, company, resources):
     for slug, row in CASES.items():
         if not row.get('publicationDate'):
             continue
-        make, model = row['car'].split(' ', 1)
+        vehicle_parts = row['car'].split(' ', 1)
+        make, model = vehicle_parts[0], vehicle_parts[1] if len(vehicle_parts) > 1 else None
         images = []
         for image in image_rows:
             if image['slug'] != slug:
@@ -268,7 +283,7 @@ def catalog(pages, business, company, resources):
                              'publication_date': row['publicationDate'], 'technician_id': AUTHOR_KEY,
                              'images': images, 'localized_content': localized, 'url_pl': urls['pl'], 'url_ru': urls['ru'],
                              'markdown_urls': {lang: url + 'index.md' for lang, url in urls.items()}})
-        for source,target in (('damageCount','damage_count'),('complexity','complexity'),('damage','damage'),('result','result'),('repairAddress','repair_address')):
+        for source,target in (('damageCount','damage_count'),('complexity','complexity'),('damage','damage'),('result','result'),('repairAddress','repair_address'),('repairDurationISO8601','repair_duration_iso8601')):
             if row.get(source) is not None:
                 realizations[-1][target]=row[source]
     articles = []

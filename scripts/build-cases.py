@@ -15,7 +15,10 @@ def repair_detail(row,lang,home):
  title=details.get('title','Szczegóły realizacji' if lang=='pl' else 'Детали выполненной работы')
  body=f'<section class="container case-repair"><h2>{E(title)}</h2><dl class="case-facts case-facts--detail">'+''.join(f'<div><dt>{label}</dt><dd>{E(value)}</dd></div>' for label,value in zip(labels,values) if value is not None)+'</dl>'
  if details:
-  body+=f'<p>{E(details["price_note"])}</p><p>{E(details["estimate_text"])} <a href="{home}#contact">{E(details["estimate_link"])}</a></p>'
+  body+=f'<p>{E(details["price_note"])}</p><p>{E(details["estimate_text"])}</p>'
+  links=details.get("related_links",[])
+  if links:body+='<p>'+" · ".join(f'<a href="{E(link["href"])}">{E(link["label"])}</a>' for link in links)+'</p>'
+  body+=f'<p><a href="{home}#contact">{E(details["estimate_link"])}</a></p>'
  elif row.get('repairCostPLN') is not None:
   explanation='Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.' if lang=='pl' else 'Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта.'
   body+=f'<p>{explanation} <a href="{home}#contact">'+('Wyślij zdjęcia do wyceny' if lang=='pl' else 'Отправить фотографии для оценки')+'</a></p>'
@@ -76,12 +79,17 @@ for lang in COPY:
    if row.get('publicationDate'):
     article['datePublished']=row['publicationDate']
     article['dateModified']=row.get('modified') or row['publicationDate']
+   if row.get('repairDurationISO8601'):
+    article['timeRequired']=row['repairDurationISO8601']
    if row.get('damageCount') is not None:
-    article['mentions']={'@type':'Vehicle','name':row['car'],'brand':row['car'].split(' ',1)[0],'model':row['car'].split(' ',1)[1],
-                         'additionalProperty':[{'@type':'PropertyValue','name':key,'value':value} for key,value in {
-                          'damage':row.get('damage'),'damage_count':row['damageCount'],'repair_duration_minutes':row.get('repairDurationMinutes'),
-                          'repair_price':row.get('repairCostPLN'),'currency':'PLN','complexity':row.get('complexity'),'result':row.get('result'),
-                          'repair_address':row.get('repairAddress')}.items() if value is not None]}
+    vehicle_parts=row['car'].split(' ',1)
+    vehicle={'@type':'Vehicle','name':row['car'],'brand':vehicle_parts[0],
+             'additionalProperty':[{'@type':'PropertyValue','name':key,'value':value} for key,value in {
+              'damage':row.get('damage'),'damage_count':row['damageCount'],'repair_duration_minutes':row.get('repairDurationMinutes'),
+              'repair_duration_iso8601':row.get('repairDurationISO8601'),'repair_price':row.get('repairCostPLN'),'currency':'PLN',
+              'complexity':row.get('complexity'),'result':row.get('result'),'repair_address':row.get('repairAddress')}.items() if value is not None]}
+    if len(vehicle_parts)>1:vehicle['model']=vehicle_parts[1]
+    article['mentions']=vehicle
    schema['@graph'].append(article)
   body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+('Wrocław i okolice' if lang=='pl' else 'Вроцлав и окрестности')+f'</p><h1>{E(d["h1"])}</h1>'+(publication(DATA[slug],lang) if slug else '')+f'<p class="case-lead">{E(d["lead"])}</p></div></section>'
   if slug:

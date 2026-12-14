@@ -68,6 +68,7 @@ if (leadForm && formStatus) {
       formStatus.textContent = messages.success;
 
       leadForm.reset();
+      window.ggTrackLead?.();
 
 
     } catch (error) {

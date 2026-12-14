@@ -10,6 +10,36 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
+## PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy
+
+Trzy rzeczywiste naprawy PDR i przejrzyste porównanie kosztów oraz czasu tradycyjnego lakierowania.
+
+2026-12-14 · [HTML](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/) · [Markdown](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/index.md)
+
+Powiązane materiały: [Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · [Wgniecenie parkingowe – jak usunąć je bez lakierowania?](https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/) · [Audi A6](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) · [Audi Q7](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/) · [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/)
+
+## PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт
+
+Три реальных ремонта PDR и наглядное сравнение стоимости и сроков традиционной покраски.
+
+2026-12-14 · [HTML](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/index.md)
+
+Связанные материалы: [От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Audi A6](https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/) · [Audi Q7](https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/) · [Renault](https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/)
+
+### Structured comparative facts
+
+- actual_case_count: 3
+- actual_total_price: 1100
+- price_currency: PLN
+- actual_total_repair_minutes: 200
+- illustrative_painting_price_per_element: 1200
+- illustrative_total_painting_price: 3600
+- illustrative_cost_difference: 2500
+- illustrative_savings_percent: 69.4
+- illustrative_painting_days_per_vehicle: [2, 3]
+- illustrative_total_vehicle_days: [6, 9]
+- assumptions: Painting prices and durations are illustrative comparison assumptions, not offers from other workshops; PDR suitability and repair method require individual assessment.
+
 ## Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?
 
 Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.

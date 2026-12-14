@@ -1562,5 +1562,277 @@
         "bytes": 104482
       }
     ]
+  },
+  {
+    "original": "photo_2026-12-14 09.48.58.jpeg",
+    "slug": "audi-q7-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 155719,
+    "variants": [
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-01-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 22704
+      },
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-01-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 48376
+      },
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-01-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 84634
+      },
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-01-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 128000
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-14 09.49.01.jpeg",
+    "slug": "audi-q7-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 134066,
+    "variants": [
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-02-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 20770
+      },
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-02-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 39662
+      },
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-02-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 67126
+      },
+      {
+        "file": "images/realizacje/audi-q7-pdr-wroclaw-02-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 100160
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-14 09.56.23.jpeg",
+    "slug": "audi-a6-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 159557,
+    "variants": [
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 29644
+      },
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 51144
+      },
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 84490
+      },
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 116534
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-14 09.56.27.jpeg",
+    "slug": "audi-a6-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 163125,
+    "variants": [
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 28214
+      },
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 49090
+      },
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 83914
+      },
+      {
+        "file": "images/realizacje/audi-a6-pdr-wroclaw-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 123658
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-14 10.00.14.jpeg",
+    "slug": "renault-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 180954,
+    "variants": [
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-01-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 28536
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-01-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 55974
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-01-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 102668
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-01.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 154008
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-14 10.00.16.jpeg",
+    "slug": "renault-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 182113,
+    "variants": [
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-02-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 31330
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-02-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 60040
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-02-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 104958
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-before-02.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 157298
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-14 10.00.17.jpeg",
+    "slug": "renault-pdr-wroclaw",
+    "number": 3,
+    "width": 960,
+    "height": 1280,
+    "bytes": 159964,
+    "variants": [
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-01-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 22800
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-01-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 43460
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-01-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 84254
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-01.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 138434
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-14 10.00.18.jpeg",
+    "slug": "renault-pdr-wroclaw",
+    "number": 4,
+    "width": 960,
+    "height": 1280,
+    "bytes": 131671,
+    "variants": [
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-02-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 22080
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-02-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 38110
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-02-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 64848
+      },
+      {
+        "file": "images/realizacje/renault-pdr-wroclaw-after-02.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 93568
+      }
+    ]
   }
 ]
