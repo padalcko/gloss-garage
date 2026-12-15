@@ -7,6 +7,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/",
       "ru": "https://gg-pdr.pl/ru/realizacje/",
+      "en": "https://gg-pdr.pl/en/case-studies/",
       "x-default": "https://gg-pdr.pl/realizacje/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
@@ -19,6 +20,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
@@ -31,6 +33,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-1086.webp"
@@ -43,6 +46,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
+      "en": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "x-default": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-1086.webp"
@@ -55,6 +59,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
       "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
       "x-default": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-1086.webp"
@@ -67,6 +72,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/",
       "x-default": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-04-960.webp"
@@ -79,6 +85,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw.webp"
@@ -91,6 +98,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-after.webp"
@@ -103,6 +111,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-po.webp"
@@ -115,6 +124,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-05-960.webp"
@@ -127,6 +137,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/",
       "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/",
       "x-default": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-01-960.webp"
@@ -139,6 +150,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after.webp"
@@ -151,6 +163,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after.webp"
@@ -163,6 +176,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after.webp"
@@ -175,6 +189,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-before.webp"
@@ -187,6 +202,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp"
@@ -199,6 +215,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp"
@@ -211,6 +228,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after.webp"
@@ -223,6 +241,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp"
@@ -235,6 +254,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"
@@ -247,6 +267,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/",
       "ru": "https://gg-pdr.pl/ru/realizacje/",
+      "en": "https://gg-pdr.pl/en/case-studies/",
       "x-default": "https://gg-pdr.pl/realizacje/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
@@ -259,6 +280,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
@@ -271,6 +293,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-1086.webp"
@@ -283,6 +306,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
+      "en": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "x-default": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-1086.webp"
@@ -295,6 +319,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
       "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
       "x-default": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-1086.webp"
@@ -307,6 +332,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/",
       "x-default": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-04-960.webp"
@@ -319,6 +345,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw.webp"
@@ -331,6 +358,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-after.webp"
@@ -343,6 +371,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-po.webp"
@@ -355,6 +384,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-05-960.webp"
@@ -367,6 +397,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/",
       "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/",
       "x-default": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-01-960.webp"
@@ -379,6 +410,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after.webp"
@@ -391,6 +423,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after.webp"
@@ -403,6 +436,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after.webp"
@@ -415,6 +449,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-before.webp"
@@ -427,6 +462,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp"
@@ -439,6 +475,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp"
@@ -451,6 +488,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after.webp"
@@ -463,6 +501,7 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp"
@@ -475,6 +514,267 @@
     "hreflang": {
       "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
       "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/",
+    "title": "PDR case studies in Wrocław | Gloss Garage",
+    "description": "Real paintless dent repairs by Gloss Garage in Wrocław and the surrounding area. See authentic photographs and repair descriptions.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/",
+      "en": "https://gg-pdr.pl/en/case-studies/",
+      "x-default": "https://gg-pdr.pl/realizacje/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/",
+    "title": "Audi Q7 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Localised dent on the upper right rear quarter panel near the rear pillar repaired using PDR at Gloss Garage. The repair took 15 minutes and cost 200 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-960.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/",
+    "title": "Audi A4 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Dent in the right front wing repaired using PDR at Gloss Garage. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-1086.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
+    "title": "Toyota Corolla – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Dent in the right front door below the mirror repaired using PDR at Gloss Garage. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
+      "en": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
+      "x-default": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-1086.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+    "title": "Volkswagen Tiguan – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Dent in the right rear quarter panel repaired using PDR at Gloss Garage. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+      "x-default": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-1086.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/",
+    "title": "Mazda CX-5 – dent in the right front wing repaired using PDR | Gloss Garage",
+    "description": "Mazda CX-5 front right wing restored without repainting at Gloss Garage. View the original before-and-after photos.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
+      "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/",
+      "x-default": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-04-960.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+    "title": "Audi Q8 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Dent in the bonnet repaired using PDR at Gloss Garage. The repair took 40 minutes and cost 300 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/",
+    "title": "BMW M5 G90 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Dent in the left rear quarter panel repaired using PDR at Gloss Garage. The repair took 20 minutes and cost 100 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/",
+    "title": "Mercedes-Benz V-Class – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Localised dent at a body contour line repaired using PDR at Gloss Garage. The repair took 60 minutes and cost 300 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-po.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/",
+    "title": "Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR | Gloss Garage",
+    "description": "Four-hour Mazda CX-5 paintless dent repair in Wrocław, completed for PLN 600. See the documented repair and original photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-05-960.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/",
+    "title": "Volvo V40 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Extensive deformation of the left rear quarter panel repaired using PDR at Gloss Garage. The repair took 180 minutes and cost 800 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/",
+      "x-default": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-01-960.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/",
+    "title": "Mercedes-Benz GLE – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Body dent near the wheel arch repaired using PDR at Gloss Garage. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/",
+    "title": "BMW X4 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Localised body dents repaired using PDR at Gloss Garage. The repair took 60 minutes and cost 400 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/",
+    "title": "Mercedes-Benz EQS – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Localised body deformations near the rear quarter panel repaired using PDR at Gloss Garage. The repair took 30 minutes and cost 300 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/",
+    "title": "Volvo XC90 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Two deep tailgate dents along a body line repaired using PDR at Gloss Garage. The repair took 180 minutes and cost 1000 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-before.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/",
+    "title": "BMW 5 Series – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Deep door dent at the edge of the panel repaired using PDR at Gloss Garage. The repair took 480 minutes and cost 1200 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/",
+    "title": "Mercedes-Benz GLB – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Difficult dent near the roof rail repaired using PDR at Gloss Garage. The repair took 120 minutes and cost 800 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/",
+    "title": "Audi A6 – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Localised body dent repaired using PDR at Gloss Garage. The repair took 5 minutes and cost 100 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/",
+    "title": "Renault – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Deep right front wing dent deforming the body line and wheel arch repaired using PDR at Gloss Garage. The repair took 180 minutes and cost 800 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/",
+    "title": "Mercedes-Benz S-Class – paintless dent repair near Wrocław | Gloss Garage",
+    "description": "Right rear quarter panel dent near the fuel flap and wheel arch repaired using PDR at Gloss Garage. The repair took 90 minutes and cost 600 PLN. See authentic repair photographs.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "en": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/",
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"

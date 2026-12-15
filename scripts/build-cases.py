@@ -1,8 +1,8 @@
-"""Generate bilingual static case pages from existing site chrome and factual content."""
+"""Generate multilingual static case pages from existing site chrome and factual content."""
 import json,re
 from author_profile import PROFILE, author_avatar, author_name, author_person
 from case_cards import COPY, IMAGES, ORDERED, VARIANTS, E, case_card, photo, publication, repair_values, route
-from shared_chrome import ANALYTICS, NAVIGATION, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, ROOT, business_entity, chrome, footer, home_source, pdr_service_id, section_cta
+from shared_chrome import ANALYTICS, NAVIGATION, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, ROOT, business_entity, chrome, footer, home_source, pdr_service_id, section_cta, path as locale_path, LANGUAGES, LOCALES
 from public_content import PUBLIC, CASES as DATA, article_inline
 def author(lang):
  role=E(AUTHOR[lang])+' | Gloss Garage'
@@ -10,9 +10,10 @@ def author(lang):
 def repair_detail(row,lang,home):
  duration,cost=repair_values(row,lang)
  labels=('Czas naprawy','Koszt naprawy','Technologia','Lakierowanie') if lang=='pl' else ('Время ремонта','Стоимость ремонта','Технология','Покраска')
- values=(duration,cost,'PDR','Nie' if lang=='pl' else 'Нет')
+ if lang=='en': labels=('Repair time','Repair cost','Method','Repainting')
+ values=(duration,cost,'PDR',{'pl':'Nie','ru':'Нет','en':'No'}[lang])
  details=row[lang].get('repair_details',{})
- title=details.get('title','Szczegóły realizacji' if lang=='pl' else 'Детали выполненной работы')
+ title=details.get('title',{'pl':'Szczegóły realizacji','ru':'Детали выполненной работы','en':'Repair details'}[lang])
  body=f'<section class="container case-repair"><h2>{E(title)}</h2><dl class="case-facts case-facts--detail">'+''.join(f'<div><dt>{label}</dt><dd>{E(value)}</dd></div>' for label,value in zip(labels,values) if value is not None)+'</dl>'
  if details:
   body+=f'<p>{E(details["price_note"])}</p><p>{E(details["estimate_text"])}</p>'
@@ -21,7 +22,8 @@ def repair_detail(row,lang,home):
   body+=f'<p><a href="{home}#contact">{E(details["estimate_link"])}</a></p>'
  elif row.get('repairCostPLN') is not None:
   explanation='Podana cena dotyczy przedstawionej realizacji. Koszt usuwania wgnieceń metodą PDR ustalany jest indywidualnie, w zależności od wielkości, głębokości i lokalizacji uszkodzenia. Prześlij nam zdjęcia wgniecenia, aby otrzymać bezpłatną wycenę naprawy.' if lang=='pl' else 'Указанная стоимость относится к данной работе. Цена удаления вмятин методом PDR определяется индивидуально в зависимости от размера, глубины и расположения повреждения. Отправьте нам фотографии вмятины, чтобы получить бесплатную оценку стоимости ремонта.'
-  body+=f'<p>{explanation} <a href="{home}#contact">'+('Wyślij zdjęcia do wyceny' if lang=='pl' else 'Отправить фотографии для оценки')+'</a></p>'
+  if lang=='en': explanation='The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate.'
+  body+=f'<p>{explanation} <a href="{home}#contact">'+({'pl':'Wyślij zdjęcia do wyceny','ru':'Отправить фотографии для оценки','en':'Send photos for an estimate'}[lang])+'</a></p>'
  return body+'</section>'
 def paragraphs(text,lang):
  # Supplied copy uses paragraphs, strong emphasis and result lists only.
@@ -36,7 +38,7 @@ def paragraphs(text,lang):
  return ''.join(blocks)
 
 for lang in COPY:
- homepage=ROOT/('ru/index.html' if lang=='ru' else 'index.html')
+ homepage=ROOT/locale_path(lang).strip('/')/'index.html'
  text=homepage.read_text()
  text=re.sub(r'<header\b.*?</header>',lambda _:chrome(lang,'',text),text,count=1,flags=re.S)
  text=re.sub(r'<footer\b.*?</footer>',lambda _:footer(lang,text),text,count=1,flags=re.S)
@@ -49,11 +51,12 @@ for lang in COPY:
  homepage.write_text(text)
 seo=[]
 for lang in COPY:
- c=COPY[lang];home='/ru/' if lang=='ru' else '/';template=(ROOT/('ru/index.html' if lang=='ru' else 'index.html')).read_text()
+ c=COPY[lang];home=locale_path(lang);template=(ROOT/locale_path(lang).strip('/')/'index.html').read_text()
  template=re.sub(r'<!-- BEGIN GENERATED SEARCH -->.*?<!-- END GENERATED SEARCH -->\n?', '', template, flags=re.S)
  pagefooter=footer(lang,template)
  mobile=re.search(r'<nav class="mobile-bottom-nav".*?</nav>',template,re.S).group()
  fonts=re.search(r'<link rel="preconnect".*?</head>',template,re.S).group().removesuffix('</head>').rstrip()+'\n'
+ fonts=re.sub(r'<link rel="alternate" hreflang="[^"]+"[^>]*>\s*|<meta property="og:locale:alternate"[^>]*>\s*','',fonts)
  analytics=ANALYTICS+NAVIGATION
  for slug in ['',*DATA]:
   d=DATA[slug][lang] if slug else c;url=BASE+route(lang,slug);cover=slug or next(iter(DATA));cover_number=DATA[cover].get('cover',1);og=BASE+'/'+VARIANTS[(cover,cover_number)][-1]['file']
@@ -68,7 +71,7 @@ for lang in COPY:
   if slug:
    row=DATA[slug]
    business=business_entity(home_source(lang))
-   service_entity={'@type':'Service','@id':pdr_service_id(lang),'url':BASE+('/ru/' if lang=='ru' else '/')+'#pdr','name':'PDR — Paintless Dent Repair','serviceType':'Удаление вмятин без покраски' if lang=='ru' else 'Usuwanie wgnieceń bez lakierowania','provider':{'@id':BUSINESS_ID},'areaServed':business.get('areaServed',[])}
+   service_entity={'@type':'Service','@id':pdr_service_id(lang),'url':BASE+locale_path(lang)+'#pdr','name':'PDR — Paintless Dent Repair','serviceType':{'pl':'Usuwanie wgnieceń bez lakierowania','ru':'Удаление вмятин без покраски','en':'Paintless dent removal'}[lang],'provider':{'@id':BUSINESS_ID},'areaServed':business.get('areaServed',[])}
    schema['@graph'].extend([business,author_person(lang),service_entity])
    article_id=url+'#article'
    page['mainEntity']={'@id':article_id}
@@ -93,7 +96,7 @@ for lang in COPY:
     if len(vehicle_parts)>1:vehicle['model']=vehicle_parts[1]
     article['mentions']=vehicle
    schema['@graph'].append(article)
-  body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+('Wrocław i okolice' if lang=='pl' else 'Вроцлав и окрестности')+f'</p><h1>{E(d["h1"])}</h1>'+(publication(DATA[slug],lang) if slug else '')+f'<p class="case-lead">{E(d["lead"])}</p></div></section>'
+  body=breadcrumb+f'<section class="section"><div class="container case-heading"><p class="section__label">Gloss Garage · '+({'pl':'Wrocław i okolice','ru':'Вроцлав и окрестности','en':'Wrocław and surrounding area'}[lang])+f'</p><h1>{E(d["h1"])}</h1>'+(publication(DATA[slug],lang) if slug else '')+f'<p class="case-lead">{E(d["lead"])}</p></div></section>'
   if slug:
    if d.get('intro'):body+='<div class="container case-copy">'+paragraphs(d['intro'],lang)+'</div>'
    body+=repair_detail(DATA[slug],lang,home)
@@ -113,19 +116,19 @@ for lang in COPY:
   if slug and DATA[slug].get('related'):
    related=''.join(f'<a href="{route(lang,other)}">{E(DATA[other]["car"])}</a>' for other in DATA[slug]['related'])
    body+='<nav class="container case-links" aria-label="'+c['label']+'">'+related+'</nav>'
-  alternates='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{BASE+route("pl" if l=="x-default" else l,slug)}">' for l in ('pl','ru','x-default'))
+  alternates='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{BASE+route("pl" if l=="x-default" else l,slug)}">' for l in (*LANGUAGES,'x-default'))
   meta=f'<title>{E(d["title"])}</title><meta name="description" content="{E(d["description"])}"><link rel="canonical" href="{url}">\n'+alternates
   social_title=d.get('og_title',d['title']);social_description=d.get('og_description',d['description'])
-  for attr,name,value in [('property','og:type','website'),('property','og:title',social_title),('property','og:description',social_description),('property','og:url',url),('property','og:image',og),('property','og:image:width',str(IMAGES[og.removeprefix(BASE+'/')]['width'])),('property','og:image:height',str(IMAGES[og.removeprefix(BASE+'/')]['height'])),('property','og:image:alt',DATA[cover][lang]['alts'][cover_number-1]),('property','og:locale','pl_PL' if lang=='pl' else 'ru_RU'),('property','og:locale:alternate','ru_RU' if lang=='pl' else 'pl_PL'),('name','twitter:card','summary_large_image'),('name','twitter:title',social_title),('name','twitter:description',social_description),('name','twitter:image',og)]:meta+=f'\n<meta {attr}="{name}" content="{E(value)}">'
+  for attr,name,value in [('property','og:type','website'),('property','og:title',social_title),('property','og:description',social_description),('property','og:url',url),('property','og:image',og),('property','og:image:width',str(IMAGES[og.removeprefix(BASE+'/')]['width'])),('property','og:image:height',str(IMAGES[og.removeprefix(BASE+'/')]['height'])),('property','og:image:alt',DATA[cover][lang]['alts'][cover_number-1]),('property','og:locale',LOCALES[lang]),('property','og:locale:alternate','ru_RU' if lang=='pl' else 'pl_PL'),('name','twitter:card','summary_large_image'),('name','twitter:title',social_title),('name','twitter:description',social_description),('name','twitter:image',og)]:meta+=f'\n<meta {attr}="{name}" content="{E(value)}">'
   document=f'<!doctype html>\n<html lang="{lang}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">\n{meta}\n<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">\n{fonts}\n{analytics}\n<script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script></head><body class="case-page">\n{pageheader}\n<main>{body}</main>\n{pagefooter}\n{mobile}\n</body></html>\n'
   path=ROOT/route(lang,slug).strip('/')/'index.html';path.parent.mkdir(parents=True,exist_ok=True);path.write_text(document)
-  seo.append(dict(url=url,title=d['title'],description=d['description'],canonical=url,hreflang={l:BASE+route('pl' if l=='x-default' else l,slug) for l in ('pl','ru','x-default')},og_image=og))
+  seo.append(dict(url=url,title=d['title'],description=d['description'],canonical=url,hreflang={l:BASE+route('pl' if l=='x-default' else l,slug) for l in (*LANGUAGES,'x-default')},og_image=og))
 (ROOT/'docs/cases-seo.json').write_text(json.dumps(seo,ensure_ascii=False,indent=2)+'\n')
 # Preserve non-case sitemap entries; replace the generated case/index block.
 p=ROOT/'sitemap.xml';s=p.read_text();s=re.sub(r'\s*<!-- PDR CASES START -->.*?<!-- PDR CASES END -->\s*','\n',s,flags=re.S)
 entries='\n  <!-- PDR CASES START -->\n'
 for row in seo:
- lastmod=f'    <lastmod>{max(PROFILE["published"], DATA[row["url"].rstrip("/").split("/")[-1]].get("publicationDate", PROFILE["published"]))}</lastmod>\n' if row['url'] not in (BASE+route('pl'),BASE+route('ru')) else ''
+ lastmod=f'    <lastmod>{max(PROFILE["published"], DATA[row["url"].rstrip("/").split("/")[-1]].get("publicationDate", PROFILE["published"]))}</lastmod>\n' if row['url'] not in tuple(BASE+route(l) for l in LANGUAGES) else ''
  entries+='  <url>\n    <loc>'+row['url']+'</loc>\n'+lastmod+''.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{u}" />\n' for l,u in row['hreflang'].items())+'  </url>\n'
 entries+='  <!-- PDR CASES END -->\n';p.write_text(s.replace('</urlset>',entries+'</urlset>'))
 print('Generated',len(seo),'pages')

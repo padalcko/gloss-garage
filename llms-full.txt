@@ -26,7 +26,7 @@ Telefon: [+48884012737](tel:+48884012737)
 
 WhatsApp: [https://wa.me/380667835184](https://wa.me/380667835184)
 
-Języki witryny: polski (główny), rosyjski (alternatywny).
+Języki witryny: polski (główny), rosyjski i angielski.
 
 - [Instagram](https://www.instagram.com/pdr.glossgarage)
 - [Facebook](https://www.facebook.com/people/PDR_Wroclaw/100094086760978/)
@@ -176,7 +176,7 @@ Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wyk
 
 **Gdzie znajduje się Gloss Garage?**
 
-Gloss Garage znajduje się przy ul. Szkolnej 55 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
 
 **Ile kosztuje usunięcie wgniecenia?**
 
@@ -255,6 +255,71 @@ Gloss Garage находится по адресу: ul. Szkolna 40, Radwanice, р
 
 [Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/) · [Перейти в блог](https://gg-pdr.pl/ru/blog/) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)
 
+## Meet Gloss Garage
+
+[Gloss Garage – experience, precision and a passion for cars](https://gg-pdr.pl/en/about/) · [Markdown](https://gg-pdr.pl/en/about/index.md)
+
+Serhii Zadorozhnii — PDR specialist | Gloss Garage
+
+Serhii Zadorozhnii has specialised in professional paintless dent repair since 2020. He works at Gloss Garage in Radwanice near Wrocław.
+
+[Serhii Zadorozhnii, PDR specialist at Gloss Garage in Radwanice near Wrocław](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+### Professional PDR tools
+
+Precision repairs require experience, patience and the right equipment. I use tools from Milwaukee, A1 Tools, Dentcraft and KECO.
+
+My workshop uses specialist hooks, levers, glue pulling systems, precision hammers and five professional PDR lamps.
+
+Good tools do not replace experience, but they improve control. I choose equipment for the damage, panel design, access and material.
+
+### Three fundamental PDR principles
+
+- No repainting
+- No filler
+- Preserve original paint
+
+### How does a repair at Gloss Garage work?
+
+- 01. Damage assessment
+- 02. Individual estimate
+- 03. Professional repair
+- 04. Result inspection
+
+### Frequently asked questions
+
+**Who performs PDR at Gloss Garage?**
+
+Serhii Zadorozhnii, a professional PDR specialist since 2020.
+
+**What tools are used?**
+
+Milwaukee, A1 Tools, Dentcraft and KECO equipment, specialist hooks, levers, glue pulling systems, hammers and five professional PDR lamps.
+
+**Why is specialist lighting important?**
+
+It reveals the shape of a dent, small irregularities and the surface during successive repair stages.
+
+**Where is Gloss Garage?**
+
+Gloss Garage is at ul. Szkolna 40 in Radwanice near Wrocław. For directions and appointments see [Contact](https://gg-pdr.pl/en/contact/).
+
+**How much does a dent repair cost?**
+
+PDR starts [from 100 PLN](https://gg-pdr.pl/en/pricing/). Final cost depends on the damage and scope.
+
+**Can every repair be completed without repainting?**
+
+No. Paint condition, deformation, construction and access determine feasibility.
+
+**Can I get a photo estimate?**
+
+Yes. Photos support preliminary assessment of suitability and cost; difficult damage may require inspection.
+
+[View all case studies](https://gg-pdr.pl/en/case-studies/) · [Visit the blog](https://gg-pdr.pl/en/blog/) · [View pricing](https://gg-pdr.pl/en/pricing/)
+
+English: [HTML](https://gg-pdr.pl/en/about/) · [Markdown](https://gg-pdr.pl/en/about/index.md)
+
 
 # Usługi Gloss Garage
 
@@ -308,6 +373,8 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
 
+English: [HTML](https://gg-pdr.pl/en/#pdr) · [Markdown](https://gg-pdr.pl/en/index.md)
+
 
 # PDR — Paintless Dent Repair
 
@@ -348,6 +415,8 @@ Naprawa PDR nie wymaga nakładania nowego lakieru. Jeśli element ma fabryczną 
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
+English: [HTML](https://gg-pdr.pl/en/#pdr) · [Markdown](https://gg-pdr.pl/en/index.md)
 
 
 # Pytania o naprawę PDR w Gloss Garage
@@ -400,6 +469,8 @@ Adres Gloss Garage to ul. Szkolna 40, Radwanice. Obsługujemy Wrocław i okolice
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
 
+English: [HTML](https://gg-pdr.pl/en/#faq) · [Markdown](https://gg-pdr.pl/en/index.md)
+
 
 # Kontakt — Gloss Garage
 
@@ -419,7 +490,7 @@ Telefon: [+48884012737](tel:+48884012737)
 
 WhatsApp: [https://wa.me/380667835184](https://wa.me/380667835184)
 
-Języki witryny: polski (główny), rosyjski (alternatywny).
+Języki witryny: polski (główny), rosyjski i angielski.
 
 - [Instagram](https://www.instagram.com/pdr.glossgarage)
 - [Facebook](https://www.facebook.com/people/PDR_Wroclaw/100094086760978/)
@@ -429,6 +500,8 @@ Języki witryny: polski (główny), rosyjski (alternatywny).
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
+English: [HTML](https://gg-pdr.pl/en/contact/) · [Markdown](https://gg-pdr.pl/en/contact/index.md)
 
 
 # Realizacje PDR — Gloss Garage
@@ -690,6 +763,8 @@ Miejsce naprawy: Radwanice.
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
+English: [HTML](https://gg-pdr.pl/en/case-studies/) · [Markdown](https://gg-pdr.pl/en/case-studies/index.md)
 
 
 # Audi A4 — prawy przedni błotnik bez lakierowania
@@ -3488,6 +3563,7 @@ Pricing pages:
 
 - [https://gg-pdr.pl/cennik/](https://gg-pdr.pl/cennik/)
 - [https://gg-pdr.pl/ru/cennik/](https://gg-pdr.pl/ru/cennik/)
+- [https://gg-pdr.pl/en/pricing/](https://gg-pdr.pl/en/pricing/)
 
 Currency: PLN
 
@@ -3500,6 +3576,16 @@ Currency: PLN
 Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samochodu, charakteru uszkodzenia i zakresu prac.
 
 [Dowiedz się, od czego zależy ostateczna cena naprawy PDR.](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/)
+
+## English
+
+- Paintless dent repair (PDR): from 100 PLN.
+- Paint polishing: from 900 PLN.
+- Interior cleaning: from 500 PLN.
+
+Prices are indicative starting prices. A final quote is provided after assessment.
+
+[Find out what determines PDR prices.](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
 
 ## Russian
 
@@ -3535,6 +3621,8 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 Starting prices are not fixed quotes.
 
 Documented repair prices apply to individual completed repairs and do not guarantee the same price for other vehicles.
+
+English: [HTML](https://gg-pdr.pl/en/pricing/) · [Markdown](https://gg-pdr.pl/en/pricing/index.md)
 
 
 # Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii
@@ -8455,6 +8543,10 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Практическая информация об удалении вмятин без покраски, стоимости ремонта, уходе за автомобилем и реальных случаях из нашей мастерской.
 
+[Gloss Garage blog – PDR guides](https://gg-pdr.pl/en/blog/)
+
+Practical information about paintless dent removal, repair costs, car care and real workshop examples.
+
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
 ## Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii
@@ -8472,6 +8564,12 @@ Powiązane materiały: [Mercedes-Benz S-Class](https://gg-pdr.pl/realizacje/merc
 2026-12-15 · [HTML](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/) · [Markdown](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/index.md)
 
 Связанные материалы: [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [Mercedes-Benz S-Class](https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/)
+
+## The hardest areas for PDR: body lines, edges and reinforcements
+
+The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-15 · [HTML](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/) · [Markdown](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/index.md)
 
 ### Key facts
 
@@ -8494,6 +8592,12 @@ Powiązane materiały: [Od czego zależy cena naprawy PDR? Dlaczego małe wgniec
 2026-12-14 · [HTML](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/index.md)
 
 Связанные материалы: [От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Audi A6](https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/) · [Audi Q7](https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/) · [Renault](https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/)
+
+## PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
+
+PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-14 · [HTML](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/index.md)
 
 ### Structured comparative facts
 
@@ -8521,6 +8625,12 @@ Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia P
 
 2026-12-10 · [HTML](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Markdown](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md)
 
+## What determines the price of PDR? Why can a small dent cost more than a large one?
+
+What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-10 · [HTML](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/) · [Markdown](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/index.md)
+
 ### Documented pricing
 
 PDR starting price: 100 PLN.
@@ -8546,6 +8656,12 @@ Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 
 Сколько времени занимает удаление вмятин без покраски? Реальные примеры ремонта от 20 минут до 8 часов в Gloss Garage под Вроцлавом.
 
 2026-12-10 · [HTML](https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/) · [Markdown](https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/index.md)
+
+## How long does paintless dent repair take?
+
+How long does paintless dent repair take?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-10 · [HTML](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/) · [Markdown](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/index.md)
 
 ### Documented pricing
 
@@ -8577,6 +8693,12 @@ Powiązane materiały: [Ile trwa usuwanie wgnieceń metodą PDR?](https://gg-pdr
 
 Связанные материалы: [Сколько времени занимает удаление вмятин методом PDR?](https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/) · [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/)
 
+## How to photograph dents for a PDR estimate
+
+How to photograph dents for a PDR estimate. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-10 · [HTML](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/) · [Markdown](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/index.md)
+
 ### Key facts
 
 - Three or four clear photographs from different angles help with preliminary assessment.
@@ -8594,6 +8716,12 @@ Sprawdź, jak usuwanie wgnieceń bez lakierowania wpływa na wartość samochodu
 Узнайте, как удаление вмятин без покраски помогает сохранить заводское покрытие и подготовить автомобиль к продаже. Профессиональный PDR во Вроцлаве.
 
 2026-12-09 · [HTML](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/index.md)
+
+## Does paintless dent repair help preserve car value?
+
+Does paintless dent repair help preserve car value?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-09 · [HTML](https://gg-pdr.pl/en/blog/pdr-and-car-value/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-and-car-value/index.md)
 
 ### Documented pricing
 
@@ -8620,6 +8748,12 @@ Wgniecenie parkingowe? Sprawdź możliwości naprawy bez lakierowania, rzeczywis
 Парковочная вмятина? Узнайте, когда возможен ремонт без покраски, сколько стоит PDR и как получить оценку в Gloss Garage под Вроцлавом.
 
 2026-12-09 · [HTML](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md)
+
+## Parking dent removal in Wrocław without repainting
+
+Parking dent removal in Wrocław without repainting. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-09 · [HTML](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/index.md)
 
 ### Documented pricing
 
@@ -8651,6 +8785,12 @@ Powiązane materiały: [Czy każde wgniecenie można usunąć bez lakierowania?]
 
 Связанные материалы: [Можно ли удалить любую вмятину без покраски?](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/)
 
+## Hail damage repair – when is PDR a good choice?
+
+Hail damage repair – when is PDR a good choice?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-08 · [HTML](https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/index.md)
+
 ### Key facts
 
 - Selected hail dents can be repaired without repainting.
@@ -8675,6 +8815,12 @@ Powiązane materiały: [Wgniecenie parkingowe – jak usunąć je bez lakierowan
 2026-12-08 · [HTML](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Markdown](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md)
 
 Связанные материалы: [Парковочная вмятина: как устранить её без покраски?](https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/) · [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?](https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/)
+
+## Can every dent be repaired without repainting?
+
+Can every dent be repaired without repainting?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-08 · [HTML](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/) · [Markdown](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/index.md)
 
 ### Key facts
 
@@ -8701,6 +8847,12 @@ Powiązane materiały: [Czy każde wgniecenie można usunąć bez lakierowania?]
 
 Связанные материалы: [Можно ли удалить любую вмятину без покраски?](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Audi Q8](https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/) · [Volvo XC90](https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/) · [BMW 5 серии](https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/)
 
+## PDR or repainting – which repair method should you choose?
+
+PDR or repainting – which repair method should you choose?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-08 · [HTML](https://gg-pdr.pl/en/blog/pdr-vs-repainting/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-vs-repainting/index.md)
+
 ### Key facts
 
 - PDR can restore suitable dents without repainting.
@@ -8722,6 +8874,12 @@ Ile kosztuje usuwanie wgnieceń bez lakierowania we Wrocławiu? Ceny PDR od 100 
 
 2026-12-08 · [HTML](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md)
 
+## How much does paintless dent repair cost in Wrocław?
+
+How much does paintless dent repair cost in Wrocław?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+2026-12-08 · [HTML](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/index.md)
+
 ### Documented pricing
 
 PDR starting price: 100 PLN.
@@ -8735,6 +8893,8 @@ Prices and durations refer to individual completed repairs. Final quotes depend 
 PDR may preserve existing paint when the damage is suitable for the method.
 
 Related realizations: [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/), [Audi Q8](https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/), [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/), [Mercedes-Benz V-Class](https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/), [BMW X4](https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/), [Mazda CX-5](https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/), [Volvo V40](https://gg-pdr.pl/realizacje/volvo-v40-pdr/), [Volvo XC90](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/), [BMW 5 Series](https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/), [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
+
+English: [HTML](https://gg-pdr.pl/en/blog/) · [Markdown](https://gg-pdr.pl/en/blog/index.md)
 
 
 # Gloss Garage – doświadczenie, precyzja i pasja do motoryzacji
@@ -8896,7 +9056,7 @@ Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wyk
 
 ### Gdzie znajduje się Gloss Garage?
 
-Gloss Garage znajduje się przy ul. Szkolnej 55 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
 
 ### Ile kosztuje usunięcie wgniecenia?
 
@@ -9209,3 +9369,3323 @@ Google Analytics 4, идентификатор G-GPXSKXM487, загружает�
 ## Управление настройками конфиденциальности
 
 Настройки аналитики можно открыть кнопкой «Настройки конфиденциальности» внизу страницы. Согласие на Google Maps меняется отдельно в блоке карты.
+
+
+# Gloss Garage – experience, precision and a passion for cars
+
+HTML source: [Gloss Garage – experience, precision and a passion for cars](https://gg-pdr.pl/en/about/)
+
+Language: English (en). HTML is authoritative.
+
+Meet Gloss Garage
+
+# Gloss Garage – experience, precision and a passion for cars
+
+![Serhii Zadorozhnii, PDR specialist at Gloss Garage in Radwanice near Wrocław](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw-480.webp)
+
+Serhii Zadorozhnii PDR specialist | Gloss Garage
+
+Hello, my name is Serhii.
+
+I have been working professionally with Paintless Dent Repair (PDR) since 2020.
+
+I treat every car as if it were my own. Precision, patience and attention to detail are the foundation of my work.
+
+At Gloss Garage I help owners restore the appearance of their cars without unnecessary intervention, preserving original paint wherever the damage allows.
+
+I combine experience, professional tools and an individual approach to each vehicle.
+
+[Get a photo estimate](https://wa.me/380667835184) [View my case studies](https://gg-pdr.pl/en/case-studies/)
+
+2020 Started working in PDR
+
+5 Professional PDR lamps
+
+From 100 PLN PDR repair prices
+
+Wrocław Gloss Garage
+
+## My approach to vehicle repairs
+
+No two dents are identical. Similar damage may require different techniques depending on panel construction, material and paint condition.
+
+I begin with an individual assessment and aim for the best achievable result without unnecessary intervention.
+
+PDR requires experience, appropriate tools, patience and precise control of the surface. Every movement matters.
+
+Not every dent can be repaired without repainting. If another method is necessary, I explain that before work begins.
+
+An honest assessment is as important to me as the repair itself.
+
+## Professional PDR tools
+
+Precision repairs require experience, patience and the right equipment. I use tools from Milwaukee, A1 Tools, Dentcraft and KECO.
+
+My workshop uses specialist hooks, levers, glue pulling systems, precision hammers and five professional PDR lamps.
+
+Good tools do not replace experience, but they improve control. I choose equipment for the damage, panel design, access and material.
+
+### Specialist PDR tools
+
+Hooks, levers and tools of different shapes help reach damage in different parts of the body, including areas with restricted access.
+
+### Glue pulling systems
+
+Exterior techniques can help where access behind the panel is difficult or impossible.
+
+Suitability depends in part on the condition of the paint.
+
+### Professional lighting
+
+I use five professional PDR lamps.
+
+Suitable lighting reveals tiny irregularities, helps assess the dent and monitor progress.
+
+### Precision surface correction
+
+Specialist hammers and correction tools help address local irregularities and material tension.
+
+Detail control is especially important during final inspection.
+
+### Selected tool brands used in the workshop
+
+- ![Milwaukee](https://gg-pdr.pl/images/tool-brands/milwaukee-logo.svg)
+
+- ![A-1 Tool](https://gg-pdr.pl/images/tool-brands/a1-tool-logo.svg)
+
+- ![Dentcraft](https://gg-pdr.pl/images/tool-brands/dentcraft-logo.svg)
+
+- ![KECO](https://gg-pdr.pl/images/tool-brands/keco-logo.svg)
+
+I choose professional equipment from different manufacturers according to the repair.
+
+## Three fundamental PDR principles
+
+### No repainting
+
+Suitable damage can be corrected without repainting the panel.
+
+### No filler
+
+PDR restores the shape of the metal rather than filling the dent.
+
+### Preserve original paint
+
+Where the damage and finish allow it, the original paint is retained.
+
+## How does a repair at Gloss Garage work?
+
+01
+
+### Damage assessment
+
+Send photos or arrange an inspection. I will assess PDR suitability.
+
+02
+
+### Individual estimate
+
+We agree the expected cost, scope and approximate repair time.
+
+03
+
+### Professional repair
+
+I restore the shape using appropriate tools and professional PDR lighting.
+
+04
+
+### Result inspection
+
+After the work, I inspect the repaired surface and assess the result.
+
+## My case studies – real repair results
+
+Every repair is different, from small parking dents to complex deformation.
+
+Real results are the best way to assess workmanship.
+
+Explore photographs, confirmed repair times and prices.
+
+![Mercedes-Benz S-Class – Right rear quarter panel dent before PDR](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-540.webp)
+
+Published: 15.12.2026
+
+### Mercedes-Benz S-Class
+
+Right rear quarter panel dent near the fuel flap and wheel arch.
+
+Radwanice / Wrocław
+
+Repair time 90 min
+
+Cost 600 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/)
+
+![Renault – Deep right front wing dent before PDR, front view](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-540.webp)
+
+Published: 14.12.2026
+
+### Renault
+
+Deep right front wing dent deforming the body line and wheel arch.
+
+Radwanice
+
+Repair time 3 h
+
+Cost 800 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/)
+
+![Audi A6 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-540.webp)
+
+Published: 14.12.2026
+
+### Audi A6
+
+Localised body dent.
+
+Radwanice
+
+Repair time 5 min
+
+Cost 100 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
+
+![Audi Q7 – Right rear quarter panel before PDR](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-540.webp)
+
+Published: 14.12.2026
+
+### Audi Q7
+
+Localised dent on the upper right rear quarter panel near the rear pillar.
+
+Radwanice
+
+Repair time 15 min
+
+Cost 200 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/)
+
+[View all case studies](https://gg-pdr.pl/en/case-studies/)
+
+## Sharing knowledge and experience
+
+I want car owners to understand PDR, when it is useful and what determines cost.
+
+The Gloss Garage blog explains limitations, compares repair methods and provides practical bodywork information.
+
+![Mercedes-Benz S-Class right rear quarter panel dent near the fuel flap under PDR lighting](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-360.webp)
+
+### The hardest areas for PDR: body lines, edges and reinforcements
+
+2026-12-15  · PDR technology · Serhii Zadorozhnii
+
+The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
+
+![Deep right front wing dent on a Renault before PDR, original Gloss Garage photograph](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-360.webp)
+
+### PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
+
+2026-12-14  · Serhii Zadorozhnii
+
+PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
+
+![Roof rail dent on a Mercedes-Benz GLB before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
+
+### What determines the price of PDR? Why can a small dent cost more than a large one?
+
+2026-12-10  · Serhii Zadorozhnii
+
+What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
+
+[Visit the blog](https://gg-pdr.pl/en/blog/)
+
+## Frequently asked questions
+
+### 01Who performs PDR at Gloss Garage?+
+
+Serhii Zadorozhnii, a professional PDR specialist since 2020.
+
+### 02What tools are used?+
+
+Milwaukee, A1 Tools, Dentcraft and KECO equipment, specialist hooks, levers, glue pulling systems, hammers and five professional PDR lamps.
+
+### 03Why is specialist lighting important?+
+
+It reveals the shape of a dent, small irregularities and the surface during successive repair stages.
+
+### 04Where is Gloss Garage?+
+
+Gloss Garage is at ul. Szkolna 40 in Radwanice near Wrocław. For directions and appointments see [Contact](https://gg-pdr.pl/en/contact/) .
+
+### 05How much does a dent repair cost?+
+
+PDR starts [from 100 PLN](https://gg-pdr.pl/en/pricing/) . Final cost depends on the damage and scope.
+
+### 06Can every repair be completed without repainting?+
+
+No. Paint condition, deformation, construction and access determine feasibility.
+
+### 07Can I get a photo estimate?+
+
+Yes. Photos support preliminary assessment of suitability and cost; difficult damage may require inspection.
+
+## Your car deserves a precise repair
+
+Send photographs of the damage. I will personally assess PDR suitability and prepare a preliminary estimate.
+
+Serhii Zadorozhnii PDR specialist | Gloss Garage
+
+[Get a photo estimate](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+
+# Can every dent be repaired without repainting?
+
+HTML source: [Can every dent be repaired without repainting?](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/)
+
+Language: English (en). HTML is authoritative.
+
+# Can every dent be repaired without repainting?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-08
+
+![Volvo XC90 tailgate-edge dents under PDR inspection light](https://gg-pdr.pl/images/pdr-limitations-480.webp)
+
+No. Paintless dent repair is suitable only when the damage, material and existing paint allow the panel geometry to be restored safely. The diameter of a dent does not alone determine suitability.
+
+## Which dents often qualify?
+
+Parking dents, hail damage and selected shallow deformations can often be repaired without repainting. A large shallow dent may be more straightforward than a small sharp crease.
+
+## What limits PDR?
+
+Cracked or missing paint needs separate repair. Excessively stretched metal, damage at panel edges, restricted access behind braces and prior repainting or filler can limit the result. PDR does not replace structural collision repair.
+
+## Can aluminium be repaired?
+
+Selected aluminium panels can be repaired using PDR. Their mechanical properties differ from steel, so techniques and manufacturer requirements must be considered.
+
+| Damage | PDR suitability |
+| --- | --- |
+| Small parking dent | Often possible |
+| Hail dent | Often possible |
+| Large shallow dent | Depends on metal condition |
+| Deep dent on a body line | Individual assessment |
+| Door-edge dent | Individual assessment |
+| Cracked paint | May require repainting |
+| Severe structural deformation | Requires safety assessment and appropriate repair |
+
+## Real examples
+
+The [Volvo XC90](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/)  and [BMW 5 Series](https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/)  illustrate repairs of difficult damage. A successful example does not guarantee a similar result for another vehicle.
+
+## Why avoid DIY dent removal?
+
+Uncontrolled pressure may stretch metal, damage paint or create raised spots. Have the damage assessed before attempting repair.
+
+## Frequently asked questions
+
+### Can a large dent be removed without repainting?
+
+Sometimes, depending on its shape and metal condition.
+
+### Does PDR remove scratches?
+
+No. It corrects deformation, not paint defects.
+
+### Can a body-line dent be repaired?
+
+Yes, selected damage qualifies after assessment.
+
+### Can a previously repainted panel be repaired?
+
+Sometimes, but adhesion and the previous repair need assessment.
+
+### Can photos determine suitability?
+
+They help with preliminary assessment, but inspection may be necessary.
+
+## Related completed repairs
+
+[BMW M5 G90](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/)
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# The hardest areas for PDR: body lines, edges and reinforcements
+
+HTML source: [The hardest areas for PDR: body lines, edges and reinforcements](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
+
+Language: English (en). HTML is authoritative.
+
+# The hardest areas for PDR: body lines, edges and reinforcements
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-15
+
+![Mercedes-Benz S-Class right rear quarter panel dent near the fuel flap under PDR lighting](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-360.webp)
+
+The difficulty of paintless dent repair depends on more than dent diameter. Depth, panel geometry, metal properties, paint condition and access all matter. Body lines and inner reinforcements are not the same thing: the former shape the visible surface, while the latter can restrict access behind it.
+
+## 1. Body lines
+
+A dent crossing a sharp styling crease requires precise restoration of both the surface and its original profile. A small dent on a line may take more time than a broad shallow dent on a flat panel.
+
+## 2. Internal reinforcements and restricted access
+
+Door impact beams, inner panel structures and other braces can obstruct PDR tools. Where the exterior paint is suitable, glue pulling may be an alternative. Manufacturer requirements and structural integrity must be respected.
+
+## 3. Door, bonnet and tailgate edges
+
+Folded or joined panel edges have different geometry and access compared with central areas. An assessment must consider the joined construction and the condition of the finish.
+
+## 4. Rear quarter panels and wheel arches
+
+Curved surfaces, adjacent components and wheel arch profiles complicate repair. A documented [Mercedes-Benz S-Class repair](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/)  near the fuel flap and arch took 90 minutes and cost 600 PLN without repainting. This is the price of the specific job.
+
+## 5. Roof edges and pillars
+
+Closed sections can prevent rear access. Glue pulling from the outside may be possible on appropriate paint, but cosmetic PDR is not a substitute for structural collision repair. The [Mercedes-Benz GLB](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/)  roof rail repair took two hours and cost 800 PLN.
+
+## 6. Bonnet dents above braces
+
+An apparently simple bonnet can have an inner reinforcement directly behind the dent. Two similar adjacent hail dents may therefore require different amounts of work.
+
+## 7. Deep dents and sharp creases
+
+Concentrated deformation and excessive stretching may limit the achievable result. Paint damage may require another method or a combination of methods.
+
+## 8. Aluminium panels
+
+Aluminium differs from steel in its mechanical behaviour. Selected panels can be repaired using PDR, but techniques and manufacturer requirements must be assessed individually.
+
+## Typical difficulty factors by location
+
+This table is not a universal ranking; construction varies by model.
+
+| Location | Main difficulty |
+| --- | --- |
+| Centre of door | Depth and access |
+| Door body line | Accurate profile restoration |
+| Door above impact beam | Restricted access |
+| Door edge | Joined panels and edge geometry |
+| Bonnet above brace | Inner construction |
+| Front bonnet edge | Access and profile |
+| Rear quarter panel | Curvature and body construction |
+| Wheel arch | Profile and edge |
+| Fuel flap area | Opening and adjacent components |
+| Roof edge | Closed sections |
+| Tailgate | Inner frame |
+| Sharp crease | Concentrated deformation and stretching |
+| Aluminium | Material properties |
+
+## Why specialist lighting matters
+
+Reflection lights and boards reveal subtle irregularities that ordinary workshop lighting can hide. The technician controls the entire surrounding geometry, not just the centre of the dent.
+
+## Why drilling access holes is not acceptable
+
+The source article refers to the [IMI occupational standard IMIVCR05](https://www.theimi.org.uk/sites/default/files/2026-03/IMIVCR05-Remove-single-dents-and-creases-using-PDR-2026-FINAL.pdf)  and [I-CAR access guidance](https://rts.i-car.com/11291.html) . Restricted access is not a justification for drilling new holes. Structural integrity and internal corrosion protection need consideration.
+
+## PDR or conventional painting?
+
+Conventional repair may involve assessment, colour matching, ordering materials, surface preparation, primer, paint, curing, polishing, assembly and inspection. PDR avoids paint stages where the damage qualifies. Price depends on actual complexity rather than dent size alone.
+
+## Frequently asked questions
+
+### Can a body-line dent be repaired without repainting?
+
+In many cases, yes, depending on shape, paint, material and access.
+
+### Which areas are particularly difficult?
+
+Sharp body lines, edges, wheel arches, reinforced areas and closed roof sections.
+
+### Can PDR work without rear access?
+
+Sometimes glue pulling is suitable after assessment of the surface.
+
+### Why can a small dent cost more?
+
+Depth, geometry and limited access may require more work.
+
+### Can a sharp crease be repaired?
+
+Some can, but stretching or paint damage may limit the result.
+
+### Can aluminium be repaired?
+
+Yes, after individual assessment with appropriate techniques.
+
+### How much does a difficult dent cost?
+
+The S-Class example cost 600 PLN and took 90 minutes; other repairs vary.
+
+### Where can I get PDR near Wrocław?
+
+Gloss Garage, ul. Szkolna 40, Radwanice.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# Hail damage repair – when is PDR a good choice?
+
+HTML source: [Hail damage repair – when is PDR a good choice?](https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+# Hail damage repair – when is PDR a good choice?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-08
+
+![Illustrative photograph of a PDR technician working under workshop lighting](https://gg-pdr.pl/images/hail-damage-pdr-480.webp)
+
+Hail can dent bonnets, roofs, doors, wings and other panels. Selected hail dents can be repaired without repainting when the paint and metal condition allow PDR.
+
+## What to do after hail
+
+Photograph the car, including every affected panel, and document the damage before repairs. If you have comprehensive (AC) insurance, check the policy and reporting requirements before commissioning work.
+
+## When is PDR suitable?
+
+PDR restores the shape of the metal while retaining the existing paint. The technician assesses dent count, distribution, depth, material, paint condition and access. Some severe or cracked-paint damage may need conventional repairs.
+
+## How is hail damage priced?
+
+| Factor | Effect on repair scope |
+| --- | --- |
+| Dent count | Number of correction points |
+| Depth | Complexity |
+| Location | Access to the panel |
+| Material | Technique and tools |
+| Paint | Suitability for PDR |
+| Dismantling | Additional time |
+
+PDR starts at 100 PLN, but that is not the price of a complete hail-damaged vehicle. An individual quotation is necessary. See [pricing](https://gg-pdr.pl/en/pricing/) .
+
+## How long does hail repair take?
+
+Multiple damaged panels may require several days of work. PDR can avoid paint matching and curing where suitable. The final time depends on damage and access.
+
+## Does insurance cover hail damage?
+
+Comprehensive AC cover depends on policy terms; compulsory third-party liability (OC) is not normally cover for weather damage to your own vehicle. Check your contract and insurer requirements.
+
+## Protecting the vehicle
+
+Where practical, park under cover when hail is forecast. Do not put yourself at risk to protect the car during a storm.
+
+## Frequently asked questions
+
+### Can all hail dents be removed without painting?
+
+No. Paint damage, deformation and access may limit PDR.
+
+### How long does hail repair take?
+
+It depends on the scope; multiple panels may take several days.
+
+### Can the roof be repaired using PDR?
+
+Yes, where the design and damage allow it.
+
+### Are photos enough for a quote?
+
+They support a preliminary estimate; inspection may be required.
+
+### Does PDR retain factory paint?
+
+Yes, where the existing finish is intact and the damage qualifies.
+
+### Does OC cover hail damage to my own car?
+
+Usually not; check AC policy coverage.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# How long does paintless dent repair take?
+
+HTML source: [How long does paintless dent repair take?](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/)
+
+Language: English (en). HTML is authoritative.
+
+# How long does paintless dent repair take?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-10
+
+![PDR specialist working beside an inspection lamp](https://gg-pdr.pl/images/hail-damage-pdr-480.webp)
+
+PDR repair time varies from minutes to several hours or longer depending on damage. A small accessible dent can be quick, while a deep crease or an edge may require much more work. Our completed repairs demonstrate this variation.
+
+## What affects repair time?
+
+### Size and depth
+
+Deep or sharp deformation and stretched metal need more careful corrections than a shallow dent.
+
+### Location and access
+
+Door edges, body lines and reinforced panels can restrict access. Trim removal and reassembly may add time.
+
+### Material and paint condition
+
+Steel and aluminium behave differently. Previous repainting, filler and damaged paint may affect repair feasibility and technique.
+
+## Actual Gloss Garage repair times
+
+| Vehicle | Repair time | Actual cost |
+| --- | --- | --- |
+| BMW M5 G90 | 20 minutes | 100 PLN |
+| Mercedes-Benz EQS | 30 minutes | 300 PLN |
+| Audi Q8 | 40 minutes | 300 PLN |
+| Mercedes-Benz V-Class | 1 hour | 300 PLN |
+| BMW X4 | 1 hour | 400 PLN |
+| Volvo V40 | 3 hours | 800 PLN |
+| Volvo XC90 | 3 hours | 1000 PLN |
+| Mazda CX-5 | 4 hours | 600 PLN |
+| BMW 5 Series | 8 hours | 1200 PLN |
+
+These figures are actual completed jobs, not guaranteed times or prices for other vehicles.
+
+## Can PDR be completed in one day?
+
+Many individual dents can be repaired within a day if the scope and access allow. Extensive hail damage or multiple panels can take longer. A shorter repair is not necessarily lower quality: difficulty, access and the result determine the work needed.
+
+## PDR versus conventional refinishing
+
+Where PDR is suitable, it avoids paint matching, application and curing. It may reduce workshop time, although not every dent can be repaired this way. See [PDR versus repainting](https://gg-pdr.pl/en/blog/pdr-vs-repainting/) .
+
+## How to estimate repair time
+
+Send several images from different angles and describe the damage and any previous repairs. An inspection may be necessary for a reliable estimate. See [photo instructions](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/) .
+
+## Frequently asked questions
+
+### Can a dent be removed in 30 minutes?
+
+Yes, selected dents can. The Mercedes-Benz EQS repair took 30 minutes.
+
+### Do I need to leave the car all day?
+
+Not always; it depends on damage and scheduling.
+
+### Does aluminium take longer?
+
+It can require different techniques, but duration is individual.
+
+### Does price depend only on time?
+
+No. Access, material, complexity and preparation also matter.
+
+### Can I know the exact time in advance?
+
+A preliminary estimate is possible; final assessment may require an inspection.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# How to photograph dents for a PDR estimate
+
+HTML source: [How to photograph dents for a PDR estimate](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/)
+
+Language: English (en). HTML is authoritative.
+
+# How to photograph dents for a PDR estimate
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-10
+
+![Deformed white Toyota Corolla front door under PDR lighting](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-360.webp)
+
+Three or four clear photographs from different angles help a specialist assess whether paintless dent repair is possible. One close-up rarely shows the panel, depth and paint condition together.
+
+## Photograph 1 – the whole panel
+
+Stand back and show the damaged panel and its surroundings. Include the door, wing or bonnet and nearby edges to show the exact location.
+
+## Photograph 2 – a close-up
+
+Focus on the dent itself, including any scratches, chips or cracks in the paint.
+
+## Photograph 3 – an oblique angle
+
+Photograph the surface from the side so reflections show the depth and shape of the deformation.
+
+## Photograph 4 – another perspective
+
+Use an angle opposite the previous one, especially near body lines or edges. A phone camera is sufficient. Diffuse daylight and straight reflections are useful; avoid harsh glare.
+
+## Common mistakes
+
+| Mistake | Why it makes assessment harder |
+| --- | --- |
+| Only one close-up | Does not locate the damage |
+| Blurred photos | Hide details |
+| Strong glare | Can conceal the dent |
+| Filters or retouching | Alter the appearance |
+| Dirty bodywork | Obscures paint condition |
+| Straight-on photos only | May hide depth |
+
+## What information should accompany the photos?
+
+Include the make and model, damaged panel, approximate number of dents, any previous repainting or protective film, and visible paint damage. Send photos via WhatsApp or contact Gloss Garage in Radwanice near Wrocław.
+
+## Is the photo estimate final?
+
+No. Photos help establish preliminary feasibility, price and duration; a physical inspection may be necessary. See [price factors](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/) .
+
+## Frequently asked questions
+
+### How many photos do I need?
+
+Usually three or four from different angles.
+
+### Is a phone camera sufficient?
+
+Yes, provided the photos are clear.
+
+### Must I measure the dent exactly?
+
+No. Show its surroundings and approximate size if possible.
+
+### Can photos show paint damage?
+
+They can reveal visible cracks or scratches, but not every defect.
+
+### Is the estimate binding?
+
+No. Final repair suitability and price depend on assessment.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# Gloss Garage blog – PDR guides
+
+HTML source: [Gloss Garage blog – PDR guides](https://gg-pdr.pl/en/blog/)
+
+Language: English (en). HTML is authoritative.
+
+# Gloss Garage blog – PDR guides
+
+Practical information about paintless dent removal, repair costs, car care and real workshop examples.
+
+![Mercedes-Benz S-Class right rear quarter panel dent near the fuel flap under PDR lighting](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-360.webp)
+
+## The hardest areas for PDR: body lines, edges and reinforcements
+
+2026-12-15  · PDR technology · Serhii Zadorozhnii
+
+The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
+
+![Deep right front wing dent on a Renault before PDR, original Gloss Garage photograph](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-360.webp)
+
+## PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
+
+2026-12-14  · Serhii Zadorozhnii
+
+PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
+
+![Roof rail dent on a Mercedes-Benz GLB before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
+
+## What determines the price of PDR? Why can a small dent cost more than a large one?
+
+2026-12-10  · Serhii Zadorozhnii
+
+What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
+
+![PDR specialist working beside an inspection lamp](https://gg-pdr.pl/images/hail-damage-pdr-480.webp)
+
+## How long does paintless dent repair take?
+
+2026-12-10  · Serhii Zadorozhnii
+
+How long does paintless dent repair take?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/)
+
+![Deformed white Toyota Corolla front door under PDR lighting](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-360.webp)
+
+## How to photograph dents for a PDR estimate
+
+2026-12-10  · Serhii Zadorozhnii
+
+How to photograph dents for a PDR estimate. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/)
+
+![Car bodywork inspected under PDR lighting](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+## Does paintless dent repair help preserve car value?
+
+2026-12-09  · Serhii Zadorozhnii
+
+Does paintless dent repair help preserve car value?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/pdr-and-car-value/)
+
+![PDR inspection of car bodywork](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
+
+## Parking dent removal in Wrocław without repainting
+
+2026-12-09  · Serhii Zadorozhnii
+
+Parking dent removal in Wrocław without repainting. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/)
+
+![Illustrative photograph of a PDR technician working under workshop lighting](https://gg-pdr.pl/images/hail-damage-pdr-480.webp)
+
+## Hail damage repair – when is PDR a good choice?
+
+2026-12-08  · Serhii Zadorozhnii
+
+Hail damage repair – when is PDR a good choice?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/)
+
+![Volvo XC90 tailgate-edge dents under PDR inspection light](https://gg-pdr.pl/images/pdr-limitations-480.webp)
+
+## Can every dent be repaired without repainting?
+
+2026-12-08  · Serhii Zadorozhnii
+
+Can every dent be repaired without repainting?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/)
+
+![Technician using a PDR tool on a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
+
+## PDR or repainting – which repair method should you choose?
+
+2026-12-08  · Serhii Zadorozhnii
+
+PDR or repainting – which repair method should you choose?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting/)
+
+![Paintless dent repair in a workshop](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+## How much does paintless dent repair cost in Wrocław?
+
+2026-12-08  · Serhii Zadorozhnii
+
+How much does paintless dent repair cost in Wrocław?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/)
+
+
+# How much does paintless dent repair cost in Wrocław?
+
+HTML source: [How much does paintless dent repair cost in Wrocław?](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+# How much does paintless dent repair cost in Wrocław?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-08
+
+![Paintless dent repair in a workshop](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+At Gloss Garage in Radwanice near Wrocław, paintless dent repair starts from 100 PLN. The price is indicative; actual cost depends on the individual repair.
+
+## Starting prices
+
+PDR from 100 PLN, paint polishing from 900 PLN, and interior cleaning from 500 PLN. See the [service price list](https://gg-pdr.pl/en/pricing/) .
+
+## What determines a PDR quote?
+
+The number, size, depth and location of dents, condition of the paint, access, panel material and necessary preparation determine the work. A small dent on an edge can be more demanding than a large shallow dent. Read [what affects PDR prices](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/) .
+
+## Actual examples from Gloss Garage
+
+| Vehicle | Repair time | Actual cost |
+| --- | --- | --- |
+| BMW M5 G90 | 20 minutes | 100 PLN |
+| Audi Q8 | 40 minutes | 300 PLN |
+| Mercedes-Benz EQS | 30 minutes | 300 PLN |
+| Mercedes-Benz V-Class | 1 hour | 300 PLN |
+| BMW X4 | 1 hour | 400 PLN |
+| Mazda CX-5 | 4 hours | 600 PLN |
+| Volvo V40 | 3 hours | 800 PLN |
+| Volvo XC90 | 3 hours | 1000 PLN |
+| BMW 5 Series | 8 hours | 1200 PLN |
+| Mercedes-Benz GLB | 2 hours | 800 PLN |
+
+The values refer to these completed repairs only. Every vehicle requires an individual quote.
+
+## Why consider PDR before repainting?
+
+Suitable damage can be repaired without filler, paint matching or curing, preserving the existing finish. PDR does not repair missing paint or scratches.
+
+## How to get an estimate
+
+Send photos showing the whole damaged panel and the dent from different angles. A technician can make a preliminary assessment; an inspection may be necessary.
+
+## Frequently asked questions
+
+### How much does a small dent cost?
+
+Prices start at 100 PLN, depending on damage.
+
+### Is the quote based only on size?
+
+No. Depth, location, access and paint condition also matter.
+
+### Is a photo estimate final?
+
+No. Final cost depends on inspection and agreed scope.
+
+### Where is Gloss Garage?
+
+At ul. Szkolna 40, Radwanice, near Wrocław.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# Parking dent removal in Wrocław without repainting
+
+HTML source: [Parking dent removal in Wrocław without repainting](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+# Parking dent removal in Wrocław without repainting
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-09
+
+![PDR inspection of car bodywork](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
+
+A door opened against another car or a minor parking impact can leave a local dent. Many parking dents can be removed using paintless dent repair if the paint and metal remain suitable.
+
+## When can a parking dent be removed without painting?
+
+Depth, location, sharp creases, panel design, access and paint condition determine whether PDR is possible. Door edges and body lines may require special assessment. PDR does not remove scratches or missing paint.
+
+## How much does parking dent repair cost?
+
+Gloss Garage PDR prices start at 100 PLN. Actual completed jobs include BMW M5 G90 (20 minutes, 100 PLN), Audi Q8 (40 minutes, 300 PLN), Mercedes-Benz EQS (30 minutes, 300 PLN), BMW X4 (1 hour, 400 PLN) and Mazda CX-5 (4 hours, 600 PLN). These are examples rather than fixed quotes.
+
+## Why preserve original paint?
+
+PDR can avoid filler and repainting, retain the original finish and reduce intervention where suitable. The final method depends on the damage.
+
+## Avoid DIY pressure
+
+Uncontrolled force may cause raised spots, stretched metal or paint damage. Send clear photos before trying to remove a dent yourself.
+
+## Frequently asked questions
+
+### Does PDR remove scratches?
+
+No. Scratches are paint damage.
+
+### How long does a parking dent take to repair?
+
+It depends on the deformation and access; some are completed in minutes, others in hours.
+
+### Can aluminium doors be repaired?
+
+Selected aluminium damage qualifies after assessment.
+
+### Does PDR require repainting afterwards?
+
+Not when the existing finish and damage are suitable.
+
+### Where can I repair a parking dent near Wrocław?
+
+Gloss Garage, ul. Szkolna 40, Radwanice.
+
+## Related completed repairs
+
+[BMW M5 G90](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/)  · [Audi Q8](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/)  · [Mercedes-Benz EQS](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/)  · [BMW X4](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/)  · [Mazda CX-5](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/)
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# Does paintless dent repair help preserve car value?
+
+HTML source: [Does paintless dent repair help preserve car value?](https://gg-pdr.pl/en/blog/pdr-and-car-value/)
+
+Language: English (en). HTML is authoritative.
+
+# Does paintless dent repair help preserve car value?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-09
+
+![Car bodywork inspected under PDR lighting](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+A suitable paintless dent repair can preserve the original paint and factory finish, reducing unnecessary intervention. It may help protect resale appeal, but no repair method guarantees a specific resale price.
+
+## Why original paint matters
+
+Buyers may inspect paint thickness and ask about previous bodywork. If the existing paint is sound, PDR can remove deformation without applying a new finish or filler. It is not a method of hiding collision history or structural damage.
+
+## When is PDR appropriate?
+
+Parking dents, hail dents and selected cosmetic deformations can be candidates. Paint damage, metal stretching or restricted access may require another technique. See [PDR limitations](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/) .
+
+## Real workshop examples
+
+Our case studies show the actual damage, photos and where confirmed the repair time and price. Compare [completed repairs](https://gg-pdr.pl/en/case-studies/)  rather than assuming every dent is identical.
+
+## Before selling a car
+
+Assess the damage and obtain an individual estimate. Consider whether the repair cost is justified by the vehicle's condition and intended use. Keep the documentation of the repair.
+
+## Frequently asked questions
+
+### Does PDR guarantee a higher selling price?
+
+No. Value depends on many factors including condition, history and market demand.
+
+### Does PDR preserve factory paint?
+
+Yes, if the panel qualifies and already has its original finish.
+
+### Does PDR fix scratches?
+
+No. It restores the shape of the panel.
+
+### Can photos help before deciding on a repair?
+
+Yes. Send them for a preliminary assessment.
+
+## Related completed repairs
+
+[BMW M5 G90](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/)  · [Audi Q8](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/)  · [Mercedes-Benz EQS](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/)  · [BMW X4](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/)  · [Volvo XC90](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/)
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# PDR or repainting – which repair method should you choose?
+
+HTML source: [PDR or repainting – which repair method should you choose?](https://gg-pdr.pl/en/blog/pdr-vs-repainting/)
+
+Language: English (en). HTML is authoritative.
+
+# PDR or repainting – which repair method should you choose?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-08
+
+![Technician using a PDR tool on a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
+
+PDR restores the shape of the metal without filler or repainting when the damage qualifies. Conventional bodywork may include filler, surface preparation, paint matching, application and curing. Neither approach is suitable for every type of damage.
+
+## How the methods differ
+
+| Criterion | PDR | Conventional bodywork and paint |
+| --- | --- | --- |
+| Repainting | Not required for suitable dents | May be required |
+| Existing paint | Retained | May be replaced or blended |
+| Repair time | Depends on deformation and access | Includes preparation, painting and curing |
+| Paint damage | Not repaired by PDR itself | Can be addressed by refinishing |
+
+## When should you choose PDR?
+
+Consider it for parking dents, hail damage and other cosmetic deformation if the metal and finish allow it. Paint cracks, substantial stretching or structural damage may require another method. An inspection is more useful than deciding from dent size alone.
+
+## Actual PDR costs
+
+| Vehicle | Repair time | Actual cost |
+| --- | --- | --- |
+| BMW M5 G90 | 20 minutes | 100 PLN |
+| Audi Q8 | 40 minutes | 300 PLN |
+| Mercedes-Benz EQS | 30 minutes | 300 PLN |
+| Volvo XC90 | 3 hours | 1000 PLN |
+| BMW 5 Series | 8 hours | 1200 PLN |
+
+These are documented prices and times, not a universal quote. See [price factors](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/) .
+
+## Why preserve original paint?
+
+Retaining the original finish avoids colour matching and limits intervention. It can be important for resale, particularly when buyers inspect paint thickness. PDR is not a guarantee of higher value.
+
+## Frequently asked questions
+
+### Does PDR always cost less?
+
+No. Complex repairs may be expensive; compare individual quotations.
+
+### Does PDR repair paint scratches?
+
+No. Paint damage needs separate assessment.
+
+### Is PDR always faster?
+
+No. Suitable repairs can avoid paint stages, but complexity matters.
+
+### Can a body line be repaired without paint?
+
+Selected dents can be; assessment is required.
+
+### How do I get an estimate?
+
+Send clear photographs of the damage to Gloss Garage.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
+
+HTML source: [PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
+
+Language: English (en). HTML is authoritative.
+
+# PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-14
+
+![Deep right front wing dent on a Renault before PDR, original Gloss Garage photograph](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-360.webp)
+
+Three real repairs at Gloss Garage demonstrate how much repair complexity can vary. Actual PDR costs and times are compared below with an illustrative conventional painting scenario, not quotations from other workshops.
+
+## Three cars, three repairs
+
+Vehicles repaired 3
+
+Total actual PDR time 200 minutes
+
+Actual PDR cost 1100 PLN
+
+Illustrative cost difference 2500 PLN
+
+## What professional PDR involves
+
+Using specialist lighting and appropriate tools, a technician assesses and corrects metal deformation without repainting when suitable. Accurate control of geometry is essential, especially at body lines and edges.
+
+## Audi A6 – 5 minutes, 100 PLN
+
+A local body dent was removed and the reflected line restored. [Full case](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/) .
+
+![Audi A6 dent before PDR.](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-before-360.webp)
+
+Before repair
+
+![Audi A6 after PDR.](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-360.webp)
+
+After repair
+
+## Audi Q7 – 15 minutes, 200 PLN
+
+The dent was on the right rear quarter panel near the rear pillar. [Full case](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/) .
+
+![Audi Q7 rear quarter panel before PDR.](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-360.webp)
+
+Before repair
+
+![Audi Q7 rear quarter panel after PDR.](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-02-360.webp)
+
+After repair
+
+## Renault – deep wing deformation, 3 hours, 800 PLN
+
+The right front wing, body line and wheel arch were restored without repainting. [Full case](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/) .
+
+![Renault deep right front wing dent before PDR.](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-360.webp)
+
+Before repair
+
+![Renault right front wing after PDR.](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-after-02-360.webp)
+
+After repair
+
+## Why conventional refinishing takes time
+
+The process can include colour matching, ordering paint, dismantling, metal and surface preparation, filler, primer, masking, base and clear coats, drying, polishing and reassembly. Material availability and workshop scheduling can extend the time the vehicle is unavailable.
+
+| Stage | Illustrative time |
+| --- | --- |
+| Inspection | 15–30 min |
+| Colour identification and matching | 30–90 min |
+| Prepare or order paint | One hour to a working day or longer |
+| Dismantling | 30–90 min |
+| Surface repair | 1–3 hours or longer |
+| Filler if needed | 30–60 min |
+| Drying and sanding | 1–2 hours |
+| Primer and drying | 1–2 hours |
+| Masking | 30–60 min |
+| Base coat | 30–60 min |
+| Clear coat | 20–40 min |
+| Drying, curing and cooling | 1–3 hours |
+| Polishing if needed | 30–60 min |
+| Reassembly | 30–90 min |
+| Final inspection and handover | 15–30 min |
+
+An illustrative schedule includes preparation on day one, painting on day two, and finishing and handover on day three. These stages and times depend on the actual job.
+
+## Cost and time comparison
+
+| Vehicle | Actual PDR time | Actual PDR price | Illustrative painting price | Illustrative painting time |
+| --- | --- | --- | --- | --- |
+| Audi A6 | 5 min | 100 PLN | 1200 PLN | 2–3 working days |
+| Audi Q7 | 15 min | 200 PLN | 1200 PLN | 2–3 working days |
+| Renault | 3 hours | 800 PLN | 1200 PLN | 2–3 working days |
+| Total | 3 h 20 min | 1100 PLN | 3600 PLN | 6–9 vehicle-days |
+
+The illustrative cost difference is 2500 PLN (about 69.4%). The individual differences are 1100 PLN, 1000 PLN and 400 PLN respectively. These are scenario calculations, not guaranteed savings.
+
+## The cost of being without a car
+
+At an illustrative rental rate of 150 PLN per day, two days add 300 PLN and three add 450 PLN. Combined with a 1200 PLN refinishing scenario, the total would be 1500–1650 PLN. Rental costs and repair schedules vary.
+
+## Why choose Gloss Garage?
+
+Suitable PDR repairs preserve the existing paint and avoid paint curing. Not all dents qualify; damage to paint or structure may require conventional repairs. See our [price list](https://gg-pdr.pl/en/pricing/)  and [case studies](https://gg-pdr.pl/en/case-studies/) .
+
+## Frequently asked questions
+
+### How much does PDR cost near Wrocław?
+
+Starting prices are 100 PLN; the actual quote is individual.
+
+### How long does PDR take?
+
+The three cases took 5, 15 and 180 minutes respectively.
+
+### How much does painting one panel cost?
+
+1200 PLN is an illustrative assumption here, not a workshop offer.
+
+### How many days does painting take?
+
+The scenario uses 2–3 working days per car; actual schedules vary.
+
+### Does PDR preserve original paint?
+
+Yes, for suitable damage on an originally painted panel.
+
+### Can a deep wing dent be repaired?
+
+Sometimes. The Renault example demonstrates this, but assessment is essential.
+
+### Is PDR always cheaper?
+
+No. Compare individual repair options.
+
+### Does PDR require paint drying?
+
+No, when no repainting is required.
+
+### Can I get a photo estimate?
+
+Yes, as a preliminary assessment.
+
+### Where is the workshop?
+
+Gloss Garage is at ul. Szkolna 40, Radwanice, near Wrocław.
+
+## Sources and comparison assumptions
+
+- [ASV Lider — Ile kosztuje lakierowanie elementu samochodu we Wrocławiu?](https://asvlider.pl/index.php/2026/08/17/ile-kosztuje-lakierowanie-elementu-samochodu-we-wroclawiu-ceny-w-2026-roku/)
+
+Regional price context; 1200 PLN is an illustrative assumption, not an individual quote.
+
+- [WellAuto — Lakierowanie elementów karoserii Wrocław](https://wellauto-serwis.pl/blacharstwo-lakiernictwo-wroclaw/lakierowanie-elementow-karoserii-wroclaw/)
+
+Indicative 1–3 working days for refinishing; actual timing depends on scope and scheduling.
+
+- [Automobilnie.pl — Lakiernik samochodowy Wrocław](https://automobilnie.pl/lakiernik-samochodowy-wroclaw/)
+
+General regional context, not an individual panel quote.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# What determines the price of PDR? Why can a small dent cost more than a large one?
+
+HTML source: [What determines the price of PDR? Why can a small dent cost more than a large one?](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
+
+Language: English (en). HTML is authoritative.
+
+# What determines the price of PDR? Why can a small dent cost more than a large one?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage2026-12-10
+
+![Roof rail dent on a Mercedes-Benz GLB before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
+
+Paintless dent repair starts at 100 PLN at Gloss Garage in Radwanice near Wrocław. This is a starting price, not a quote for every dent. The cost depends on the number, shape, depth and location of dents, vehicle design, material, paint condition, protective coatings and the work required.
+
+## 1. Number of dents
+
+Several dents on one panel may share preparation work. Dents spread across panels may require separate access. One deep dent can take more work than several shallow ones. See our [hail damage guide](https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/) .
+
+## 2. Size, depth and shape
+
+Diameter alone is not enough. Sharp creases, stretched metal, distorted body lines and tension around the damage can require many precise corrections. A broad shallow bonnet dent may be simpler than a small deep door-edge dent.
+
+## 3. Location and access
+
+Roof rails, pillars, door edges, wheel arches, reinforced or double-skinned areas and trim can restrict access. The technician must select a technique appropriate to the vehicle design and paint condition. Read about [difficult PDR locations](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/) .
+
+## 4. Vehicle design, not just brand
+
+Premium cars are not automatically more expensive to repair. Internal braces, panel thickness, insulation, laminated windows, equipment and trim design affect labour. A BMW M5 G90 was repaired in 20 minutes for 100 PLN, whereas a single GLB dent cost 800 PLN.
+
+## 5. Steel, aluminium and high-strength steel
+
+Steel, aluminium, HSS and UHSS have different mechanical properties. Aluminium may need different techniques and careful corrections; high-strength panels require assessment in light of manufacturer restrictions. [Not every dent is suitable for PDR](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/) .
+
+## 6. Paint condition
+
+Prior repainting, matte or satin finishes, chips, microcracks, filler and poor adhesion may affect feasibility. Some techniques that attach tools to the exterior may be unsuitable for certain finishes.
+
+## 7. PPF and vinyl wrap
+
+Film does not automatically rule out PDR. Internal access may allow repair without removing it. Exterior work can risk lifting, stretching or damaging film. If removal and replacement are needed, quote film work separately; tell the technician about protective film before assessment.
+
+## 8. Ceramic coatings
+
+Ceramic protection does not automatically increase the price but can affect adhesion for exterior techniques. Preparation or restoration of protection may be necessary depending on the finish and method.
+
+## 9. Dismantling and preparation
+
+Door trim, headlining, wheel arch liners, boot trim and other parts can need removal and careful reassembly according to manufacturer requirements. An estimate should include necessary access and restoration work, not only time spent correcting the dent.
+
+## 10. Previous repairs and DIY attempts
+
+Previous filler or repainting and unsuccessful DIY work can leave raised spots, damaged paint or more extensive deformation. Correcting these can take longer or prevent a full PDR result.
+
+## 11. Labour and complexity
+
+Time matters, but repairs cannot always be priced at one hourly rate. Experience, technique, preparation and risk also matter.
+
+## 12. Mercedes-Benz GLB: one dent, two hours, 800 PLN
+
+The roof rail area restricted access and required careful correction. [Read the full GLB case study](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/) .
+
+| Parameter | Actual repair |
+| --- | --- |
+| Vehicle | Mercedes-Benz GLB |
+| Dents | 1 |
+| Location | Roof side near roof rail |
+| Method | PDR |
+| Time | 2 hours |
+| Cost | 800 PLN |
+| Complexity | High |
+| Result | Dent removed without repainting |
+
+![GLB roof rail dent before PDR.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
+
+![GLB roof rail area after PDR.](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after-360.webp)
+
+## 13. Actual Gloss Garage repairs
+
+| Vehicle | Repair time | Actual cost |
+| --- | --- | --- |
+| BMW M5 G90 | 20 minutes | 100 PLN |
+| Audi Q8 | 40 minutes | 300 PLN |
+| Mercedes-Benz EQS | 30 minutes | 300 PLN |
+| BMW X4 | 1 hour | 400 PLN |
+| Mazda CX-5 | 4 hours | 600 PLN |
+| Mercedes-Benz GLB | 2 hours | 800 PLN |
+| Volvo XC90 | 3 hours | 1000 PLN |
+| BMW 5 Series | 8 hours | 1200 PLN |
+
+These are individual completed repairs, not a fixed price list.
+
+## 14. Preparing for an estimate
+
+Send clear photos of the whole panel and the dent from multiple angles. Mention prior repairs, coatings or wraps. See our [photo estimate guide](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/)  and [pricing](https://gg-pdr.pl/en/pricing/) .
+
+## Frequently asked questions
+
+### Does the number of dents determine the cost?
+
+It matters, but location, depth and shared preparation also affect the estimate.
+
+### Can a small dent cost 800 PLN?
+
+Yes. Our GLB roof rail repair cost 800 PLN and took two hours.
+
+### Is aluminium always more expensive?
+
+No. Material is one of several factors; assessment is individual.
+
+### Can a wrapped car be repaired without repainting?
+
+Sometimes, depending on access, film condition and repair method.
+
+### Must PPF always be removed?
+
+No. Removal may be necessary depending on the technique and film.
+
+### Does ceramic coating raise the cost?
+
+Not automatically; it can influence technique and preparation.
+
+### Are premium cars always more expensive?
+
+No. Design and repair complexity matter more than brand alone.
+
+### Does prior repainting affect PDR?
+
+Yes, it can increase the risk of damage to the existing finish.
+
+### Is a photo estimate final?
+
+No. Inspection may be required.
+
+### What is the starting price?
+
+PDR at Gloss Garage starts at 100 PLN.
+
+## Summary
+
+An individual quote reflects the work needed to restore body geometry, not simply the number of centimetres of damage.
+
+## Get a PDR estimate
+
+Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# Audi A4 – paintless dent repair near Wrocław
+
+HTML source: [Audi A4 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Audi A4 – paintless dent repair near Wrocław
+
+Published: 05.10.2026
+
+Dent in the right front wing on the Audi A4, repaired by Gloss Garage using paintless dent repair.
+
+## Repair details
+
+Method PDR
+
+Repainting No
+
+## Repair photographs
+
+![Audi A4 – Right front wing near the wheel](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-540.webp)
+
+Audi A4 – Right front wing near the wheel
+
+![Audi A4 – Right front wing viewed from the side](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-02-540.webp)
+
+Audi A4 – Right front wing viewed from the side
+
+![Audi A4 – Reflection on the right front wing](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-03-540.webp)
+
+Audi A4 – Reflection on the right front wing
+
+![Audi A4 – Detail of the right front wing](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-04-540.webp)
+
+Audi A4 – Detail of the right front wing
+
+## Repair and result
+
+The black Audi A4 had a dent by the front wheel. Reflections and the inspection board showed the deformation. PDR restored the metal without repainting. The gallery documents several perspectives; the order of the photographs is not confirmed, so they are not labelled before or after.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Audi A6 – paintless dent repair near Wrocław
+
+HTML source: [Audi A6 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Audi A6 – paintless dent repair near Wrocław
+
+Published: 14.12.2026
+
+Localised body dent on the Audi A6, repaired by Gloss Garage using paintless dent repair. The repair took 5 minutes and cost 100 PLN.
+
+## Repair details
+
+Repair time 5 min
+
+Repair cost 100 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Audi A6 – Body dent before PDR](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-before-540.webp)
+
+BEFORE
+
+![Audi A6 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+Inspection lighting revealed the local distortion. The PDR repair took five minutes; the after image shows a straight reflected line without the earlier deformation. No filler or repainting was required.
+
+## Related information
+
+[PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Audi Q7 – paintless dent repair near Wrocław
+
+HTML source: [Audi Q7 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Audi Q7 – paintless dent repair near Wrocław
+
+Published: 14.12.2026
+
+Localised dent on the upper right rear quarter panel near the rear pillar on the Audi Q7, repaired by Gloss Garage using paintless dent repair. The repair took 15 minutes and cost 200 PLN.
+
+## Repair details
+
+Repair time 15 min
+
+Repair cost 200 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Audi Q7 – Right rear quarter panel before PDR](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-540.webp)
+
+BEFORE
+
+![Audi Q7 – Right rear quarter panel after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-02-540.webp)
+
+AFTER
+
+## Repair and result
+
+The dent was clearly visible under a PDR inspection light. The damaged area was corrected without filler or repainting; regular reflections confirmed the restored shape.
+
+## Related information
+
+[PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Audi Q8 – paintless dent repair near Wrocław
+
+HTML source: [Audi Q8 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Audi Q8 – paintless dent repair near Wrocław
+
+Published: 03.11.2026
+
+Dent in the bonnet on the Audi Q8, repaired by Gloss Garage using paintless dent repair. The repair took 40 minutes and cost 300 PLN.
+
+## Repair details
+
+Repair time 40 min
+
+Repair cost 300 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Audi Q8 – Bonnet dent before PDR](https://gg-pdr.pl/images/realizacje/audi-q8-wgniecenie-maski-przed-pdr-wroclaw-540.webp)
+
+BEFORE
+
+![Audi Q8 – Bonnet after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw-540.webp)
+
+AFTER
+
+## Repair and result
+
+A local deformation in the black bonnet distorted the reflection of the inspection lamp. Precise PDR corrections restored the natural surface geometry. The after photograph shows the former distortion is gone; original paint was preserved without filler or repainting.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# BMW 5 Series – paintless dent repair near Wrocław
+
+HTML source: [BMW 5 Series – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# BMW 5 Series – paintless dent repair near Wrocław
+
+Published: 08.12.2026
+
+Deep door dent at the edge of the panel on the BMW 5 Series, repaired by Gloss Garage using paintless dent repair. The repair took 480 minutes and cost 1200 PLN.
+
+## Repair details
+
+Repair time 8 h
+
+Repair cost 1200 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![BMW 5 Series – Deep door-edge dent before PDR under inspection light](https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before-540.webp)
+
+BEFORE
+
+![BMW 5 Series – Restored door surface after PDR](https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+The depth of the dent and its position near the door edge made access and surface correction demanding. Eight hours of work were required. PDR restores metal geometry, not missing paint or deep scratches; suitability must be assessed individually. The door shape was restored without repainting.
+
+## Frequently asked questions
+
+### How much did the repair cost?
+
+The BMW 5 Series door dent repair cost 1200 PLN.
+
+### How long did it take?
+
+Eight hours, due to the depth and location near the door edge.
+
+### Can a deep door-edge dent be repaired without repainting?
+
+Yes, if the deformation and panel condition allow PDR. Each repair requires assessment.
+
+### Does PDR also repair paint damage?
+
+No. It restores metal geometry, not missing paint or deep scratches.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# BMW M5 G90 – paintless dent repair near Wrocław
+
+HTML source: [BMW M5 G90 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# BMW M5 G90 – paintless dent repair near Wrocław
+
+Published: 24.11.2026
+
+Dent in the left rear quarter panel on the BMW M5 G90, repaired by Gloss Garage using paintless dent repair. The repair took 20 minutes and cost 100 PLN.
+
+## Repair details
+
+Repair time 20 min
+
+Repair cost 100 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![BMW M5 G90 – Left rear quarter panel before PDR](https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-before-540.webp)
+
+BEFORE
+
+![BMW M5 G90 – Rear quarter panel after paintless dent removal](https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+The local dent in the left rear quarter panel was removed using PDR. The surface was restored without repainting, preserving the existing finish.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# BMW X4 – paintless dent repair near Wrocław
+
+HTML source: [BMW X4 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# BMW X4 – paintless dent repair near Wrocław
+
+Published: 30.11.2026
+
+Localised body dents on the BMW X4, repaired by Gloss Garage using paintless dent repair. The repair took 60 minutes and cost 400 PLN.
+
+## Repair details
+
+Repair time 1 h
+
+Repair cost 400 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![BMW X4 – Bodywork before PDR](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-before-540.webp)
+
+BEFORE
+
+![BMW X4 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+Localised deformations were corrected with PDR, restoring the surface without traditional repainting. The reflected inspection light helps illustrate the result.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Gloss Garage PDR case studies
+
+HTML source: [Gloss Garage PDR case studies](https://gg-pdr.pl/en/case-studies/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Gloss Garage PDR case studies
+
+Real cars, real damage and completed repairs in Wrocław and the surrounding area. Explore dents repaired without conventional repainting.
+
+![Mercedes-Benz S-Class – Right rear quarter panel dent before PDR](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-540.webp)
+
+Published: 15.12.2026
+
+## Mercedes-Benz S-Class
+
+Right rear quarter panel dent near the fuel flap and wheel arch.
+
+Repair time 90 min
+
+Cost 600 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/)
+
+![Renault – Deep right front wing dent before PDR, front view](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-540.webp)
+
+Published: 14.12.2026
+
+## Renault
+
+Deep right front wing dent deforming the body line and wheel arch.
+
+Repair time 3 h
+
+Cost 800 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/)
+
+![Audi A6 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-540.webp)
+
+Published: 14.12.2026
+
+## Audi A6
+
+Localised body dent.
+
+Repair time 5 min
+
+Cost 100 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
+
+![Audi Q7 – Right rear quarter panel before PDR](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-540.webp)
+
+Published: 14.12.2026
+
+## Audi Q7
+
+Localised dent on the upper right rear quarter panel near the rear pillar.
+
+Repair time 15 min
+
+Cost 200 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/)
+
+![Mercedes-Benz GLB – Roof rail area after paintless dent removal](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after-540.webp)
+
+Published: 10.12.2026
+
+## Mercedes-Benz GLB
+
+Difficult dent near the roof rail.
+
+Repair time 2 h
+
+Cost 800 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/)
+
+![BMW 5 Series – Deep door-edge dent before PDR under inspection light](https://gg-pdr.pl/images/realizacje/bmw-5-series-pdr-wroclaw-before-540.webp)
+
+Published: 08.12.2026
+
+## BMW 5 Series
+
+Deep door dent at the edge of the panel.
+
+Repair time 8 h
+
+Cost 1200 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/)
+
+![Volvo XC90 – Two deep tailgate dents before PDR under inspection light](https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-before-540.webp)
+
+Published: 08.12.2026
+
+## Volvo XC90
+
+Two deep tailgate dents along a body line.
+
+Repair time 3 h
+
+Cost 1000 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/)
+
+![Mercedes-Benz EQS – Rear bodywork after PDR under inspection light](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after-540.webp)
+
+Published: 30.11.2026
+
+## Mercedes-Benz EQS
+
+Localised body deformations near the rear quarter panel.
+
+Repair time 30 min
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/)
+
+![BMW X4 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/bmw-x4-pdr-wroclaw-after-540.webp)
+
+Published: 30.11.2026
+
+## BMW X4
+
+Localised body dents.
+
+Repair time 1 h
+
+Cost 400 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/)
+
+![Mercedes-Benz GLE – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after-540.webp)
+
+Published: 24.11.2026
+
+## Mercedes-Benz GLE
+
+Body dent near the wheel arch.
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/)
+
+![Volvo V40 – Rear quarter panel after PDR, before final assembly](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-01-540.webp)
+
+Published: 24.11.2026
+
+## Volvo V40
+
+Extensive deformation of the left rear quarter panel.
+
+Repair time 3 h
+
+Cost 800 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/)
+
+![Mazda CX-5 – Restored wing body line after PDR](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-05-540.webp)
+
+Published: 24.11.2026
+
+## Mazda CX-5
+
+Deep dent in the right front wing and body line above the wheel arch.
+
+Repair time 4 h
+
+Cost 600 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/)
+
+![Mercedes-Benz V-Class – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-po-540.webp)
+
+Published: 24.11.2026
+
+## Mercedes-Benz V-Class
+
+Localised dent at a body contour line.
+
+Repair time 1 h
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/)
+
+![BMW M5 G90 – Rear quarter panel after paintless dent removal](https://gg-pdr.pl/images/realizacje/bmw-m5-g90-pdr-wroclaw-after-540.webp)
+
+Published: 24.11.2026
+
+## BMW M5 G90
+
+Dent in the left rear quarter panel.
+
+Repair time 20 min
+
+Cost 100 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/)
+
+![Audi Q8 – Bonnet after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-q8-maska-po-naprawie-pdr-wroclaw-540.webp)
+
+Published: 03.11.2026
+
+## Audi Q8
+
+Dent in the bonnet.
+
+Repair time 40 min
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/)
+
+![Mazda CX-5 – Right front wing after PDR along the wheel arch](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-04-540.webp)
+
+Published: 26.10.2026
+
+## Mazda CX-5
+
+Dent in the right front wing.
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/)
+
+![Volkswagen Tiguan – Right rear quarter panel between rear lamp, fuel flap and wheel arch](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-540.webp)
+
+Published: 05.10.2026
+
+## Volkswagen Tiguan
+
+Dent in the right rear quarter panel.
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
+
+![Toyota Corolla – Right front door with reflected PDR light](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-540.webp)
+
+Published: 05.10.2026
+
+## Toyota Corolla
+
+Dent in the right front door below the mirror.
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/)
+
+![Audi A4 – Right front wing near the wheel](https://gg-pdr.pl/images/realizacje/audi-a4-pdr-przedni-prawy-blotnik-01-540.webp)
+
+Published: 05.10.2026
+
+## Audi A4
+
+Dent in the right front wing.
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/)
+
+## Have a similar dent?
+
+Send photographs from several angles. We can make a preliminary assessment; the final repair method requires an inspection.
+
+[Send photos via WhatsApp](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Mazda CX-5 – dent in the right front wing repaired using PDR
+
+HTML source: [Mazda CX-5 – dent in the right front wing repaired using PDR](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Mazda CX-5 – dent in the right front wing repaired using PDR
+
+Published: 26.10.2026
+
+Dent in the right front wing on the Mazda CX-5, repaired by Gloss Garage using paintless dent repair.
+
+## Repair details
+
+Method PDR
+
+Repainting No
+
+## Repair photographs
+
+![Mazda CX-5 – Right front wing before PDR, above the wheel](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-01-540.webp)
+
+Mazda CX-5 – Right front wing before PDR, above the wheel
+
+![Mazda CX-5 – Right front wing before PDR, from the headlamp](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-02-540.webp)
+
+Mazda CX-5 – Right front wing before PDR, from the headlamp
+
+![Mazda CX-5 – Close-up of the dent before PDR near the wheel arch](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-03-540.webp)
+
+Mazda CX-5 – Close-up of the dent before PDR near the wheel arch
+
+![Mazda CX-5 – Right front wing after PDR along the wheel arch](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-04-540.webp)
+
+Mazda CX-5 – Right front wing after PDR along the wheel arch
+
+![Mazda CX-5 – Restored wing geometry above the wheel](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-05-540.webp)
+
+Mazda CX-5 – Restored wing geometry above the wheel
+
+![Mazda CX-5 – Right front wing after PDR, from the headlamp](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik-06-540.webp)
+
+Mazda CX-5 – Right front wing after PDR, from the headlamp
+
+## Repair and result
+
+The damaged wing had a visible dent interrupting the original body line. PDR restored its geometry and preserved the original paint.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR
+
+HTML source: [Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR
+
+Published: 24.11.2026
+
+Deep dent in the right front wing and body line above the wheel arch on the Mazda CX-5, repaired by Gloss Garage using paintless dent repair. The repair took 240 minutes and cost 600 PLN.
+
+## Repair details
+
+Repair time 4 h
+
+Repair cost 600 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Mazda CX-5 – Damaged right front wing before PDR](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-01-540.webp)
+
+BEFORE · 01
+
+![Mazda CX-5 – Deep dent along the wing body line](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-02-540.webp)
+
+BEFORE · 02
+
+![Mazda CX-5 – Wing deformation above the wheel arch before repair](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-03-540.webp)
+
+BEFORE · 03
+
+![Mazda CX-5 – Car after paintless dent removal](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-04-540.webp)
+
+AFTER · 01
+
+![Mazda CX-5 – Restored wing body line after PDR](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-05-540.webp)
+
+AFTER · 02
+
+![Mazda CX-5 – Wheel arch after PDR](https://gg-pdr.pl/images/realizacje/mazda-cx5-pdr-wroclaw-06-540.webp)
+
+AFTER · 03
+
+## Repair and result
+
+The deformation affected both the wing and the contour above the wheel arch. Precise corrections restored the wing geometry and characteristic line without repainting. The before and after images document the result.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Mercedes-Benz EQS – paintless dent repair near Wrocław
+
+HTML source: [Mercedes-Benz EQS – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Mercedes-Benz EQS – paintless dent repair near Wrocław
+
+Published: 30.11.2026
+
+Localised body deformations near the rear quarter panel on the Mercedes-Benz EQS, repaired by Gloss Garage using paintless dent repair. The repair took 30 minutes and cost 300 PLN.
+
+## Repair details
+
+Repair time 30 min
+
+Repair cost 300 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Mercedes-Benz EQS – Additional body detail under PDR light](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-01-540.webp)
+
+DETAIL · 01
+
+![Mercedes-Benz EQS – Surface detail with reflected PDR light](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-detail-02-540.webp)
+
+DETAIL · 02
+
+![Mercedes-Benz EQS – Dent near rear quarter panel before PDR](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-before-540.webp)
+
+BEFORE
+
+![Mercedes-Benz EQS – Rear bodywork after PDR under inspection light](https://gg-pdr.pl/images/realizacje/mercedes-eqs-pdr-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+PDR was used to correct the surface near the rear quarter panel. The inspection light helps reveal irregularities and verify the restored geometry. The first two photos are detail views rather than confirmed repair phases.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Mercedes-Benz GLE – paintless dent repair near Wrocław
+
+HTML source: [Mercedes-Benz GLE – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Mercedes-Benz GLE – paintless dent repair near Wrocław
+
+Published: 24.11.2026
+
+Body dent near the wheel arch on the Mercedes-Benz GLE, repaired by Gloss Garage using paintless dent repair.
+
+## Repair details
+
+Method PDR
+
+Repainting No
+
+## Repair photographs
+
+![Mercedes-Benz GLE – Dent near wheel arch before PDR](https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-before-540.webp)
+
+BEFORE
+
+![Mercedes-Benz GLE – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/mercedes-benz-gle-pdr-wroclaw-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+The dent near the wheel arch was removed using PDR without repainting. The photographs show the documented before and after condition.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Mercedes-Benz V-Class – paintless dent repair near Wrocław
+
+HTML source: [Mercedes-Benz V-Class – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Mercedes-Benz V-Class – paintless dent repair near Wrocław
+
+Published: 24.11.2026
+
+Localised dent at a body contour line on the Mercedes-Benz V-Class, repaired by Gloss Garage using paintless dent repair. The repair took 60 minutes and cost 300 PLN.
+
+## Repair details
+
+Repair time 1 h
+
+Repair cost 300 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Mercedes-Benz V-Class – Body dent before PDR](https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-przed-540.webp)
+
+BEFORE
+
+![Mercedes-Benz V-Class – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/mercedes-benz-v-class-pdr-wroclaw-po-540.webp)
+
+AFTER
+
+## Repair and result
+
+The dent affected a shaped area of the bodywork. PDR restored the contour without the need for conventional filler or repainting.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Mercedes-Benz GLB – paintless dent repair near Wrocław
+
+HTML source: [Mercedes-Benz GLB – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Mercedes-Benz GLB – paintless dent repair near Wrocław
+
+Published: 10.12.2026
+
+Difficult dent near the roof rail on the Mercedes-Benz GLB, repaired by Gloss Garage using paintless dent repair. The repair took 120 minutes and cost 800 PLN.
+
+## Repair details
+
+Repair time 2 h
+
+Repair cost 800 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Mercedes-Benz GLB – Dent near the roof rail before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-540.webp)
+
+BEFORE
+
+![Mercedes-Benz GLB – Roof rail area after paintless dent removal](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+A single dent between the roof rail and upper door edge required two hours of precise work. Restricted access, complex geometry and the amount of correction explain the 800 PLN price rather than the size alone. PDR restored the shape without repainting.
+
+## Related information
+
+[What determines the price of PDR? Why can a small dent cost more than a large one?](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)  · [More information: cennik](https://gg-pdr.pl/en/pricing/)  · [More information: #pdr](https://gg-pdr.pl/en/#pdr)  · [More information: realizacje](https://gg-pdr.pl/en/case-studies/)  · [More information: kontakt](https://gg-pdr.pl/en/contact/)  · [The hardest areas for PDR: body lines, edges and reinforcements](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Mercedes-Benz S-Class – paintless dent repair near Wrocław
+
+HTML source: [Mercedes-Benz S-Class – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Mercedes-Benz S-Class – paintless dent repair near Wrocław
+
+Published: 15.12.2026
+
+Right rear quarter panel dent near the fuel flap and wheel arch on the Mercedes-Benz S-Class, repaired by Gloss Garage using paintless dent repair. The repair took 90 minutes and cost 600 PLN.
+
+## Repair details
+
+Repair time 90 min
+
+Repair cost 600 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Mercedes-Benz S-Class – Right rear quarter panel dent before PDR](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-540.webp)
+
+BEFORE
+
+![Mercedes-Benz S-Class – Right rear quarter panel after PDR](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+The dent was close to the fuel flap, rear door edge and wheel arch. The curved panel and surrounding contours required careful corrections under PDR inspection lighting. The surface geometry and existing finish were preserved without filler or repainting. PDR does not remove scratches or other paint damage.
+
+## Related information
+
+[How much does paintless dent repair cost in Wrocław?](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/)  · [PDR or repainting – which repair method should you choose?](https://gg-pdr.pl/en/blog/pdr-vs-repainting/)  · [Mercedes-Benz GLB – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/)  · [Mercedes-Benz EQS – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/)  · [The hardest areas for PDR: body lines, edges and reinforcements](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
+
+## Frequently asked questions
+
+### How much did the S-Class repair cost?
+
+600 PLN.
+
+### How long did the repair take?
+
+90 minutes.
+
+### Was repainting required?
+
+No. The panel was repaired using PDR without repainting.
+
+### Does PDR remove scratches?
+
+No. PDR corrects body deformation; paint damage requires separate assessment.
+
+### Where can I get Mercedes PDR near Wrocław?
+
+Gloss Garage is at ul. Szkolna 40 in Radwanice.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Renault – paintless dent repair near Wrocław
+
+HTML source: [Renault – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Renault – paintless dent repair near Wrocław
+
+Published: 14.12.2026
+
+Deep right front wing dent deforming the body line and wheel arch on the Renault, repaired by Gloss Garage using paintless dent repair. The repair took 180 minutes and cost 800 PLN.
+
+## Repair details
+
+Repair time 3 h
+
+Repair cost 800 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Renault – Deep right front wing dent before PDR, front view](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-540.webp)
+
+BEFORE · 01
+
+![Renault – Close-up of deep wing dent before PDR](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-02-540.webp)
+
+BEFORE · 02
+
+![Renault – Right front wing after PDR near the wheel arch](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-after-01-540.webp)
+
+AFTER · 01
+
+![Renault – Restored right front wing after PDR](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-after-02-540.webp)
+
+AFTER · 02
+
+## Repair and result
+
+The deep deformation affected the wing surface, body line and wheel arch. The work included assessment, removal of the dent, restoration of the contour and inspection of the repaired surface. The original wing was retained without replacement or repainting.
+
+## Related information
+
+[PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Toyota Corolla – paintless dent repair near Wrocław
+
+HTML source: [Toyota Corolla – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Toyota Corolla – paintless dent repair near Wrocław
+
+Published: 05.10.2026
+
+Dent in the right front door below the mirror on the Toyota Corolla, repaired by Gloss Garage using paintless dent repair.
+
+## Repair details
+
+Method PDR
+
+Repainting No
+
+## Repair photographs
+
+![Toyota Corolla – Right front door with reflected PDR light](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-01-540.webp)
+
+Toyota Corolla – Right front door with reflected PDR light
+
+![Toyota Corolla – Detail of the door with a distorted light reflection](https://gg-pdr.pl/images/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi-02-540.webp)
+
+Toyota Corolla – Detail of the door with a distorted light reflection
+
+## Repair and result
+
+On the white Toyota Corolla, ordinary lighting made small irregularities difficult to see. A PDR lamp revealed changes in the reflected bands of light. The door was repaired without repainting. The two photographs illustrate surface inspection, not a confirmed before-and-after sequence.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Volkswagen Tiguan – paintless dent repair near Wrocław
+
+HTML source: [Volkswagen Tiguan – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Volkswagen Tiguan – paintless dent repair near Wrocław
+
+Published: 05.10.2026
+
+Dent in the right rear quarter panel on the Volkswagen Tiguan, repaired by Gloss Garage using paintless dent repair.
+
+## Repair details
+
+Method PDR
+
+Repainting No
+
+## Repair photographs
+
+![Volkswagen Tiguan – Right rear quarter panel between rear lamp, fuel flap and wheel arch](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-01-540.webp)
+
+Volkswagen Tiguan – Right rear quarter panel between rear lamp, fuel flap and wheel arch
+
+![Volkswagen Tiguan – Right rear quarter panel viewed from below near the rear lamp](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-02-540.webp)
+
+Volkswagen Tiguan – Right rear quarter panel viewed from below near the rear lamp
+
+![Volkswagen Tiguan – View along the right side with reflections on the rear quarter panel](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-03-540.webp)
+
+Volkswagen Tiguan – View along the right side with reflections on the rear quarter panel
+
+![Volkswagen Tiguan – Oblique view above the rear wheel near the lamp](https://gg-pdr.pl/images/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik-04-540.webp)
+
+Volkswagen Tiguan – Oblique view above the rear wheel near the lamp
+
+## Repair and result
+
+The dark grey Tiguan had damage between the rear lamp, fuel flap and wheel arch. PDR restored the panel without filler or repainting, retaining the original finish. The gallery shows different angles of the repaired area; the photo sequence is not confirmed.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Volvo V40 – paintless dent repair near Wrocław
+
+HTML source: [Volvo V40 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Volvo V40 – paintless dent repair near Wrocław
+
+Published: 24.11.2026
+
+Extensive deformation of the left rear quarter panel on the Volvo V40, repaired by Gloss Garage using paintless dent repair. The repair took 180 minutes and cost 800 PLN.
+
+## Repair details
+
+Repair time 3 h
+
+Repair cost 800 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Volvo V40 – Left rear quarter panel dent before PDR](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-before-01-540.webp)
+
+BEFORE · 01
+
+![Volvo V40 – Rear quarter panel and wheel arch deformation before repair](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-before-02-540.webp)
+
+BEFORE · 02
+
+![Volvo V40 – Rear quarter panel after PDR, before final assembly](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-01-540.webp)
+
+AFTER · 01 · before final assembly
+
+![Volvo V40 – Restored wheel arch profile before final assembly](https://gg-pdr.pl/images/realizacje/volvo-v40-pdr-after-02-540.webp)
+
+AFTER · 02 · before final assembly
+
+## Repair and result
+
+The damage involved the rear quarter panel and wheel arch. PDR restored the panel profile without repainting. The after photographs were taken before final reassembly.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Volvo XC90 – paintless dent repair near Wrocław
+
+HTML source: [Volvo XC90 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Volvo XC90 – paintless dent repair near Wrocław
+
+Published: 08.12.2026
+
+Two deep tailgate dents along a body line on the Volvo XC90, repaired by Gloss Garage using paintless dent repair. The repair took 180 minutes and cost 1000 PLN.
+
+## Repair details
+
+Repair time 3 h
+
+Repair cost 1000 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair. PDR costs depend on the size, depth and location of the damage. Send photos for a preliminary estimate. [Send photos for an estimate](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Volvo XC90 – Two deep tailgate dents before PDR under inspection light](https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-before-540.webp)
+
+BEFORE
+
+![Volvo XC90 – Restored tailgate shape and even light reflections after PDR](https://gg-pdr.pl/images/realizacje/volvo-xc90-pdr-wroclaw-after-540.webp)
+
+AFTER
+
+## Repair and result
+
+Two deep dents affected the tailgate contour. PDR restored the shape and body line without repainting. The uniform reflected lines in the after photograph document the result.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent?
+
+Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
+
+[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+
+
+# Contact
+
+HTML source: [Contact](https://gg-pdr.pl/en/contact/)
+
+Language: English (en). HTML is authoritative.
+
+# Contact
+
+Gloss Garage – PDR Wrocław
+
+Professional paintless dent repair. Contact us, send photos of the damage or visit our workshop in Radwanice near Wrocław.
+
+### Workshop address
+
+ul. Szkolna 40, 55-010 Radwanice, Poland
+
+### Telephone
+
+[+48 884 012 737](tel:+48884012737)
+
+### WhatsApp
+
+[+380 66 783 51 84](https://wa.me/380667835184)
+
+Send photos of the damage for an assessment
+
+## Write to us
+
+## How to find us
+
+Gloss Garage
+
+ul. Szkolna 40, 55-010 Radwanice, Poland
+
+Google Maps loads only after separate consent. You can change your choice later.
+
+[Get directions](https://www.google.com/maps/dir/?api=1&destination=ul.%20Szkolna%2040%2C%2055-010%20Radwanice%2C%20Polska)
+
+
+# Paintless dent repair in Wrocław
+
+HTML source: [Paintless dent repair in Wrocław](https://gg-pdr.pl/en/)
+
+Language: English (en). HTML is authoritative.
+
+GLOSS GARAGE · WROCŁAW
+
+# Paintless  dent repair  PDR Wrocław
+
+Precision bodywork repair that preserves the original paint.
+
+[Get a repair estimate](https://wa.me/380667835184) [View case studies](https://gg-pdr.pl/en/case-studies/)
+
+![Technician working on a black car under workshop lighting](https://gg-pdr.pl/images/hero-480.webp)
+
+From 100 PLN Dent removal
+
+From 20 minutes Selected repairs
+
+No repainting PDR technology
+
+Specialisation
+
+## Paintless dent repair
+
+We specialise in removing dents without filler or repainting. PDR helps preserve the original paint, appearance and market value of your car.
+
+PDR restores the shape of the metal itself. Reflected lines from an inspection lamp or board help assess the surface geometry. Paint condition, location and deformation determine suitability; PDR does not repair cracked paint.
+
+### Minor dents
+
+We remove parking dents, door dings and minor bodywork deformation caused by small impacts.
+
+### Hail damage
+
+We repair bonnets, roofs, doors, wings and other panels damaged by hail.
+
+### Difficult panels
+
+We also work on body lines, wings and areas with restricted access behind the panel.
+
+Why choose PDR
+
+## No filler, no repainting, no unnecessary intervention
+
+01
+
+Keep the original paint on your car.
+
+02
+
+PDR helps preserve the value and factory finish of your car.
+
+03
+
+Paintless dent removal often takes considerably less time than conventional bodywork and refinishing.
+
+## Latest PDR repairs
+
+See recent repairs at Gloss Garage: real vehicles, damage, repair times and prices.
+
+![Mercedes-Benz S-Class – Right rear quarter panel dent before PDR](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-540.webp)
+
+Published: 15.12.2026
+
+### Mercedes-Benz S-Class
+
+Right rear quarter panel dent near the fuel flap and wheel arch.
+
+Radwanice / Wrocław
+
+Repair time 90 min
+
+Cost 600 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/)
+
+![Renault – Deep right front wing dent before PDR, front view](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-540.webp)
+
+Published: 14.12.2026
+
+### Renault
+
+Deep right front wing dent deforming the body line and wheel arch.
+
+Radwanice
+
+Repair time 3 h
+
+Cost 800 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/)
+
+![Audi A6 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-540.webp)
+
+Published: 14.12.2026
+
+### Audi A6
+
+Localised body dent.
+
+Radwanice
+
+Repair time 5 min
+
+Cost 100 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
+
+![Audi Q7 – Right rear quarter panel before PDR](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-540.webp)
+
+Published: 14.12.2026
+
+### Audi Q7
+
+Localised dent on the upper right rear quarter panel near the rear pillar.
+
+Radwanice
+
+Repair time 15 min
+
+Cost 200 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/)
+
+[View all case studies](https://gg-pdr.pl/en/case-studies/)
+
+## Customer reviews
+
+Rafał Zalewski
+
+★★★★★
+
+Excellent work! Nobody nearby even wanted to attempt the repair when they saw the car, which had been absolutely battered by hail, but the specialist at Gloss Garage managed it without a problem 😍 The price was very attractive by Wrocław standards and the quality was outstanding. Thank you for saving the car. I recommend it and am happy to give five stars! Wishing you every success. Translation
+
+Hlib Shepeliev
+
+★★★★★
+
+Simply TOP! Serhii is a master of his craft! I recommend him to everyone. Translation
+
+Maksym Stoliarov
+
+★★★★★
+
+Many thanks to Serhii for his work. He repaired my Audi Q5, which had been damaged by hail. A perfect combination of price and quality. Thank you very much. Translation
+
+Svitlana
+
+★★★★★
+
+I used the dent removal service and am very satisfied 😊 Everything was done very carefully and professionally, with an individual approach so the result met expectations… Translation · Review excerpt
+
+Igor
+
+★★★★★
+
+Good service! Quick and reliable! Individual approach! Translation
+
+Костя Ворон
+
+★★★★★
+
+Quick and reliable. Recommended. Translation
+
+Натали Чернова
+
+★★★★★
+
+Recommended 👍 Translation · Review excerpt
+
+Oleksandr
+
+★★★★★
+
+Two dents in my car roof caused by falling chestnuts were removed very quickly. Everything was done without painting or filler. The repair took just three hours and cost 400 PLN. I am very happy with the result. Thank you for the quick response, professionalism and excellent work. Definitely recommended! Translation
+
+###
+
+[See all Google reviews](https://www.google.com/maps/place/PDR+Gloss+Garage/@51.0435085,17.1110256,17z/data=!4m8!3m7!1s0x470fdd3747204c3d:0x936f829b79a43aa3!8m2!3d51.0435085!4d17.1110256!9m1!1b1!16s%2Fg%2F11w9y2j07d)
+
+## PDR guides
+
+Practical information about paintless repairs, costs and our workshop experience.
+
+![Mercedes-Benz S-Class right rear quarter panel dent near the fuel flap under PDR lighting](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-360.webp)
+
+### The hardest areas for PDR: body lines, edges and reinforcements
+
+2026-12-15  · PDR technology · Serhii Zadorozhnii
+
+The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
+
+![Deep right front wing dent on a Renault before PDR, original Gloss Garage photograph](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-360.webp)
+
+### PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
+
+2026-12-14  · Serhii Zadorozhnii
+
+PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
+
+![Roof rail dent on a Mercedes-Benz GLB before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
+
+### What determines the price of PDR? Why can a small dent cost more than a large one?
+
+2026-12-10  · Serhii Zadorozhnii
+
+What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
+
+![PDR specialist working beside an inspection lamp](https://gg-pdr.pl/images/hail-damage-pdr-480.webp)
+
+### How long does paintless dent repair take?
+
+2026-12-10  · Serhii Zadorozhnii
+
+How long does paintless dent repair take?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
+
+[Read article](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/)
+
+[View all articles](https://gg-pdr.pl/en/blog/)
+
+## REPAIR QUESTIONS PDR
+
+Frequently asked questions about paintless dent removal.
+
+### 01 What is PDR? +
+
+Paintless Dent Repair (PDR) removes dents without filler or repainting. It restores metal geometry and preserves the existing paint.
+
+### 02 Can a dent be removed without repainting? +
+
+Yes, where the paint condition, nature and location of the dent allow PDR. Each repair requires individual assessment.
+
+### 03 How long does PDR take? +
+
+Time depends on the damage and scope. We estimate it after assessing the dent; no two repairs require exactly the same work.
+
+### 04 Can every dent be repaired using PDR? +
+
+No. Cracked paint, the nature of the deformation or restricted access may limit PDR. It does not repair damaged paint. The final method requires an inspection.
+
+### 05 Does the paint remain original? +
+
+PDR does not require new paint. If the panel has its factory finish and qualifies for PDR, that finish can be retained.
+
+### 06 Can you repair a door dent? +
+
+Yes, depending on the panel condition. Our case studies include a Toyota Corolla right front door repaired using PDR.
+
+### 07 Can you repair a wing or quarter panel? +
+
+Yes, if the damage qualifies. Gloss Garage examples include the Audi A4 right front wing and Volkswagen Tiguan right rear quarter panel.
+
+### 08 Do you repair hail dents? +
+
+Yes. We repair hail dents on bonnets, roofs, doors, wings and other panels. Each damaged area needs assessment.
+
+### 09 How do I get an estimate? Can I send photos? +
+
+Send several photographs from different angles via WhatsApp or describe the damage using the contact form. Photos allow preliminary assessment; the final repair method requires an inspection.
+
+### 10 Where is Gloss Garage? +
+
+Gloss Garage is at ul. Szkolna 40, Radwanice. We serve Wrocław and the surrounding area. Telephone: +48 884 012 737; WhatsApp: +380 66 783 51 84.
+
+Contact
+
+## Get a PDR repair estimate
+
+Complete the form or contact us via WhatsApp. Ideally, send several photographs of the dent taken from different angles.
+
+ [Contact us on WhatsApp](https://wa.me/380667835184)
+
+Gloss Garage
+
+ul. Szkolna 40, 55-010 Radwanice, Poland
+
+Google Maps loads only after separate consent. You can change your choice later.
+
+  [Get directions](https://www.google.com/maps/dir/?api=1&destination=ul.%20Szkolna%2040%2C%2055-010%20Radwanice%2C%20Polska)
+
+
+# Gloss Garage service pricing – PDR Wrocław
+
+HTML source: [Gloss Garage service pricing – PDR Wrocław](https://gg-pdr.pl/en/pricing/)
+
+Language: English (en). HTML is authoritative.
+
+# Gloss Garage service pricing – PDR Wrocław
+
+Each vehicle requires individual assessment. These are starting prices; final cost depends on the scope of work, vehicle condition and damage.
+
+## Paintless dent repair (PDR)
+
+From 100 PLN
+
+Removal of dents without repainting where the damage allows. Price depends on size, depth, location and access.
+
+## Paint polishing
+
+From 900 PLN
+
+Improving the appearance of the finish, reducing minor scratches and restoring gloss. Scope depends on the condition of the surface.
+
+## Interior cleaning
+
+From 500 PLN
+
+Cleaning the vehicle interior. Price depends on vehicle size, contamination and agreed scope.
+
+Prices are indicative starting prices. A final quote is provided after assessment.
+
+## How to get a PDR estimate
+
+Send several photographs from different angles showing both the panel and the shape of the dent. We can make a preliminary assessment of repair suitability and cost.
+
+[Find out what determines PDR prices.](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
+
+[Send photos for an estimate](https://wa.me/380667835184) [View actual repair costs](https://gg-pdr.pl/en/case-studies/)
+
+
+# Privacy and cookie policy
+
+HTML source: [Privacy and cookie policy](https://gg-pdr.pl/en/privacy-policy/)
+
+Language: English (en). HTML is authoritative.
+
+# Privacy and cookie policy
+
+## Data controller
+
+The personal data controller is Serhii Zadorozhnii, operating as Gloss Garage, ul. Szkolna 40, 55-010 Radwanice, Poland. NIP: 8961657679, REGON: 542830905. Contact: [+48 884 012 737](tel:+48884012737) .
+
+## Data, purposes and legal bases
+
+The form collects name, telephone number, email address and message. The data are used to receive and respond to enquiries, contact the sender, preliminarily assess repair suitability and cost, and agree next steps. Providing data is voluntary, but we cannot respond without contact details. Photographs may be supplied voluntarily through another channel; the form does not require them.
+
+Responding to a pre-contractual enquiry is based on Article 6(1)(b) GDPR. Further case documentation or defence of claims may be based on the controller’s legitimate interests under Article 6(1)(f) GDPR. Data are processed fairly, for specified purposes and only to the extent necessary.
+
+## Cookies, local storage and Google Analytics
+
+Essential technical mechanisms enable the website to operate. Analytics and separate map choices are stored in browser local storage and are independent.
+
+Google Analytics 4, ID G-GPXSKXM487, loads only after analytics consent. Before consent, Google Consent Mode v2 settings are denied; after consent only analytics_storage is enabled, while advertising settings remain denied. Consent can be withdrawn using privacy settings in the footer. The script stops further measurement and removes accessible _ga cookies. Google cookie lifetimes and GA4 retention configuration must be confirmed in the service dashboard.
+
+Analytics and optional storage or access on the device are based on consent (Article 6(1)(a) GDPR and Article 399 of the Polish Electronic Communications Law). Consent is voluntary and may be withdrawn.
+
+## Google Maps and other services
+
+Google Maps is embedded using an iframe but loads only after separate map consent. Refusal does not prevent access to the address or directions link. Once activated, Google may receive technical data, including IP address and browser information.
+
+The website loads Google Fonts and Font Awesome from cdnjs.cloudflare.com. The form sends data to the n8n Cloud service used to handle enquiries. The site also links to WhatsApp, Instagram, Facebook, Google Maps and reviews. Their respective policies apply when visiting those services.
+
+## Recipients and data transfers
+
+The controller and technical providers may access data to the extent required for the website, form and selected external services. Specific hosting providers, subprocessors and processing locations for form and analytics data are not identified in the repository configuration and must be confirmed against agreements. The code alone does not establish whether data are transferred outside the EEA. If so, the controller should identify the transfer basis and safeguards.
+
+## Retention
+
+The repository does not specify retention periods for enquiries in n8n Cloud, email or customer service systems, or server logs. Data will be retained for the duration of enquiry handling and then for a period required by a legitimate purpose or legal obligation; specific periods and criteria require controller approval. Analytics data are subject to Google Analytics settings, which must be checked in the dashboard.
+
+## Individual rights
+
+You have rights of access and copy, rectification, erasure, restriction, portability, objection to legitimate-interest processing and withdrawal of consent. The rights under Articles 12–22 GDPR are subject to their statutory conditions. Requests can be made by telephone at [+48 884 012 737](tel:+48884012737) . You may also complain to the President of the Polish Personal Data Protection Office (UODO).
+
+## Marketing and automated decisions
+
+The website configuration does not include a newsletter or marketing system. Form data are not passed to Google Analytics, GTM or the analytics dataLayer. Contact details are not used for marketing without separate consent. The website code does not perform automated decisions or profiling producing legal or similarly significant effects.
+
+## Update
+
+Last updated: 11 December 2026.
+
+## Manage privacy settings
+
+Open analytics settings using the Privacy settings button in the footer. Google Maps consent is managed separately in the map section.

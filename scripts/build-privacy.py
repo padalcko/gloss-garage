@@ -1,6 +1,6 @@
 """Generate localized privacy and cookies pages."""
 from html import escape
-from shared_chrome import BASE, ROOT, ANALYTICS, NAVIGATION, chrome, footer, home_source, language_links, update_sitemap
+from shared_chrome import BASE, ROOT, ANALYTICS, NAVIGATION, chrome, footer, home_source, language_links, update_sitemap, path as locale_path, LANGUAGES, LOCALES
 
 SECTIONS = {
 'pl': [
@@ -25,29 +25,35 @@ SECTIONS = {
 ('Обновление', '<p>Дата последнего обновления: 11 декабря 2026 г.</p>')]
 }
 
+from english_privacy import SECTIONS_EN
+SECTIONS['en'] = SECTIONS_EN
+translations = {lang: locale_path(lang,'polityka-prywatnosci/') for lang in LANGUAGES}
 for lang, sections in SECTIONS.items():
     ru = lang == 'ru'
-    path = '/ru/polityka-prywatnosci/' if ru else '/polityka-prywatnosci/'
+    path = translations[lang]
     title = 'Политика конфиденциальности и файлов cookies' if ru else 'Polityka prywatności i plików cookies'
     desc = 'Информация об обработке данных, cookies, Google Analytics и Google Maps.' if ru else 'Informacje o danych osobowych, cookies, Google Analytics i Google Maps.'
-    alternates = language_links({'pl': '/polityka-prywatnosci/', 'ru': '/ru/polityka-prywatnosci/'})
-    locale = 'ru_RU' if ru else 'pl_PL'
+    if lang=='en': title, desc = 'Privacy and cookie policy', 'Information about personal data, cookies, Google Analytics and Google Maps.'
+    alternates = language_links(translations)
+    locale = LOCALES[lang]
     other = 'pl_PL' if ru else 'ru_RU'
     head = f'<title>{escape(title)} | Gloss Garage</title><meta name="description" content="{escape(desc)}"><meta name="robots" content="index, follow"><link rel="canonical" href="{BASE}{path}">{alternates}<meta property="og:type" content="website"><meta property="og:title" content="{escape(title)} | Gloss Garage"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}/images/og-image.jpg"><meta property="og:locale" content="{locale}"><meta property="og:locale:alternate" content="{other}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(title)} | Gloss Garage"><meta name="twitter:description" content="{escape(desc)}"><meta name="twitter:image" content="{BASE}/images/og-image.jpg">'
     source = home_source(lang)
-    switch = {'pl': '/polityka-prywatnosci/', 'ru': '/ru/polityka-prywatnosci/'}
+    switch = translations
     nav = chrome(lang, 'polityka-prywatnosci/', source, switch)
     foot = footer(lang, source)
     crumb = 'Главная' if ru else 'Strona główna'
-    home_path = '/ru/' if ru else '/'
+    home_path = locale_path(lang)
     breadcrumb_label = 'Навигационная цепочка' if ru else 'Ścieżka nawigacji'
     control_heading = 'Управление настройками конфиденциальности' if ru else 'Zarządzanie ustawieniami prywatności'
+    if lang=='en': crumb, breadcrumb_label, control_heading = 'Home', 'Breadcrumb', 'Manage privacy settings'
     sections_html = ''.join(f'<section class="container article-content"><h2>{heading}</h2>{body}</section>' for heading, body in sections)
     control = 'Настройки аналитики можно открыть кнопкой «Настройки конфиденциальности» внизу страницы. Согласие на Google Maps меняется отдельно в блоке карты.' if ru else 'Ustawienia analityki można otworzyć przyciskiem „Ustawienia prywatności” w stopce. Zgodę na Google Maps zmienia się osobno w bloku mapy.'
+    if lang=='en': control = 'Open analytics settings using the Privacy settings button in the footer. Google Maps consent is managed separately in the map section.'
     doc = f'<!doctype html><html lang="{lang}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">{head}<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon.png"><link rel="stylesheet" href="/styles/style.css"><link rel="stylesheet" href="/styles/modernization.css">{ANALYTICS}{NAVIGATION}</head><body class="case-page modern-page">{nav}<main><nav class="container case-breadcrumbs" aria-label="{breadcrumb_label}"><ol><li><a href="{home_path}">{crumb}</a></li><li aria-current="page">{title}</li></ol></nav><section class="section"><div class="container case-heading"><h1>{title}</h1></div></section>{sections_html}<section class="container article-content"><h2>{control_heading}</h2><p>{control}</p></section></main>{foot}</body></html>\n'
     target = ROOT / path.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(doc)
 
-update_sitemap('PRIVACY', [({'pl': '/polityka-prywatnosci/', 'ru': '/ru/polityka-prywatnosci/'}, None)])
-print('Generated Polish and Russian privacy pages')
+update_sitemap('PRIVACY', [(translations, None)])
+print('Generated privacy pages in three languages')

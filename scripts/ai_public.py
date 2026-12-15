@@ -5,7 +5,8 @@ import re
 from author_profile import PORTRAIT, PROFILE, PROFILE_PATHS
 from case_cards import ORDERED
 from public_content import ARTICLE_LINK, ARTICLES, CASES, CASE_ROUTES, PUBLIC, article_inline, article_link_url, article_routes, minutes_label, repair_rows
-from shared_chrome import AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, LANGUAGES, ROOT, WHATSAPP, path, pdr_service_id
+from shared_chrome import AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, ROOT, WHATSAPP, path, pdr_service_id
+from shared_chrome import LANGUAGES
 
 AUTHOR_KEY = 'serhii-zadorozhnii'
 
@@ -72,7 +73,7 @@ def about_resources():
     cases = [(slug, row) for slug, row in ORDERED if row.get('publicationDate')][:4]
     latest = sorted((article for article in ARTICLES.values() if article.get('author', AUTHOR['name']) == AUTHOR['name']),
                     key=lambda article: article['published'], reverse=True)[:3]
-    for lang in LANGUAGES:
+    for lang in ('pl', 'ru'):
         d = PROFILE[lang]
         ru = lang == 'ru'
         canonical = BASE + PROFILE_PATHS[lang]
@@ -147,6 +148,7 @@ def new_resources():
     service_data = list(services())
     for lang, language, prefix, note in (
         ('pl', 'Polish', 'od', 'Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samochodu, charakteru uszkodzenia i zakresu prac.'),
+        ('en', 'English', 'from', PUBLIC['en']['pricing']['note']),
         ('ru', 'Russian', 'от', 'Указанные цены являются начальными. Окончательная стоимость зависит от состояния автомобиля, характера повреждения и объёма работ.'),
     ):
         pricing.extend([f'## {language}', '\n'.join(f'- {s["name_"+lang]}: {prefix} {s["price_from"]} PLN.' for s in service_data), note])
@@ -173,6 +175,8 @@ def new_resources():
             canonical = BASE + href
             md_url = canonical + 'index.md'
             blog.extend([f'## {data["h1"]}', data.get('card_description', data['description']), f'{article["published"]} · ' + md_link('HTML', canonical) + ' · ' + md_link('Markdown', md_url)])
+            if lang == 'en':
+                continue  # English Markdown is derived directly from the rendered HTML.
             article_body = article_markdown(data['body'], lang)
             if '{{repair_examples}}' in article_body:
                 display_rows = ([md_link(name, url), duration, price] for name, url, duration, price in repair_rows(article, lang))
@@ -229,7 +233,7 @@ def new_resources():
 
 def repair_result(row, lang):
     if row.get('repairResult'):
-        return row['repairResult'][lang]
+        return row['repairResult'].get(lang) or (row[lang]['sections'][0][1] if lang == 'en' else None)
     return next((text.split('\n\n', 1)[0].strip() for title, text in row[lang]['sections']
                  if title.startswith(('Efekt', 'Rezultat', 'Результат', 'Zakres wykonanych prac', 'Выполненные работы'))), None)
 
@@ -281,7 +285,7 @@ def catalog(pages, business, company, resources):
                              'repair_duration_minutes': row.get('repairDurationMinutes'), 'repair_price': prices,
                              'currency': 'PLN' if prices is not None else None, 'city': row.get('repairCity'),
                              'publication_date': row['publicationDate'], 'technician_id': AUTHOR_KEY,
-                             'images': images, 'localized_content': localized, 'url_pl': urls['pl'], 'url_ru': urls['ru'],
+                             'images': images, 'localized_content': localized, 'url_pl': urls['pl'], 'url_ru': urls['ru'], 'url_en': urls['en'],
                              'markdown_urls': {lang: url + 'index.md' for lang, url in urls.items()}})
         for source,target in (('damageCount','damage_count'),('complexity','complexity'),('damage','damage'),('result','result'),('repairAddress','repair_address'),('repairDurationISO8601','repair_duration_iso8601')):
             if row.get(source) is not None:
@@ -292,10 +296,10 @@ def catalog(pages, business, company, resources):
     articles = []
     for key, article in ARTICLES.items():
         urls = {lang: BASE + href for lang, href in article_routes(article).items()}
-        articles.append({'id': key, 'title_pl': article['pl']['h1'], 'title_ru': article['ru']['h1'],
+        articles.append({'id': key, 'title_pl': article['pl']['h1'], 'title_ru': article['ru']['h1'], 'title_en': article['en']['h1'],
                          'schema_id': {lang: url + '#article' for lang, url in urls.items()},
-                         'summary_pl': article['pl']['description'], 'summary_ru': article['ru']['description'],
-                         'url_pl': urls['pl'], 'url_ru': urls['ru'], 'author_id': AUTHOR_KEY,
+                         'summary_pl': article['pl']['description'], 'summary_ru': article['ru']['description'], 'summary_en': article['en']['description'],
+                         'url_pl': urls['pl'], 'url_ru': urls['ru'], 'url_en': urls['en'], 'author_id': AUTHOR_KEY,
                          'date_published': article['published'], 'date_modified': article['modified'],
                          'topic': article.get('topic', 'Paintless Dent Repair pricing'), 'key_facts': article_facts(article),
                          'related_realization_ids': [slug for slug in article['examples'] if slug in CASES and CASES[slug].get('publicationDate')],
@@ -324,13 +328,13 @@ def catalog(pages, business, company, resources):
                       if page['url'] == BASE + PROFILE_PATHS[page['lang']] else {})} for page in pages],
         'realizations': realizations, 'articles': articles,
         'authors': [{'id': AUTHOR_KEY, 'schema_id': AUTHOR_ID, 'name': AUTHOR['name'], 'role_pl': AUTHOR['pl'],
-                     'role_ru': AUTHOR['ru'], 'organization': business['name'], 'business_id': business['@id'],
+                     'role_ru': AUTHOR['ru'], 'role_en': AUTHOR['en'], 'organization': business['name'], 'business_id': business['@id'],
                      'professional_activity_since': PROFILE['since'],
                      'location': {'street_address': business['address']['streetAddress'],
                                   'locality': business['address']['addressLocality'],
                                   'nearby_city': PROFILE['city'], 'country': PROFILE['country']},
                      'specialization': 'Paintless Dent Repair', 'profile_image': BASE + PORTRAIT['file'],
-                     'url_pl': BASE + PROFILE_PATHS['pl'], 'url_ru': BASE + PROFILE_PATHS['ru'],
+                     'url_pl': BASE + PROFILE_PATHS['pl'], 'url_ru': BASE + PROFILE_PATHS['ru'], 'url_en': BASE + PROFILE_PATHS['en'],
                      'equipment': PROFILE['equipment'], 'equipment_brands': PROFILE['brands'],
                      'professional_pdr_lamp_count': PROFILE['lamp_count'], 'related_service_ids': ['pdr'],
                      'related_realization_ids': [row['id'] for row in realizations if CASES[row['id']].get('author') == AUTHOR['name']],

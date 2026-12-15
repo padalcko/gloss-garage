@@ -8,11 +8,11 @@ from case_cards import IMAGES, ORDERED, VARIANTS, case_card
 from location_map import HOME_EMBED, HOME_TITLE, render_location_map
 from public_content import PUBLIC, ARTICLES, CASE_ROUTES, FAQ_TITLES, article_inline, article_routes, faq, repair_rows, sections
 from shared_chrome import (
-    ANALYTICS, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP,
+    ANALYTICS, AUTHOR, AUTHOR_ID, BASE, BUSINESS_ID, LANGUAGES, NAV, NAVIGATION, ROOT, WHATSAPP, LOCALES,
     business_entity, chrome, footer, get, home_source, language_links, path, pdr_service_id, section_cta, update_sitemap,
 )
 
-BLOG_LABEL = {'pl': 'Czytaj artykuł', 'ru': 'Читать статью'}
+BLOG_LABEL = {'pl': 'Czytaj artykuł', 'ru': 'Читать статью', 'en': 'Read article'}
 REVIEWS = json.loads((ROOT / 'scripts/reviews-content.json').read_text())
 BRAND_LOGOS = (
     ('Milwaukee', 'milwaukee-logo.svg'),
@@ -29,15 +29,15 @@ ABOUT_ICONS = {
     'wrench': '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.1-3.1a6 6 0 0 1-7.9 7.9l-7 7a2.1 2.1 0 0 1-3-3l7-7a6 6 0 0 1 7.9-7.9l-3.1 3.1Z"/>',
     'clipboard-check': '<rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14H4V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
 }
-REVIEWS_LABEL = {'pl': 'Opinie naszych klientów', 'ru': 'Отзывы наших клиентов'}
+REVIEWS_LABEL = {'pl': 'Opinie naszych klientów', 'ru': 'Отзывы наших клиентов', 'en': 'Customer reviews'}
 REVIEWS_CTA = {
     'pl': 'Zobacz wszystkie opinie w Google',
-    'ru': 'Все отзывы в Google',
+    'ru': 'Все отзывы в Google', 'en': 'See all Google reviews',
 }
-READ_MORE = {'pl': 'Czytaj więcej', 'ru': 'Читать полностью'}
-PREVIOUS = {'pl': 'Poprzednie opinie', 'ru': 'Предыдущие отзывы'}
-NEXT = {'pl': 'Następne opinie', 'ru': 'Следующие отзывы'}
-CLOSE = {'pl': 'Zamknij', 'ru': 'Закрыть'}
+READ_MORE = {'pl': 'Czytaj więcej', 'ru': 'Читать полностью', 'en': 'Read more'}
+PREVIOUS = {'pl': 'Poprzednie opinie', 'ru': 'Предыдущие отзывы', 'en': 'Previous reviews'}
+NEXT = {'pl': 'Następne opinie', 'ru': 'Следующие отзывы', 'en': 'Next reviews'}
+CLOSE = {'pl': 'Zamknij', 'ru': 'Закрыть', 'en': 'Close'}
 REVIEWS_URL = ('https://www.google.com/maps/place/PDR+Gloss+Garage/@51.0435085,17.1110256,17z/data=!4m8!3m7!1s0x470fdd3747204c3d:0x936f829b79a43aa3!8m2!3d51.0435085!4d17.1110256!9m1!1b1!16s%2Fg%2F11w9y2j07d')
 
 
@@ -79,7 +79,7 @@ def write_page(lang, translations, section, title, description, heading, content
     url = BASE + href
     crumbs = [(NAV[lang][0], path(lang)), *parents, (heading, href)]
     trail = ''.join(f'<li><a href="{link}">{E(label)}</a></li>' for label, link in crumbs[:-1])
-    aria = 'Ścieżka nawigacji' if lang == 'pl' else 'Навигационная цепочка'
+    aria = {'pl':'Ścieżka nawigacji','ru':'Навигационная цепочка','en':'Breadcrumb'}[lang]
     breadcrumb = f'<nav class="container case-breadcrumbs" aria-label="{aria}"><ol>{trail}<li aria-current="page">{E(heading)}</li></ol></nav>'
     graph.append({'@type': 'BreadcrumbList', '@id': url + '#breadcrumbs', 'itemListElement': [
         {'@type': 'ListItem', 'position': i, 'name': label, 'item': BASE + link}
@@ -88,7 +88,7 @@ def write_page(lang, translations, section, title, description, heading, content
     graph[0]['breadcrumb'] = {'@id': url + '#breadcrumbs'}
     meta = f'<title>{E(title)}</title><meta name="description" content="{E(description)}"><link rel="canonical" href="{url}">\n' + language_links(translations)
     tags = {'type': 'article' if parents else 'website', 'title': title, 'description': description, 'url': url, 'image': BASE + image,
-            'locale': 'pl_PL' if lang == 'pl' else 'ru_RU', 'locale:alternate': 'ru_RU' if lang == 'pl' else 'pl_PL'}
+            'locale': LOCALES[lang], 'locale:alternate': 'ru_RU' if lang == 'pl' else 'pl_PL'}
     if image_alt:
         tags['image:alt'] = image_alt
     meta += ''.join(f'<meta property="og:{key}" content="{E(value)}">\n' for key, value in tags.items())
@@ -98,6 +98,7 @@ def write_page(lang, translations, section, title, description, heading, content
         meta += f'<meta property="article:modified_time" content="{lastmod}">\n'
     head = re.sub(r'<!-- BEGIN GENERATED SEARCH -->.*?<!-- END GENERATED SEARCH -->\n?', '', source, flags=re.S)
     fonts = get(r'<link rel="preconnect".*?</head>', head).removesuffix('</head>')
+    fonts = re.sub(r'<link rel="alternate" hreflang="[^"]+"[^>]*>\s*|<meta property="og:locale:alternate"[^>]*>\s*', '', fonts)
     fonts = fonts.replace('<link rel="stylesheet" href="/styles/reviews.css">', '')
     pagefooter = footer(lang, source)
     mobile = get(r'<nav class="mobile-bottom-nav".*?</nav>', source)
@@ -121,9 +122,10 @@ def pricing_page(lang, translations):
     d = PUBLIC[lang]['pricing']
     page = page_entity('WebPage', translations[lang], d['title'], d['description'], lang)
     cards, services = [], []
-    minimum = 'Od' if lang == 'pl' else 'От'
+    minimum = {'pl':'Od','ru':'От','en':'From'}[lang]
+    currency = 'PLN' if lang == 'en' else 'zł'
     for (key, price), service in zip(PUBLIC['prices'].items(), d['services'], strict=True):
-        cards.append(f'<article class="card pricing-card"><h2>{E(service["name"])}</h2><p class="pricing-card__price">{minimum} {price} zł</p><p>{E(service["description"])}</p></article>')
+        cards.append(f'<article class="card pricing-card"><h2>{E(service["name"])}</h2><p class="pricing-card__price">{minimum} {price} {currency}</p><p>{E(service["description"])}</p></article>')
         services.append({'@type': 'Offer', 'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': price, 'priceCurrency': 'PLN'},
                          'itemOffered': {'@type': 'Service', '@id': page['url'] + '#' + key, 'name': service['name'],
                                          'description': service['description'], 'provider': {'@id': BASE + '/#business'}}})
@@ -145,7 +147,7 @@ def repair_table(article, lang):
     for name, url, duration, cost in repair_rows(article, lang):
         name = f'<a href="{url}">{E(name)}</a>' if url else E(name)
         rows.append(f'<tr><th scope="row">{name}</th><td>{E(duration)}</td><td>{E(cost)}</td></tr>')
-    label = 'Przykłady napraw PDR' if lang == 'pl' else 'Примеры ремонта PDR'
+    label = {'pl':'Przykłady napraw PDR','ru':'Примеры ремонта PDR','en':'PDR repair examples'}[lang]
     return table_markup(article[lang]['table_headings'], rows, label)
 
 
@@ -276,7 +278,8 @@ def blog_article(lang, article):
     byline = (f'<div class="article-byline author-profile">{author_avatar(lang)}<p><strong>{author_name(lang)}</strong><br>{E(d.get("author_role", AUTHOR[lang]))} | Gloss Garage<br>'
               f'<time datetime="{article["published"]}">{d["date"]}</time></p></div>')
     sources = ''.join(f'<li><a href="{E(item["url"])}" rel="noopener">{E(item["title"])}</a><p>{E(item["note"])}</p></li>' for item in d.get('sources', []))
-    source_section = (f'<section class="article-sources"><h2>{"Źródła i założenia porównania" if lang == "pl" else "Источники и допущения сравнения"}</h2><ul>{sources}</ul></section>' if sources else '')
+    source_heading = {'pl':'Źródła i założenia porównania','ru':'Источники и допущения сравнения','en':'Sources and comparison assumptions'}[lang]
+    source_section = (f'<section class="article-sources"><h2>{source_heading}</h2><ul>{sources}</ul></section>' if sources else '')
     content = (f'<section class="section"><div class="container case-heading"><h1>{E(d["h1"])}</h1>{byline}</div></section>'
                f'<article class="container article-content">{cover}{article_html(article, lang)}{source_section}</article>'
                f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(cta_title)}</h2><p>{inline_html(cta_text, lang)}</p>'
@@ -443,10 +446,15 @@ def homepage(lang, articles):
     source = re.sub(r'(<section class="map"[^>]*>).*?(</section>)',
                     lambda m: m[1] + '\n        ' + render_location_map(lang, HOME_EMBED, HOME_TITLE[lang], show_directions=True) + '\n      ' + m[2],
                     source, count=1, flags=re.S)
+    source = re.sub(r'<link rel="alternate" hreflang="[^"]+"[^>]*>\s*', '', source)
+    source = source.replace('</head>', language_links({code: path(code) for code in LANGUAGES}) + '</head>', 1)
     target.write_text(source)
 
 
 def main():
+    sitemap = ROOT / 'sitemap.xml'
+    sitemap.write_text(re.sub(r'<url>\s*<loc>https://gg-pdr\.pl/(?:ru/|en/)?</loc>.*?</url>\s*', '', sitemap.read_text(), flags=re.S))
+    update_sitemap('HOME PAGES', [({lang: path(lang) for lang in LANGUAGES}, None)])
     prices = {lang: path(lang, 'cennik/') for lang in LANGUAGES}
     blog = {lang: path(lang, 'blog/') for lang in LANGUAGES}
     articles = sorted(ARTICLES.values(), key=lambda article: article['published'], reverse=True)
@@ -476,7 +484,7 @@ def main():
                                 '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">\n' +
                                 NAVIGATION + '\n</head>')
     error.write_text(source)
-    print(f'Generated pricing, blog and {len(articles)} bilingual article(s)')
+    print(f'Generated pricing, blog and {len(articles)} article(s) in three languages')
 
 
 if __name__ == '__main__':

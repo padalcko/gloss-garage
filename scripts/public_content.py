@@ -1,21 +1,21 @@
 """Pricing and blog data shared by HTML, Markdown and AI output."""
 import json
 import re
-from shared_chrome import BASE, ROOT, path
+from shared_chrome import BASE, ROOT, path, LANGUAGES
 
 PUBLIC = json.loads((ROOT / 'scripts/public-content.json').read_text())
 CASES = json.loads((ROOT / 'scripts/cases-content.json').read_text())
 ARTICLES = PUBLIC['articles']
 ARTICLE_LINK = re.compile(r'\[([^\[\]]+)\]\(@(article|case|page):([^()]+)\)')
-FAQ_TITLES = {'pl': 'Najczęściej zadawane pytania', 'ru': 'Часто задаваемые вопросы'}
+FAQ_TITLES = {'pl': 'Najczęściej zadawane pytania', 'ru': 'Часто задаваемые вопросы', 'en': 'Frequently asked questions'}
 CASE_ROUTES = {
-    slug: {lang: path(lang, f'realizacje/{slug}/') for lang in ('pl', 'ru')}
+    slug: {lang: path(lang, f'realizacje/{slug}/') for lang in LANGUAGES}
     for slug in CASES
 }
 
 
 def article_routes(article):
-    return {lang: path(lang, f'blog/{article[lang]["slug"]}/') for lang in ('pl', 'ru')}
+    return {lang: path(lang, f'blog/{article[lang]["slug"]}/') for lang in LANGUAGES}
 
 
 def article_link_url(kind, target, lang):
@@ -39,6 +39,7 @@ def article_inline(text, lang, render_link, plain=str):
 
 def minutes_label(minutes, lang):
     hours, remain = divmod(minutes, 60)
+    if lang == 'en': return f'{minutes} minutes' if remain else f'{hours} hour' + ('s' if hours != 1 else '')
     if remain:
         return f'{minutes} ' + ('minut' if lang == 'pl' else 'минут')
     suffix = ('godzina' if hours == 1 else 'godziny' if 2 <= hours <= 4 else 'godzin') if lang == 'pl' else (
@@ -53,7 +54,7 @@ def repair_rows(article, lang):
         row = CASES.get(slug)
         if row and row.get('repairCostPLN') is not None and row.get('repairDurationMinutes') is not None:
             url = BASE + CASE_ROUTES[slug][lang] if row.get('publicationDate') else None
-            yield name, url, minutes_label(row['repairDurationMinutes'], lang), f'{row["repairCostPLN"]} zł'
+            yield name, url, minutes_label(row['repairDurationMinutes'], lang), f'{row["repairCostPLN"]} ' + ('PLN' if lang == 'en' else 'zł')
 
 
 def sections(article, lang):

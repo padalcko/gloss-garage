@@ -47,6 +47,14 @@ def absolute(value, canonical):
     return urljoin(canonical, value)
 
 def markdown(node, canonical):
+    english = '/en/' in canonical
+    if english and node.tag == 'button' and node.parent and node.parent.tag == 'h3':
+        return node.text()
+    if english and node.tag == 'table':
+        rows = [[cell.text() for cell in row.children if cell.tag in ('th','td')] for row in node.all('tr')]
+        rows = [row for row in rows if row]
+        if rows:
+            return '\n\n'+'\n'.join(['| '+' | '.join(rows[0])+' |','| '+' | '.join(['---']*len(rows[0]))+' |',*['| '+' | '.join(row)+' |' for row in rows[1:]]])+'\n\n'
     if node.tag in ('script', 'style', 'nav', 'form', 'button', 'svg', 'iframe') or node.attrs.get('aria-hidden') == 'true':
         return ''
     if not node.tag:
@@ -58,6 +66,8 @@ def markdown(node, canonical):
         return '[' + body + '](' + absolute(node.attrs['href'], canonical) + ') '
     if node.tag == 'img':
         return '\n\n!['+node.attrs.get('alt','')+']('+absolute(node.attrs['src'],canonical)+')\n\n'
+    if english and node.tag == 'li':
+        return '\n- '+body+'\n'
     if node.tag in ('p','div','section','article','main','figure','figcaption','address'):
         return '\n\n'+body+'\n\n' if body else ''
     return body + ' ' if body else ''

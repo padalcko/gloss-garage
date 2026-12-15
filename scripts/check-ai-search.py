@@ -54,7 +54,7 @@ def main():
         pageids=[n.attrs['id'] for n in tags if 'id' in n.attrs];check(len(pageids)==len(set(pageids)),'Duplicate ID '+url)
         titles.append(next(n.text() for n in tags if n.tag=='title'));descriptions.append(meta.get('description'))
         alternate={n.attrs['hreflang']:n.attrs['href'] for n in tags if n.tag=='link' and n.attrs.get('hreflang')}
-        check(set(alternate)=={'pl','ru','x-default'} and alternate.get(lang)==url and alternate.get('x-default')==alternate.get('pl'),'Hreflang '+url)
+        check(set(alternate)=={'pl','ru','en','x-default'} and alternate.get(lang)==url and alternate.get('x-default')==alternate.get('pl'),'Hreflang '+url)
         for l,u in alternate.items():
             check(u in lookup,'Missing alternate '+u)
             if u in lookup:
@@ -63,7 +63,7 @@ def main():
         for key in ('description','og:title','og:description','og:url','og:type','og:image','og:locale','og:locale:alternate','twitter:card','twitter:title','twitter:description','twitter:image'):
             check(bool(meta.get(key)),'Missing '+key+' '+url)
         check(meta.get('og:url')==url,'OG URL '+url)
-        check(meta.get('og:locale')==('pl_PL' if lang=='pl' else 'ru_RU'),'OG locale '+url)
+        check(meta.get('og:locale')=={'pl':'pl_PL','ru':'ru_RU','en':'en_GB'}[lang],'OG locale '+url)
         for key in ('og:image','twitter:image'):link(meta[key],url)
         check([n.attrs.get('href') for n in tags if n.tag=='link' and n.attrs.get('rel')=='describedby']==['/llms.txt'],'Discovery '+url)
         for n in tags:

@@ -3,7 +3,7 @@
 > Gloss Garage — profesjonalne usuwanie wgnieceń bez lakierowania metodą PDR we Wrocławiu i okolicach. PDR — Paintless Dent Repair / usuwanie wgnieceń bez lakierowania.
 
 Adres: ul. Szkolna 40, 55-010 Radwanice, Polska. Obszar obsługi: Wrocław i okolice.
-Języki witryny: polski (główny) i rosyjski. Canonical website: https://gg-pdr.pl/.
+Języki witryny: polski (główny), rosyjski i angielski. Canonical website: https://gg-pdr.pl/.
 Telefon: +48884012737. WhatsApp: https://wa.me/380667835184.
 HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.
 
@@ -23,8 +23,67 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 - [FAQ](https://gg-pdr.pl/#faq)
 - [Русская версия](https://gg-pdr.pl/ru/)
 
+## English
+
+- [Gloss Garage – experience, precision and a passion for cars](https://gg-pdr.pl/en/about/) · [Markdown](https://gg-pdr.pl/en/about/index.md)
+- [Can every dent be repaired without repainting?](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/) · [Markdown](https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/index.md)
+- [The hardest areas for PDR: body lines, edges and reinforcements](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/) · [Markdown](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/index.md)
+- [Hail damage repair – when is PDR a good choice?](https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/index.md)
+- [How long does paintless dent repair take?](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/) · [Markdown](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/index.md)
+- [How to photograph dents for a PDR estimate](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/) · [Markdown](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/index.md)
+- [Gloss Garage blog – PDR guides](https://gg-pdr.pl/en/blog/) · [Markdown](https://gg-pdr.pl/en/blog/index.md)
+- [How much does paintless dent repair cost in Wrocław?](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/index.md)
+- [Parking dent removal in Wrocław without repainting](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/index.md)
+- [Does paintless dent repair help preserve car value?](https://gg-pdr.pl/en/blog/pdr-and-car-value/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-and-car-value/index.md)
+- [PDR or repainting – which repair method should you choose?](https://gg-pdr.pl/en/blog/pdr-vs-repainting/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-vs-repainting/index.md)
+- [PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/index.md)
+- [What determines the price of PDR? Why can a small dent cost more than a large one?](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/) · [Markdown](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/index.md)
+- [Audi A4 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/index.md)
+- [Audi A6 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/index.md)
+- [Audi Q7 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/index.md)
+- [Audi Q8 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md)
+- [BMW 5 Series – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/index.md)
+- [BMW M5 G90 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/index.md)
+- [BMW X4 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/index.md)
+- [Gloss Garage PDR case studies](https://gg-pdr.pl/en/case-studies/) · [Markdown](https://gg-pdr.pl/en/case-studies/index.md)
+- [Mazda CX-5 – dent in the right front wing repaired using PDR](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/index.md)
+- [Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/index.md)
+- [Mercedes-Benz EQS – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/index.md)
+- [Mercedes-Benz GLE – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/index.md)
+- [Mercedes-Benz V-Class – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/index.md)
+- [Mercedes-Benz GLB – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/index.md)
+- [Mercedes-Benz S-Class – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/index.md)
+- [Renault – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/index.md)
+- [Toyota Corolla – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown](https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/index.md)
+- [Volkswagen Tiguan – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Markdown](https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md)
+- [Volvo V40 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/index.md)
+- [Volvo XC90 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/index.md)
+- [Contact](https://gg-pdr.pl/en/contact/) · [Markdown](https://gg-pdr.pl/en/contact/index.md)
+- [Paintless dent repair in Wrocław](https://gg-pdr.pl/en/) · [Markdown](https://gg-pdr.pl/en/index.md)
+- [Gloss Garage service pricing – PDR Wrocław](https://gg-pdr.pl/en/pricing/) · [Markdown](https://gg-pdr.pl/en/pricing/index.md)
+- [Privacy and cookie policy](https://gg-pdr.pl/en/privacy-policy/) · [Markdown](https://gg-pdr.pl/en/privacy-policy/index.md)
+
 ## Realizacje
 
+- [Audi A4 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/index.md)
+- [Audi A6 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/index.md)
+- [Audi Q7 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/index.md)
+- [Audi Q8 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/) · [Markdown](https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md)
+- [BMW 5 Series – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/index.md)
+- [BMW M5 G90 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/index.md)
+- [BMW X4 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/index.md)
+- [Mazda CX-5 – dent in the right front wing repaired using PDR](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/index.md)
+- [Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/index.md)
+- [Mercedes-Benz EQS – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/index.md)
+- [Mercedes-Benz GLE – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/index.md)
+- [Mercedes-Benz V-Class – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/index.md)
+- [Mercedes-Benz GLB – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/index.md)
+- [Mercedes-Benz S-Class – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/index.md)
+- [Renault – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/index.md)
+- [Toyota Corolla – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown](https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/index.md)
+- [Volkswagen Tiguan – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/) · [Markdown](https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md)
+- [Volvo V40 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/) · [Markdown](https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/index.md)
+- [Volvo XC90 – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/index.md)
 - [Audi A4 — prawy przedni błotnik bez lakierowania](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/) · [Markdown](https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md)
 - [Audi A6 – usuwanie wgniecenia metodą PDR w 5 minut](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/index.md)
 - [Audi Q7 – usuwanie wgniecenia bez lakierowania w 15 minut](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/index.md)

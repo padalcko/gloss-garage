@@ -6,6 +6,7 @@ Pricing pages:
 
 - [https://gg-pdr.pl/cennik/](https://gg-pdr.pl/cennik/)
 - [https://gg-pdr.pl/ru/cennik/](https://gg-pdr.pl/ru/cennik/)
+- [https://gg-pdr.pl/en/pricing/](https://gg-pdr.pl/en/pricing/)
 
 Currency: PLN
 
@@ -18,6 +19,16 @@ Currency: PLN
 Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samochodu, charakteru uszkodzenia i zakresu prac.
 
 [Dowiedz się, od czego zależy ostateczna cena naprawy PDR.](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/)
+
+## English
+
+- Paintless dent repair (PDR): from 100 PLN.
+- Paint polishing: from 900 PLN.
+- Interior cleaning: from 500 PLN.
+
+Prices are indicative starting prices. A final quote is provided after assessment.
+
+[Find out what determines PDR prices.](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
 
 ## Russian
 
@@ -53,3 +64,5 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 Starting prices are not fixed quotes.
 
 Documented repair prices apply to individual completed repairs and do not guarantee the same price for other vehicles.
+
+English: [HTML](https://gg-pdr.pl/en/pricing/) · [Markdown](https://gg-pdr.pl/en/pricing/index.md)

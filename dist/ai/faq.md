@@ -47,3 +47,5 @@ Adres Gloss Garage to ul. Szkolna 40, Radwanice. Obsługujemy Wrocław i okolice
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 
 [Pricing](https://gg-pdr.pl/ai/pricing.md) · [Blog index](https://gg-pdr.pl/ai/blog.md) · [AI catalog](https://gg-pdr.pl/ai-catalog.json)
+
+English: [HTML](https://gg-pdr.pl/en/#faq) · [Markdown](https://gg-pdr.pl/en/index.md)

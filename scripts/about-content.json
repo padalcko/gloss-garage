@@ -178,7 +178,7 @@
         ],
         [
           "Gdzie znajduje się Gloss Garage?",
-          "Gloss Garage znajduje się przy ul. Szkolnej 55 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](@page:kontakt/)."
+          "Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](@page:kontakt/)."
         ],
         [
           "Ile kosztuje usunięcie wgniecenia?",
@@ -394,5 +394,177 @@
     "file": "/images/serhii-zadorozhnii-avatar.webp",
     "width": 240,
     "height": 240
+  },
+  "en": {
+    "title": "Serhii Zadorozhnii – PDR specialist near Wrocław | Gloss Garage",
+    "description": "Meet Serhii Zadorozhnii, a PDR specialist since 2020, using professional tools for paintless dent repair near Wrocław.",
+    "person_description": "Serhii Zadorozhnii has specialised in professional paintless dent repair since 2020. He works at Gloss Garage in Radwanice near Wrocław.",
+    "alt": "Serhii Zadorozhnii, PDR specialist at Gloss Garage in Radwanice near Wrocław",
+    "hero": {
+      "eyebrow": "Meet Gloss Garage",
+      "h1": "Gloss Garage – experience, precision and a passion for cars",
+      "intro": [
+        "Hello, my name is Serhii.",
+        "I have been working professionally with Paintless Dent Repair (PDR) since 2020.",
+        "I treat every car as if it were my own. Precision, patience and attention to detail are the foundation of my work.",
+        "At Gloss Garage I help owners restore the appearance of their cars without unnecessary intervention, preserving original paint wherever the damage allows.",
+        "I combine experience, professional tools and an individual approach to each vehicle."
+      ],
+      "primary": "Get a photo estimate",
+      "secondary": "View my case studies",
+      "facts": [
+        [
+          "2020",
+          "Started working in PDR"
+        ],
+        [
+          "5",
+          "Professional PDR lamps"
+        ],
+        [
+          "From 100 PLN",
+          "PDR repair prices"
+        ],
+        [
+          "Wrocław",
+          "Gloss Garage"
+        ]
+      ]
+    },
+    "approach": {
+      "title": "My approach to vehicle repairs",
+      "paragraphs": [
+        "No two dents are identical. Similar damage may require different techniques depending on panel construction, material and paint condition.",
+        "I begin with an individual assessment and aim for the best achievable result without unnecessary intervention.",
+        "PDR requires experience, appropriate tools, patience and precise control of the surface. Every movement matters.",
+        "Not every dent can be repaired without repainting. If another method is necessary, I explain that before work begins.",
+        "An honest assessment is as important to me as the repair itself."
+      ]
+    },
+    "equipment": {
+      "title": "Professional PDR tools",
+      "intro": [
+        "Precision repairs require experience, patience and the right equipment. I use tools from Milwaukee, A1 Tools, Dentcraft and KECO.",
+        "My workshop uses specialist hooks, levers, glue pulling systems, precision hammers and five professional PDR lamps.",
+        "Good tools do not replace experience, but they improve control. I choose equipment for the damage, panel design, access and material."
+      ],
+      "features": [
+        [
+          "Specialist PDR tools",
+          "Hooks, levers and tools of different shapes help reach damage in different parts of the body, including areas with restricted access."
+        ],
+        [
+          "Glue pulling systems",
+          "Exterior techniques can help where access behind the panel is difficult or impossible.",
+          "Suitability depends in part on the condition of the paint."
+        ],
+        [
+          "Professional lighting",
+          "I use five professional PDR lamps.",
+          "Suitable lighting reveals tiny irregularities, helps assess the dent and monitor progress."
+        ],
+        [
+          "Precision surface correction",
+          "Specialist hammers and correction tools help address local irregularities and material tension.",
+          "Detail control is especially important during final inspection."
+        ]
+      ],
+      "brands_title": "Selected tool brands used in the workshop",
+      "brands_note": "I choose professional equipment from different manufacturers according to the repair."
+    },
+    "principles": {
+      "title": "Three fundamental PDR principles",
+      "items": [
+        [
+          "No repainting",
+          "Suitable damage can be corrected without repainting the panel."
+        ],
+        [
+          "No filler",
+          "PDR restores the shape of the metal rather than filling the dent."
+        ],
+        [
+          "Preserve original paint",
+          "Where the damage and finish allow it, the original paint is retained."
+        ]
+      ]
+    },
+    "process": {
+      "title": "How does a repair at Gloss Garage work?",
+      "items": [
+        [
+          "01. Damage assessment",
+          "Send photos or arrange an inspection. I will assess PDR suitability."
+        ],
+        [
+          "02. Individual estimate",
+          "We agree the expected cost, scope and approximate repair time."
+        ],
+        [
+          "03. Professional repair",
+          "I restore the shape using appropriate tools and professional PDR lighting."
+        ],
+        [
+          "04. Result inspection",
+          "After the work, I inspect the repaired surface and assess the result."
+        ]
+      ]
+    },
+    "cases": {
+      "title": "My case studies – real repair results",
+      "intro": [
+        "Every repair is different, from small parking dents to complex deformation.",
+        "Real results are the best way to assess workmanship.",
+        "Explore photographs, confirmed repair times and prices."
+      ],
+      "cta": "View all case studies"
+    },
+    "blog": {
+      "title": "Sharing knowledge and experience",
+      "intro": [
+        "I want car owners to understand PDR, when it is useful and what determines cost.",
+        "The Gloss Garage blog explains limitations, compares repair methods and provides practical bodywork information."
+      ],
+      "cta": "Visit the blog"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        [
+          "Who performs PDR at Gloss Garage?",
+          "Serhii Zadorozhnii, a professional PDR specialist since 2020."
+        ],
+        [
+          "What tools are used?",
+          "Milwaukee, A1 Tools, Dentcraft and KECO equipment, specialist hooks, levers, glue pulling systems, hammers and five professional PDR lamps."
+        ],
+        [
+          "Why is specialist lighting important?",
+          "It reveals the shape of a dent, small irregularities and the surface during successive repair stages."
+        ],
+        [
+          "Where is Gloss Garage?",
+          "Gloss Garage is at ul. Szkolna 40 in Radwanice near Wrocław. For directions and appointments see [Contact](@page:kontakt/)."
+        ],
+        [
+          "How much does a dent repair cost?",
+          "PDR starts [from 100 PLN](@page:cennik/). Final cost depends on the damage and scope."
+        ],
+        [
+          "Can every repair be completed without repainting?",
+          "No. Paint condition, deformation, construction and access determine feasibility."
+        ],
+        [
+          "Can I get a photo estimate?",
+          "Yes. Photos support preliminary assessment of suitability and cost; difficult damage may require inspection."
+        ]
+      ]
+    },
+    "cta": {
+      "title": "Your car deserves a precise repair",
+      "text": "Send photographs of the damage. I will personally assess PDR suitability and prepare a preliminary estimate.",
+      "primary": "Get a photo estimate",
+      "secondary": "View pricing"
+    }
   }
 }

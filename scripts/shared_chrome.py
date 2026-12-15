@@ -1,4 +1,4 @@
-"""Shared public navigation and bilingual site paths."""
+"""Shared public navigation and multilingual site paths."""
 import html
 import json
 import re
@@ -7,13 +7,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://gg-pdr.pl'
 BUSINESS_ID = BASE + '/#business'
-LANGUAGES = ('pl', 'ru')
+LANGUAGES = ('pl', 'ru', 'en')
+LOCALES = {'pl':'pl_PL', 'ru':'ru_RU', 'en':'en_GB'}
+EN_SECTIONS = {'realizacje':'case-studies', 'cennik':'pricing', 'o-nas':'about', 'kontakt':'contact', 'polityka-prywatnosci':'privacy-policy'}
 NAV = {
     'pl': ('Strona główna', 'Realizacje', 'Cennik', 'Blog', 'O nas', 'Kontakt'),
     'ru': ('Главная', 'Наши работы', 'Цены', 'Блог', 'О нас', 'Контакты'),
+    'en': ('Home', 'Case studies', 'Pricing', 'Blog', 'About', 'Contact'),
 }
 SECTIONS = ('', 'realizacje/', 'cennik/', 'blog/', 'o-nas/', 'kontakt/')
-AUTHOR = {'name': 'Serhii Zadorozhnii', 'pl': 'Mistrz PDR', 'ru': 'Мастер PDR'}
+AUTHOR = {'name': 'Serhii Zadorozhnii', 'pl': 'Mistrz PDR', 'ru': 'Мастер PDR', 'en': 'PDR specialist'}
 AUTHOR_ID = BASE + '/#serhii-zadorozhnii'
 ANALYTICS = '<script src="/js/analytics-consent.js" defer></script>'
 NAVIGATION = '<script src="/js/navigation.js" defer></script>'
@@ -21,6 +24,9 @@ WHATSAPP = 'https://wa.me/380667835184'
 
 
 def path(lang, section=''):
+    if lang == 'en':
+        first, sep, rest = section.partition('/')
+        return '/en/' + EN_SECTIONS.get(first, first) + sep + rest
     return ('/ru/' if lang == 'ru' else '/') + section
 
 
@@ -47,10 +53,10 @@ def get(pattern, source):
 
 def footer(lang, source):
     markup = get(r'<footer\b.*?</footer>', source)
-    label = 'Ustawienia prywatności' if lang == 'pl' else 'Настройки конфиденциальности'
+    label = {'pl':'Ustawienia prywatności','ru':'Настройки конфиденциальности','en':'Privacy settings'}[lang]
     settings = f'<button type="button" class="analytics-settings" data-analytics-settings hidden>{label}</button>'
-    policy_label = 'Polityka prywatności i cookies' if lang == 'pl' else 'Политика конфиденциальности и cookies'
-    policy_path = '/polityka-prywatnosci/' if lang == 'pl' else '/ru/polityka-prywatnosci/'
+    policy_label = {'pl':'Polityka prywatności i cookies','ru':'Политика конфиденциальности и cookies','en':'Privacy and cookie policy'}[lang]
+    policy_path = path(lang, 'polityka-prywatnosci/')
     previous_copyright = r'<p class="footer__copyright">.*?</p>'
     return re.sub(previous_copyright, lambda m: (
         '<p class="footer__copyright"><span>©</span><span class="footer__copyright-text">'
@@ -64,6 +70,8 @@ def section_cta(href, label):
 
 def chrome(lang, section, source, translations=None, error=False):
     translations = translations or {code: path(code, section) for code in LANGUAGES}
+    if 'en' not in translations:
+        translations = dict(translations, en=path('en', section))
     original = get(r'<header\b.*?</header>', source)
     logo = get(r'<a\b[^>]+class="logo"[^>]*>.*?</a>', original)
     phone = get(r'<a\b[^>]+class="btn btn--black header__phone"[^>]*>.*?</a>', original)
@@ -73,6 +81,7 @@ def chrome(lang, section, source, translations=None, error=False):
         ('Nawigacja', 'Wybór języka', 'Menu główne') if lang == 'pl'
         else ('Навигация', 'Выбор языка', 'Главное меню')
     )
+    if lang == 'en': nav_label, languages, menu = 'Navigation', 'Choose language', 'Main menu'
     items = []
     for target, label in zip(SECTIONS, NAV[lang]):
         href = path(lang, target)
@@ -83,7 +92,7 @@ def chrome(lang, section, source, translations=None, error=False):
             state = ' class="header__section-active"'
         items.append(f'<a href="{href}"{state}><span>{label}</span></a>')
     options = []
-    for code, label in zip(LANGUAGES, ('PL — Polski', 'RU — Русский')):
+    for code, label in zip(LANGUAGES, ('PL — Polski', 'RU — Русский', 'EN — English')):
         state = ' aria-current="page"' if code == lang and not error else ''
         options.append(f'<a href="{translations[code]}" lang="{code}" hreflang="{code}"{state}>{label}</a>')
     return f'''<header class="header">
@@ -102,7 +111,7 @@ def chrome(lang, section, source, translations=None, error=False):
 
 def language_links(translations):
     return ''.join(f'<link rel="alternate" hreflang="{code}" href="{BASE}{translations[code if code != "x-default" else "pl"]}">\n'
-                   for code in (*LANGUAGES, 'x-default'))
+                   for code in (*translations, 'x-default'))
 
 
 def update_sitemap(section, pages):
@@ -111,12 +120,12 @@ def update_sitemap(section, pages):
     content = re.sub(rf'\s*<!-- {section} START -->.*?<!-- {section} END -->', '', content, flags=re.S)
     lines = [f'\n  <!-- {section} START -->']
     for translations, lastmod in pages:
-        for locale in LANGUAGES:
+        for locale in translations:
             lines += ['  <url>', f'    <loc>{BASE}{translations[locale]}</loc>']
             if lastmod:
                 lines += [f'    <lastmod>{lastmod}</lastmod>']
             lines += [f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{BASE}{translations[lang if lang != "x-default" else "pl"]}" />'
-                      for lang in (*LANGUAGES, 'x-default')]
+                      for lang in (*translations, 'x-default')]
             lines += ['  </url>']
     lines += [f'  <!-- {section} END -->\n']
     sitemap.write_text(content.replace('</urlset>', '\n'.join(lines) + '</urlset>'))

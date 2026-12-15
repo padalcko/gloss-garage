@@ -12,6 +12,11 @@ const formMessages = {
     error: "Błąd wysyłki. Napisz do nas na WhatsApp."
   },
 
+  en: {
+    sending: 'Sending your request...',
+    success: 'Thank you! We will contact you shortly.',
+    error: 'Could not send your request. Please contact us via WhatsApp.'
+  },
   ru: {
     sending: "Отправляем заявку...",
     success: "Спасибо! В ближайшее время мы с вами свяжемся.",

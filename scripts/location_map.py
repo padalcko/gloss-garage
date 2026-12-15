@@ -35,6 +35,9 @@ COPY = {
 }
 
 
+HOME_TITLE['en'] = 'Gloss Garage — ul. Szkolna 40, Radwanice'
+COPY['en'] = dict(address='ul. Szkolna 40, 55-010 Radwanice, Poland',notice='Google Maps loads only after separate consent. You can change your choice later.',allow='Allow Google Maps and show map',deny='Decline Google Maps',denied='Google Maps is not loaded according to your choice.',manage='Change map consent',choices='Google Maps consent',directions='Get directions')
+
 def render_location_map(lang, embed_url, title, *, show_directions=False):
     copy = COPY[lang]
     directions = (

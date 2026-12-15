@@ -4,7 +4,8 @@
   "website": "https://gg-pdr.pl/",
   "languages": [
     "pl",
-    "ru"
+    "ru",
+    "en"
   ],
   "business": {
     "id": "https://gg-pdr.pl/#business",
@@ -46,7 +47,8 @@
       "pricing_type": "starting_price",
       "schema_id": {
         "pl": "https://gg-pdr.pl/#pdr-service",
-        "ru": "https://gg-pdr.pl/ru/#pdr-service"
+        "ru": "https://gg-pdr.pl/ru/#pdr-service",
+        "en": "https://gg-pdr.pl/en/#pdr-service"
       },
       "name_pl": "Usuwanie wgnieceń PDR",
       "description_pl": "Usuwanie wgnieceń karoserii bez konieczności lakierowania, jeśli pozwala na to charakter uszkodzenia. Cena zależy od wielkości, głębokości i lokalizacji wgniecenia oraz dostępu do naprawianego elementu.",
@@ -55,7 +57,11 @@
       "name_ru": "Удаление вмятин PDR",
       "description_ru": "Удаление вмятин кузова без необходимости окрашивания, если это позволяет характер повреждения. Стоимость зависит от размера, глубины и расположения вмятины, а также доступа к повреждённому элементу.",
       "url_ru": "https://gg-pdr.pl/ru/cennik/",
-      "conditions_ru": "Указанные цены являются ориентировочными и представляют собой начальную стоимость услуг. Окончательная цена определяется после оценки состояния автомобиля."
+      "conditions_ru": "Указанные цены являются ориентировочными и представляют собой начальную стоимость услуг. Окончательная цена определяется после оценки состояния автомобиля.",
+      "name_en": "Paintless dent repair (PDR)",
+      "description_en": "Removal of dents without repainting where the damage allows. Price depends on size, depth, location and access.",
+      "url_en": "https://gg-pdr.pl/en/pricing/",
+      "conditions_en": "Prices are indicative starting prices. A final quote is provided after assessment."
     },
     {
       "id": "paint-polishing",
@@ -69,7 +75,11 @@
       "name_ru": "Полировка кузова",
       "description_ru": "Улучшение внешнего вида лакокрасочного покрытия, уменьшение мелких царапин и восстановление блеска. Объём работ определяется индивидуально с учётом состояния поверхности автомобиля.",
       "url_ru": "https://gg-pdr.pl/ru/cennik/",
-      "conditions_ru": "Указанные цены являются ориентировочными и представляют собой начальную стоимость услуг. Окончательная цена определяется после оценки состояния автомобиля."
+      "conditions_ru": "Указанные цены являются ориентировочными и представляют собой начальную стоимость услуг. Окончательная цена определяется после оценки состояния автомобиля.",
+      "name_en": "Paint polishing",
+      "description_en": "Improving the appearance of the finish, reducing minor scratches and restoring gloss. Scope depends on the condition of the surface.",
+      "url_en": "https://gg-pdr.pl/en/pricing/",
+      "conditions_en": "Prices are indicative starting prices. A final quote is provided after assessment."
     },
     {
       "id": "interior-cleaning",
@@ -83,14 +93,19 @@
       "name_ru": "Химчистка салона автомобиля",
       "description_ru": "Чистка салона автомобиля. Стоимость зависит от размера транспортного средства, степени загрязнения и согласованного объёма работ.",
       "url_ru": "https://gg-pdr.pl/ru/cennik/",
-      "conditions_ru": "Указанные цены являются ориентировочными и представляют собой начальную стоимость услуг. Окончательная цена определяется после оценки состояния автомобиля."
+      "conditions_ru": "Указанные цены являются ориентировочными и представляют собой начальную стоимость услуг. Окончательная цена определяется после оценки состояния автомобиля.",
+      "name_en": "Interior cleaning",
+      "description_en": "Cleaning the vehicle interior. Price depends on vehicle size, contamination and agreed scope.",
+      "url_en": "https://gg-pdr.pl/en/pricing/",
+      "conditions_en": "Prices are indicative starting prices. A final quote is provided after assessment."
     }
   ],
   "pricing": {
     "currency": "PLN",
     "urls": {
       "pl": "https://gg-pdr.pl/cennik/",
-      "ru": "https://gg-pdr.pl/ru/cennik/"
+      "ru": "https://gg-pdr.pl/ru/cennik/",
+      "en": "https://gg-pdr.pl/en/pricing/"
     },
     "services": [
       "pdr",
@@ -164,6 +179,195 @@
       "url": "https://gg-pdr.pl/cennik/",
       "language": "pl",
       "title": "Cennik usług Gloss Garage – PDR Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/about/",
+      "language": "en",
+      "title": "Gloss Garage – experience, precision and a passion for cars",
+      "type": "AboutPage",
+      "schema_id": "https://gg-pdr.pl/en/about/#webpage",
+      "author_id": "serhii-zadorozhnii",
+      "publication_date": "2026-12-08"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/",
+      "language": "en",
+      "title": "Can every dent be repaired without repainting?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/",
+      "language": "en",
+      "title": "The hardest areas for PDR: body lines, edges and reinforcements"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/",
+      "language": "en",
+      "title": "Hail damage repair – when is PDR a good choice?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/how-long-does-pdr-take/",
+      "language": "en",
+      "title": "How long does paintless dent repair take?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/",
+      "language": "en",
+      "title": "How to photograph dents for a PDR estimate"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/",
+      "language": "en",
+      "title": "Gloss Garage blog – PDR guides"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/",
+      "language": "en",
+      "title": "How much does paintless dent repair cost in Wrocław?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/",
+      "language": "en",
+      "title": "Parking dent removal in Wrocław without repainting"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/pdr-and-car-value/",
+      "language": "en",
+      "title": "Does paintless dent repair help preserve car value?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/pdr-vs-repainting/",
+      "language": "en",
+      "title": "PDR or repainting – which repair method should you choose?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/",
+      "language": "en",
+      "title": "PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/what-determines-pdr-prices/",
+      "language": "en",
+      "title": "What determines the price of PDR? Why can a small dent cost more than a large one?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/",
+      "language": "en",
+      "title": "Audi A4 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/",
+      "language": "en",
+      "title": "Audi A6 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/",
+      "language": "en",
+      "title": "Audi Q7 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+      "language": "en",
+      "title": "Audi Q8 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/",
+      "language": "en",
+      "title": "BMW 5 Series – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/",
+      "language": "en",
+      "title": "BMW M5 G90 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/",
+      "language": "en",
+      "title": "BMW X4 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/",
+      "language": "en",
+      "title": "Gloss Garage PDR case studies"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/",
+      "language": "en",
+      "title": "Mazda CX-5 – dent in the right front wing repaired using PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/",
+      "language": "en",
+      "title": "Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/",
+      "language": "en",
+      "title": "Mercedes-Benz EQS – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/",
+      "language": "en",
+      "title": "Mercedes-Benz GLE – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/",
+      "language": "en",
+      "title": "Mercedes-Benz V-Class – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/",
+      "language": "en",
+      "title": "Mercedes-Benz GLB – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/",
+      "language": "en",
+      "title": "Mercedes-Benz S-Class – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/",
+      "language": "en",
+      "title": "Renault – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
+      "language": "en",
+      "title": "Toyota Corolla – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+      "language": "en",
+      "title": "Volkswagen Tiguan – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/",
+      "language": "en",
+      "title": "Volvo V40 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/",
+      "language": "en",
+      "title": "Volvo XC90 – paintless dent repair near Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/contact/",
+      "language": "en",
+      "title": "Contact"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/",
+      "language": "en",
+      "title": "Paintless dent repair in Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/pricing/",
+      "language": "en",
+      "title": "Gloss Garage service pricing – PDR Wrocław"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/privacy-policy/",
+      "language": "en",
+      "title": "Privacy and cookie policy"
     },
     {
       "url": "https://gg-pdr.pl/",
@@ -487,17 +691,20 @@
       "vehicle_name": "Audi Q7",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "górna część prawego tylnego błotnika przy tylnym słupku nadwozia",
-        "ru": "верхняя часть правого заднего крыла возле задней стойки кузова"
+        "ru": "верхняя часть правого заднего крыла возле задней стойки кузова",
+        "en": "Localised dent on the upper right rear quarter panel near the rear pillar"
       },
       "damage_description": {
         "pl": "Miejscowe wgniecenie górnej części prawego tylnego błotnika przy tylnym słupku nadwozia",
-        "ru": "Локальная вмятина в верхней части правого заднего крыла возле задней стойки кузова"
+        "ru": "Локальная вмятина в верхней части правого заднего крыла возле задней стойки кузова",
+        "en": "Localised dent on the upper right rear quarter panel near the rear pillar"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": null,
@@ -514,7 +721,8 @@
           "height": 1280,
           "alt": {
             "pl": "Audi Q7 – wgniecenie tylnego błotnika przed naprawą PDR.",
-            "ru": "Audi Q7 – вмятина заднего крыла до ремонта PDR."
+            "ru": "Audi Q7 – вмятина заднего крыла до ремонта PDR.",
+            "en": "Audi Q7 – Right rear quarter panel before PDR"
           },
           "phase": "before"
         },
@@ -524,7 +732,8 @@
           "height": 1280,
           "alt": {
             "pl": "Audi Q7 – tylny błotnik po usunięciu wgniecenia bez lakierowania.",
-            "ru": "Audi Q7 – заднее крыло после удаления вмятины без покраски."
+            "ru": "Audi Q7 – заднее крыло после удаления вмятины без покраски.",
+            "en": "Audi Q7 – Right rear quarter panel after paintless dent removal"
           },
           "phase": "after"
         }
@@ -537,13 +746,19 @@
         "ru": {
           "title": "Audi Q7 – удаление вмятины без покраски за 15 минут",
           "damage_description": "Локальная вмятина в верхней части правого заднего крыла возле задней стойки кузова"
+        },
+        "en": {
+          "title": "Audi Q7 – paintless dent repair near Wrocław",
+          "damage_description": "Localised dent on the upper right rear quarter panel near the rear pillar"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/index.md"
       },
       "damage_count": 1,
       "damage": "Miejscowe wgniecenie górnej części prawego tylnego błotnika przy tylnej słupku nadwozia",
@@ -556,17 +771,20 @@
       "vehicle_name": "Audi A4",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przedni prawy błotnik",
-        "ru": "переднее правое крыло"
+        "ru": "переднее правое крыло",
+        "en": "Dent in the right front wing"
       },
       "damage_description": {
         "pl": "Wgniecenie prawego przedniego błotnika",
-        "ru": "Вмятина на правом переднем крыле"
+        "ru": "Вмятина на правом переднем крыле",
+        "en": "Dent in the right front wing"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -586,7 +804,8 @@
           "height": 1448,
           "alt": {
             "pl": "Prawy przedni błotnik czarnego Audi A4 z odbiciem tablicy kontrolnej PDR przy reflektorze",
-            "ru": "Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой"
+            "ru": "Правое переднее крыло чёрного Audi A4 с отражением контрольного экрана PDR рядом с фарой",
+            "en": "Audi A4 – Right front wing near the wheel"
           }
         },
         {
@@ -595,7 +814,8 @@
           "height": 1448,
           "alt": {
             "pl": "Zbliżenie odbicia linii tablicy PDR na prawym przednim błotniku Audi A4",
-            "ru": "Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4"
+            "ru": "Крупный план отражения линий экрана PDR на правом переднем крыле Audi A4",
+            "en": "Audi A4 – Right front wing viewed from the side"
           }
         },
         {
@@ -604,7 +824,8 @@
           "height": 1448,
           "alt": {
             "pl": "Krawędź prawego przedniego błotnika Audi A4 przy kole i połączeniu ze zderzakiem",
-            "ru": "Край правого переднего крыла Audi A4 у колеса и стыка с бампером"
+            "ru": "Край правого переднего крыла Audi A4 у колеса и стыка с бампером",
+            "en": "Audi A4 – Reflection on the right front wing"
           }
         },
         {
@@ -613,7 +834,8 @@
           "height": 1448,
           "alt": {
             "pl": "Prawy przedni błotnik Audi A4 nad kołem, widok z niskiej perspektywy",
-            "ru": "Правое переднее крыло Audi A4 над колесом, вид снизу"
+            "ru": "Правое переднее крыло Audi A4 над колесом, вид снизу",
+            "en": "Audi A4 – Detail of the right front wing"
           }
         }
       ],
@@ -625,13 +847,19 @@
         "ru": {
           "title": "Audi A4 — ремонт правого переднего крыла методом PDR",
           "damage_description": "Вмятина на правом переднем крыле"
+        },
+        "en": {
+          "title": "Audi A4 – paintless dent repair near Wrocław",
+          "damage_description": "Dent in the right front wing"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/index.md"
       }
     },
     {
@@ -641,17 +869,20 @@
       "vehicle_name": "Toyota Corolla",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przednie prawe drzwi",
-        "ru": "передняя правая дверь"
+        "ru": "передняя правая дверь",
+        "en": "Dent in the right front door below the mirror"
       },
       "damage_description": {
         "pl": "Wgniecenie prawych przednich drzwi",
-        "ru": "Вмятина на правой передней двери"
+        "ru": "Вмятина на правой передней двери",
+        "en": "Dent in the right front door below the mirror"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -671,7 +902,8 @@
           "height": 1448,
           "alt": {
             "pl": "Prawe przednie drzwi białej Toyoty Corolli z odbiciem pasów lampy PDR poniżej lusterka",
-            "ru": "Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом"
+            "ru": "Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом",
+            "en": "Toyota Corolla – Right front door with reflected PDR light"
           }
         },
         {
@@ -680,7 +912,8 @@
           "height": 1448,
           "alt": {
             "pl": "Zbliżenie prawych przednich drzwi Toyoty Corolli z załamaniem odbicia światła lampy PDR",
-            "ru": "Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR"
+            "ru": "Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR",
+            "en": "Toyota Corolla – Detail of the door with a distorted light reflection"
           }
         }
       ],
@@ -692,13 +925,19 @@
         "ru": {
           "title": "Toyota Corolla — удаление вмятины на правой передней двери",
           "damage_description": "Вмятина на правой передней двери"
+        },
+        "en": {
+          "title": "Toyota Corolla – paintless dent repair near Wrocław",
+          "damage_description": "Dent in the right front door below the mirror"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/index.md"
       }
     },
     {
@@ -708,17 +947,20 @@
       "vehicle_name": "Volkswagen Tiguan",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "tylny prawy błotnik",
-        "ru": "заднее правое крыло"
+        "ru": "заднее правое крыло",
+        "en": "Dent in the right rear quarter panel"
       },
       "damage_description": {
         "pl": "Wgniecenie prawego tylnego błotnika",
-        "ru": "Вмятина на правом заднем крыле"
+        "ru": "Вмятина на правом заднем крыле",
+        "en": "Dent in the right rear quarter panel"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -738,7 +980,8 @@
           "height": 1448,
           "alt": {
             "pl": "Prawy tylny błotnik szarego Volkswagena Tiguana między lampą, klapką wlewu i nadkolem",
-            "ru": "Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой"
+            "ru": "Правое заднее крыло серого Volkswagen Tiguan между фонарём, лючком бака и аркой",
+            "en": "Volkswagen Tiguan – Right rear quarter panel between rear lamp, fuel flap and wheel arch"
           }
         },
         {
@@ -747,7 +990,8 @@
           "height": 1448,
           "alt": {
             "pl": "Prawy tylny błotnik Volkswagena Tiguana widziany z dołu od strony tylnej lampy",
-            "ru": "Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря"
+            "ru": "Правое заднее крыло Volkswagen Tiguan, вид снизу со стороны заднего фонаря",
+            "en": "Volkswagen Tiguan – Right rear quarter panel viewed from below near the rear lamp"
           }
         },
         {
@@ -756,7 +1000,8 @@
           "height": 1448,
           "alt": {
             "pl": "Widok wzdłuż prawego boku Volkswagena Tiguana z odbiciami na tylnym błotniku",
-            "ru": "Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле"
+            "ru": "Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле",
+            "en": "Volkswagen Tiguan – View along the right side with reflections on the rear quarter panel"
           }
         },
         {
@@ -765,7 +1010,8 @@
           "height": 1448,
           "alt": {
             "pl": "Prawy tylny błotnik Volkswagena Tiguana nad kołem, widok ukośny przy tylnej lampie",
-            "ru": "Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём"
+            "ru": "Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём",
+            "en": "Volkswagen Tiguan – Oblique view above the rear wheel near the lamp"
           }
         }
       ],
@@ -777,13 +1023,19 @@
         "ru": {
           "title": "Volkswagen Tiguan — ремонт правого заднего крыла PDR",
           "damage_description": "Вмятина на правом заднем крыле"
+        },
+        "en": {
+          "title": "Volkswagen Tiguan – paintless dent repair near Wrocław",
+          "damage_description": "Dent in the right rear quarter panel"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md"
       }
     },
     {
@@ -793,17 +1045,20 @@
       "vehicle_name": "Mazda CX-5",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przedni prawy błotnik",
-        "ru": "переднее правое крыло"
+        "ru": "переднее правое крыло",
+        "en": "Dent in the right front wing"
       },
       "damage_description": {
         "pl": "Wgniecenie przedniego prawego błotnika",
-        "ru": "Вмятина переднего правого крыла"
+        "ru": "Вмятина переднего правого крыла",
+        "en": "Dent in the right front wing"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -823,7 +1078,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 – wgniecenie przedniego prawego błotnika przed naprawą PDR, widok nad kołem",
-            "ru": "Mazda CX-5 — вмятина переднего правого крыла до ремонта PDR, вид над колесом"
+            "ru": "Mazda CX-5 — вмятина переднего правого крыла до ремонта PDR, вид над колесом",
+            "en": "Mazda CX-5 – Right front wing before PDR, above the wheel"
           },
           "phase": "before"
         },
@@ -833,7 +1089,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 – przedni prawy błotnik przed naprawą PDR, widok od strony reflektora",
-            "ru": "Mazda CX-5 — переднее правое крыло до ремонта PDR, вид со стороны фары"
+            "ru": "Mazda CX-5 — переднее правое крыло до ремонта PDR, вид со стороны фары",
+            "en": "Mazda CX-5 – Right front wing before PDR, from the headlamp"
           },
           "phase": "before"
         },
@@ -843,7 +1100,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 – wgniecenie przedniego prawego błotnika przed naprawą PDR, zbliżenie przy nadkolu",
-            "ru": "Mazda CX-5 — повреждение переднего правого крыла до ремонта PDR, крупный план у колёсной арки"
+            "ru": "Mazda CX-5 — повреждение переднего правого крыла до ремонта PDR, крупный план у колёсной арки",
+            "en": "Mazda CX-5 – Close-up of the dent before PDR near the wheel arch"
           },
           "phase": "before"
         },
@@ -853,7 +1111,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 – przedni prawy błotnik po naprawie PDR, widok wzdłuż nadkola",
-            "ru": "Mazda CX-5 — переднее правое крыло после ремонта PDR, вид вдоль колёсной арки"
+            "ru": "Mazda CX-5 — переднее правое крыло после ремонта PDR, вид вдоль колёсной арки",
+            "en": "Mazda CX-5 – Right front wing after PDR along the wheel arch"
           },
           "phase": "after"
         },
@@ -863,7 +1122,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 – odtworzona geometria przedniego prawego błotnika po naprawie PDR, widok nad kołem",
-            "ru": "Mazda CX-5 — восстановленная геометрия переднего правого крыла после ремонта PDR, вид над колесом"
+            "ru": "Mazda CX-5 — восстановленная геометрия переднего правого крыла после ремонта PDR, вид над колесом",
+            "en": "Mazda CX-5 – Restored wing geometry above the wheel"
           },
           "phase": "after"
         },
@@ -873,7 +1133,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 – przedni prawy błotnik po naprawie PDR bez lakierowania, widok od strony reflektora",
-            "ru": "Mazda CX-5 — переднее правое крыло после ремонта PDR без покраски, вид со стороны фары"
+            "ru": "Mazda CX-5 — переднее правое крыло после ремонта PDR без покраски, вид со стороны фары",
+            "en": "Mazda CX-5 – Right front wing after PDR, from the headlamp"
           },
           "phase": "after"
         }
@@ -886,13 +1147,19 @@
         "ru": {
           "title": "Mazda CX-5 — удаление вмятины переднего правого крыла методом PDR",
           "damage_description": "Вмятина переднего правого крыла"
+        },
+        "en": {
+          "title": "Mazda CX-5 – dent in the right front wing repaired using PDR",
+          "damage_description": "Dent in the right front wing"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/index.md"
       }
     },
     {
@@ -902,17 +1169,20 @@
       "vehicle_name": "Audi Q8",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "maska",
-        "ru": "капот"
+        "ru": "капот",
+        "en": "Dent in the bonnet"
       },
       "damage_description": {
         "pl": "Wgniecenie maski",
-        "ru": "Вмятина на капоте"
+        "ru": "Вмятина на капоте",
+        "en": "Dent in the bonnet"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -932,7 +1202,8 @@
           "height": 1280,
           "alt": {
             "pl": "Audi Q8 – wgniecenie maski przed naprawą PDR w Gloss Garage Wrocław",
-            "ru": "Audi Q8 — вмятина на капоте до удаления методом PDR в Gloss Garage Вроцлав"
+            "ru": "Audi Q8 — вмятина на капоте до удаления методом PDR в Gloss Garage Вроцлав",
+            "en": "Audi Q8 – Bonnet dent before PDR"
           },
           "phase": "before"
         },
@@ -942,7 +1213,8 @@
           "height": 1280,
           "alt": {
             "pl": "Audi Q8 – maska po usunięciu wgniecenia bez lakierowania, Gloss Garage Wrocław",
-            "ru": "Audi Q8 — капот после удаления вмятины без покраски в Gloss Garage Вроцлав"
+            "ru": "Audi Q8 — капот после удаления вмятины без покраски в Gloss Garage Вроцлав",
+            "en": "Audi Q8 – Bonnet after paintless dent removal"
           },
           "phase": "after"
         }
@@ -955,13 +1227,19 @@
         "ru": {
           "title": "Audi Q8 — удаление вмятины на капоте методом PDR во Вроцлаве",
           "damage_description": "Вмятина на капоте"
+        },
+        "en": {
+          "title": "Audi Q8 – paintless dent repair near Wrocław",
+          "damage_description": "Dent in the bonnet"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md"
       }
     },
     {
@@ -971,17 +1249,20 @@
       "vehicle_name": "BMW M5 G90",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "lewy tylny błotnik",
-        "ru": "левое заднее крыло"
+        "ru": "левое заднее крыло",
+        "en": "Dent in the left rear quarter panel"
       },
       "damage_description": {
         "pl": "Wgniecenie lewego tylnego błotnika",
-        "ru": "Вмятина левого заднего крыла"
+        "ru": "Вмятина левого заднего крыла",
+        "en": "Dent in the left rear quarter panel"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1001,7 +1282,8 @@
           "height": 1280,
           "alt": {
             "pl": "BMW M5 G90 – wgniecenie lewego tylnego błotnika przed naprawą PDR we Wrocławiu.",
-            "ru": "BMW M5 G90 – вмятина левого заднего крыла до PDR ремонта во Вроцлаве."
+            "ru": "BMW M5 G90 – вмятина левого заднего крыла до PDR ремонта во Вроцлаве.",
+            "en": "BMW M5 G90 – Left rear quarter panel before PDR"
           },
           "phase": "before"
         },
@@ -1011,7 +1293,8 @@
           "height": 1280,
           "alt": {
             "pl": "BMW M5 G90 – tylny błotnik po usunięciu wgniecenia bez lakierowania w Gloss Garage.",
-            "ru": "BMW M5 G90 – заднее крыло после удаления вмятины без покраски в Gloss Garage."
+            "ru": "BMW M5 G90 – заднее крыло после удаления вмятины без покраски в Gloss Garage.",
+            "en": "BMW M5 G90 – Rear quarter panel after paintless dent removal"
           },
           "phase": "after"
         }
@@ -1024,13 +1307,19 @@
         "ru": {
           "title": "BMW M5 G90 – удаление вмятины без покраски во Вроцлаве",
           "damage_description": "Вмятина левого заднего крыла"
+        },
+        "en": {
+          "title": "BMW M5 G90 – paintless dent repair near Wrocław",
+          "damage_description": "Dent in the left rear quarter panel"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1040,19 +1329,22 @@
       "vehicle_name": "Mercedes-Benz V-Class",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Miejscowe wgniecenie w obrębie przetłoczenia karoserii",
-        "ru": "Локальная вмятина в области ребра жёсткости кузовного элемента"
+        "ru": "Локальная вмятина в области ребра жёсткости кузовного элемента",
+        "en": "Localised dent at a body contour line"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
         "pl": "Dzięki zastosowaniu technologii PDR przywrócono prawidłowy kształt karoserii, zachowując oryginalną powłokę lakierniczą.",
-        "ru": "Применение технологии PDR позволило восстановить форму кузова с сохранением оригинального лакокрасочного покрытия."
+        "ru": "Применение технологии PDR позволило восстановить форму кузова с сохранением оригинального лакокрасочного покрытия.",
+        "en": "PDR restored the bodywork shape while preserving the original paint."
       },
       "repair_duration_minutes": 60,
       "repair_price": 300,
@@ -1067,7 +1359,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz Klasy V – wgniecenie karoserii przed naprawą PDR we Wrocławiu",
-            "ru": "Mercedes-Benz V-Class – вмятина кузова до ремонта PDR во Вроцлаве"
+            "ru": "Mercedes-Benz V-Class – вмятина кузова до ремонта PDR во Вроцлаве",
+            "en": "Mercedes-Benz V-Class – Body dent before PDR"
           },
           "phase": "before"
         },
@@ -1077,7 +1370,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz Klasy V – efekt usuwania wgniecenia bez lakierowania w Gloss Garage",
-            "ru": "Mercedes-Benz V-Class – результат удаления вмятины без покраски в Gloss Garage"
+            "ru": "Mercedes-Benz V-Class – результат удаления вмятины без покраски в Gloss Garage",
+            "en": "Mercedes-Benz V-Class – Bodywork after paintless dent removal"
           },
           "phase": "after"
         }
@@ -1090,13 +1384,19 @@
         "ru": {
           "title": "Mercedes-Benz V-Class – удаление вмятины без покраски во Вроцлаве",
           "damage_description": "Локальная вмятина в области ребра жёсткости кузовного элемента"
+        },
+        "en": {
+          "title": "Mercedes-Benz V-Class – paintless dent repair near Wrocław",
+          "damage_description": "Localised dent at a body contour line"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1106,17 +1406,20 @@
       "vehicle_name": "Mazda CX-5",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "prawy przedni błotnik, przetłoczenie nad nadkolem",
-        "ru": "переднее правое крыло, ребро жёсткости над колёсной аркой"
+        "ru": "переднее правое крыло, ребро жёсткости над колёсной аркой",
+        "en": "Deep dent in the right front wing and body line above the wheel arch"
       },
       "damage_description": {
         "pl": "Głębokie wgniecenie prawego przedniego błotnika i przetłoczenia nad nadkolem",
-        "ru": "Глубокая вмятина переднего правого крыла и ребра жёсткости над колёсной аркой"
+        "ru": "Глубокая вмятина переднего правого крыла и ребра жёсткости над колёсной аркой",
+        "en": "Deep dent in the right front wing and body line above the wheel arch"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1136,7 +1439,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 – uszkodzony prawy przedni błotnik przed naprawą PDR.",
-            "ru": "Переднее правое крыло Mazda CX-5 до ремонта PDR."
+            "ru": "Переднее правое крыло Mazda CX-5 до ремонта PDR.",
+            "en": "Mazda CX-5 – Damaged right front wing before PDR"
           },
           "phase": "before"
         },
@@ -1146,7 +1450,8 @@
           "height": 1280,
           "alt": {
             "pl": "Głębokie wgniecenie na przetłoczeniu błotnika Mazda CX-5.",
-            "ru": "Глубокая вмятина на ребре жёсткости крыла Mazda CX-5."
+            "ru": "Глубокая вмятина на ребре жёсткости крыла Mazda CX-5.",
+            "en": "Mazda CX-5 – Deep dent along the wing body line"
           },
           "phase": "before"
         },
@@ -1156,7 +1461,8 @@
           "height": 1280,
           "alt": {
             "pl": "Deformacja błotnika nad nadkolem Mazda CX-5 przed naprawą.",
-            "ru": "Деформация крыла над колёсной аркой Mazda CX-5."
+            "ru": "Деформация крыла над колёсной аркой Mazda CX-5.",
+            "en": "Mazda CX-5 – Wing deformation above the wheel arch before repair"
           },
           "phase": "before"
         },
@@ -1166,7 +1472,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mazda CX-5 po usunięciu wgniecenia bez lakierowania.",
-            "ru": "Mazda CX-5 после удаления вмятины без покраски."
+            "ru": "Mazda CX-5 после удаления вмятины без покраски.",
+            "en": "Mazda CX-5 – Car after paintless dent removal"
           },
           "phase": "after"
         },
@@ -1176,7 +1483,8 @@
           "height": 1280,
           "alt": {
             "pl": "Odtworzone przetłoczenie błotnika Mazda CX-5 po naprawie PDR.",
-            "ru": "Восстановленное ребро жёсткости крыла Mazda CX-5."
+            "ru": "Восстановленное ребро жёсткости крыла Mazda CX-5.",
+            "en": "Mazda CX-5 – Restored wing body line after PDR"
           },
           "phase": "after"
         },
@@ -1186,7 +1494,8 @@
           "height": 1280,
           "alt": {
             "pl": "Nadkole Mazda CX-5 po naprawie w Gloss Garage Wrocław.",
-            "ru": "Колёсная арка Mazda CX-5 после ремонта PDR во Вроцлаве."
+            "ru": "Колёсная арка Mazda CX-5 после ремонта PDR во Вроцлаве.",
+            "en": "Mazda CX-5 – Wheel arch after PDR"
           },
           "phase": "after"
         }
@@ -1199,13 +1508,19 @@
         "ru": {
           "title": "Mazda CX-5 – удаление вмятины переднего крыла без покраски во Вроцлаве",
           "damage_description": "Глубокая вмятина переднего правого крыла и ребра жёсткости над колёсной аркой"
+        },
+        "en": {
+          "title": "Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR",
+          "damage_description": "Deep dent in the right front wing and body line above the wheel arch"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/mazda-cx5-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1215,17 +1530,20 @@
       "vehicle_name": "Volvo V40",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "lewy tylny błotnik",
-        "ru": "левое заднее крыло"
+        "ru": "левое заднее крыло",
+        "en": "Extensive deformation of the left rear quarter panel"
       },
       "damage_description": {
         "pl": "Rozległa deformacja lewego tylnego błotnika",
-        "ru": "Масштабная деформация заднего левого крыла"
+        "ru": "Масштабная деформация заднего левого крыла",
+        "en": "Extensive deformation of the left rear quarter panel"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1245,7 +1563,8 @@
           "height": 1280,
           "alt": {
             "pl": "Volvo V40 – wgniecenie lewego tylnego błotnika przed naprawą PDR we Wrocławiu.",
-            "ru": "Volvo V40 – вмятина заднего левого крыла до ремонта PDR во Вроцлаве."
+            "ru": "Volvo V40 – вмятина заднего левого крыла до ремонта PDR во Вроцлаве.",
+            "en": "Volvo V40 – Left rear quarter panel dent before PDR"
           },
           "phase": "before"
         },
@@ -1255,7 +1574,8 @@
           "height": 1280,
           "alt": {
             "pl": "Volvo V40 – deformacja tylnego błotnika i nadkola przed naprawą.",
-            "ru": "Volvo V40 – деформация заднего крыла и колёсной арки до ремонта."
+            "ru": "Volvo V40 – деформация заднего крыла и колёсной арки до ремонта.",
+            "en": "Volvo V40 – Rear quarter panel and wheel arch deformation before repair"
           },
           "phase": "before"
         },
@@ -1265,7 +1585,8 @@
           "height": 1280,
           "alt": {
             "pl": "Volvo V40 – tylny błotnik po usunięciu wgnieceń metodą PDR.",
-            "ru": "Volvo V40 – заднее крыло после удаления вмятин методом PDR."
+            "ru": "Volvo V40 – заднее крыло после удаления вмятин методом PDR.",
+            "en": "Volvo V40 – Rear quarter panel after PDR, before final assembly"
           },
           "phase": "after"
         },
@@ -1275,7 +1596,8 @@
           "height": 1280,
           "alt": {
             "pl": "Volvo V40 – odtworzony profil nadkola po naprawie PDR Gloss Garage.",
-            "ru": "Volvo V40 – восстановленный профиль колёсной арки после ремонта PDR Gloss Garage."
+            "ru": "Volvo V40 – восстановленный профиль колёсной арки после ремонта PDR Gloss Garage.",
+            "en": "Volvo V40 – Restored wheel arch profile before final assembly"
           },
           "phase": "after"
         }
@@ -1288,13 +1610,19 @@
         "ru": {
           "title": "Volvo V40 – удаление сложных вмятин заднего крыла методом PDR во Вроцлаве",
           "damage_description": "Масштабная деформация заднего левого крыла"
+        },
+        "en": {
+          "title": "Volvo V40 – paintless dent repair near Wrocław",
+          "damage_description": "Extensive deformation of the left rear quarter panel"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/volvo-v40-pdr/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/index.md"
       }
     },
     {
@@ -1304,19 +1632,22 @@
       "vehicle_name": "Mercedes-Benz GLE",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Wgniecenie karoserii w okolicy nadkola",
-        "ru": "Вмятина кузова возле колёсной арки"
+        "ru": "Вмятина кузова возле колёсной арки",
+        "en": "Body dent near the wheel arch"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
         "pl": "Efektem wykonanej pracy jest usunięcie wgniecenia oraz przywrócenie naturalnej geometrii karoserii. Widoczne zarysowanie lakieru pozostaje odrębnym uszkodzeniem, którego usunięcie nie jest rezultatem naprawy PDR.",
-        "ru": "В результате выполненных работ вмятина была устранена, а геометрия кузова восстановлена. Оставшаяся царапина лакокрасочного покрытия является отдельным повреждением, устранение которого не является результатом PDR-ремонта."
+        "ru": "В результате выполненных работ вмятина была устранена, а геометрия кузова восстановлена. Оставшаяся царапина лакокрасочного покрытия является отдельным повреждением, устранение которого не является результатом PDR-ремонта.",
+        "en": "The dent was removed and the panel geometry restored. The remaining paint scratch is a separate defect not repaired by PDR."
       },
       "repair_duration_minutes": null,
       "repair_price": null,
@@ -1331,7 +1662,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz GLE – wgniecenie przy nadkolu przed naprawą PDR we Wrocławiu",
-            "ru": "Mercedes-Benz GLE – вмятина возле колёсной арки до ремонта ПДР во Вроцлаве"
+            "ru": "Mercedes-Benz GLE – вмятина возле колёсной арки до ремонта ПДР во Вроцлаве",
+            "en": "Mercedes-Benz GLE – Dent near wheel arch before PDR"
           },
           "phase": "before"
         },
@@ -1341,7 +1673,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz GLE po usunięciu wgniecenia metodą PDR w Gloss Garage we Wrocławiu",
-            "ru": "Mercedes-Benz GLE после удаления вмятины без покраски в Gloss Garage во Вроцлаве"
+            "ru": "Mercedes-Benz GLE после удаления вмятины без покраски в Gloss Garage во Вроцлаве",
+            "en": "Mercedes-Benz GLE – Bodywork after paintless dent removal"
           },
           "phase": "after"
         }
@@ -1354,13 +1687,19 @@
         "ru": {
           "title": "Mercedes-Benz GLE – удаление вмятины без покраски методом PDR во Вроцлаве",
           "damage_description": "Вмятина кузова возле колёсной арки"
+        },
+        "en": {
+          "title": "Mercedes-Benz GLE – paintless dent repair near Wrocław",
+          "damage_description": "Body dent near the wheel arch"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1370,14 +1709,16 @@
       "vehicle_name": "BMW X4",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Miejscowe wgniecenia karoserii",
-        "ru": "Локальные вмятины на кузове"
+        "ru": "Локальные вмятины на кузове",
+        "en": "Localised body dents"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1397,7 +1738,8 @@
           "height": 1280,
           "alt": {
             "pl": "BMW X4 przed usunięciem wgnieceń metodą PDR we Wrocławiu",
-            "ru": "BMW X4 до удаления вмятин методом PDR во Вроцлаве"
+            "ru": "BMW X4 до удаления вмятин методом PDR во Вроцлаве",
+            "en": "BMW X4 – Bodywork before PDR"
           },
           "phase": "before"
         },
@@ -1407,7 +1749,8 @@
           "height": 1280,
           "alt": {
             "pl": "BMW X4 po naprawie wgnieceń bez lakierowania w Gloss Garage",
-            "ru": "BMW X4 после удаления вмятин без покраски в Gloss Garage"
+            "ru": "BMW X4 после удаления вмятин без покраски в Gloss Garage",
+            "en": "BMW X4 – Bodywork after paintless dent removal"
           },
           "phase": "after"
         }
@@ -1420,13 +1763,19 @@
         "ru": {
           "title": "BMW X4 – удаление вмятин без покраски во Вроцлаве",
           "damage_description": "Локальные вмятины на кузове"
+        },
+        "en": {
+          "title": "BMW X4 – paintless dent repair near Wrocław",
+          "damage_description": "Localised body dents"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/bmw-x4-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1436,17 +1785,20 @@
       "vehicle_name": "Mercedes-Benz EQS",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "okolica tylnego błotnika",
-        "ru": "область заднего крыла"
+        "ru": "область заднего крыла",
+        "en": "Localised body deformations near the rear quarter panel"
       },
       "damage_description": {
         "pl": "Miejscowe deformacje karoserii w okolicy tylnego błotnika",
-        "ru": "Локальные вмятины кузова в области заднего крыла"
+        "ru": "Локальные вмятины кузова в области заднего крыла",
+        "en": "Localised body deformations near the rear quarter panel"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1466,7 +1818,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz EQS – dodatkowe ujęcie karoserii w świetle lampy PDR",
-            "ru": "Mercedes-Benz EQS – дополнительный снимок кузова при освещении лампой PDR"
+            "ru": "Mercedes-Benz EQS – дополнительный снимок кузова при освещении лампой PDR",
+            "en": "Mercedes-Benz EQS – Additional body detail under PDR light"
           }
         },
         {
@@ -1475,7 +1828,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz EQS – detal powierzchni karoserii z odbiciem lampy PDR",
-            "ru": "Mercedes-Benz EQS – деталь поверхности кузова с отражением лампы PDR"
+            "ru": "Mercedes-Benz EQS – деталь поверхности кузова с отражением лампы PDR",
+            "en": "Mercedes-Benz EQS – Surface detail with reflected PDR light"
           }
         },
         {
@@ -1484,7 +1838,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz EQS przed naprawą PDR – wgniecenie przy tylnym błotniku",
-            "ru": "Mercedes-Benz EQS до ремонта PDR – вмятина возле заднего крыла"
+            "ru": "Mercedes-Benz EQS до ремонта PDR – вмятина возле заднего крыла",
+            "en": "Mercedes-Benz EQS – Dent near rear quarter panel before PDR"
           },
           "phase": "before"
         },
@@ -1494,7 +1849,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz EQS po naprawie PDR – tylna część karoserii w świetle lampy",
-            "ru": "Mercedes-Benz EQS после ремонта PDR – задняя часть кузова при освещении лампой"
+            "ru": "Mercedes-Benz EQS после ремонта PDR – задняя часть кузова при освещении лампой",
+            "en": "Mercedes-Benz EQS – Rear bodywork after PDR under inspection light"
           },
           "phase": "after"
         }
@@ -1507,13 +1863,19 @@
         "ru": {
           "title": "Mercedes-Benz EQS – удаление вмятин без покраски во Вроцлаве",
           "damage_description": "Локальные вмятины кузова в области заднего крыла"
+        },
+        "en": {
+          "title": "Mercedes-Benz EQS – paintless dent repair near Wrocław",
+          "damage_description": "Localised body deformations near the rear quarter panel"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1523,17 +1885,20 @@
       "vehicle_name": "Volvo XC90",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "klapa bagażnika, obszar przetłoczenia",
-        "ru": "крышка багажника, зона ребра жёсткости"
+        "ru": "крышка багажника, зона ребра жёсткости",
+        "en": "Two deep tailgate dents along a body line"
       },
       "damage_description": {
         "pl": "Dwa głębokie wgniecenia klapy bagażnika w obszarze przetłoczenia",
-        "ru": "Две глубокие вмятины крышки багажника в зоне ребра жёсткости"
+        "ru": "Две глубокие вмятины крышки багажника в зоне ребра жёсткости",
+        "en": "Two deep tailgate dents along a body line"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1553,7 +1918,8 @@
           "height": 1280,
           "alt": {
             "pl": "Volvo XC90 przed naprawą PDR – dwa głębokie wgniecenia klapy bagażnika widoczne w świetle lampy PDR.",
-            "ru": "Volvo XC90 до ремонта PDR – две глубокие вмятины крышки багажника в отражении света диагностической лампы."
+            "ru": "Volvo XC90 до ремонта PDR – две глубокие вмятины крышки багажника в отражении света диагностической лампы.",
+            "en": "Volvo XC90 – Two deep tailgate dents before PDR under inspection light"
           },
           "phase": "before"
         },
@@ -1563,7 +1929,8 @@
           "height": 1280,
           "alt": {
             "pl": "Volvo XC90 po naprawie PDR – przywrócony kształt klapy bagażnika i równomierne odbicie linii świetlnych.",
-            "ru": "Volvo XC90 после ремонта PDR – восстановленная поверхность крышки багажника с равномерным отражением световых линий."
+            "ru": "Volvo XC90 после ремонта PDR – восстановленная поверхность крышки багажника с равномерным отражением световых линий.",
+            "en": "Volvo XC90 – Restored tailgate shape and even light reflections after PDR"
           },
           "phase": "after"
         }
@@ -1576,13 +1943,19 @@
         "ru": {
           "title": "Volvo XC90 – удаление вмятин без покраски во Вроцлаве",
           "damage_description": "Две глубокие вмятины крышки багажника в зоне ребра жёсткости"
+        },
+        "en": {
+          "title": "Volvo XC90 – paintless dent repair near Wrocław",
+          "damage_description": "Two deep tailgate dents along a body line"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1592,17 +1965,20 @@
       "vehicle_name": "BMW 5 Series",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "drzwi, krawędź elementu",
-        "ru": "дверь, край кузовного элемента"
+        "ru": "дверь, край кузовного элемента",
+        "en": "Deep door dent at the edge of the panel"
       },
       "damage_description": {
         "pl": "Głębokie wgniecenie drzwi przy krawędzi elementu",
-        "ru": "Глубокая вмятина возле края двери"
+        "ru": "Глубокая вмятина возле края двери",
+        "en": "Deep door dent at the edge of the panel"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1622,7 +1998,8 @@
           "height": 1280,
           "alt": {
             "pl": "BMW Serii 5 przed naprawą PDR – głębokie wgniecenie drzwi przy krawędzi elementu widoczne w świetle lampy diagnostycznej.",
-            "ru": "BMW 5 серии до ремонта PDR – глубокая вмятина возле края двери в отражении света диагностической лампы."
+            "ru": "BMW 5 серии до ремонта PDR – глубокая вмятина возле края двери в отражении света диагностической лампы.",
+            "en": "BMW 5 Series – Deep door-edge dent before PDR under inspection light"
           },
           "phase": "before"
         },
@@ -1632,7 +2009,8 @@
           "height": 1280,
           "alt": {
             "pl": "BMW Serii 5 po naprawie PDR – przywrócony kształt powierzchni drzwi widoczny w odbiciu linii świetlnych.",
-            "ru": "BMW 5 серии после ремонта PDR – восстановленная геометрия поверхности двери в отражении световых линий."
+            "ru": "BMW 5 серии после ремонта PDR – восстановленная геометрия поверхности двери в отражении световых линий.",
+            "en": "BMW 5 Series – Restored door surface after PDR"
           },
           "phase": "after"
         }
@@ -1645,13 +2023,19 @@
         "ru": {
           "title": "BMW 5 серии – удаление глубокой вмятины двери методом PDR во Вроцлаве",
           "damage_description": "Глубокая вмятина возле края двери"
+        },
+        "en": {
+          "title": "BMW 5 Series – paintless dent repair near Wrocław",
+          "damage_description": "Deep door dent at the edge of the panel"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/bmw-5-series-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/index.md"
       }
     },
     {
@@ -1661,17 +2045,20 @@
       "vehicle_name": "Mercedes-Benz GLB",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "boczna część dachu przy relingu i górnej krawędzi drzwi",
-        "ru": "боковая часть крыши возле рейлинга и верхней кромки двери"
+        "ru": "боковая часть крыши возле рейлинга и верхней кромки двери",
+        "en": "Difficult dent near the roof rail"
       },
       "damage_description": {
         "pl": "Trudne wgniecenie przy relingu dachowym",
-        "ru": "Сложная вмятина возле рейлинга крыши"
+        "ru": "Сложная вмятина возле рейлинга крыши",
+        "en": "Difficult dent near the roof rail"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
@@ -1691,7 +2078,8 @@
           "height": 1280,
           "alt": {
             "pl": "Wgniecenie przy relingu dachowym Mercedes-Benz GLB przed naprawą PDR.",
-            "ru": "Вмятина возле рейлинга крыши Mercedes-Benz GLB до ремонта PDR."
+            "ru": "Вмятина возле рейлинга крыши Mercedes-Benz GLB до ремонта PDR.",
+            "en": "Mercedes-Benz GLB – Dent near the roof rail before PDR"
           },
           "phase": "before"
         },
@@ -1701,7 +2089,8 @@
           "height": 1280,
           "alt": {
             "pl": "Mercedes-Benz GLB po usunięciu wgniecenia przy relingu dachowym bez lakierowania.",
-            "ru": "Mercedes-Benz GLB после удаления вмятины возле рейлинга крыши без покраски."
+            "ru": "Mercedes-Benz GLB после удаления вмятины возле рейлинга крыши без покраски.",
+            "en": "Mercedes-Benz GLB – Roof rail area after paintless dent removal"
           },
           "phase": "after"
         }
@@ -1714,13 +2103,19 @@
         "ru": {
           "title": "Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR",
           "damage_description": "Сложная вмятина возле рейлинга крыши"
+        },
+        "en": {
+          "title": "Mercedes-Benz GLB – paintless dent repair near Wrocław",
+          "damage_description": "Difficult dent near the roof rail"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/index.md"
       },
       "damage_count": 1,
       "complexity": "high",
@@ -1735,14 +2130,16 @@
       "vehicle_name": "Audi A6",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Miejscowe wgniecenie karoserii Audi A6",
-        "ru": "Локальная вмятина кузова Audi A6"
+        "ru": "Локальная вмятина кузова Audi A6",
+        "en": "Localised body dent"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": null,
@@ -1759,7 +2156,8 @@
           "height": 1280,
           "alt": {
             "pl": "Wgniecenie karoserii Audi A6 przed naprawą PDR w Gloss Garage pod Wrocławiem",
-            "ru": "Вмятина кузова Audi A6 до ремонта PDR в сервисе Gloss Garage под Вроцлавом"
+            "ru": "Вмятина кузова Audi A6 до ремонта PDR в сервисе Gloss Garage под Вроцлавом",
+            "en": "Audi A6 – Body dent before PDR"
           },
           "phase": "before"
         },
@@ -1769,7 +2167,8 @@
           "height": 1280,
           "alt": {
             "pl": "Karoseria Audi A6 po usunięciu wgniecenia bez lakierowania metodą PDR",
-            "ru": "Кузов Audi A6 после удаления вмятины без покраски методом PDR"
+            "ru": "Кузов Audi A6 после удаления вмятины без покраски методом PDR",
+            "en": "Audi A6 – Bodywork after paintless dent removal"
           },
           "phase": "after"
         }
@@ -1782,13 +2181,19 @@
         "ru": {
           "title": "Audi A6 – удаление вмятины методом PDR за 5 минут",
           "damage_description": "Локальная вмятина кузова Audi A6"
+        },
+        "en": {
+          "title": "Audi A6 – paintless dent repair near Wrocław",
+          "damage_description": "Localised body dent"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/index.md"
       },
       "damage_count": 1,
       "repair_address": "ul. Szkolna 40, Radwanice"
@@ -1800,22 +2205,26 @@
       "vehicle_name": "Renault",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przedni prawy błotnik",
-        "ru": "переднее правое крыло"
+        "ru": "переднее правое крыло",
+        "en": "Deep right front wing dent deforming the body line and wheel arch"
       },
       "damage_description": {
         "pl": "Głębokie wgniecenie przedniego prawego błotnika z deformacją przetłoczenia i geometrii nadkola",
-        "ru": "Глубокая вмятина переднего правого крыла с деформацией ребра жёсткости и геометрии колёсной арки"
+        "ru": "Глубокая вмятина переднего правого крыла с деформацией ребра жёсткости и геометрии колёсной арки",
+        "en": "Deep right front wing dent deforming the body line and wheel arch"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
         "pl": "Przywrócono kształt przedniego błotnika bez jego wymiany i ponownego lakierowania.",
-        "ru": "Восстановлена форма переднего крыла без его замены и повторной покраски."
+        "ru": "Восстановлена форма переднего крыла без его замены и повторной покраски.",
+        "en": "The front wing shape was restored without replacing or repainting the panel."
       },
       "repair_duration_minutes": 180,
       "repair_price": 800,
@@ -1830,7 +2239,8 @@
           "height": 1280,
           "alt": {
             "pl": "Głębokie wgniecenie przedniego prawego błotnika Renault przed naprawą PDR – widok z przodu",
-            "ru": "Глубокая вмятина переднего правого крыла Renault до ремонта PDR – вид спереди"
+            "ru": "Глубокая вмятина переднего правого крыла Renault до ремонта PDR – вид спереди",
+            "en": "Renault – Deep right front wing dent before PDR, front view"
           },
           "phase": "before"
         },
@@ -1840,7 +2250,8 @@
           "height": 1280,
           "alt": {
             "pl": "Głębokie wgniecenie przedniego prawego błotnika Renault przed naprawą PDR – zbliżenie",
-            "ru": "Глубокая вмятина переднего правого крыла Renault до ремонта PDR – крупный план"
+            "ru": "Глубокая вмятина переднего правого крыла Renault до ремонта PDR – крупный план",
+            "en": "Renault – Close-up of deep wing dent before PDR"
           },
           "phase": "before"
         },
@@ -1850,7 +2261,8 @@
           "height": 1280,
           "alt": {
             "pl": "Przedni prawy błotnik Renault po naprawie PDR – widok okolicy nadkola",
-            "ru": "Переднее правое крыло Renault после ремонта PDR – вид возле колёсной арки"
+            "ru": "Переднее правое крыло Renault после ремонта PDR – вид возле колёсной арки",
+            "en": "Renault – Right front wing after PDR near the wheel arch"
           },
           "phase": "after"
         },
@@ -1860,7 +2272,8 @@
           "height": 1280,
           "alt": {
             "pl": "Przedni prawy błotnik Renault po przywróceniu kształtu metodą PDR",
-            "ru": "Переднее правое крыло Renault после восстановления формы методом PDR"
+            "ru": "Переднее правое крыло Renault после восстановления формы методом PDR",
+            "en": "Renault – Restored right front wing after PDR"
           },
           "phase": "after"
         }
@@ -1873,13 +2286,19 @@
         "ru": {
           "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR",
           "damage_description": "Глубокая вмятина переднего правого крыла с деформацией ребра жёсткости и геометрии колёсной арки"
+        },
+        "en": {
+          "title": "Renault – paintless dent repair near Wrocław",
+          "damage_description": "Deep right front wing dent deforming the body line and wheel arch"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/index.md"
       },
       "damage_count": 1,
       "complexity": "high",
@@ -1895,22 +2314,26 @@
       "vehicle_name": "Mercedes-Benz S-Class",
       "schema_id": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/#article"
       },
       "service": "pdr",
       "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "prawe tylne błotnik w pobliżu klapki wlewu paliwa i nadkola",
-        "ru": "правое заднее крыло возле лючка топливного бака и колёсной арки"
+        "ru": "правое заднее крыло возле лючка топливного бака и колёсной арки",
+        "en": "Right rear quarter panel dent near the fuel flap and wheel arch"
       },
       "damage_description": {
         "pl": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu",
-        "ru": "Вмятина правого заднего крыла возле лючка топливного бака и колёсной арки"
+        "ru": "Вмятина правого заднего крыла возле лючка топливного бака и колёсной арки",
+        "en": "Right rear quarter panel dent near the fuel flap and wheel arch"
       },
       "repair_method": "Paintless Dent Repair",
       "repair_result": {
         "pl": "Wgniecenie prawego tylnego błotnika usunięto metodą PDR bez ponownego lakierowania.",
-        "ru": "Вмятину на правом заднем крыле удалили методом PDR без повторной покраски."
+        "ru": "Вмятину на правом заднем крыле удалили методом PDR без повторной покраски.",
+        "en": "The right rear quarter panel dent was removed using PDR without repainting."
       },
       "repair_duration_minutes": 90,
       "repair_price": 600,
@@ -1925,7 +2348,8 @@
           "height": 1280,
           "alt": {
             "pl": "Wgniecenie prawego tylnego błotnika Mercedes-Benz Klasy S przed naprawą PDR.",
-            "ru": "Вмятина правого заднего крыла Mercedes-Benz S-Class до ремонта PDR."
+            "ru": "Вмятина правого заднего крыла Mercedes-Benz S-Class до ремонта PDR.",
+            "en": "Mercedes-Benz S-Class – Right rear quarter panel dent before PDR"
           },
           "phase": "before"
         },
@@ -1935,7 +2359,8 @@
           "height": 1280,
           "alt": {
             "pl": "Prawy tylny błotnik Mercedes-Benz Klasy S po naprawie PDR w Gloss Garage.",
-            "ru": "Правое заднее крыло Mercedes-Benz S-Class после ремонта PDR в Gloss Garage."
+            "ru": "Правое заднее крыло Mercedes-Benz S-Class после ремонта PDR в Gloss Garage.",
+            "en": "Mercedes-Benz S-Class – Right rear quarter panel after PDR"
           },
           "phase": "after"
         }
@@ -1948,13 +2373,19 @@
         "ru": {
           "title": "Mercedes-Benz S-Class – удаление вмятины заднего крыла без покраски",
           "damage_description": "Вмятина правого заднего крыла возле лючка топливного бака и колёсной арки"
+        },
+        "en": {
+          "title": "Mercedes-Benz S-Class – paintless dent repair near Wrocław",
+          "damage_description": "Right rear quarter panel dent near the fuel flap and wheel arch"
         }
       },
       "url_pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/",
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/index.md"
       },
       "damage_count": 1,
       "damage": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu",
@@ -1972,14 +2403,18 @@
       "id": "pdr-price-factors",
       "title_pl": "Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?",
       "title_ru": "От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?",
+      "title_en": "What determines the price of PDR? Why can a small dent cost more than a large one?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/#article",
+        "en": "https://gg-pdr.pl/en/blog/what-determines-pdr-prices/#article"
       },
       "summary_pl": "Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.",
       "summary_ru": "От чего зависит цена удаления вмятин без покраски: материал кузова, доступ, плёнка PPF и сложность ремонта. Реальный пример Mercedes GLB за 800 zł.",
+      "summary_en": "What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/",
       "url_ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/",
+      "url_en": "https://gg-pdr.pl/en/blog/what-determines-pdr-prices/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-10",
       "date_modified": "2026-12-15",
@@ -2014,21 +2449,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/index.md",
+        "en": "https://gg-pdr.pl/en/blog/what-determines-pdr-prices/index.md"
       }
     },
     {
       "id": "pdr-repair-duration",
       "title_pl": "Ile trwa usuwanie wgnieceń metodą PDR?",
       "title_ru": "Сколько времени занимает удаление вмятин методом PDR?",
+      "title_en": "How long does paintless dent repair take?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/#article",
+        "en": "https://gg-pdr.pl/en/blog/how-long-does-pdr-take/#article"
       },
       "summary_pl": "Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 godzin oraz czynniki wpływające na czas usuwania wgnieceń.",
       "summary_ru": "Сколько времени занимает удаление вмятин без покраски? Реальные примеры ремонта от 20 минут до 8 часов в Gloss Garage под Вроцлавом.",
+      "summary_en": "How long does paintless dent repair take?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/",
       "url_ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/",
+      "url_en": "https://gg-pdr.pl/en/blog/how-long-does-pdr-take/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-10",
       "date_modified": "2026-12-10",
@@ -2064,21 +2504,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/index.md",
+        "en": "https://gg-pdr.pl/en/blog/how-long-does-pdr-take/index.md"
       }
     },
     {
       "id": "pdr-photo-estimate",
       "title_pl": "Jak zrobić zdjęcia do wyceny naprawy PDR?",
       "title_ru": "Как правильно сделать фотографии для оценки стоимости ремонта PDR?",
+      "title_en": "How to photograph dents for a PDR estimate",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/#article",
+        "en": "https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/#article"
       },
       "summary_pl": "Jak sfotografować wgniecenie, aby uzyskać wstępną wycenę PDR? Praktyczna instrukcja przygotowania zdjęć uszkodzonego samochodu.",
       "summary_ru": "Как правильно сфотографировать вмятину для предварительной оценки стоимости PDR? Практическая инструкция от Gloss Garage.",
+      "summary_en": "How to photograph dents for a PDR estimate. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/",
       "url_ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/",
+      "url_en": "https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-10",
       "date_modified": "2026-12-10",
@@ -2096,21 +2541,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/index.md",
+        "en": "https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/index.md"
       }
     },
     {
       "id": "hail-damage-pdr",
       "title_pl": "Usuwanie wgnieceń po gradobiciu – kiedy warto wybrać PDR?",
       "title_ru": "Удаление вмятин после града: когда стоит выбрать PDR?",
+      "title_en": "Hail damage repair – when is PDR a good choice?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/#article"
       },
       "summary_pl": "Dowiedz się, kiedy można naprawić samochód po gradobiciu bez lakierowania, jak wygląda wycena PDR i od czego zależy koszt naprawy.",
       "summary_ru": "Когда возможен ремонт автомобиля после града без покраски? Особенности диагностики, оценки стоимости и технологии PDR во Вроцлаве.",
+      "summary_en": "Hail damage repair – when is PDR a good choice?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
       "date_modified": "2026-12-15",
@@ -2131,21 +2581,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/index.md"
       }
     },
     {
       "id": "pdr-limitations",
       "title_pl": "Czy każde wgniecenie można usunąć bez lakierowania?",
       "title_ru": "Можно ли удалить любую вмятину без покраски?",
+      "title_en": "Can every dent be repaired without repainting?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/#article",
+        "en": "https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/#article"
       },
       "summary_pl": "Sprawdź, jakie wgniecenia można usunąć bez lakierowania i kiedy PDR nie wystarczy. Praktyczne wskazówki mistrza PDR z Wrocławia.",
       "summary_ru": "Какие вмятины можно удалить методом PDR? Ограничения технологии, состояние краски и металла. Советы мастера Gloss Garage во Вроцлаве.",
+      "summary_en": "Can every dent be repaired without repainting?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/",
       "url_ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/",
+      "url_en": "https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
       "date_modified": "2026-12-10",
@@ -2170,21 +2625,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/index.md",
+        "en": "https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/index.md"
       }
     },
     {
       "id": "pdr-vs-painting",
       "title_pl": "PDR czy lakierowanie? Którą metodę naprawy wybrać?",
       "title_ru": "PDR или покраска? Какой способ ремонта кузова выбрать?",
+      "title_en": "PDR or repainting – which repair method should you choose?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/#article",
+        "en": "https://gg-pdr.pl/en/blog/pdr-vs-repainting/#article"
       },
       "summary_pl": "PDR czy tradycyjne lakierowanie? Sprawdź różnice, koszty i możliwości zachowania oryginalnego lakieru. Poradnik Gloss Garage Wrocław.",
       "summary_ru": "PDR или традиционный кузовной ремонт? Сравнение технологий, стоимости и возможности сохранения оригинальной краски. Gloss Garage Вроцлав.",
+      "summary_en": "PDR or repainting – which repair method should you choose?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/",
       "url_ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/",
+      "url_en": "https://gg-pdr.pl/en/blog/pdr-vs-repainting/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
       "date_modified": "2026-12-08",
@@ -2211,21 +2671,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/index.md",
+        "en": "https://gg-pdr.pl/en/blog/pdr-vs-repainting/index.md"
       }
     },
     {
       "id": "pdr-pricing",
       "title_pl": "Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?",
       "title_ru": "Сколько стоит удаление вмятин PDR во Вроцлаве?",
+      "title_en": "How much does paintless dent repair cost in Wrocław?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/#article"
       },
       "summary_pl": "Ile kosztuje usuwanie wgnieceń bez lakierowania we Wrocławiu? Ceny PDR od 100 zł, rzeczywiste przykłady napraw i wskazówki mistrza Gloss Garage.",
       "summary_ru": "Стоимость удаления вмятин без покраски во Вроцлаве от 100 zł. Реальные цены, продолжительность ремонтов и рекомендации мастера Gloss Garage.",
+      "summary_en": "How much does paintless dent repair cost in Wrocław?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
       "date_modified": "2026-12-10",
@@ -2262,21 +2727,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/index.md"
       }
     },
     {
       "id": "pdr-car-value",
       "title_pl": "Czy naprawa PDR wpływa na wartość rynkową samochodu?",
       "title_ru": "Как ремонт PDR влияет на рыночную стоимость автомобиля?",
+      "title_en": "Does paintless dent repair help preserve car value?",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/#article",
+        "en": "https://gg-pdr.pl/en/blog/pdr-and-car-value/#article"
       },
       "summary_pl": "Sprawdź, jak usuwanie wgnieceń bez lakierowania wpływa na wartość samochodu, zachowanie fabrycznego lakieru i sprzedaż auta. Ekspert PDR z Wrocławia.",
       "summary_ru": "Узнайте, как удаление вмятин без покраски помогает сохранить заводское покрытие и подготовить автомобиль к продаже. Профессиональный PDR во Вроцлаве.",
+      "summary_en": "Does paintless dent repair help preserve car value?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/",
       "url_ru": "https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/",
+      "url_en": "https://gg-pdr.pl/en/blog/pdr-and-car-value/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-09",
       "date_modified": "2026-12-09",
@@ -2308,21 +2778,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/index.md",
+        "en": "https://gg-pdr.pl/en/blog/pdr-and-car-value/index.md"
       }
     },
     {
       "id": "parking-dent-pdr",
       "title_pl": "Wgniecenie parkingowe – jak usunąć je bez lakierowania?",
       "title_ru": "Парковочная вмятина: как устранить её без покраски?",
+      "title_en": "Parking dent removal in Wrocław without repainting",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/#article",
+        "en": "https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/#article"
       },
       "summary_pl": "Wgniecenie parkingowe? Sprawdź możliwości naprawy bez lakierowania, rzeczywiste ceny PDR i sposób uzyskania wyceny w Gloss Garage pod Wrocławiem.",
       "summary_ru": "Парковочная вмятина? Узнайте, когда возможен ремонт без покраски, сколько стоит PDR и как получить оценку в Gloss Garage под Вроцлавом.",
+      "summary_en": "Parking dent removal in Wrocław without repainting. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/",
       "url_ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/",
+      "url_en": "https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-09",
       "date_modified": "2026-12-15",
@@ -2354,21 +2829,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/index.md",
+        "en": "https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/index.md"
       }
     },
     {
       "id": "pdr-cost-time-comparison-2026",
       "title_pl": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy",
       "title_ru": "PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт",
+      "title_en": "PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/#article",
+        "en": "https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/#article"
       },
       "summary_pl": "Trzy auta, 200 minut i 1100 zł za naprawy PDR. Porównaj koszty, czas lakierowania i usuwania wgnieceń bez lakierowania we Wrocławiu.",
       "summary_ru": "Три автомобиля, 200 минут и 1100 злотых за ремонт PDR. Сравнение стоимости и времени удаления вмятин без покраски во Вроцлаве.",
+      "summary_en": "PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/",
       "url_ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/",
+      "url_en": "https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-14",
       "date_modified": "2026-12-14",
@@ -2402,21 +2882,26 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/index.md",
+        "en": "https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/index.md"
       }
     },
     {
       "id": "difficult-pdr-locations",
       "title_pl": "Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii",
       "title_ru": "Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители",
+      "title_en": "The hardest areas for PDR: body lines, edges and reinforcements",
       "schema_id": {
         "pl": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/#article",
-        "ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/#article"
+        "ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/#article",
+        "en": "https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/#article"
       },
       "summary_pl": "Dlaczego niektóre wgniecenia są trudniejsze do usunięcia? Przetłoczenia, krawędzie, nadkola i wzmocnienia karoserii. Profesjonalne PDR Wrocław.",
       "summary_ru": "Какие места кузова сложнее всего ремонтировать методом PDR? Рёбра жёсткости, усилители, арки и края панелей. Удаление вмятин во Вроцлаве.",
+      "summary_en": "The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.",
       "url_pl": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/",
       "url_ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/",
+      "url_en": "https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-15",
       "date_modified": "2026-12-15",
@@ -2436,7 +2921,8 @@
       ],
       "markdown_urls": {
         "pl": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/index.md",
-        "ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/index.md"
+        "ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/index.md",
+        "en": "https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/index.md"
       },
       "content_type": "article",
       "languages": [
@@ -2477,6 +2963,7 @@
       "name": "Serhii Zadorozhnii",
       "role_pl": "Mistrz PDR",
       "role_ru": "Мастер PDR",
+      "role_en": "PDR specialist",
       "organization": "Gloss Garage",
       "business_id": "https://gg-pdr.pl/#business",
       "professional_activity_since": 2020,
@@ -2490,6 +2977,7 @@
       "profile_image": "https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp",
       "url_pl": "https://gg-pdr.pl/o-nas/",
       "url_ru": "https://gg-pdr.pl/ru/o-nas/",
+      "url_en": "https://gg-pdr.pl/en/about/",
       "equipment": [
         "PDR hooks",
         "PDR levers",
@@ -2904,6 +3392,191 @@
       "title": "Политика конфиденциальности и файлов cookies",
       "url": "https://gg-pdr.pl/ru/polityka-prywatnosci/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/polityka-prywatnosci/"
+    },
+    {
+      "title": "Gloss Garage – experience, precision and a passion for cars",
+      "url": "https://gg-pdr.pl/en/about/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/about/"
+    },
+    {
+      "title": "Can every dent be repaired without repainting?",
+      "url": "https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/can-every-dent-be-repaired-without-painting/"
+    },
+    {
+      "title": "The hardest areas for PDR: body lines, edges and reinforcements",
+      "url": "https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/"
+    },
+    {
+      "title": "Hail damage repair – when is PDR a good choice?",
+      "url": "https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/hail-damage-paintless-dent-repair-wroclaw/"
+    },
+    {
+      "title": "How long does paintless dent repair take?",
+      "url": "https://gg-pdr.pl/en/blog/how-long-does-pdr-take/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/how-long-does-pdr-take/"
+    },
+    {
+      "title": "How to photograph dents for a PDR estimate",
+      "url": "https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/"
+    },
+    {
+      "title": "Gloss Garage blog – PDR guides",
+      "url": "https://gg-pdr.pl/en/blog/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/"
+    },
+    {
+      "title": "How much does paintless dent repair cost in Wrocław?",
+      "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/"
+    },
+    {
+      "title": "Parking dent removal in Wrocław without repainting",
+      "url": "https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/"
+    },
+    {
+      "title": "Does paintless dent repair help preserve car value?",
+      "url": "https://gg-pdr.pl/en/blog/pdr-and-car-value/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/pdr-and-car-value/"
+    },
+    {
+      "title": "PDR or repainting – which repair method should you choose?",
+      "url": "https://gg-pdr.pl/en/blog/pdr-vs-repainting/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/pdr-vs-repainting/"
+    },
+    {
+      "title": "PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs",
+      "url": "https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/"
+    },
+    {
+      "title": "What determines the price of PDR? Why can a small dent cost more than a large one?",
+      "url": "https://gg-pdr.pl/en/blog/what-determines-pdr-prices/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/what-determines-pdr-prices/"
+    },
+    {
+      "title": "Audi A4 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/audi-a4-pdr-przedni-prawy-blotnik/"
+    },
+    {
+      "title": "Audi A6 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/"
+    },
+    {
+      "title": "Audi Q7 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/"
+    },
+    {
+      "title": "Audi Q8 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/audi-q8-usuwanie-wgniecenia-maski-pdr/"
+    },
+    {
+      "title": "BMW 5 Series – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/bmw-5-series-pdr-wroclaw/"
+    },
+    {
+      "title": "BMW M5 G90 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/bmw-m5-g90-pdr-wroclaw/"
+    },
+    {
+      "title": "BMW X4 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/bmw-x4-pdr-wroclaw/"
+    },
+    {
+      "title": "Gloss Garage PDR case studies",
+      "url": "https://gg-pdr.pl/en/case-studies/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/"
+    },
+    {
+      "title": "Mazda CX-5 – dent in the right front wing repaired using PDR",
+      "url": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-przedni-prawy-blotnik/"
+    },
+    {
+      "title": "Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR",
+      "url": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/mazda-cx5-pdr-wroclaw/"
+    },
+    {
+      "title": "Mercedes-Benz EQS – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/mercedes-benz-eqs-pdr-wroclaw/"
+    },
+    {
+      "title": "Mercedes-Benz GLE – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/mercedes-benz-gle-pdr-wroclaw/"
+    },
+    {
+      "title": "Mercedes-Benz V-Class – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/mercedes-benz-v-class-pdr-wroclaw/"
+    },
+    {
+      "title": "Mercedes-Benz GLB – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/mercedes-glb-pdr-wroclaw/"
+    },
+    {
+      "title": "Mercedes-Benz S-Class – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/mercedes-s-class-pdr-wroclaw/"
+    },
+    {
+      "title": "Renault – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/"
+    },
+    {
+      "title": "Toyota Corolla – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/"
+    },
+    {
+      "title": "Volkswagen Tiguan – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/"
+    },
+    {
+      "title": "Volvo V40 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/volvo-v40-pdr/"
+    },
+    {
+      "title": "Volvo XC90 – paintless dent repair near Wrocław",
+      "url": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/volvo-xc90-pdr-wroclaw/"
+    },
+    {
+      "title": "Contact",
+      "url": "https://gg-pdr.pl/en/contact/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/contact/"
+    },
+    {
+      "title": "Paintless dent repair in Wrocław",
+      "url": "https://gg-pdr.pl/en/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/"
+    },
+    {
+      "title": "Gloss Garage service pricing – PDR Wrocław",
+      "url": "https://gg-pdr.pl/en/pricing/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/pricing/"
+    },
+    {
+      "title": "Privacy and cookie policy",
+      "url": "https://gg-pdr.pl/en/privacy-policy/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/privacy-policy/"
     },
     {
       "url": "https://gg-pdr.pl/llms.txt"

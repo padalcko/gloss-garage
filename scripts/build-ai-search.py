@@ -10,7 +10,7 @@ from ai_public import about_resources, about_summary, catalog, md_link, new_reso
 from author_profile import PROFILE, PROFILE_PATHS
 from case_cards import repair_values, route
 from public_content import CASES, PUBLIC, article_inline
-from shared_chrome import AUTHOR, AUTHOR_ID, BUSINESS_ID as BUSINESS, business_entity, pdr_service_id
+from shared_chrome import AUTHOR, AUTHOR_ID, BUSINESS_ID as BUSINESS, business_entity, pdr_service_id, path as locale_path, LOCALES
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://gg-pdr.pl'
 SCHEMA_RE=re.compile(r'<script\b[^>]*type="application/ld\+json"[^>]*>(.*?)</script>',re.S)
@@ -29,7 +29,7 @@ def discover():
         assert canonical==[url],(path,canonical)
         lang=next(n.attrs['lang'] for n in tags if n.tag=='html')
         # The homepage's structured name is independent of the hero's display copy.
-        title=PUBLIC[lang]['home_page_name'] if url in (BASE+'/',BASE+'/ru/') else next(n.text() for n in tags if n.tag=='h1')
+        title=PUBLIC[lang]['home_page_name'] if url in (BASE+'/',BASE+'/ru/',BASE+'/en/') else next(n.text() for n in tags if n.tag=='h1')
         pages.append(dict(path=path,source=source,tree=tree,tags=tags,url=url,meta=meta,lang=lang,title=title))
     return pages
 
@@ -46,7 +46,7 @@ def build(pages):
     business=business_entity(home['source'])
     contacts=node(home,**{'class':'footer__contacts'})
     social=business['sameAs']; whatsapp=next(n.attrs['href'] for n in contacts.all('a') if 'wa.me/' in n.attrs.get('href',''))
-    cases=[p for p in pages if re.fullmatch(r'/(ru/)?realizacje/[^/]+/',urlsplit(p['url']).path)]
+    cases=[p for p in pages if re.fullmatch(r'/(?:(?:ru/)?realizacje|en/case-studies)/[^/]+/',urlsplit(p['url']).path)]
     plcases=[p for p in cases if p['lang']=='pl']
     def add(path,title,canonical,body,language='Polski'):
         content=f'# {title}\n\nŹródło HTML: [{title}]({canonical})\n\nJęzyk: {language}. HTML jest źródłem nadrzędnym.\n\n'+clean(body)
@@ -65,7 +65,7 @@ def build(pages):
             lines.append('### '+name+' · Google Maps · 5/5\n\n> '+quote.replace('\n','\n> ')+(('\n\n'+note) if note else ''))
         review_sections.append('\n\n'.join(lines))
     reviews_markdown='\n\n'.join(review_sections)
-    contact=f"Firma: {business['name']}\n\nWitryna: [{BASE}/]({BASE}/)\n\nAdres: {business['address']['streetAddress']}, {business['address']['addressLocality']}, Polska.\n\nObszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach.\n\nTelefon: [{business['telephone']}](tel:{business['telephone']})\n\nWhatsApp: [{whatsapp}]({whatsapp})\n\nJęzyki witryny: polski (główny), rosyjski (alternatywny).\n\n"
+    contact=f"Firma: {business['name']}\n\nWitryna: [{BASE}/]({BASE}/)\n\nAdres: {business['address']['streetAddress']}, {business['address']['addressLocality']}, Polska.\n\nObszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach.\n\nTelefon: [{business['telephone']}](tel:{business['telephone']})\n\nWhatsApp: [{whatsapp}]({whatsapp})\n\nJęzyki witryny: polski (główny), rosyjski i angielski.\n\n"
     contact+='\n'.join(f'- [{"Instagram" if "instagram" in u else "Facebook"}]({u})' for u in social)
     contact+='\n\n[Formularz kontaktowy i wycena ze zdjęć]('+BASE+'/kontakt/) · [Контакты]('+BASE+'/ru/kontakt/).'
     add('ai/about.md','Gloss Garage — PDR, Wrocław i okolice',BASE+PROFILE_PATHS['pl'],
@@ -98,6 +98,7 @@ def build(pages):
             body+=f'Miejsce naprawy: {d["repairCity"]}.\n\n'
     add('ai/realizacje.md','Realizacje PDR — Gloss Garage',BASE+'/realizacje/',body+'\n\n'+discovery)
     for p in cases:
+        if p['lang']=='en':continue
         ru=p['lang']=='ru';slug=p['path'].parent.name;d=data[slug];lang=p['lang'];root='/ru/' if ru else '/'
         copy=d[lang]
         details=copy.get('repair_details')
@@ -154,11 +155,22 @@ def build(pages):
         resource=str(p['path'].with_suffix('.md').relative_to(ROOT))
         output[p['path'].with_suffix('.md')]=clean(text)
         resources[resource]=(p['title'],p['url'])
+    for p in pages:
+        if p['lang'] != 'en': continue
+        main = next(p['tree'].all('main'))
+        target = p['path'].with_suffix('.md')
+        content = '# '+p['title']+'\n\nHTML source: ['+p['title']+']('+p['url']+')\n\nLanguage: English (en). HTML is authoritative.\n\n'+markdown(main,p['url'])
+        output[target]=clean(content)
+        resources[str(target.relative_to(ROOT))]=(p['title'],p['url'])
+    for name, section in (('about','about/'),('contact','contact/'),('pricing','pricing/'),('blog','blog/'),('realizacje','case-studies/'),('faq','#faq'),('pdr','#pdr'),('services','#pdr')):
+        target=ROOT/'ai'/f'{name}.md'
+        output[target]=clean(output[target]+'\n\nEnglish: [HTML]('+BASE+'/en/'+section+') · [Markdown]('+BASE+'/en/'+(section if not section.startswith('#') else '')+'index.md)')
     company=[n.text() for n in node(home, **{'class':'footer__company'}).all('dd')]
     output[ROOT/'ai-catalog.json']=json.dumps(catalog(pages,business,company,resources),ensure_ascii=False,indent=2)+'\n'
     address_text=business["address"]["streetAddress"]+", "+business["address"].get("postalCode","")+" "+business["address"]["addressLocality"]+", Polska"
-    llms='# Gloss Garage\n\n> '+summary.replace('\n\n',' ')+'\n\nAdres: '+address_text+'. Obszar obsługi: Wrocław i okolice.\nJęzyki witryny: polski (główny) i rosyjski. Canonical website: '+BASE+'/.\nTelefon: '+business['telephone']+'. WhatsApp: '+whatsapp+'.\nHTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.\n\n## Główne strony\n\n'
+    llms='# Gloss Garage\n\n> '+summary.replace('\n\n',' ')+'\n\nAdres: '+address_text+'. Obszar obsługi: Wrocław i okolice.\nJęzyki witryny: polski (główny), rosyjski i angielski. Canonical website: '+BASE+'/.\nTelefon: '+business['telephone']+'. WhatsApp: '+whatsapp+'.\nHTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.\n\n## Główne strony\n\n'
     for title,url in [('Gloss Garage',BASE+'/'),('Usługi PDR — wgniecenia parkingowe, po gradobiciu, trudne elementy',BASE+'/#pdr'),('Realizacje',BASE+'/realizacje/'),('Kontakt i wycena',BASE+'/kontakt/'),('Контакты',BASE+'/ru/kontakt/'),('Cennik',BASE+'/cennik/'),('Цены',BASE+'/ru/cennik/'),('Polityka prywatności i cookies',BASE+'/polityka-prywatnosci/'),('Политика конфиденциальности и cookies',BASE+'/ru/polityka-prywatnosci/'),('Blog',BASE+'/blog/'),('Блог',BASE+'/ru/blog/'),('FAQ',BASE+'/#faq'),('Русская версия',BASE+'/ru/')]:llms+='- ['+title+']('+url+')\n'
+    llms+='\n## English\n\n'+''.join('- ['+title+']('+canonical+') · [Markdown]('+BASE+'/'+target+')\n' for target,(title,canonical) in resources.items() if target.startswith('en/'))
     llms+='\n## Realizacje\n\n'+''.join('- ['+p['title']+']('+p['url']+') · [Markdown]('+p['url']+'index.md)\n' for p in cases)
     llms+='\n## Artykuły / Статьи\n\n'+''.join('- ['+title+']('+canonical+') · [Markdown]('+BASE+'/'+target+')\n' for target,(title,canonical) in resources.items() if target.startswith(('blog/','ru/blog/')))
     llms+='\n## '+AUTHOR['name']+'\n\n'+PROFILE['pl']['person_description']+f'\n\n`{AUTHOR_ID}` → `{BUSINESS}` → `{pdr_service_id("pl")}` / `{pdr_service_id("ru")}`\n\n'
@@ -172,15 +184,17 @@ def build(pages):
     output[ROOT/'llms-full.txt']='# Gloss Garage — pełny dokument wiedzy\n\nPolski jest językiem głównym. HTML pozostaje źródłem nadrzędnym.\n\n'+'\n\n'.join(output[ROOT/path] for path in resources)
     # Add schema with existing business identity; retain the existing AutoRepair block.
     for p in pages:
-        url=p['url'];ru=p['lang']=='ru';homeurl=BASE+('/ru/' if ru else '/');serviceid=pdr_service_id(p['lang'])
+        url=p['url'];ru=p['lang']=='ru';homeurl=BASE+locale_path(p['lang']);serviceid=pdr_service_id(p['lang'])
         original=re.sub(re.escape(BEGIN)+r'.*?'+re.escape(END)+r'\n?', '',p['source'],flags=re.S)
+        original=re.sub(r'<meta property="og:locale:alternate"[^>]*>\s*','',original)
+        original=original.replace('</head>', ''.join(f'<meta property="og:locale:alternate" content="{locale}">\n' for code,locale in LOCALES.items() if code != p['lang'])+'</head>',1)
         graph=[]
         if url==homeurl:
-            graph=[{'@type':'WebSite','@id':BASE+'/#website','url':BASE+'/','name':'Gloss Garage','inLanguage':['pl','ru'],'publisher':{'@id':BUSINESS}},
+            graph=[{'@type':'WebSite','@id':BASE+'/#website','url':BASE+'/','name':'Gloss Garage','inLanguage':['pl','ru','en'],'publisher':{'@id':BUSINESS}},
                    {'@type':'WebPage','@id':url+'#webpage','url':url,'name':p['title'],'inLanguage':p['lang'],'isPartOf':{'@id':BASE+'/#website'},'about':{'@id':BUSINESS}},
-                   {'@type':'Service','@id':serviceid,'url':homeurl+'#pdr','name':'PDR — Paintless Dent Repair','serviceType':'Удаление вмятин без покраски' if ru else 'Usuwanie wgnieceń bez lakierowania','provider':{'@id':BUSINESS},'areaServed':business['areaServed'],'subjectOf':[{'@id':c['url']+'#article'} for c in cases if c['lang']==p['lang']]},
+                   {'@type':'Service','@id':serviceid,'url':homeurl+'#pdr','name':'PDR — Paintless Dent Repair','serviceType':{'pl':'Usuwanie wgnieceń bez lakierowania','ru':'Удаление вмятин без покраски','en':'Paintless dent repair'}[p['lang']],'provider':{'@id':BUSINESS},'areaServed':business['areaServed'],'subjectOf':[{'@id':c['url']+'#article'} for c in cases if c['lang']==p['lang']]},
                    {'@type':'FAQPage','@id':url+'#faq','url':url+'#faq','inLanguage':p['lang'],'isPartOf':{'@id':url+'#webpage'},'mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in faqs(p)]}]
-        elif re.fullmatch(r'/(ru/)?realizacje/[^/]+/',urlsplit(url).path) and any(n.attrs.get('id')=='faq' for n in p['tags']):
+        elif re.fullmatch(r'/(?:(?:ru/)?realizacje|en/case-studies)/[^/]+/',urlsplit(url).path) and any(n.attrs.get('id')=='faq' for n in p['tags']):
             graph=[{'@type':'FAQPage','@id':url+'#faq','url':url+'#faq','inLanguage':p['lang'],
                     'isPartOf':{'@id':url+'#webpage'},
                     'mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in faqs(p)]}]
@@ -216,7 +230,7 @@ def main():
             stale.append(str(path.relative_to(ROOT)))
             if not args.check:path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
     expected={p for p in output if p.suffix=='.md'}
-    orphans=[str(p.relative_to(ROOT)) for base in ('ai','realizacje','ru/realizacje','blog','ru/blog','o-nas','ru/o-nas') for p in (ROOT/base).rglob('*.md') if p not in expected]
+    orphans=[str(p.relative_to(ROOT)) for base in ('ai','realizacje','ru/realizacje','blog','ru/blog','o-nas','ru/o-nas','en') for p in (ROOT/base).rglob('*.md') if p not in expected]
     print(json.dumps({'stale' if args.check else 'updated':stale,'orphans_require_review':orphans},ensure_ascii=False,indent=2))
     if orphans or args.check and stale:raise SystemExit(1)
 if __name__=='__main__':main()

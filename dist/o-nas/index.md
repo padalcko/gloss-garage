@@ -157,7 +157,7 @@ Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wyk
 
 ### Gdzie znajduje się Gloss Garage?
 
-Gloss Garage znajduje się przy ul. Szkolnej 55 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
 
 ### Ile kosztuje usunięcie wgniecenia?
 

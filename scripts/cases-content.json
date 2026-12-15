@@ -5,7 +5,8 @@
     "repairAddress": "ul. Szkolna 40, Radwanice, Wrocław",
     "damageLocation": {
       "pl": "górna część prawego tylnego błotnika przy tylnym słupku nadwozia",
-      "ru": "верхняя часть правого заднего крыла возле задней стойки кузова"
+      "ru": "верхняя часть правого заднего крыла возле задней стойки кузова",
+      "en": "Localised dent on the upper right rear quarter panel near the rear pillar"
     },
     "damage": "Miejscowe wgniecenie górnej części prawego tylnego błotnika przy tylnej słupku nadwozia",
     "damageCount": 1,
@@ -122,13 +123,44 @@
       "cta": "Появилась похожая вмятина?",
       "cta_text": "Отправьте фотографии повреждения специалистам Gloss Garage. Мы оценим возможность ремонта по технологии PDR и предоставим индивидуальный расчёт стоимости.",
       "whatsapp": "Отправить фотографии для оценки"
+    },
+    "en": {
+      "car": "Audi Q7",
+      "card_model": "Audi Q7",
+      "title": "Audi Q7 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Localised dent on the upper right rear quarter panel near the rear pillar repaired using PDR at Gloss Garage. The repair took 15 minutes and cost 200 PLN. See authentic repair photographs.",
+      "h1": "Audi Q7 – paintless dent repair near Wrocław",
+      "lead": "Localised dent on the upper right rear quarter panel near the rear pillar on the Audi Q7, repaired by Gloss Garage using paintless dent repair. The repair took 15 minutes and cost 200 PLN.",
+      "damage": "Localised dent on the upper right rear quarter panel near the rear pillar",
+      "alts": [
+        "Audi Q7 – Right rear quarter panel before PDR",
+        "Audi Q7 – Right rear quarter panel after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The dent was clearly visible under a PDR inspection light. The damaged area was corrected without filler or repainting; regular reflections confirmed the restored shape."
+        ],
+        [
+          "Related information",
+          "[PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](@article:pdr-cost-time-comparison-2026)"
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "audi-a4-pdr-przedni-prawy-blotnik": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "przedni prawy błotnik",
-      "ru": "переднее правое крыло"
+      "ru": "переднее правое крыло",
+      "en": "Dent in the right front wing"
     },
     "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
@@ -203,13 +235,38 @@
         "Край правого переднего крыла Audi A4 у колеса и стыка с бампером",
         "Правое переднее крыло Audi A4 над колесом, вид снизу"
       ]
+    },
+    "en": {
+      "car": "Audi A4",
+      "card_model": "Audi A4",
+      "title": "Audi A4 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Dent in the right front wing repaired using PDR at Gloss Garage. See authentic repair photographs.",
+      "h1": "Audi A4 – paintless dent repair near Wrocław",
+      "lead": "Dent in the right front wing on the Audi A4, repaired by Gloss Garage using paintless dent repair.",
+      "damage": "Dent in the right front wing",
+      "alts": [
+        "Audi A4 – Right front wing near the wheel",
+        "Audi A4 – Right front wing viewed from the side",
+        "Audi A4 – Reflection on the right front wing",
+        "Audi A4 – Detail of the right front wing"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The black Audi A4 had a dent by the front wheel. Reflections and the inspection board showed the deformation. PDR restored the metal without repainting. The gallery documents several perspectives; the order of the photographs is not confirmed, so they are not labelled before or after."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate"
     }
   },
   "toyota-corolla-pdr-prawe-przednie-drzwi": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "przednie prawe drzwi",
-      "ru": "передняя правая дверь"
+      "ru": "передняя правая дверь",
+      "en": "Dent in the right front door below the mirror"
     },
     "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
@@ -280,13 +337,36 @@
         "Правая передняя дверь белой Toyota Corolla с отражением полос лампы PDR под зеркалом",
         "Крупный план правой передней двери Toyota Corolla с изгибом отражения лампы PDR"
       ]
+    },
+    "en": {
+      "car": "Toyota Corolla",
+      "card_model": "Toyota Corolla",
+      "title": "Toyota Corolla – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Dent in the right front door below the mirror repaired using PDR at Gloss Garage. See authentic repair photographs.",
+      "h1": "Toyota Corolla – paintless dent repair near Wrocław",
+      "lead": "Dent in the right front door below the mirror on the Toyota Corolla, repaired by Gloss Garage using paintless dent repair.",
+      "damage": "Dent in the right front door below the mirror",
+      "alts": [
+        "Toyota Corolla – Right front door with reflected PDR light",
+        "Toyota Corolla – Detail of the door with a distorted light reflection"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "On the white Toyota Corolla, ordinary lighting made small irregularities difficult to see. A PDR lamp revealed changes in the reflected bands of light. The door was repaired without repainting. The two photographs illustrate surface inspection, not a confirmed before-and-after sequence."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate"
     }
   },
   "volkswagen-tiguan-pdr-prawy-tylny-blotnik": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "tylny prawy błotnik",
-      "ru": "заднее правое крыло"
+      "ru": "заднее правое крыло",
+      "en": "Dent in the right rear quarter panel"
     },
     "publicationDate": "2026-10-05",
     "modified": "2026-11-30",
@@ -361,13 +441,38 @@
         "Вид вдоль правого борта Volkswagen Tiguan с отражениями на заднем крыле",
         "Правое заднее крыло Volkswagen Tiguan над колесом, ракурс рядом с задним фонарём"
       ]
+    },
+    "en": {
+      "car": "Volkswagen Tiguan",
+      "card_model": "Volkswagen Tiguan",
+      "title": "Volkswagen Tiguan – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Dent in the right rear quarter panel repaired using PDR at Gloss Garage. See authentic repair photographs.",
+      "h1": "Volkswagen Tiguan – paintless dent repair near Wrocław",
+      "lead": "Dent in the right rear quarter panel on the Volkswagen Tiguan, repaired by Gloss Garage using paintless dent repair.",
+      "damage": "Dent in the right rear quarter panel",
+      "alts": [
+        "Volkswagen Tiguan – Right rear quarter panel between rear lamp, fuel flap and wheel arch",
+        "Volkswagen Tiguan – Right rear quarter panel viewed from below near the rear lamp",
+        "Volkswagen Tiguan – View along the right side with reflections on the rear quarter panel",
+        "Volkswagen Tiguan – Oblique view above the rear wheel near the lamp"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The dark grey Tiguan had damage between the rear lamp, fuel flap and wheel arch. PDR restored the panel without filler or repainting, retaining the original finish. The gallery shows different angles of the repaired area; the photo sequence is not confirmed."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate"
     }
   },
   "mazda-cx5-pdr-przedni-prawy-blotnik": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "przedni prawy błotnik",
-      "ru": "переднее правое крыло"
+      "ru": "переднее правое крыло",
+      "en": "Dent in the right front wing"
     },
     "publicationDate": "2026-10-26",
     "modified": "2026-11-30",
@@ -423,13 +528,40 @@
         "Mazda CX-5 — восстановленная геометрия переднего правого крыла после ремонта PDR, вид над колесом",
         "Mazda CX-5 — переднее правое крыло после ремонта PDR без покраски, вид со стороны фары"
       ]
+    },
+    "en": {
+      "car": "Mazda CX-5",
+      "card_model": "Mazda CX-5",
+      "title": "Mazda CX-5 – dent in the right front wing repaired using PDR | Gloss Garage",
+      "description": "Mazda CX-5 front right wing restored without repainting at Gloss Garage. View the original before-and-after photos.",
+      "h1": "Mazda CX-5 – dent in the right front wing repaired using PDR",
+      "lead": "Dent in the right front wing on the Mazda CX-5, repaired by Gloss Garage using paintless dent repair.",
+      "damage": "Dent in the right front wing",
+      "alts": [
+        "Mazda CX-5 – Right front wing before PDR, above the wheel",
+        "Mazda CX-5 – Right front wing before PDR, from the headlamp",
+        "Mazda CX-5 – Close-up of the dent before PDR near the wheel arch",
+        "Mazda CX-5 – Right front wing after PDR along the wheel arch",
+        "Mazda CX-5 – Restored wing geometry above the wheel",
+        "Mazda CX-5 – Right front wing after PDR, from the headlamp"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The damaged wing had a visible dent interrupting the original body line. PDR restored its geometry and preserved the original paint."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate"
     }
   },
   "audi-q8-usuwanie-wgniecenia-maski-pdr": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "maska",
-      "ru": "капот"
+      "ru": "капот",
+      "en": "Dent in the bonnet"
     },
     "repairDurationMinutes": 40,
     "repairCostPLN": 300,
@@ -536,13 +668,40 @@
       "card_description": "Восстановление геометрии капота методом PDR без покраски.",
       "cta": "У вас похожая вмятина? Отправьте фото для оценки!",
       "whatsapp": "Отправить фото для оценки"
+    },
+    "en": {
+      "car": "Audi Q8",
+      "card_model": "Audi Q8",
+      "title": "Audi Q8 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Dent in the bonnet repaired using PDR at Gloss Garage. The repair took 40 minutes and cost 300 PLN. See authentic repair photographs.",
+      "h1": "Audi Q8 – paintless dent repair near Wrocław",
+      "lead": "Dent in the bonnet on the Audi Q8, repaired by Gloss Garage using paintless dent repair. The repair took 40 minutes and cost 300 PLN.",
+      "damage": "Dent in the bonnet",
+      "alts": [
+        "Audi Q8 – Bonnet dent before PDR",
+        "Audi Q8 – Bonnet after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "A local deformation in the black bonnet distorted the reflection of the inspection lamp. Precise PDR corrections restored the natural surface geometry. The after photograph shows the former distortion is gone; original paint was preserved without filler or repainting."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "bmw-m5-g90-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "lewy tylny błotnik",
-      "ru": "левое заднее крыло"
+      "ru": "левое заднее крыло",
+      "en": "Dent in the left rear quarter panel"
     },
     "repairDurationMinutes": 20,
     "repairCostPLN": 100,
@@ -606,13 +765,40 @@
       "card_title": "BMW M5 G90 – удаление вмятины без покраски во Вроцлаве",
       "card_description": "Удаление вмятины на заднем крыле BMW M5 G90 без покраски во Вроцлаве.",
       "whatsapp": "Отправьте фотографию через WhatsApp"
+    },
+    "en": {
+      "car": "BMW M5 G90",
+      "card_model": "BMW M5 G90",
+      "title": "BMW M5 G90 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Dent in the left rear quarter panel repaired using PDR at Gloss Garage. The repair took 20 minutes and cost 100 PLN. See authentic repair photographs.",
+      "h1": "BMW M5 G90 – paintless dent repair near Wrocław",
+      "lead": "Dent in the left rear quarter panel on the BMW M5 G90, repaired by Gloss Garage using paintless dent repair. The repair took 20 minutes and cost 100 PLN.",
+      "damage": "Dent in the left rear quarter panel",
+      "alts": [
+        "BMW M5 G90 – Left rear quarter panel before PDR",
+        "BMW M5 G90 – Rear quarter panel after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The local dent in the left rear quarter panel was removed using PDR. The surface was restored without repainting, preserving the existing finish."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "mercedes-benz-v-class-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "repairResult": {
       "pl": "Dzięki zastosowaniu technologii PDR przywrócono prawidłowy kształt karoserii, zachowując oryginalną powłokę lakierniczą.",
-      "ru": "Применение технологии PDR позволило восстановить форму кузова с сохранением оригинального лакокрасочного покрытия."
+      "ru": "Применение технологии PDR позволило восстановить форму кузова с сохранением оригинального лакокрасочного покрытия.",
+      "en": "PDR restored the bodywork shape while preserving the original paint."
     },
     "repairDurationMinutes": 60,
     "repairCostPLN": 300,
@@ -680,13 +866,40 @@
       "card_description": "Удаление вмятины методом PDR с сохранением оригинального лакокрасочного покрытия.",
       "cta": "У вас похожее повреждение?",
       "whatsapp": "Отправить фото для оценки"
+    },
+    "en": {
+      "car": "Mercedes-Benz V-Class",
+      "card_model": "Mercedes-Benz V-Class",
+      "title": "Mercedes-Benz V-Class – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Localised dent at a body contour line repaired using PDR at Gloss Garage. The repair took 60 minutes and cost 300 PLN. See authentic repair photographs.",
+      "h1": "Mercedes-Benz V-Class – paintless dent repair near Wrocław",
+      "lead": "Localised dent at a body contour line on the Mercedes-Benz V-Class, repaired by Gloss Garage using paintless dent repair. The repair took 60 minutes and cost 300 PLN.",
+      "damage": "Localised dent at a body contour line",
+      "alts": [
+        "Mercedes-Benz V-Class – Body dent before PDR",
+        "Mercedes-Benz V-Class – Bodywork after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The dent affected a shaped area of the bodywork. PDR restored the contour without the need for conventional filler or repainting."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "mazda-cx5-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "prawy przedni błotnik, przetłoczenie nad nadkolem",
-      "ru": "переднее правое крыло, ребро жёсткости над колёсной аркой"
+      "ru": "переднее правое крыло, ребро жёсткости над колёсной аркой",
+      "en": "Deep dent in the right front wing and body line above the wheel arch"
     },
     "repairDurationMinutes": 240,
     "repairCostPLN": 600,
@@ -785,13 +998,48 @@
       "card_description": "Ремонт переднего правого крыла без покраски и шпаклёвки.",
       "cta": "Оценить ремонт по фото",
       "whatsapp": "Оценить ремонт по фото"
+    },
+    "en": {
+      "car": "Mazda CX-5",
+      "card_model": "Mazda CX-5",
+      "title": "Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR | Gloss Garage",
+      "description": "Four-hour Mazda CX-5 paintless dent repair in Wrocław, completed for PLN 600. See the documented repair and original photographs.",
+      "h1": "Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR",
+      "lead": "Deep dent in the right front wing and body line above the wheel arch on the Mazda CX-5, repaired by Gloss Garage using paintless dent repair. The repair took 240 minutes and cost 600 PLN.",
+      "damage": "Deep dent in the right front wing and body line above the wheel arch",
+      "alts": [
+        "Mazda CX-5 – Damaged right front wing before PDR",
+        "Mazda CX-5 – Deep dent along the wing body line",
+        "Mazda CX-5 – Wing deformation above the wheel arch before repair",
+        "Mazda CX-5 – Car after paintless dent removal",
+        "Mazda CX-5 – Restored wing body line after PDR",
+        "Mazda CX-5 – Wheel arch after PDR"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The deformation affected both the wing and the contour above the wheel arch. Precise corrections restored the wing geometry and characteristic line without repainting. The before and after images document the result."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE · 01",
+        "BEFORE · 02",
+        "BEFORE · 03",
+        "AFTER · 01",
+        "AFTER · 02",
+        "AFTER · 03"
+      ]
     }
   },
   "volvo-v40-pdr": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "lewy tylny błotnik",
-      "ru": "левое заднее крыло"
+      "ru": "левое заднее крыло",
+      "en": "Extensive deformation of the left rear quarter panel"
     },
     "repairDurationMinutes": 180,
     "repairCostPLN": 800,
@@ -873,13 +1121,44 @@
       "card_description": "Ремонт заднего левого крыла методом PDR.",
       "cta": "Ищете профессиональное удаление вмятин без покраски во Вроцлаве?",
       "whatsapp": "Отправьте фото для оценки"
+    },
+    "en": {
+      "car": "Volvo V40",
+      "card_model": "Volvo V40",
+      "title": "Volvo V40 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Extensive deformation of the left rear quarter panel repaired using PDR at Gloss Garage. The repair took 180 minutes and cost 800 PLN. See authentic repair photographs.",
+      "h1": "Volvo V40 – paintless dent repair near Wrocław",
+      "lead": "Extensive deformation of the left rear quarter panel on the Volvo V40, repaired by Gloss Garage using paintless dent repair. The repair took 180 minutes and cost 800 PLN.",
+      "damage": "Extensive deformation of the left rear quarter panel",
+      "alts": [
+        "Volvo V40 – Left rear quarter panel dent before PDR",
+        "Volvo V40 – Rear quarter panel and wheel arch deformation before repair",
+        "Volvo V40 – Rear quarter panel after PDR, before final assembly",
+        "Volvo V40 – Restored wheel arch profile before final assembly"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The damage involved the rear quarter panel and wheel arch. PDR restored the panel profile without repainting. The after photographs were taken before final reassembly."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE · 01",
+        "BEFORE · 02",
+        "AFTER · 01 · before final assembly",
+        "AFTER · 02 · before final assembly"
+      ]
     }
   },
   "mercedes-benz-gle-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "repairResult": {
       "pl": "Efektem wykonanej pracy jest usunięcie wgniecenia oraz przywrócenie naturalnej geometrii karoserii. Widoczne zarysowanie lakieru pozostaje odrębnym uszkodzeniem, którego usunięcie nie jest rezultatem naprawy PDR.",
-      "ru": "В результате выполненных работ вмятина была устранена, а геометрия кузова восстановлена. Оставшаяся царапина лакокрасочного покрытия является отдельным повреждением, устранение которого не является результатом PDR-ремонта."
+      "ru": "В результате выполненных работ вмятина была устранена, а геометрия кузова восстановлена. Оставшаяся царапина лакокрасочного покрытия является отдельным повреждением, устранение которого не является результатом PDR-ремонта.",
+      "en": "The dent was removed and the panel geometry restored. The remaining paint scratch is a separate defect not repaired by PDR."
     },
     "publicationDate": "2026-11-24",
     "modified": "2026-11-30",
@@ -933,6 +1212,32 @@
       "card_description": "Удаление вмятины возле колёсной арки без повторной покраски.",
       "cta": "Обнаружили вмятину на автомобиле?",
       "whatsapp": "Оценить стоимость ремонта по фото"
+    },
+    "en": {
+      "car": "Mercedes-Benz GLE",
+      "card_model": "Mercedes-Benz GLE",
+      "title": "Mercedes-Benz GLE – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Body dent near the wheel arch repaired using PDR at Gloss Garage. See authentic repair photographs.",
+      "h1": "Mercedes-Benz GLE – paintless dent repair near Wrocław",
+      "lead": "Body dent near the wheel arch on the Mercedes-Benz GLE, repaired by Gloss Garage using paintless dent repair.",
+      "damage": "Body dent near the wheel arch",
+      "alts": [
+        "Mercedes-Benz GLE – Dent near wheel arch before PDR",
+        "Mercedes-Benz GLE – Bodywork after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The dent near the wheel arch was removed using PDR without repainting. The photographs show the documented before and after condition."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "bmw-x4-pdr-wroclaw": {
@@ -1014,13 +1319,40 @@
       "card_description": "Удаление вмятин без покраски",
       "cta": "Отправить фото для оценки ремонта",
       "whatsapp": "Отправить фото для оценки ремонта"
+    },
+    "en": {
+      "car": "BMW X4",
+      "card_model": "BMW X4",
+      "title": "BMW X4 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Localised body dents repaired using PDR at Gloss Garage. The repair took 60 minutes and cost 400 PLN. See authentic repair photographs.",
+      "h1": "BMW X4 – paintless dent repair near Wrocław",
+      "lead": "Localised body dents on the BMW X4, repaired by Gloss Garage using paintless dent repair. The repair took 60 minutes and cost 400 PLN.",
+      "damage": "Localised body dents",
+      "alts": [
+        "BMW X4 – Bodywork before PDR",
+        "BMW X4 – Bodywork after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "Localised deformations were corrected with PDR, restoring the surface without traditional repainting. The reflected inspection light helps illustrate the result."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "mercedes-benz-eqs-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "okolica tylnego błotnika",
-      "ru": "область заднего крыла"
+      "ru": "область заднего крыла",
+      "en": "Localised body deformations near the rear quarter panel"
     },
     "repairDurationMinutes": 30,
     "repairCostPLN": 300,
@@ -1112,13 +1444,44 @@
       "cta": "Обнаружили вмятину на автомобиле?",
       "cta_text": "Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность ремонта по технологии PDR и подготовим индивидуальное предложение.",
       "whatsapp": "Отправить фото для оценки"
+    },
+    "en": {
+      "car": "Mercedes-Benz EQS",
+      "card_model": "Mercedes-Benz EQS",
+      "title": "Mercedes-Benz EQS – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Localised body deformations near the rear quarter panel repaired using PDR at Gloss Garage. The repair took 30 minutes and cost 300 PLN. See authentic repair photographs.",
+      "h1": "Mercedes-Benz EQS – paintless dent repair near Wrocław",
+      "lead": "Localised body deformations near the rear quarter panel on the Mercedes-Benz EQS, repaired by Gloss Garage using paintless dent repair. The repair took 30 minutes and cost 300 PLN.",
+      "damage": "Localised body deformations near the rear quarter panel",
+      "alts": [
+        "Mercedes-Benz EQS – Additional body detail under PDR light",
+        "Mercedes-Benz EQS – Surface detail with reflected PDR light",
+        "Mercedes-Benz EQS – Dent near rear quarter panel before PDR",
+        "Mercedes-Benz EQS – Rear bodywork after PDR under inspection light"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "PDR was used to correct the surface near the rear quarter panel. The inspection light helps reveal irregularities and verify the restored geometry. The first two photos are detail views rather than confirmed repair phases."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "DETAIL · 01",
+        "DETAIL · 02",
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "volvo-xc90-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "klapa bagażnika, obszar przetłoczenia",
-      "ru": "крышка багажника, зона ребра жёсткости"
+      "ru": "крышка багажника, зона ребра жёсткости",
+      "en": "Two deep tailgate dents along a body line"
     },
     "repairDurationMinutes": 180,
     "repairCostPLN": 1000,
@@ -1220,13 +1583,40 @@
       "cta": "Обнаружили вмятину на автомобиле?",
       "cta_text": "Отправьте фотографии повреждения через WhatsApp. Мы оценим возможность ремонта по технологии PDR и подготовим индивидуальное предложение.",
       "whatsapp": "Отправить фото для оценки"
+    },
+    "en": {
+      "car": "Volvo XC90",
+      "card_model": "Volvo XC90",
+      "title": "Volvo XC90 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Two deep tailgate dents along a body line repaired using PDR at Gloss Garage. The repair took 180 minutes and cost 1000 PLN. See authentic repair photographs.",
+      "h1": "Volvo XC90 – paintless dent repair near Wrocław",
+      "lead": "Two deep tailgate dents along a body line on the Volvo XC90, repaired by Gloss Garage using paintless dent repair. The repair took 180 minutes and cost 1000 PLN.",
+      "damage": "Two deep tailgate dents along a body line",
+      "alts": [
+        "Volvo XC90 – Two deep tailgate dents before PDR under inspection light",
+        "Volvo XC90 – Restored tailgate shape and even light reflections after PDR"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "Two deep dents affected the tailgate contour. PDR restored the shape and body line without repainting. The uniform reflected lines in the after photograph document the result."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "bmw-5-series-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "damageLocation": {
       "pl": "drzwi, krawędź elementu",
-      "ru": "дверь, край кузовного элемента"
+      "ru": "дверь, край кузовного элемента",
+      "en": "Deep door dent at the edge of the panel"
     },
     "repairDurationMinutes": 480,
     "repairCostPLN": 1200,
@@ -1374,6 +1764,53 @@
           "Нет. Метод PDR восстанавливает форму металла, но не устраняет сколы краски и глубокие царапины."
         ]
       ]
+    },
+    "en": {
+      "car": "BMW 5 Series",
+      "card_model": "BMW 5 Series",
+      "title": "BMW 5 Series – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Deep door dent at the edge of the panel repaired using PDR at Gloss Garage. The repair took 480 minutes and cost 1200 PLN. See authentic repair photographs.",
+      "h1": "BMW 5 Series – paintless dent repair near Wrocław",
+      "lead": "Deep door dent at the edge of the panel on the BMW 5 Series, repaired by Gloss Garage using paintless dent repair. The repair took 480 minutes and cost 1200 PLN.",
+      "damage": "Deep door dent at the edge of the panel",
+      "alts": [
+        "BMW 5 Series – Deep door-edge dent before PDR under inspection light",
+        "BMW 5 Series – Restored door surface after PDR"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The depth of the dent and its position near the door edge made access and surface correction demanding. Eight hours of work were required. PDR restores metal geometry, not missing paint or deep scratches; suitability must be assessed individually. The door shape was restored without repainting."
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ],
+      "faq": {
+        "title": "Frequently asked questions",
+        "items": [
+          [
+            "How much did the repair cost?",
+            "The BMW 5 Series door dent repair cost 1200 PLN."
+          ],
+          [
+            "How long did it take?",
+            "Eight hours, due to the depth and location near the door edge."
+          ],
+          [
+            "Can a deep door-edge dent be repaired without repainting?",
+            "Yes, if the deformation and panel condition allow PDR. Each repair requires assessment."
+          ],
+          [
+            "Does PDR also repair paint damage?",
+            "No. It restores metal geometry, not missing paint or deep scratches."
+          ]
+        ]
+      }
     }
   },
   "mercedes-glb-pdr-wroclaw": {
@@ -1381,7 +1818,8 @@
     "repairAddress": "Szkolna 40, Radwanice",
     "damageLocation": {
       "pl": "boczna część dachu przy relingu i górnej krawędzi drzwi",
-      "ru": "боковая часть крыши возле рейлинга и верхней кромки двери"
+      "ru": "боковая часть крыши возле рейлинга и верхней кромки двери",
+      "en": "Difficult dent near the roof rail"
     },
     "repairDurationMinutes": 120,
     "repairCostPLN": 800,
@@ -1475,7 +1913,37 @@
       "damage": "Сложная вмятина возле рейлинга крыши",
       "duration": "2 часа"
     },
-    "modified": "2026-12-15"
+    "modified": "2026-12-15",
+    "en": {
+      "car": "Mercedes-Benz GLB",
+      "card_model": "Mercedes-Benz GLB",
+      "title": "Mercedes-Benz GLB – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Difficult dent near the roof rail repaired using PDR at Gloss Garage. The repair took 120 minutes and cost 800 PLN. See authentic repair photographs.",
+      "h1": "Mercedes-Benz GLB – paintless dent repair near Wrocław",
+      "lead": "Difficult dent near the roof rail on the Mercedes-Benz GLB, repaired by Gloss Garage using paintless dent repair. The repair took 120 minutes and cost 800 PLN.",
+      "damage": "Difficult dent near the roof rail",
+      "alts": [
+        "Mercedes-Benz GLB – Dent near the roof rail before PDR",
+        "Mercedes-Benz GLB – Roof rail area after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "A single dent between the roof rail and upper door edge required two hours of precise work. Restricted access, complex geometry and the amount of correction explain the 800 PLN price rather than the size alone. PDR restored the shape without repainting."
+        ],
+        [
+          "Related information",
+          "[What determines the price of PDR? Why can a small dent cost more than a large one?](@article:pdr-price-factors) · [More information: cennik](@page:cennik/) · [More information: #pdr](@page:#pdr) · [More information: realizacje](@page:realizacje/) · [More information: kontakt](@page:kontakt/) · [The hardest areas for PDR: body lines, edges and reinforcements](@article:difficult-pdr-locations)"
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
+    }
   },
   "audi-a6-pdr-wroclaw": {
     "repairCity": "Radwanice",
@@ -1592,6 +2060,36 @@
       "cta": "Появилась похожая вмятина?",
       "cta_text": "Свяжитесь с Gloss Garage и отправьте фотографию повреждения для индивидуальной оценки стоимости.",
       "whatsapp": "Отправить фото для оценки"
+    },
+    "en": {
+      "car": "Audi A6",
+      "card_model": "Audi A6",
+      "title": "Audi A6 – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Localised body dent repaired using PDR at Gloss Garage. The repair took 5 minutes and cost 100 PLN. See authentic repair photographs.",
+      "h1": "Audi A6 – paintless dent repair near Wrocław",
+      "lead": "Localised body dent on the Audi A6, repaired by Gloss Garage using paintless dent repair. The repair took 5 minutes and cost 100 PLN.",
+      "damage": "Localised body dent",
+      "alts": [
+        "Audi A6 – Body dent before PDR",
+        "Audi A6 – Bodywork after paintless dent removal"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "Inspection lighting revealed the local distortion. The PDR repair took five minutes; the after image shows a straight reflected line without the earlier deformation. No filler or repainting was required."
+        ],
+        [
+          "Related information",
+          "[PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](@article:pdr-cost-time-comparison-2026)"
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ]
     }
   },
   "renault-pdr-wroclaw": {
@@ -1600,7 +2098,8 @@
     "repairAddress": "ul. Szkolna 40, Radwanice",
     "damageLocation": {
       "pl": "przedni prawy błotnik",
-      "ru": "переднее правое крыло"
+      "ru": "переднее правое крыло",
+      "en": "Deep right front wing dent deforming the body line and wheel arch"
     },
     "damage": "Deep dent with deformation of the reinforcement ridge and wheel arch geometry",
     "damageCount": 1,
@@ -1618,7 +2117,8 @@
     "markdown_intro": true,
     "repairResult": {
       "pl": "Przywrócono kształt przedniego błotnika bez jego wymiany i ponownego lakierowania.",
-      "ru": "Восстановлена форма переднего крыла без его замены и повторной покраски."
+      "ru": "Восстановлена форма переднего крыла без его замены и повторной покраски.",
+      "en": "The front wing shape was restored without replacing or repainting the panel."
     },
     "pl": {
       "title": "Renault – naprawa błotnika PDR Wrocław | Gloss Garage",
@@ -1745,19 +2245,55 @@
       "cta": "На автомобиле похожее повреждение?",
       "cta_text": "Отправьте фотографии вмятины. Мы оценим возможность ремонта методом PDR и подготовим индивидуальный расчёт стоимости.",
       "whatsapp": "Отправить фотографии для оценки"
+    },
+    "en": {
+      "car": "Renault",
+      "card_model": "Renault",
+      "title": "Renault – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Deep right front wing dent deforming the body line and wheel arch repaired using PDR at Gloss Garage. The repair took 180 minutes and cost 800 PLN. See authentic repair photographs.",
+      "h1": "Renault – paintless dent repair near Wrocław",
+      "lead": "Deep right front wing dent deforming the body line and wheel arch on the Renault, repaired by Gloss Garage using paintless dent repair. The repair took 180 minutes and cost 800 PLN.",
+      "damage": "Deep right front wing dent deforming the body line and wheel arch",
+      "alts": [
+        "Renault – Deep right front wing dent before PDR, front view",
+        "Renault – Close-up of deep wing dent before PDR",
+        "Renault – Right front wing after PDR near the wheel arch",
+        "Renault – Restored right front wing after PDR"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The deep deformation affected the wing surface, body line and wheel arch. The work included assessment, removal of the dent, restoration of the contour and inspection of the repaired surface. The original wing was retained without replacement or repainting."
+        ],
+        [
+          "Related information",
+          "[PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs](@article:pdr-cost-time-comparison-2026)"
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE · 01",
+        "BEFORE · 02",
+        "AFTER · 01",
+        "AFTER · 02"
+      ]
     }
   },
   "mercedes-s-class-pdr-wroclaw": {
     "repairCity": "Radwanice",
     "location": {
       "pl": "Radwanice / Wrocław",
-      "ru": "Радванице / Вроцлав"
+      "ru": "Радванице / Вроцлав",
+      "en": "Radwanice / Wrocław"
     },
     "repairArea": "Radwanice, Wrocław area",
     "repairAddress": "ul. Szkolna 40, Radwanice, okolice Wrocławia",
     "damageLocation": {
       "pl": "prawe tylne błotnik w pobliżu klapki wlewu paliwa i nadkola",
-      "ru": "правое заднее крыло возле лючка топливного бака и колёсной арки"
+      "ru": "правое заднее крыло возле лючка топливного бака и колёсной арки",
+      "en": "Right rear quarter panel dent near the fuel flap and wheel arch"
     },
     "damage": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu",
     "damagedPart": "right rear quarter panel",
@@ -1771,7 +2307,8 @@
     "result": "right rear quarter panel repaired without repainting",
     "repairResult": {
       "pl": "Wgniecenie prawego tylnego błotnika usunięto metodą PDR bez ponownego lakierowania.",
-      "ru": "Вмятину на правом заднем крыле удалили методом PDR без повторной покраски."
+      "ru": "Вмятину на правом заднем крыле удалили методом PDR без повторной покраски.",
+      "en": "The right rear quarter panel dent was removed using PDR without repainting."
     },
     "publicationDate": "2026-12-15",
     "modified": "2026-12-15",
@@ -1970,6 +2507,61 @@
           [
             "Где отремонтировать Mercedes методом PDR во Вроцлаве?",
             "Мастерская Gloss Garage находится в Радванице по адресу ul. Szkolna 40."
+          ]
+        ]
+      }
+    },
+    "en": {
+      "car": "Mercedes-Benz S-Class",
+      "card_model": "Mercedes-Benz S-Class",
+      "title": "Mercedes-Benz S-Class – paintless dent repair near Wrocław | Gloss Garage",
+      "description": "Right rear quarter panel dent near the fuel flap and wheel arch repaired using PDR at Gloss Garage. The repair took 90 minutes and cost 600 PLN. See authentic repair photographs.",
+      "h1": "Mercedes-Benz S-Class – paintless dent repair near Wrocław",
+      "lead": "Right rear quarter panel dent near the fuel flap and wheel arch on the Mercedes-Benz S-Class, repaired by Gloss Garage using paintless dent repair. The repair took 90 minutes and cost 600 PLN.",
+      "damage": "Right rear quarter panel dent near the fuel flap and wheel arch",
+      "alts": [
+        "Mercedes-Benz S-Class – Right rear quarter panel dent before PDR",
+        "Mercedes-Benz S-Class – Right rear quarter panel after PDR"
+      ],
+      "sections": [
+        [
+          "Repair and result",
+          "The dent was close to the fuel flap, rear door edge and wheel arch. The curved panel and surrounding contours required careful corrections under PDR inspection lighting. The surface geometry and existing finish were preserved without filler or repainting. PDR does not remove scratches or other paint damage."
+        ],
+        [
+          "Related information",
+          "[How much does paintless dent repair cost in Wrocław?](@article:pdr-pricing) · [PDR or repainting – which repair method should you choose?](@article:pdr-vs-painting) · [Mercedes-Benz GLB – paintless dent repair near Wrocław](@case:mercedes-glb-pdr-wroclaw) · [Mercedes-Benz EQS – paintless dent repair near Wrocław](@case:mercedes-benz-eqs-pdr-wroclaw) · [The hardest areas for PDR: body lines, edges and reinforcements](@article:difficult-pdr-locations)"
+        ]
+      ],
+      "cta": "Have a similar dent?",
+      "cta_text": "Send photographs of the damage to Gloss Garage for an individual assessment and estimate.",
+      "whatsapp": "Send photos for an estimate",
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ],
+      "faq": {
+        "title": "Frequently asked questions",
+        "items": [
+          [
+            "How much did the S-Class repair cost?",
+            "600 PLN."
+          ],
+          [
+            "How long did the repair take?",
+            "90 minutes."
+          ],
+          [
+            "Was repainting required?",
+            "No. The panel was repaired using PDR without repainting."
+          ],
+          [
+            "Does PDR remove scratches?",
+            "No. PDR corrects body deformation; paint damage requires separate assessment."
+          ],
+          [
+            "Where can I get Mercedes PDR near Wrocław?",
+            "Gloss Garage is at ul. Szkolna 40 in Radwanice."
           ]
         ]
       }

@@ -26,7 +26,7 @@
     for (let page = 0; page < pageCount; page += 1) {
       const dot = document.createElement('button');
       dot.type = 'button';
-      dot.setAttribute('aria-label', isRussian
+      dot.setAttribute('aria-label', document.documentElement.lang === 'en' ? `Page ${page + 1} of ${pageCount}` : isRussian
         ? `Позиция ${page + 1} из ${pageCount}`
         : `Pozycja ${page + 1} z ${pageCount}`);
       dot.setAttribute('aria-current', page === currentPage ? 'true' : 'false');

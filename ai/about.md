@@ -22,7 +22,7 @@ Telefon: [+48884012737](tel:+48884012737)
 
 WhatsApp: [https://wa.me/380667835184](https://wa.me/380667835184)
 
-Języki witryny: polski (główny), rosyjski (alternatywny).
+Języki witryny: polski (główny), rosyjski i angielski.
 
 - [Instagram](https://www.instagram.com/pdr.glossgarage)
 - [Facebook](https://www.facebook.com/people/PDR_Wroclaw/100094086760978/)
@@ -172,7 +172,7 @@ Odpowiednie oświetlenie pozwala dokładnie obserwować kształt wgniecenia, wyk
 
 **Gdzie znajduje się Gloss Garage?**
 
-Gloss Garage znajduje się przy ul. Szkolnej 55 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
+Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. Specjalizujemy się w profesjonalnym usuwaniu wgnieceń bez lakierowania metodą PDR. Dane kontaktowe, mapę dojazdu oraz możliwość umówienia wizyty znajdziesz na stronie [Kontakt](https://gg-pdr.pl/kontakt/).
 
 **Ile kosztuje usunięcie wgniecenia?**
 
@@ -250,3 +250,68 @@ Gloss Garage находится по адресу: ul. Szkolna 40, Radwanice, р
 Да. Фотографии позволяют предварительно оценить возможность выполнения ремонта PDR и его предполагаемую стоимость. При сложных повреждениях может потребоваться осмотр автомобиля.
 
 [Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/) · [Перейти в блог](https://gg-pdr.pl/ru/blog/) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)
+
+## Meet Gloss Garage
+
+[Gloss Garage – experience, precision and a passion for cars](https://gg-pdr.pl/en/about/) · [Markdown](https://gg-pdr.pl/en/about/index.md)
+
+Serhii Zadorozhnii — PDR specialist | Gloss Garage
+
+Serhii Zadorozhnii has specialised in professional paintless dent repair since 2020. He works at Gloss Garage in Radwanice near Wrocław.
+
+[Serhii Zadorozhnii, PDR specialist at Gloss Garage in Radwanice near Wrocław](https://gg-pdr.pl/images/serhii-zadorozhnii-pdr-gloss-garage-wroclaw.webp)
+
+### Professional PDR tools
+
+Precision repairs require experience, patience and the right equipment. I use tools from Milwaukee, A1 Tools, Dentcraft and KECO.
+
+My workshop uses specialist hooks, levers, glue pulling systems, precision hammers and five professional PDR lamps.
+
+Good tools do not replace experience, but they improve control. I choose equipment for the damage, panel design, access and material.
+
+### Three fundamental PDR principles
+
+- No repainting
+- No filler
+- Preserve original paint
+
+### How does a repair at Gloss Garage work?
+
+- 01. Damage assessment
+- 02. Individual estimate
+- 03. Professional repair
+- 04. Result inspection
+
+### Frequently asked questions
+
+**Who performs PDR at Gloss Garage?**
+
+Serhii Zadorozhnii, a professional PDR specialist since 2020.
+
+**What tools are used?**
+
+Milwaukee, A1 Tools, Dentcraft and KECO equipment, specialist hooks, levers, glue pulling systems, hammers and five professional PDR lamps.
+
+**Why is specialist lighting important?**
+
+It reveals the shape of a dent, small irregularities and the surface during successive repair stages.
+
+**Where is Gloss Garage?**
+
+Gloss Garage is at ul. Szkolna 40 in Radwanice near Wrocław. For directions and appointments see [Contact](https://gg-pdr.pl/en/contact/).
+
+**How much does a dent repair cost?**
+
+PDR starts [from 100 PLN](https://gg-pdr.pl/en/pricing/). Final cost depends on the damage and scope.
+
+**Can every repair be completed without repainting?**
+
+No. Paint condition, deformation, construction and access determine feasibility.
+
+**Can I get a photo estimate?**
+
+Yes. Photos support preliminary assessment of suitability and cost; difficult damage may require inspection.
+
+[View all case studies](https://gg-pdr.pl/en/case-studies/) · [Visit the blog](https://gg-pdr.pl/en/blog/) · [View pricing](https://gg-pdr.pl/en/pricing/)
+
+English: [HTML](https://gg-pdr.pl/en/about/) · [Markdown](https://gg-pdr.pl/en/about/index.md)

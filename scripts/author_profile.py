@@ -1,4 +1,4 @@
-"""One bilingual Gloss Garage author identity and portrait."""
+"""One multilingual Gloss Garage author identity and portrait."""
 import json
 from html import escape
 

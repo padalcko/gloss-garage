@@ -6,7 +6,7 @@ Website: https://gg-pdr.pl/
 
 Brand: Gloss Garage.
 
-Languages: Polish and Russian.
+Languages: Polish, Russian and English.
 
 Architecture: existing static website, mobile-first.
 
@@ -45,7 +45,7 @@ Every new case study must include:
 - Original photographs.
 - Standard technician information.
 - Standard CTA.
-- Polish and Russian versions.
+- Polish, Russian and English versions.
 - Localized metadata.
 - Canonical URLs.
 - Reciprocal hreflang.
@@ -105,7 +105,7 @@ The first approved article about PDR pricing is the initial reference template.
 
 Every article must have:
 
-- Polish and Russian versions.
+- Polish, Russian and English versions.
 - Real author information.
 - Confirmed publication date.
 - Unique localized metadata.
@@ -195,7 +195,7 @@ Preserve the approved mobile contact panel and existing footer social links.
 
 ## Language rules
 
-Every public content page must have Polish and Russian versions unless the user explicitly states otherwise.
+Every public content page must have Polish, Russian and English versions unless the user explicitly states otherwise.
 
 Language switching must lead to the corresponding translated page.
 
