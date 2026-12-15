@@ -170,6 +170,8 @@ Tak, jeżeli uszkodzenia kwalifikują się do pełnej naprawy metodą PDR i nie 
 
 Nie. Takie szkody mogą być objęte dobrowolnym ubezpieczeniem AC, zależnie od warunków konkretnej polisy.
 
+Położenie wgnieceń względem przetłoczeń i wewnętrznych wzmocnień może wpływać na zakres pracy. Zobacz [najtrudniejsze miejsca do naprawy PDR](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/).
+
 ## Ocena uszkodzeń po gradobiciu – Gloss Garage
 
 Jeżeli Twój samochód został uszkodzony przez grad, [skontaktuj się z Gloss Garage](https://gg-pdr.pl/kontakt/).

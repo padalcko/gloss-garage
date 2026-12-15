@@ -275,7 +275,7 @@ def catalog(pages, business, company, resources):
         urls = {lang: BASE + CASE_ROUTES[slug][lang] for lang in LANGUAGES}
         realizations.append({'id': slug, 'vehicle_make': make, 'vehicle_model': model, 'vehicle_name': row['car'],
                              'schema_id': {lang: url + '#article' for lang, url in urls.items()},
-                             'service': 'pdr', 'damage_location': row.get('damageLocation'),
+                             'service': 'pdr', 'author': row.get('author'), 'damage_location': row.get('damageLocation'),
                              'damage_description': {lang: row[lang]['damage'] for lang in LANGUAGES},
                              'repair_method': 'Paintless Dent Repair', 'repair_result': results or None,
                              'repair_duration_minutes': row.get('repairDurationMinutes'), 'repair_price': prices,
@@ -285,6 +285,9 @@ def catalog(pages, business, company, resources):
                              'markdown_urls': {lang: url + 'index.md' for lang, url in urls.items()}})
         for source,target in (('damageCount','damage_count'),('complexity','complexity'),('damage','damage'),('result','result'),('repairAddress','repair_address'),('repairDurationISO8601','repair_duration_iso8601')):
             if row.get(source) is not None:
+                realizations[-1][target]=row[source]
+        for source,target in (('damagedPart','damaged_part'),('repairArea','location'),('paintingRequired','painting_required'),('status','status')):
+            if source in row:
                 realizations[-1][target]=row[source]
     articles = []
     for key, article in ARTICLES.items():
@@ -297,6 +300,8 @@ def catalog(pages, business, company, resources):
                          'topic': article.get('topic', 'Paintless Dent Repair pricing'), 'key_facts': article_facts(article),
                          'related_realization_ids': [slug for slug in article['examples'] if slug in CASES and CASES[slug].get('publicationDate')],
                          'related_service_ids': ['pdr'], 'markdown_urls': {lang: url + 'index.md' for lang, url in urls.items()}})
+        if article.get('catalog_metadata'):
+            articles[-1].update(article['catalog_metadata'])
     service_data = list(services())
     return {
         'schema_version': '1.0', 'updated_at': PUBLIC['updated'], 'website': BASE + '/', 'languages': list(LANGUAGES),

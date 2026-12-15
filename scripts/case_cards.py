@@ -51,7 +51,8 @@ def case_card(slug,row,lang,first=False,compact=False):
  label=E(c['read'])
  heading='h3' if compact else 'h2'
  location=row.get('location','Wrocław')
- if lang=='ru' and location=='Wrocław':location='Вроцлав'
+ if isinstance(location,dict):location=location[lang]
+ elif lang=='ru' and location=='Wrocław':location='Вроцлав'
  city=f'<p class="case-card__city">{E(location)}</p>' if compact else ''
  return f'<article class="card case-card">{image}<div class="case-card__date">{publication(row,lang)}</div><{heading}>{E(model)}</{heading}><p class="case-card__description">{E(card_description(row,lang))}</p>{city}{repair_card(row,lang)}<p class="case-tag">{c["tag"]}</p><a class="btn btn--black" href="{route(lang,slug)}" aria-label="{label}: {E(model)}">{label}</a></article>'
 

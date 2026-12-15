@@ -92,6 +92,8 @@ Gloss Garage – profesjonalne usuwanie wgnieceń bez lakierowania we Wrocławiu
 
 Miejsce naprawy: Gloss Garage, Szkolna 40, Radwanice. Sprawdź [cennik](https://gg-pdr.pl/cennik/), poznaj [usługi PDR](https://gg-pdr.pl/#pdr), zobacz [pozostałe realizacje](https://gg-pdr.pl/realizacje/) lub [skontaktuj się z nami](https://gg-pdr.pl/kontakt/).
 
+Więcej o trudnych lokalizacjach w naprawie PDR przeczytasz w artykule [Najtrudniejsze miejsca do naprawy PDR](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/).
+
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
 
 [Mercedes-Benz EQS](https://gg-pdr.pl/realizacje/mercedes-benz-eqs-pdr-wroclaw/)

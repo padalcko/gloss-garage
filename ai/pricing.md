@@ -46,6 +46,7 @@ Podane ceny są cenami początkowymi. Ostateczna wycena zależy od stanu samocho
 | [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) | 2 godziny | 800 PLN |
 | [Audi A6](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) | 5 minut | 100 PLN |
 | [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) | 3 godziny | 800 PLN |
+| [Mercedes-Benz S-Class](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/) | 90 minut | 600 PLN |
 
 ## Pricing limitations
 

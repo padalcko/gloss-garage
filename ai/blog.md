@@ -10,6 +10,28 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
+## Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii
+
+Dlaczego niewielkie wgniecenie może być trudniejsze do usunięcia niż duże? Wyjaśniamy, jak konstrukcja karoserii, przetłoczenia i ograniczony dostęp wpływają na koszt oraz czas naprawy PDR.
+
+2026-12-15 · [HTML](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · [Markdown](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/index.md)
+
+Powiązane materiały: [Mercedes-Benz S-Class](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/)
+
+## Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители
+
+Почему небольшая вмятина иногда сложнее в ремонте, чем большая? Разбираем особенности кузовных линий, внутренних усилителей и труднодоступных участков кузова, влияющих на стоимость и время ремонта PDR.
+
+2026-12-15 · [HTML](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/) · [Markdown](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/index.md)
+
+Связанные материалы: [Удаление вмятин после града: когда стоит выбрать PDR?](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [Сколько стоит удаление вмятин PDR во Вроцлаве?](https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/) · [PDR или покраска? Какой способ ремонта кузова выбрать?](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska/) · [Mercedes-Benz S-Class](https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/)
+
+### Key facts
+
+- PDR requires individual damage assessment and does not replace structural body repair.
+- The Mercedes-Benz S-Class rear quarter panel repair took 90 minutes and cost 600 PLN; this is the price of that specific completed repair, not a general service price.
+- Gloss Garage is located at ul. Szkolna 40 in Radwanice near Wrocław.
+
 ## PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy
 
 Trzy rzeczywiste naprawy PDR i przejrzyste porównanie kosztów oraz czasu tradycyjnego lakierowania.
@@ -172,7 +194,7 @@ Dowiedz się, kiedy można naprawić samochód po gradobiciu bez lakierowania, j
 
 2026-12-08 · [HTML](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/) · [Markdown](https://gg-pdr.pl/blog/usuwanie-wgniecen-po-gradobiciu-wroclaw/index.md)
 
-Powiązane materiały: [Czy każde wgniecenie można usunąć bez lakierowania?](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/)
+Powiązane materiały: [Czy każde wgniecenie można usunąć bez lakierowania?](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/) · [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/)
 
 ## Удаление вмятин после града: когда стоит выбрать PDR?
 
@@ -180,7 +202,7 @@ Powiązane materiały: [Czy każde wgniecenie można usunąć bez lakierowania?]
 
 2026-12-08 · [HTML](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/) · [Markdown](https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/index.md)
 
-Связанные материалы: [Можно ли удалить любую вмятину без покраски?](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/)
+Связанные материалы: [Можно ли удалить любую вмятину без покраски?](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/)
 
 ### Key facts
 

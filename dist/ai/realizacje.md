@@ -178,6 +178,20 @@ Koszt naprawy: 800 zł.
 
 Miejsce naprawy: Radwanice.
 
+## Mercedes-Benz S-Class
+
+Problem: Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/) · [Markdown](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/index.md).
+
+Czas naprawy: 1 godz. 30 min.
+
+Koszt naprawy: 600 zł.
+
+Miejsce naprawy: Radwanice.
+
 ## Renault
 
 Problem: Głębokie wgniecenie przedniego prawego błotnika z deformacją przetłoczenia i geometrii nadkola.

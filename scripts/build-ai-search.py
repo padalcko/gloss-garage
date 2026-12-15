@@ -180,6 +180,10 @@ def build(pages):
                    {'@type':'WebPage','@id':url+'#webpage','url':url,'name':p['title'],'inLanguage':p['lang'],'isPartOf':{'@id':BASE+'/#website'},'about':{'@id':BUSINESS}},
                    {'@type':'Service','@id':serviceid,'url':homeurl+'#pdr','name':'PDR — Paintless Dent Repair','serviceType':'Удаление вмятин без покраски' if ru else 'Usuwanie wgnieceń bez lakierowania','provider':{'@id':BUSINESS},'areaServed':business['areaServed'],'subjectOf':[{'@id':c['url']+'#article'} for c in cases if c['lang']==p['lang']]},
                    {'@type':'FAQPage','@id':url+'#faq','url':url+'#faq','inLanguage':p['lang'],'isPartOf':{'@id':url+'#webpage'},'mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in faqs(p)]}]
+        elif re.fullmatch(r'/(ru/)?realizacje/[^/]+/',urlsplit(url).path) and any(n.attrs.get('id')=='faq' for n in p['tags']):
+            graph=[{'@type':'FAQPage','@id':url+'#faq','url':url+'#faq','inLanguage':p['lang'],
+                    'isPartOf':{'@id':url+'#webpage'},
+                    'mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in faqs(p)]}]
         resource=str(p['path'].with_suffix('.md').relative_to(ROOT))
         topics={'/':'about','/realizacje/':'realizacje','/cennik/':'pricing','/ru/cennik/':'pricing','/blog/':'blog','/ru/blog/':'blog'}
         topic=topics.get(urlsplit(url).path)

@@ -324,6 +324,8 @@
 
 Именно поэтому два внешне похожих повреждения могут иметь совершенно разные цены ремонта.
 
+Dowiedz się także, jak przetłoczenia, krawędzie i wzmocnienia wpływają na trudność naprawy w artykule [o najtrudniejszych miejscach dla PDR](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/).
+
 ## Нужна оценка стоимости удаления вмятин во Вроцлаве?
 
 Отправьте фотографии повреждения в [Gloss Garage](https://gg-pdr.pl/ru/kontakt/). Мы оценим возможность восстановления кузова без покраски и подготовим индивидуальное предложение.

@@ -1834,5 +1834,73 @@
         "bytes": 93568
       }
     ]
+  },
+  {
+    "original": "photo_2026-12-15 10.15.31.jpeg",
+    "slug": "mercedes-s-class-pdr-wroclaw",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 169330,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 26582
+      },
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 49902
+      },
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 90216
+      },
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 133786
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-15 10.15.34.jpeg",
+    "slug": "mercedes-s-class-pdr-wroclaw",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 161382,
+    "variants": [
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 26328
+      },
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 49656
+      },
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 87996
+      },
+      {
+        "file": "images/realizacje/mercedes-s-class-pdr-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 130958
+      }
+    ]
   }
 ]

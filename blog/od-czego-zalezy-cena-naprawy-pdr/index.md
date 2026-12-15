@@ -338,6 +338,8 @@ Konstrukcja samochodu, materiał karoserii, lokalizacja uszkodzenia, stan lakier
 
 Dlatego dwa pozornie identyczne uszkodzenia mogą mieć zupełnie różne ceny naprawy.
 
+Zobacz także, jak położenie na przetłoczeniu, krawędzi lub wzmocnieniu wpływa na trudność naprawy w artykule [o najtrudniejszych miejscach do naprawy PDR](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/).
+
 ## Potrzebujesz wyceny naprawy PDR we Wrocławiu?
 
 Prześlij zdjęcia uszkodzenia do [Gloss Garage](https://gg-pdr.pl/kontakt/). Ocenimy możliwość usunięcia wgniecenia bez lakierowania i przedstawimy indywidualną wycenę.

@@ -1423,7 +1423,7 @@
         ],
         [
           "Usuwanie trudnych wgnieceń bez lakierowania – Wrocław i okolice",
-          "Masz wgniecenie na dachu, przy relingu, na słupku lub w innym trudno dostępnym miejscu?\n\nSkontaktuj się z Gloss Garage i prześlij zdjęcia uszkodzenia. Ocenimy możliwość wykonania naprawy metodą PDR oraz przygotujemy indywidualną wycenę.\n\nGloss Garage – profesjonalne usuwanie wgnieceń bez lakierowania we Wrocławiu i okolicach.\n\nMiejsce naprawy: Gloss Garage, Szkolna 40, Radwanice. Sprawdź [cennik](@page:cennik/), poznaj [usługi PDR](@page:#pdr), zobacz [pozostałe realizacje](@page:realizacje/) lub [skontaktuj się z nami](@page:kontakt/)."
+          "Masz wgniecenie na dachu, przy relingu, na słupku lub w innym trudno dostępnym miejscu?\n\nSkontaktuj się z Gloss Garage i prześlij zdjęcia uszkodzenia. Ocenimy możliwość wykonania naprawy metodą PDR oraz przygotujemy indywidualną wycenę.\n\nGloss Garage – profesjonalne usuwanie wgnieceń bez lakierowania we Wrocławiu i okolicach.\n\nMiejsce naprawy: Gloss Garage, Szkolna 40, Radwanice. Sprawdź [cennik](@page:cennik/), poznaj [usługi PDR](@page:#pdr), zobacz [pozostałe realizacje](@page:realizacje/) lub [skontaktuj się z nami](@page:kontakt/).\n\nWięcej o trudnych lokalizacjach w naprawie PDR przeczytasz w artykule [Najtrudniejsze miejsca do naprawy PDR](@article:difficult-pdr-locations)."
         ]
       ],
       "alts": [
@@ -1461,7 +1461,7 @@
         ],
         [
           "Удаление сложных вмятин без покраски во Вроцлаве и окрестностях",
-          "На крыше, возле рейлинга, на стойке или другом труднодоступном участке вашего автомобиля появилась вмятина?\n\nОбратитесь в Gloss Garage и отправьте фотографии повреждения. Мы оценим возможность выполнения ремонта по технологии PDR и подготовим индивидуальное предложение.\n\nGloss Garage — профессиональное удаление вмятин без покраски во Вроцлаве и окрестностях.\n\nМесто ремонта: Gloss Garage, Szkolna 40, Radwanice. Посмотрите [цены](@page:cennik/), узнайте об [услугах PDR](@page:#pdr), изучите [другие работы](@page:realizacje/) или [свяжитесь с нами](@page:kontakt/)."
+          "На крыше, возле рейлинга, на стойке или другом труднодоступном участке вашего автомобиля появилась вмятина?\n\nОбратитесь в Gloss Garage и отправьте фотографии повреждения. Мы оценим возможность выполнения ремонта по технологии PDR и подготовим индивидуальное предложение.\n\nGloss Garage — профессиональное удаление вмятин без покраски во Вроцлаве и окрестностях.\n\nМесто ремонта: Gloss Garage, Szkolna 40, Radwanice. Посмотрите [цены](@page:cennik/), узнайте об [услугах PDR](@page:#pdr), изучите [другие работы](@page:realizacje/) или [свяжитесь с нами](@page:kontakt/).\n\nПодробнее о сложных зонах для ремонта PDR читайте в статье [Самые сложные места для ремонта PDR](@article:difficult-pdr-locations)."
         ]
       ],
       "alts": [
@@ -1474,7 +1474,8 @@
       ],
       "damage": "Сложная вмятина возле рейлинга крыши",
       "duration": "2 часа"
-    }
+    },
+    "modified": "2026-12-15"
   },
   "audi-a6-pdr-wroclaw": {
     "repairCity": "Radwanice",
@@ -1744,6 +1745,234 @@
       "cta": "На автомобиле похожее повреждение?",
       "cta_text": "Отправьте фотографии вмятины. Мы оценим возможность ремонта методом PDR и подготовим индивидуальный расчёт стоимости.",
       "whatsapp": "Отправить фотографии для оценки"
+    }
+  },
+  "mercedes-s-class-pdr-wroclaw": {
+    "repairCity": "Radwanice",
+    "location": {
+      "pl": "Radwanice / Wrocław",
+      "ru": "Радванице / Вроцлав"
+    },
+    "repairArea": "Radwanice, Wrocław area",
+    "repairAddress": "ul. Szkolna 40, Radwanice, okolice Wrocławia",
+    "damageLocation": {
+      "pl": "prawe tylne błotnik w pobliżu klapki wlewu paliwa i nadkola",
+      "ru": "правое заднее крыло возле лючка топливного бака и колёсной арки"
+    },
+    "damage": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu",
+    "damagedPart": "right rear quarter panel",
+    "damageCount": 1,
+    "repairMethod": "PDR",
+    "repairDurationMinutes": 90,
+    "repairDurationISO8601": "PT1H30M",
+    "repairCostPLN": 600,
+    "paintingRequired": false,
+    "status": "completed",
+    "result": "right rear quarter panel repaired without repainting",
+    "repairResult": {
+      "pl": "Wgniecenie prawego tylnego błotnika usunięto metodą PDR bez ponownego lakierowania.",
+      "ru": "Вмятину на правом заднем крыле удалили методом PDR без повторной покраски."
+    },
+    "publicationDate": "2026-12-15",
+    "modified": "2026-12-15",
+    "author": "Serhii Zadorozhnii",
+    "car": "Mercedes-Benz S-Class",
+    "cover": 1,
+    "article": true,
+    "markdown_intro": true,
+    "related": [
+      "mercedes-glb-pdr-wroclaw",
+      "mercedes-benz-eqs-pdr-wroclaw"
+    ],
+    "pl": {
+      "title": "Mercedes Klasa S – usuwanie wgnieceń PDR Wrocław | Gloss Garage",
+      "description": "Naprawa wgniecenia tylnego błotnika Mercedes-Benz Klasy S bez lakierowania. Czas naprawy 90 minut, koszt 600 zł. Gloss Garage Radwanice koło Wrocławia.",
+      "h1": "Mercedes-Benz Klasa S – usuwanie wgniecenia tylnego błotnika metodą PDR",
+      "lead": "W Mercedes-Benz Klasy S usunęliśmy metodą PDR wgniecenie prawego tylnego błotnika. Naprawa trwała 90 minut i kosztowała 600 zł.",
+      "intro": "Mercedes-Benz Klasy S trafił do Gloss Garage z wgnieceniem prawego tylnego błotnika, zlokalizowanym w pobliżu klapki wlewu paliwa, krawędzi tylnych drzwi oraz nadkola.\n\nTakie umiejscowienie uszkodzenia wymaga szczególnej precyzji. Przetłoczenia karoserii, zakrzywiona powierzchnia błotnika oraz sąsiedztwo innych elementów nadwozia zwiększają poziom trudności naprawy.\n\nDo przywrócenia geometrii uszkodzonej powierzchni zastosowaliśmy metodę PDR (Paintless Dent Repair), czyli usuwanie wgnieceń bez lakierowania.",
+      "repair_details": {
+        "title": "Szczegóły realizacji Mercedes-Benz Klasy S",
+        "price_note": "W tej realizacji naprawa trwała 90 minut, a jej całkowity koszt wyniósł 600 zł. Podana cena dotyczy tej konkretnej pracy; wycena kolejnych napraw PDR jest indywidualna.",
+        "estimate_text": "Sprawdź zakres usług i skontaktuj się z Gloss Garage.",
+        "estimate_link": "Wyślij zdjęcia uszkodzenia do wyceny",
+        "related_links": [
+          {
+            "label": "Wszystkie realizacje",
+            "href": "/realizacje/"
+          },
+          {
+            "label": "Cennik PDR",
+            "href": "/cennik/"
+          },
+          {
+            "label": "Koszt naprawy PDR",
+            "href": "/blog/ile-kosztuje-usuwanie-wgniecen-pdr-wroclaw/"
+          },
+          {
+            "label": "PDR czy lakierowanie?",
+            "href": "/blog/pdr-czy-lakierowanie/"
+          },
+          {
+            "label": "Kontakt i wycena",
+            "href": "/kontakt/"
+          }
+        ]
+      },
+      "gallery": "Zdjęcia naprawy PDR",
+      "captions": [
+        "PRZED",
+        "PO"
+      ],
+      "sections": [
+        [
+          "Dlaczego ta naprawa wymagała doświadczenia?",
+          "W przypadku samochodów klasy premium istotne jest zachowanie prawidłowych linii nadwozia oraz naturalnych odbić światła na powierzchni lakieru.\n\nNawet niewielka deformacja na profilowanym elemencie może być widoczna pod odpowiednim kątem. Profesjonalne oświetlenie PDR pozwala dokładnie ocenić kształt powierzchni oraz kontrolować efekty pracy.\n\nNaprawa w tej strefie wymaga precyzyjnego korygowania deformacji bez naruszania sąsiednich elementów karoserii."
+        ],
+        [
+          "Efekt naprawy PDR",
+          "- Przywrócenie geometrii w miejscu wgniecenia.\n- Naprawa bez ponownego lakierowania.\n- Zachowanie istniejącej powłoki lakierniczej.\n- Brak konieczności stosowania szpachli.\n- Czas wykonania: 90 minut.\n- Całkowity koszt naprawy: 600 zł.\n\nMetoda PDR pozwala uniknąć wielu etapów tradycyjnej naprawy blacharsko-lakierniczej, takich jak przygotowanie powierzchni, dobór lakieru, lakierowanie oraz suszenie.\n\nPDR nie jest jednak metodą usuwania zarysowań ani innych uszkodzeń samej powłoki lakierniczej."
+        ],
+        [
+          "Ile kosztuje usuwanie wgnieceń w Mercedesie Klasy S?",
+          "W przedstawionej realizacji koszt usunięcia wgniecenia wyniósł 600 zł, a naprawa trwała 1 godzinę i 30 minut.\n\nCena naprawy PDR zależy od wielkości i głębokości uszkodzenia, jego lokalizacji, geometrii elementu oraz możliwości dostępu do uszkodzonego miejsca. Więcej informacji znajdziesz w artykule o [kosztach usuwania wgnieceń PDR](@article:pdr-pricing)."
+        ],
+        [
+          "Profesjonalne usuwanie wgnieceń bez lakierowania – Wrocław i okolice",
+          "Gloss Garage specjalizuje się w naprawach PDR samochodów różnych marek, w tym pojazdów klasy premium.\n\nJeżeli Twój samochód posiada wgniecenie parkingowe, uszkodzenie błotnika lub deformację innego elementu karoserii, skontaktuj się z nami i prześlij zdjęcia uszkodzenia do indywidualnej wyceny.\n\nGloss Garage – Radwanice, ul. Szkolna 40, koło Wrocławia. Poznaj też [zalety naprawy bez lakierowania](@article:pdr-vs-painting) oraz przykłady realizacji [Mercedes-Benz GLB](@case:mercedes-glb-pdr-wroclaw) i [Mercedes-Benz EQS](@case:mercedes-benz-eqs-pdr-wroclaw).\n\nWięcej o trudnych lokalizacjach w naprawie PDR przeczytasz w artykule [Najtrudniejsze miejsca do naprawy PDR](@article:difficult-pdr-locations)."
+        ]
+      ],
+      "alts": [
+        "Wgniecenie prawego tylnego błotnika Mercedes-Benz Klasy S przed naprawą PDR.",
+        "Prawy tylny błotnik Mercedes-Benz Klasy S po naprawie PDR w Gloss Garage."
+      ],
+      "damage": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu",
+      "card_model": "Mercedes-Benz Klasa S",
+      "card_title": "Mercedes-Benz Klasa S – naprawa tylnego błotnika",
+      "card_description": "Naprawa prawego tylnego błotnika metodą PDR.",
+      "duration": "1 godz. 30 min",
+      "cta": "Masz podobne wgniecenie?",
+      "cta_text": "Wyślij zdjęcia uszkodzenia do Gloss Garage. Ocenimy możliwość naprawy metodą PDR i przedstawimy indywidualną wycenę.",
+      "whatsapp": "Wyślij zdjęcia do wyceny",
+      "faq": {
+        "title": "Najczęściej zadawane pytania",
+        "items": [
+          [
+            "Ile kosztowała naprawa Mercedes-Benz Klasy S?",
+            "Koszt przedstawionej naprawy PDR wyniósł 600 zł."
+          ],
+          [
+            "Jak długo trwało usuwanie wgniecenia?",
+            "Naprawa została wykonana w ciągu 90 minut."
+          ],
+          [
+            "Czy tylny błotnik wymagał lakierowania?",
+            "Nie. W tej realizacji zastosowano metodę PDR bez ponownego lakierowania elementu."
+          ],
+          [
+            "Czy PDR usuwa również zarysowania?",
+            "Nie. Metoda PDR służy do korygowania deformacji karoserii. Uszkodzenia powłoki lakierniczej wymagają osobnej oceny."
+          ],
+          [
+            "Gdzie można wykonać naprawę PDR Mercedesa w okolicach Wrocławia?",
+            "Gloss Garage znajduje się w Radwanicach przy ul. Szkolnej 40."
+          ]
+        ]
+      }
+    },
+    "ru": {
+      "title": "Mercedes S-Class – удаление вмятин PDR Вроцлав | Gloss Garage",
+      "description": "Ремонт вмятины заднего крыла Mercedes-Benz S-Class без покраски. Время ремонта 90 минут, стоимость 600 злотых. Gloss Garage, Радванице, Вроцлав.",
+      "h1": "Mercedes-Benz S-Class – удаление вмятины заднего крыла без покраски",
+      "lead": "На Mercedes-Benz S-Class мы удалили вмятину правого заднего крыла методом PDR. Ремонт занял 90 минут и стоил 600 злотых.",
+      "intro": "В Gloss Garage поступил Mercedes-Benz S-Class с вмятиной правого заднего крыла, расположенной вблизи лючка топливного бака, края задней двери и колёсной арки.\n\nОсобенность этого повреждения заключалась в его расположении на профилированном участке кузова. Изгибы поверхности и близость соседних кузовных элементов повышают сложность восстановления геометрии металла.\n\nДля ремонта была применена технология PDR (Paintless Dent Repair), позволяющая устранять вмятины без повторной покраски кузовного элемента.",
+      "repair_details": {
+        "title": "Детали ремонта Mercedes-Benz S-Class",
+        "price_note": "В этой работе ремонт занял 90 минут, а итоговая стоимость составила 600 злотых. Указанная цена относится к этому конкретному ремонту; каждая новая работа PDR оценивается индивидуально.",
+        "estimate_text": "Посмотрите услуги и свяжитесь с Gloss Garage.",
+        "estimate_link": "Отправьте фотографии повреждения для оценки",
+        "related_links": [
+          {
+            "label": "Все работы",
+            "href": "/ru/realizacje/"
+          },
+          {
+            "label": "Цены на PDR",
+            "href": "/ru/cennik/"
+          },
+          {
+            "label": "Стоимость ремонта PDR",
+            "href": "/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/"
+          },
+          {
+            "label": "PDR или покраска?",
+            "href": "/ru/blog/pdr-ili-pokraska/"
+          },
+          {
+            "label": "Контакты и оценка",
+            "href": "/ru/kontakt/"
+          }
+        ]
+      },
+      "gallery": "Фотографии ремонта PDR",
+      "captions": [
+        "ДО",
+        "ПОСЛЕ"
+      ],
+      "sections": [
+        [
+          "Почему эта работа требовала профессионального опыта?",
+          "При ремонте автомобилей премиального класса особенно важно сохранить правильные линии кузова и естественные отражения света на поверхности лакокрасочного покрытия.\n\nДаже небольшая остаточная деформация может быть заметна под определённым углом.\n\nПрофессиональное освещение PDR позволяет оценивать геометрию поверхности и контролировать результат восстановления непосредственно во время работы."
+        ],
+        [
+          "Результат ремонта",
+          "- Восстановлена геометрия в зоне вмятины.\n- Ремонт выполнен без повторной покраски.\n- Сохранено существующее лакокрасочное покрытие.\n- Не потребовалось применение шпаклёвки.\n- Продолжительность ремонта: 90 минут.\n- Полная стоимость: 600 злотых.\n\nТехнология PDR позволяет избежать многих этапов традиционного кузовного ремонта, включая подбор краски, подготовку поверхности, окрашивание и сушку.\n\nПри этом PDR не предназначена для удаления царапин и других повреждений непосредственно лакокрасочного покрытия."
+        ],
+        [
+          "Сколько стоит удаление вмятин на Mercedes-Benz S-Class?",
+          "Стоимость представленного ремонта составила 600 злотых. Все работы по устранению вмятины заняли 1 час 30 минут.\n\nИтоговая стоимость ремонта PDR зависит от размеров и глубины повреждения, особенностей кузовной детали, расположения вмятины и сложности доступа к ней. Подробнее — в статье о [стоимости ремонта PDR](@article:pdr-pricing)."
+        ],
+        [
+          "Удаление вмятин без покраски во Вроцлаве",
+          "Gloss Garage специализируется на профессиональном восстановлении кузова методом PDR, в том числе на автомобилях премиального класса.\n\nЕсли на вашем автомобиле появилась парковочная вмятина, повреждение крыла или деформация другого кузовного элемента, отправьте нам фотографии для индивидуальной оценки стоимости ремонта.\n\nGloss Garage — Радванице, ul. Szkolna 40. Рядом с Вроцлавом. Узнайте о [преимуществах ремонта без покраски](@article:pdr-vs-painting) и посмотрите работы с [Mercedes-Benz GLB](@case:mercedes-glb-pdr-wroclaw) и [Mercedes-Benz EQS](@case:mercedes-benz-eqs-pdr-wroclaw).\n\nПодробнее о сложных зонах для ремонта PDR читайте в статье [Самые сложные места для ремонта PDR](@article:difficult-pdr-locations)."
+        ]
+      ],
+      "alts": [
+        "Вмятина правого заднего крыла Mercedes-Benz S-Class до ремонта PDR.",
+        "Правое заднее крыло Mercedes-Benz S-Class после ремонта PDR в Gloss Garage."
+      ],
+      "damage": "Вмятина правого заднего крыла возле лючка топливного бака и колёсной арки",
+      "card_model": "Mercedes-Benz S-Class",
+      "card_title": "Mercedes-Benz S-Class – ремонт заднего крыла",
+      "card_description": "Ремонт правого заднего крыла методом PDR.",
+      "duration": "1 час 30 мин",
+      "cta": "Появилась похожая вмятина?",
+      "cta_text": "Отправьте фотографии повреждения в Gloss Garage. Мы оценим возможность ремонта методом PDR и сообщим индивидуальную стоимость.",
+      "whatsapp": "Отправить фотографии для оценки",
+      "faq": {
+        "title": "Часто задаваемые вопросы",
+        "items": [
+          [
+            "Сколько стоил ремонт Mercedes-Benz S-Class?",
+            "Стоимость представленного ремонта составила 600 злотых."
+          ],
+          [
+            "Сколько времени заняло удаление вмятины?",
+            "Продолжительность ремонта составила 90 минут."
+          ],
+          [
+            "Потребовалась ли покраска заднего крыла?",
+            "Нет. Ремонт выполнен методом PDR без повторной покраски элемента."
+          ],
+          [
+            "Можно ли удалить царапины методом PDR?",
+            "Нет. PDR применяется для восстановления геометрии кузова. Повреждения лакокрасочного покрытия оцениваются отдельно."
+          ],
+          [
+            "Где отремонтировать Mercedes методом PDR во Вроцлаве?",
+            "Мастерская Gloss Garage находится в Радванице по адресу ul. Szkolna 40."
+          ]
+        ]
+      }
     }
   }
 }

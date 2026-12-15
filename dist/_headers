@@ -108,6 +108,12 @@
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/>; rel="canonical"
 
+/realizacje/mercedes-s-class-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/>; rel="canonical"
+
 /realizacje/renault-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -216,6 +222,12 @@
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/>; rel="canonical"
 
+/ru/realizacje/mercedes-s-class-pdr-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/>; rel="canonical"
+
 /ru/realizacje/renault-pdr-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -250,6 +262,18 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
+
+/blog/trudne-wgniecenia-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/>; rel="canonical"
+
+/ru/blog/slozhnye-vmyatiny-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/>; rel="canonical"
 
 /blog/pdr-czy-lakierowanie-koszty-czasu/index.md
   Content-Type: text/markdown; charset=utf-8

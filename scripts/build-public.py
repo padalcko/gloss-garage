@@ -53,9 +53,15 @@ def article_card(article, lang, heading):
     d = article[lang]
     href = article_routes(article)[lang]
     cover = photo(article['images'], d['alt'], '(min-width: 981px) 25vw, (min-width: 621px) 50vw, 100vw') if article.get('images') else ''
+    meta = [d['date']]
+    if d.get('card_category'):
+        meta.append(d['card_category'])
+    meta.append(AUTHOR['name'])
+    if d.get('card_author_role'):
+        meta.append(d['card_author_role'])
     return (f'<article class="card blog-card">{cover}<{heading} class="blog-card__title">{E(d.get("card_title", d["h1"]))}</{heading}>'
-            f'<p class="blog-card__meta"><time datetime="{article["published"]}">{E(d["date"])}</time> · {AUTHOR["name"]}</p>'
-            f'<p class="blog-card__description">{E(d.get("card_description", d["description"]))}</p><a class="btn btn--black" href="{href}">{BLOG_LABEL[lang]}</a></article>')
+            f'<p class="blog-card__meta"><time datetime="{article["published"]}">{E(d["date"])}</time> · {E(" · ".join(meta[1:]))}</p>'
+            f'<p class="blog-card__description">{E(d.get("card_description", d["description"]))}</p><a class="btn btn--black" href="{href}">{E(d.get("card_cta", BLOG_LABEL[lang]))}</a></article>')
 
 
 def intro(title, text=''):
@@ -144,7 +150,16 @@ def repair_table(article, lang):
 
 
 def inline_html(text, lang):
-    return article_inline(text, lang, lambda label, href: f'<a href="{E(href)}">{E(label)}</a>', E)
+    external = {}
+    def reserve(match):
+        token = f'__GG_EXTERNAL_LINK_{len(external)}__'
+        external[token] = (match.group(1), match.group(2))
+        return token
+    text = re.sub(r'\[([^\[\]]+)\]\((https?://[^)\s]+)\)', reserve, text)
+    rendered = article_inline(text, lang, lambda label, href: f'<a href="{E(href)}">{E(label)}</a>', E)
+    for token, (label, href) in external.items():
+        rendered = rendered.replace(token, f'<a href="{E(href)}" rel="noopener noreferrer">{E(label)}</a>')
+    return rendered
 
 
 def editorial_table(block, lang, label):
@@ -216,13 +231,15 @@ def blog_article(lang, article):
     translations = article_routes(article)
     page = page_entity('WebPage', translations[lang], d['title'], d['description'], lang)
     publisher = {'@id': BUSINESS_ID}
-    post = {'@type': 'BlogPosting', '@id': page['url'] + '#article', 'headline': d['h1'], 'description': d['description'],
+    post = {'@type': 'BlogPosting', '@id': page['url'] + '#article', 'url': page['url'], 'headline': d['h1'], 'description': d['description'],
             'datePublished': article['published'], 'dateModified': article['modified'], 'inLanguage': lang,
             'mainEntityOfPage': {'@id': page['@id']}, 'publisher': publisher, 'author': {'@id': AUTHOR_ID},
             'about': [{'@id': pdr_service_id(lang)}]}
     if article.get('about'):
-        post['articleSection'] = 'PDR'
+        post['articleSection'] = article.get('article_section', {}).get(lang, 'PDR')
         post['about'].extend({'@type': 'Thing', 'name': name} for name in article['about'])
+    if article.get('citations'):
+        post['citation'] = article['citations']
     if article.get('examples'):
         post['mentions'] = [{'@id': BASE + CASE_ROUTES[slug][lang] + '#article'} for slug in article['examples']]
     questions = [{'@type': 'Question', 'name': question, 'acceptedAnswer': {'@type': 'Answer', 'text': answer}}
@@ -238,7 +255,10 @@ def blog_article(lang, article):
         if article['images'][-1]['height'] > article['images'][-1]['width']:
             cover_image = cover_image.replace('<img ', '<img style="display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain" ')
         cover = f'<div class="article-cover" style="aspect-ratio:auto">{cover_image}</div>' if article.get('preserve_cover_ratio') else f'<div class="article-cover">{cover_image}</div>'
-        post['image'] = {'@type': 'ImageObject', 'url': BASE + image}
+        image_data = article['images'][-1]
+        post['image'] = {'@type': 'ImageObject', 'url': BASE + image, 'contentUrl': BASE + image,
+                         'caption': d.get('image_caption', d['alt']), 'width': image_data['width'],
+                         'height': image_data['height']}
     cta_title, cta_text, cta, *extra = d['cta']
     pricing_action = cases_link = ''
     if d.get('cta_buttons'):

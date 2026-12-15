@@ -149,6 +149,8 @@ Nie, jeżeli uszkodzenie kwalifikuje się do pełnej naprawy metodą PDR, a pow�
 
 Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach pod Wrocławiem.
 
+Miejsce uszkodzenia, na przykład przy krawędzi lub nadkolu, może wpływać na dostęp i zakres pracy. Zobacz [najtrudniejsze miejsca do naprawy PDR](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/).
+
 ## Gloss Garage – profesjonalne usuwanie wgnieceń bez lakierowania
 
 Masz wgniecenie na drzwiach, błotniku lub innym elemencie samochodu?

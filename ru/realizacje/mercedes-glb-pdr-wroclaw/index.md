@@ -92,6 +92,8 @@ Gloss Garage — профессиональное удаление вмятин 
 
 Место ремонта: Gloss Garage, Szkolna 40, Radwanice. Посмотрите [цены](https://gg-pdr.pl/ru/cennik/), узнайте об [услугах PDR](https://gg-pdr.pl/ru/#pdr), изучите [другие работы](https://gg-pdr.pl/ru/realizacje/) или [свяжитесь с нами](https://gg-pdr.pl/ru/kontakt/).
 
+Подробнее о сложных зонах для ремонта PDR читайте в статье [Самые сложные места для ремонта PDR](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/).
+
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
 
 [Mercedes-Benz EQS](https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/)

@@ -119,10 +119,10 @@ Najlepszym sposobem na ocenę jakości pracy są rzeczywiste efekty napraw.
 
 Zobacz realizacje Gloss Garage, zdjęcia przed i po naprawie, czas wykonania oraz koszt poszczególnych prac.
 
+- [Mercedes-Benz Klasa S](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/) · 2026-12-15 · 90 minut · 600 zł
 - [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) · 2026-12-14 · 3 godziny · 800 zł
 - [Audi A6](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) · 2026-12-14 · 5 minut · 100 zł
 - [Audi Q7](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/) · 2026-12-14 · 15 minut · 200 zł
-- [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/) · 2026-12-10 · 2 godziny · 800 zł
 
 [Zobacz wszystkie realizacje](https://gg-pdr.pl/realizacje/)
 
@@ -132,12 +132,12 @@ Chcę, aby właściciele samochodów wiedzieli, na czym polega technologia PDR, 
 
 Na blogu Gloss Garage wyjaśniam możliwości i ograniczenia usuwania wgnieceń bez lakierowania, porównuję technologie naprawy oraz przedstawiam praktyczne informacje dotyczące pielęgnacji i napraw karoserii.
 
+- [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · 15 grudnia 2026 · Serhii Zadorozhnii
+  Dlaczego niewielkie wgniecenie może być trudniejsze do usunięcia niż duże? Wyjaśniamy, jak konstrukcja karoserii, przetłoczenia i ograniczony dostęp wpływają na koszt oraz czas naprawy PDR.
 - [PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/) · 14 grudnia 2026 · Serhii Zadorozhnii
   Trzy rzeczywiste naprawy PDR i przejrzyste porównanie kosztów oraz czasu tradycyjnego lakierowania.
 - [Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
   Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.
-- [Ile trwa usuwanie wgnieceń metodą PDR?](https://gg-pdr.pl/blog/ile-trwa-usuwanie-wgniecen-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
-  Ile czasu zajmuje naprawa PDR? Poznaj rzeczywiste czasy napraw od 20 minut do 8 godzin oraz czynniki wpływające na czas usuwania wgnieceń.
 
 [Przejdź do bloga](https://gg-pdr.pl/blog/)
 

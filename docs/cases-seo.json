@@ -228,6 +228,18 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
+    "title": "Mercedes Klasa S – usuwanie wgnieceń PDR Wrocław | Gloss Garage",
+    "description": "Naprawa wgniecenia tylnego błotnika Mercedes-Benz Klasy S bez lakierowania. Czas naprawy 90 minut, koszt 600 zł. Gloss Garage Radwanice koło Wrocławia.",
+    "canonical": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -454,5 +466,17 @@
       "x-default": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+    "title": "Mercedes S-Class – удаление вмятин PDR Вроцлав | Gloss Garage",
+    "description": "Ремонт вмятины заднего крыла Mercedes-Benz S-Class без покраски. Время ремонта 90 минут, стоимость 600 злотых. Gloss Garage, Радванице, Вроцлав.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "x-default": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"
   }
 ]

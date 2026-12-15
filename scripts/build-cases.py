@@ -75,7 +75,9 @@ for lang in COPY:
    article={'@type':'Article','@id':article_id,'headline':d['h1'],'description':d['description'],
             'inLanguage':lang,'mainEntityOfPage':{'@id':page['@id']},'author':{'@id':AUTHOR_ID},
             'publisher':publisher,'about':service,
-            'image':[BASE+'/'+VARIANTS[(slug,n)][-1]['file'] for n in range(1,len(d['alts'])+1)]}
+            'image':[{'@type':'ImageObject','url':BASE+'/'+VARIANTS[(slug,n)][-1]['file'],
+                      'caption':d.get('captions',d['alts'])[n-1],
+                      'description':d['alts'][n-1]} for n in range(1,len(d['alts'])+1)]}
    if row.get('publicationDate'):
     article['datePublished']=row['publicationDate']
     article['dateModified']=row.get('modified') or row['publicationDate']
@@ -97,6 +99,9 @@ for lang in COPY:
    body+=repair_detail(DATA[slug],lang,home)
    body+=f'<section class="section gallery"><div class="container"><h2>{E(d.get("gallery",c["gallery"]))}</h2><div class="case-gallery">'+''.join('<figure>'+photo(slug,n,lang)+f'<figcaption>{E(d.get("captions",d["alts"])[n-1])}</figcaption></figure>' for n,alt in enumerate(d['alts'],1))+'</div></div></section>'
    body+='<div class="section"><div class="container case-copy">'+''.join(f'<section><h2>{E(h)}</h2>{paragraphs(p,lang)}</section>' for h,p in d['sections'])+'</div></div>'
+   if d.get('faq'):
+    faq=d['faq'];items=''.join(f'<section class="pdr-faq__item"><h3 class="pdr-faq__question"><span class="pdr-faq__text">{E(question)}</span></h3><div class="pdr-faq__answer"><div class="pdr-faq__answer-inner"><p>{E(answer)}</p></div></div></section>' for question,answer in faq['items'])
+    body+=f'<section class="section"><div class="container case-copy pdr-faq" id="faq"><h2>{E(faq["title"])}</h2>{items}</div></section>'
    body+=author(lang)
   else:
    body+='<section class="section gallery" aria-label="'+c['label']+'"><div class="container case-cards">'

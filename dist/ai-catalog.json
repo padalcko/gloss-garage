@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-15",
   "website": "https://gg-pdr.pl/",
   "languages": [
     "pl",
@@ -146,6 +146,11 @@
       "title": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy"
     },
     {
+      "url": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/",
+      "language": "pl",
+      "title": "Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii"
+    },
+    {
       "url": "https://gg-pdr.pl/blog/usuwanie-wgniecen-parkingowych-wroclaw/",
       "language": "pl",
       "title": "Wgniecenie parkingowe – jak usunąć je bez lakierowania?"
@@ -255,6 +260,11 @@
       "title": "Mercedes-Benz GLB – usuwanie trudnego wgniecenia przy relingu dachowym metodą PDR"
     },
     {
+      "url": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "language": "pl",
+      "title": "Mercedes-Benz Klasa S – usuwanie wgniecenia tylnego błotnika metodą PDR"
+    },
+    {
       "url": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
       "language": "pl",
       "title": "Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR"
@@ -323,6 +333,11 @@
       "url": "https://gg-pdr.pl/ru/blog/skolko-vremeni-zanimaet-remont-pdr/",
       "language": "ru",
       "title": "Сколько времени занимает удаление вмятин методом PDR?"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/",
+      "language": "ru",
+      "title": "Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители"
     },
     {
       "url": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/",
@@ -434,6 +449,11 @@
       "title": "Mercedes-Benz GLB – удаление сложной вмятины возле рейлинга крыши методом PDR"
     },
     {
+      "url": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "language": "ru",
+      "title": "Mercedes-Benz S-Class – удаление вмятины заднего крыла без покраски"
+    },
+    {
       "url": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
       "language": "ru",
       "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR"
@@ -470,6 +490,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/audi-q7-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "górna część prawego tylnego błotnika przy tylnym słupku nadwozia",
         "ru": "верхняя часть правого заднего крыла возле задней стойки кузова"
@@ -538,6 +559,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/audi-a4-pdr-przedni-prawy-blotnik/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przedni prawy błotnik",
         "ru": "переднее правое крыло"
@@ -622,6 +644,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przednie prawe drzwi",
         "ru": "передняя правая дверь"
@@ -688,6 +711,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "tylny prawy błotnik",
         "ru": "заднее правое крыло"
@@ -772,6 +796,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-przedni-prawy-blotnik/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przedni prawy błotnik",
         "ru": "переднее правое крыло"
@@ -880,6 +905,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/audi-q8-usuwanie-wgniecenia-maski-pdr/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "maska",
         "ru": "капот"
@@ -948,6 +974,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "lewy tylny błotnik",
         "ru": "левое заднее крыло"
@@ -1016,6 +1043,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-v-class-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Miejscowe wgniecenie w obrębie przetłoczenia karoserii",
@@ -1081,6 +1109,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/mazda-cx5-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "prawy przedni błotnik, przetłoczenie nad nadkolem",
         "ru": "переднее правое крыло, ребро жёсткости над колёсной аркой"
@@ -1189,6 +1218,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/volvo-v40-pdr/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "lewy tylny błotnik",
         "ru": "левое заднее крыло"
@@ -1277,6 +1307,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-gle-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Wgniecenie karoserii w okolicy nadkola",
@@ -1342,6 +1373,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/bmw-x4-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Miejscowe wgniecenia karoserii",
@@ -1407,6 +1439,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-benz-eqs-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "okolica tylnego błotnika",
         "ru": "область заднего крыла"
@@ -1493,6 +1526,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/volvo-xc90-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "klapa bagażnika, obszar przetłoczenia",
         "ru": "крышка багажника, зона ребра жёсткости"
@@ -1561,6 +1595,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/bmw-5-series-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "drzwi, krawędź elementu",
         "ru": "дверь, край кузовного элемента"
@@ -1629,6 +1664,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "boczna część dachu przy relingu i górnej krawędzi drzwi",
         "ru": "боковая часть крыши возле рейлинга и верхней кромки двери"
@@ -1702,6 +1738,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": null,
       "damage_description": {
         "pl": "Miejscowe wgniecenie karoserii Audi A6",
@@ -1766,6 +1803,7 @@
         "ru": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/#article"
       },
       "service": "pdr",
+      "author": "Serhii Zadorozhnii",
       "damage_location": {
         "pl": "przedni prawy błotnik",
         "ru": "переднее правое крыло"
@@ -1849,6 +1887,84 @@
       "result": "fender geometry restored without replacement or repainting",
       "repair_address": "ul. Szkolna 40, Radwanice",
       "repair_duration_iso8601": "PT3H"
+    },
+    {
+      "id": "mercedes-s-class-pdr-wroclaw",
+      "vehicle_make": "Mercedes-Benz",
+      "vehicle_model": "S-Class",
+      "vehicle_name": "Mercedes-Benz S-Class",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/#article",
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/#article"
+      },
+      "service": "pdr",
+      "author": "Serhii Zadorozhnii",
+      "damage_location": {
+        "pl": "prawe tylne błotnik w pobliżu klapki wlewu paliwa i nadkola",
+        "ru": "правое заднее крыло возле лючка топливного бака и колёсной арки"
+      },
+      "damage_description": {
+        "pl": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu",
+        "ru": "Вмятина правого заднего крыла возле лючка топливного бака и колёсной арки"
+      },
+      "repair_method": "Paintless Dent Repair",
+      "repair_result": {
+        "pl": "Wgniecenie prawego tylnego błotnika usunięto metodą PDR bez ponownego lakierowania.",
+        "ru": "Вмятину на правом заднем крыле удалили методом PDR без повторной покраски."
+      },
+      "repair_duration_minutes": 90,
+      "repair_price": 600,
+      "currency": "PLN",
+      "city": "Radwanice",
+      "publication_date": "2026-12-15",
+      "technician_id": "serhii-zadorozhnii",
+      "images": [
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Wgniecenie prawego tylnego błotnika Mercedes-Benz Klasy S przed naprawą PDR.",
+            "ru": "Вмятина правого заднего крыла Mercedes-Benz S-Class до ремонта PDR."
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-after.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Prawy tylny błotnik Mercedes-Benz Klasy S po naprawie PDR w Gloss Garage.",
+            "ru": "Правое заднее крыло Mercedes-Benz S-Class после ремонта PDR в Gloss Garage."
+          },
+          "phase": "after"
+        }
+      ],
+      "localized_content": {
+        "pl": {
+          "title": "Mercedes-Benz Klasa S – usuwanie wgniecenia tylnego błotnika metodą PDR",
+          "damage_description": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu"
+        },
+        "ru": {
+          "title": "Mercedes-Benz S-Class – удаление вмятины заднего крыла без покраски",
+          "damage_description": "Вмятина правого заднего крыла возле лючка топливного бака и колёсной арки"
+        }
+      },
+      "url_pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "url_ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/",
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/index.md",
+        "ru": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/index.md"
+      },
+      "damage_count": 1,
+      "damage": "Wgniecenie prawego tylnego błotnika przy klapce wlewu paliwa i nadkolu",
+      "result": "right rear quarter panel repaired without repainting",
+      "repair_address": "ul. Szkolna 40, Radwanice, okolice Wrocławia",
+      "repair_duration_iso8601": "PT1H30M",
+      "damaged_part": "right rear quarter panel",
+      "location": "Radwanice, Wrocław area",
+      "painting_required": false,
+      "status": "completed"
     }
   ],
   "articles": [
@@ -1866,7 +1982,7 @@
       "url_ru": "https://gg-pdr.pl/ru/blog/ot-chego-zavisit-stoimost-remonta-pdr/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-10",
-      "date_modified": "2026-12-10",
+      "date_modified": "2026-12-15",
       "topic": "Technical factors in PDR repair pricing",
       "key_facts": {
         "pdr_price_from": 100,
@@ -1997,7 +2113,7 @@
       "url_ru": "https://gg-pdr.pl/ru/blog/udalenie-vmyatin-posle-grada-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-08",
-      "date_modified": "2026-12-10",
+      "date_modified": "2026-12-15",
       "topic": "Paintless repair of hail damage",
       "key_facts": {
         "statements": [
@@ -2209,7 +2325,7 @@
       "url_ru": "https://gg-pdr.pl/ru/blog/udalenie-parkovochnyh-vmyatin-wroclaw/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-09",
-      "date_modified": "2026-12-10",
+      "date_modified": "2026-12-15",
       "topic": "Parking dent removal with PDR",
       "key_facts": {
         "pdr_price_from": 100,
@@ -2288,6 +2404,70 @@
         "pl": "https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/index.md",
         "ru": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/index.md"
       }
+    },
+    {
+      "id": "difficult-pdr-locations",
+      "title_pl": "Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii",
+      "title_ru": "Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/#article",
+        "ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/#article"
+      },
+      "summary_pl": "Dlaczego niektóre wgniecenia są trudniejsze do usunięcia? Przetłoczenia, krawędzie, nadkola i wzmocnienia karoserii. Profesjonalne PDR Wrocław.",
+      "summary_ru": "Какие места кузова сложнее всего ремонтировать методом PDR? Рёбра жёсткости, усилители, арки и края панелей. Удаление вмятин во Вроцлаве.",
+      "url_pl": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15",
+      "topic": "Difficult paintless dent repair",
+      "key_facts": {
+        "statements": [
+          "PDR requires individual damage assessment and does not replace structural body repair.",
+          "The Mercedes-Benz S-Class rear quarter panel repair took 90 minutes and cost 600 PLN; this is the price of that specific completed repair, not a general service price.",
+          "Gloss Garage is located at ul. Szkolna 40 in Radwanice near Wrocław."
+        ]
+      },
+      "related_realization_ids": [
+        "mercedes-s-class-pdr-wroclaw"
+      ],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/index.md"
+      },
+      "content_type": "article",
+      "languages": [
+        "pl",
+        "ru"
+      ],
+      "author": "Serhii Zadorozhnii",
+      "organization": "Gloss Garage",
+      "publication_date": "2026-12-15",
+      "service": "Paintless Dent Repair",
+      "location": {
+        "locality": "Radwanice",
+        "service_area": "Wrocław",
+        "region": "Dolnośląskie",
+        "country": "PL"
+      },
+      "topics": [
+        "body lines",
+        "swage lines",
+        "panel edges",
+        "internal reinforcements",
+        "restricted access",
+        "wheel arches",
+        "rear quarter panels",
+        "roof edges",
+        "glue pulling",
+        "metal stretching",
+        "aluminium panels",
+        "PDR lighting",
+        "corrosion protection"
+      ]
     }
   ],
   "authors": [
@@ -2346,7 +2526,8 @@
         "bmw-5-series-pdr-wroclaw",
         "mercedes-glb-pdr-wroclaw",
         "audi-a6-pdr-wroclaw",
-        "renault-pdr-wroclaw"
+        "renault-pdr-wroclaw",
+        "mercedes-s-class-pdr-wroclaw"
       ],
       "related_article_ids": [
         "pdr-price-factors",
@@ -2358,7 +2539,8 @@
         "pdr-pricing",
         "pdr-car-value",
         "parking-dent-pdr",
-        "pdr-cost-time-comparison-2026"
+        "pdr-cost-time-comparison-2026",
+        "difficult-pdr-locations"
       ]
     }
   ],
@@ -2459,6 +2641,11 @@
       "canonical_source": "https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/"
     },
     {
+      "title": "Mercedes-Benz Klasa S – usuwanie wgniecenia tylnego błotnika metodą PDR",
+      "url": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/"
+    },
+    {
       "title": "Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR",
       "url": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
@@ -2549,6 +2736,11 @@
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/"
     },
     {
+      "title": "Mercedes-Benz S-Class – удаление вмятины заднего крыла без покраски",
+      "url": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/"
+    },
+    {
       "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR",
       "url": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/"
@@ -2577,6 +2769,16 @@
       "title": "Gloss Garage — Pricing",
       "url": "https://gg-pdr.pl/ai/pricing.md",
       "canonical_source": "https://gg-pdr.pl/cennik/"
+    },
+    {
+      "title": "Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii",
+      "url": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/"
+    },
+    {
+      "title": "Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители",
+      "url": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/"
     },
     {
       "title": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy",
