@@ -71,7 +71,8 @@ for lang in COPY:
   if slug:
    row=DATA[slug]
    business=business_entity(home_source(lang))
-   service_entity={'@type':'Service','@id':pdr_service_id(lang),'url':BASE+locale_path(lang)+'#pdr','name':'PDR — Paintless Dent Repair','serviceType':{'pl':'Usuwanie wgnieceń bez lakierowania','ru':'Удаление вмятин без покраски','en':'Paintless dent removal'}[lang],'provider':{'@id':BUSINESS_ID},'areaServed':business.get('areaServed',[])}
+   service_name={'pl':'Usuwanie wgnieceń bez lakierowania (PDR)','ru':'Удаление вмятин без покраски (PDR)','en':'Paintless Dent Repair (PDR)'}[lang]
+   service_entity={'@type':'Service','@id':pdr_service_id(lang),'url':BASE+locale_path(lang)+'#pdr','name':service_name,'serviceType':service_name,'provider':{'@id':BUSINESS_ID},'areaServed':business.get('areaServed',[])}
    schema['@graph'].extend([business,author_person(lang),service_entity])
    article_id=url+'#article'
    page['mainEntity']={'@id':article_id}
@@ -88,7 +89,7 @@ for lang in COPY:
     article['timeRequired']=row['repairDurationISO8601']
    if row.get('damageCount') is not None:
     vehicle_parts=row['car'].split(' ',1)
-    vehicle={'@type':'Vehicle','name':row['car'],'brand':vehicle_parts[0],
+    vehicle={'@type':'Thing','name':row['car'],'brand':{'@type':'Brand','name':vehicle_parts[0]},
              'additionalProperty':[{'@type':'PropertyValue','name':key,'value':value} for key,value in {
               'damage':row.get('damage'),'damage_count':row['damageCount'],'repair_duration_minutes':row.get('repairDurationMinutes'),
               'repair_duration_iso8601':row.get('repairDurationISO8601'),'repair_price':row.get('repairCostPLN'),'currency':'PLN',
