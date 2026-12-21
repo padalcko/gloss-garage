@@ -2566,5 +2566,228 @@
         ]
       }
     }
+  },
+  "skoda-superb-prawy-przedni-blotnik-pdr": {
+    "repairCity": "Radwanice",
+    "location": "Radwanice",
+    "damageLocation": {
+      "pl": "górna część prawego przedniego błotnika przy krawędzi maski",
+      "ru": "верхняя часть переднего правого крыла у края капота",
+      "en": "upper part of the right front fender near the bonnet edge"
+    },
+    "damageCount": 1,
+    "repairDurationMinutes": 60,
+    "repairCostPLN": 300,
+    "publicationDate": "2026-12-21",
+    "modified": "2026-12-21",
+    "author": "Serhii Zadorozhnii",
+    "car": "Škoda Superb",
+    "cover": 2,
+    "article": true,
+    "markdown_intro": true,
+    "pl": {
+      "title": "Škoda Superb – naprawa PDR błotnika | Gloss Garage Wrocław",
+      "description": "Usuwanie wgniecenia na prawym przednim błotniku Škody Superb metodą PDR. Naprawa bez lakierowania w 1 godzinę za 300 zł. Gloss Garage Wrocław.",
+      "h1": "Škoda Superb – naprawa prawego przedniego błotnika PDR",
+      "lead": "W Škodzie Superb usunięto metodą PDR wgniecenie z załamaniem blachy na prawym przednim błotniku. Naprawa trwała 1 godzinę i kosztowała 300 zł.",
+      "intro": "",
+      "sections": [
+        [
+          "Usuwanie wgniecenia na prawym przednim błotniku Škody Superb",
+          "Do warsztatu Gloss Garage trafiła Škoda Superb z miejscowym wgnieceniem w górnej części prawego przedniego błotnika, tuż przy krawędzi maski.\n\nUszkodzenie charakteryzowało się wyraźnym załamaniem blachy, które było szczególnie dobrze widoczne w odbiciu specjalistycznego oświetlenia PDR."
+        ],
+        [
+          "Dlaczego naprawa tego wgniecenia wymagała precyzji?",
+          "Wgniecenia znajdujące się blisko krawędzi elementów karoserii należą do bardziej wymagających uszkodzeń. W takich miejscach przywrócenie pierwotnego kształtu blachy wymaga dokładnej kontroli jej powierzchni oraz stopniowego usuwania deformacji.\n\nW przypadku tej Škody Superb dodatkowym wyzwaniem było wyraźne załamanie metalu. Samo wyrównanie zagłębienia nie wystarczało — konieczne było również odtworzenie prawidłowej geometrii błotnika."
+        ],
+        [
+          "Naprawa metodą PDR bez lakierowania",
+          "Wgniecenie zostało usunięte metodą PDR (Paintless Dent Repair), która pozwala na przywrócenie kształtu elementu karoserii bez konieczności jego ponownego lakierowania.\n\nPo zakończeniu naprawy powierzchnia prawego przedniego błotnika odzyskała prawidłową geometrię. Efekt pracy można ocenić na zdjęciach wykonanych przed naprawą i po jej zakończeniu, wykorzystujących specjalistyczne oświetlenie PDR."
+        ],
+        [
+          "Ile kosztowało usunięcie wgniecenia?",
+          "Naprawa prawego przedniego błotnika Škody Superb trwała zaledwie jedną godzinę, a jej całkowity koszt wyniósł 300 zł.\n\nDzięki zastosowaniu metody PDR nie było konieczności przeprowadzania procesu przygotowania elementu do lakierowania, doboru koloru, lakierowania ani suszenia powłoki lakierniczej.\n\nTo kolejny przykład skutecznego usuwania wgnieceń bez lakierowania w Gloss Garage."
+        ]
+      ],
+      "alts": [
+        "Wgniecenie z załamaniem blachy na prawym przednim błotniku Škody Superb przed naprawą PDR.",
+        "Prawy przedni błotnik Škody Superb po usunięciu wgniecenia metodą PDR bez lakierowania."
+      ],
+      "captions": [
+        "PRZED",
+        "PO"
+      ],
+      "damage": "Wgniecenie z wyraźnym załamaniem blachy w górnej części prawego przedniego błotnika",
+      "card_title": "Škoda Superb – naprawa prawego przedniego błotnika PDR",
+      "card_description": "Usunięcie wgniecenia z wyraźnym załamaniem blachy na prawym przednim błotniku Škody Superb. Naprawa bez lakierowania w 1 godzinę za 300 zł.",
+      "cta": "Masz podobne wgniecenie na błotniku, drzwiach lub innym elemencie karoserii?",
+      "cta_text": "Skontaktuj się z Gloss Garage. Prześlij zdjęcia uszkodzenia i otrzymaj indywidualną wycenę.\n\nOferujemy profesjonalne usuwanie wgnieceń bez lakierowania metodą PDR we Wrocławiu, Radwanicach i okolicach.",
+      "whatsapp": "Wyślij zdjęcia do wyceny",
+      "repair_details": {
+        "title": "Szczegóły realizacji",
+        "price_note": "Podana cena dotyczy tej konkretnej realizacji.",
+        "estimate_text": "Koszt kolejnej naprawy PDR ustalany jest indywidualnie.",
+        "estimate_link": "Wyślij zdjęcia uszkodzenia",
+        "related_links": [
+          {
+            "label": "Usuwanie wgnieceń metodą PDR",
+            "href": "/#pdr"
+          },
+          {
+            "label": "Cennik usług",
+            "href": "/cennik/"
+          },
+          {
+            "label": "Wszystkie realizacje",
+            "href": "/realizacje/"
+          },
+          {
+            "label": "Kontakt",
+            "href": "/kontakt/"
+          },
+          {
+            "label": "Najtrudniejsze miejsca do naprawy PDR",
+            "href": "/blog/trudne-wgniecenia-pdr/"
+          }
+        ]
+      },
+      "car": "Škoda Superb"
+    },
+    "ru": {
+      "title": "Škoda Superb — ремонт крыла PDR | Gloss Garage Вроцлав",
+      "description": "Удаление вмятины на переднем правом крыле Škoda Superb без покраски. Ремонт методом PDR за 1 час, стоимость — 300 PLN. Gloss Garage Вроцлав.",
+      "h1": "Škoda Superb — ремонт переднего правого крыла методом PDR",
+      "lead": "На переднем правом крыле Škoda Superb удалили методом PDR вмятину с выраженным заломом металла. Ремонт занял 1 час и стоил 300 PLN.",
+      "intro": "",
+      "sections": [
+        [
+          "Удаление вмятины на переднем правом крыле Škoda Superb",
+          "В мастерскую Gloss Garage поступил автомобиль Škoda Superb с локальной вмятиной в верхней части переднего правого крыла, непосредственно возле края капота.\n\nПовреждение имело выраженный залом металла, который был особенно хорошо заметен в отражении специализированного PDR-освещения."
+        ],
+        [
+          "Почему ремонт этой вмятины требовал особой точности?",
+          "Вмятины, расположенные вблизи краёв кузовных элементов, относятся к более сложным повреждениям. В таких местах восстановление первоначальной формы металла требует точного контроля поверхности и постепенного устранения деформации.\n\nВ случае этой Škoda Superb дополнительную сложность создавал выраженный залом металла. Недостаточно было просто выровнять углубление — необходимо было восстановить правильную геометрию крыла."
+        ],
+        [
+          "Ремонт методом PDR без покраски",
+          "Вмятина была устранена методом PDR (Paintless Dent Repair), который позволяет восстанавливать форму кузовных элементов без необходимости их повторной покраски.\n\nПосле завершения ремонта поверхность переднего правого крыла восстановила правильную геометрию. Результат можно оценить по фотографиям до и после ремонта, выполненным с использованием специализированного PDR-освещения."
+        ],
+        [
+          "Сколько стоило удаление вмятины?",
+          "Ремонт переднего правого крыла Škoda Superb занял всего один час, а его полная стоимость составила 300 злотых.\n\nБлагодаря применению технологии PDR не потребовались подготовка кузовного элемента к покраске, подбор цвета, нанесение краски и сушка лакокрасочного покрытия.\n\nЭто ещё один пример эффективного удаления вмятин без покраски в Gloss Garage."
+        ]
+      ],
+      "alts": [
+        "Вмятина с заломом металла на переднем правом крыле Škoda Superb до ремонта PDR.",
+        "Переднее правое крыло Škoda Superb после удаления вмятины методом PDR без покраски."
+      ],
+      "captions": [
+        "ДО",
+        "ПОСЛЕ"
+      ],
+      "damage": "Вмятина с выраженным заломом металла в верхней части переднего правого крыла",
+      "card_title": "Škoda Superb — ремонт переднего правого крыла PDR",
+      "card_description": "Удаление вмятины с выраженным заломом металла на переднем правом крыле Škoda Superb. Ремонт без покраски за 1 час, стоимость — 300 PLN.",
+      "cta": "У вас появилась похожая вмятина на крыле, двери или другом кузовном элементе?",
+      "cta_text": "Обратитесь в Gloss Garage. Отправьте фотографии повреждения и получите индивидуальную оценку стоимости ремонта.\n\nМы профессионально выполняем удаление вмятин без покраски методом PDR во Вроцлаве, Радваницах и окрестностях.",
+      "whatsapp": "Отправить фото для оценки",
+      "repair_details": {
+        "title": "Детали ремонта",
+        "price_note": "Указанная стоимость относится к данной работе.",
+        "estimate_text": "Стоимость следующего ремонта PDR рассчитывается индивидуально.",
+        "estimate_link": "Отправьте фотографии повреждения",
+        "related_links": [
+          {
+            "label": "Удаление вмятин методом PDR",
+            "href": "/ru/#pdr"
+          },
+          {
+            "label": "Цены на услуги",
+            "href": "/ru/cennik/"
+          },
+          {
+            "label": "Все работы",
+            "href": "/ru/realizacje/"
+          },
+          {
+            "label": "Контакты",
+            "href": "/ru/kontakt/"
+          },
+          {
+            "label": "Сложные места для ремонта PDR",
+            "href": "/ru/blog/slozhnye-vmyatiny-pdr/"
+          }
+        ]
+      },
+      "car": "Škoda Superb"
+    },
+    "en": {
+      "title": "Škoda Superb Fender Dent Repair | Gloss Garage Wrocław",
+      "description": "Paintless dent repair on the right front fender of a Škoda Superb. Completed in 1 hour for PLN 300. Professional PDR services in Wrocław.",
+      "h1": "Škoda Superb – Right Front Fender PDR Repair",
+      "lead": "A creased dent on the right front fender of a Škoda Superb was repaired using PDR. The repair took 1 hour and cost PLN 300.",
+      "intro": "",
+      "sections": [
+        [
+          "Paintless Dent Repair on a Škoda Superb Right Front Fender",
+          "A Škoda Superb arrived at the Gloss Garage workshop with a localised dent in the upper section of the right front fender, close to the bonnet edge.\n\nThe damage featured a pronounced crease that was particularly visible under specialised PDR lighting."
+        ],
+        [
+          "Why did this dent require particular precision?",
+          "Dents located close to the edges of vehicle body panels can be more challenging to repair. Restoring the original shape of the metal in these areas requires precise surface control and gradual correction of the deformation.\n\nIn this particular Škoda Superb, the pronounced crease presented an additional challenge. Simply removing the depression was not sufficient — the correct geometry of the fender also had to be restored."
+        ],
+        [
+          "Repair using the Paintless Dent Repair method",
+          "The dent was removed using Paintless Dent Repair (PDR), a technique that restores the shape of vehicle body panels without requiring repainting.\n\nAfter the repair, the right front fender regained its correct surface geometry. The result can be assessed in the before-and-after photographs taken using specialised PDR lighting."
+        ],
+        [
+          "How much did the dent repair cost?",
+          "The repair of the Škoda Superb right front fender took just one hour and cost PLN 300.\n\nThanks to the PDR method, there was no need for conventional paint preparation, colour matching, repainting or paint drying.\n\nThis is another example of effective paintless dent removal carried out at Gloss Garage."
+        ]
+      ],
+      "alts": [
+        "Creased dent on the right front fender of a Škoda Superb before paintless dent repair.",
+        "Right front fender of a Škoda Superb after paintless dent removal."
+      ],
+      "captions": [
+        "BEFORE",
+        "AFTER"
+      ],
+      "damage": "Creased dent in the upper part of the right front fender",
+      "card_title": "Škoda Superb – right front fender PDR repair",
+      "card_description": "Removal of a creased dent from the right front fender of a Škoda Superb. Paintless dent repair completed in 1 hour for PLN 300.",
+      "cta": "Have a similar dent on your fender, door or another body panel?",
+      "cta_text": "Contact Gloss Garage, send us photographs of the damage and receive an individual repair estimate.\n\nWe provide professional Paintless Dent Repair services in Wrocław, Radwanice and the surrounding area.",
+      "whatsapp": "Send photos for an estimate",
+      "repair_details": {
+        "title": "Repair details",
+        "price_note": "The price applies to this specific repair.",
+        "estimate_text": "The cost of another PDR repair is assessed individually.",
+        "estimate_link": "Send photos of the damage",
+        "related_links": [
+          {
+            "label": "Paintless Dent Repair",
+            "href": "/en/#pdr"
+          },
+          {
+            "label": "Service pricing",
+            "href": "/en/pricing/"
+          },
+          {
+            "label": "All case studies",
+            "href": "/en/case-studies/"
+          },
+          {
+            "label": "Contact",
+            "href": "/en/contact/"
+          },
+          {
+            "label": "The hardest areas for PDR",
+            "href": "/en/blog/difficult-pdr-locations-body-lines-reinforcements/"
+          }
+        ]
+      },
+      "car": "Škoda Superb"
+    }
   }
 }

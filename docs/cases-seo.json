@@ -260,6 +260,19 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+    "title": "Škoda Superb – naprawa PDR błotnika | Gloss Garage Wrocław",
+    "description": "Usuwanie wgniecenia na prawym przednim błotniku Škody Superb metodą PDR. Naprawa bez lakierowania w 1 godzinę za 300 zł. Gloss Garage Wrocław.",
+    "canonical": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "x-default": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -520,6 +533,19 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"
   },
   {
+    "url": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+    "title": "Škoda Superb — ремонт крыла PDR | Gloss Garage Вроцлав",
+    "description": "Удаление вмятины на переднем правом крыле Škoda Superb без покраски. Ремонт методом PDR за 1 час, стоимость — 300 PLN. Gloss Garage Вроцлав.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "x-default": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/en/case-studies/",
     "title": "PDR case studies in Wrocław | Gloss Garage",
     "description": "Real paintless dent repairs by Gloss Garage in Wrocław and the surrounding area. See authentic photographs and repair descriptions.",
@@ -778,5 +804,18 @@
       "x-default": "https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/",
+    "title": "Škoda Superb Fender Dent Repair | Gloss Garage Wrocław",
+    "description": "Paintless dent repair on the right front fender of a Škoda Superb. Completed in 1 hour for PLN 300. Professional PDR services in Wrocław.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "en": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "x-default": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp"
   }
 ]

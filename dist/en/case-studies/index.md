@@ -10,6 +10,22 @@ Gloss Garage · Wrocław and surrounding area
 
 Real cars, real damage and completed repairs in Wrocław and the surrounding area. Explore dents repaired without conventional repainting.
 
+![Right front fender of a Škoda Superb after paintless dent removal.](https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp)
+
+Published: 21.12.2026
+
+## Škoda Superb
+
+Creased dent in the upper part of the right front fender.
+
+Repair time 1 h
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/)
+
 ![Mercedes-Benz S-Class – Right rear quarter panel dent before PDR](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-540.webp)
 
 Published: 15.12.2026

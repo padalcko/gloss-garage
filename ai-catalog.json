@@ -330,6 +330,11 @@
       "title": "Renault – paintless dent repair near Wrocław"
     },
     {
+      "url": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "language": "en",
+      "title": "Škoda Superb – Right Front Fender PDR Repair"
+    },
+    {
       "url": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "language": "en",
       "title": "Toyota Corolla – paintless dent repair near Wrocław"
@@ -472,6 +477,11 @@
       "url": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/",
       "language": "pl",
       "title": "Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "language": "pl",
+      "title": "Škoda Superb – naprawa prawego przedniego błotnika PDR"
     },
     {
       "url": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
@@ -661,6 +671,11 @@
       "url": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/",
       "language": "ru",
       "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "language": "ru",
+      "title": "Škoda Superb — ремонт переднего правого крыла методом PDR"
     },
     {
       "url": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
@@ -2396,6 +2411,84 @@
       "location": "Radwanice, Wrocław area",
       "painting_required": false,
       "status": "completed"
+    },
+    {
+      "id": "skoda-superb-prawy-przedni-blotnik-pdr",
+      "vehicle_make": "Škoda",
+      "vehicle_model": "Superb",
+      "vehicle_name": "Škoda Superb",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/#article",
+        "ru": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/#article"
+      },
+      "service": "pdr",
+      "author": "Serhii Zadorozhnii",
+      "damage_location": {
+        "pl": "górna część prawego przedniego błotnika przy krawędzi maski",
+        "ru": "верхняя часть переднего правого крыла у края капота",
+        "en": "upper part of the right front fender near the bonnet edge"
+      },
+      "damage_description": {
+        "pl": "Wgniecenie z wyraźnym załamaniem blachy w górnej części prawego przedniego błotnika",
+        "ru": "Вмятина с выраженным заломом металла в верхней части переднего правого крыла",
+        "en": "Creased dent in the upper part of the right front fender"
+      },
+      "repair_method": "Paintless Dent Repair",
+      "repair_result": null,
+      "repair_duration_minutes": 60,
+      "repair_price": 300,
+      "currency": "PLN",
+      "city": "Radwanice",
+      "publication_date": "2026-12-21",
+      "technician_id": "serhii-zadorozhnii",
+      "images": [
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-before.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Wgniecenie z załamaniem blachy na prawym przednim błotniku Škody Superb przed naprawą PDR.",
+            "ru": "Вмятина с заломом металла на переднем правом крыле Škoda Superb до ремонта PDR.",
+            "en": "Creased dent on the right front fender of a Škoda Superb before paintless dent repair."
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Prawy przedni błotnik Škody Superb po usunięciu wgniecenia metodą PDR bez lakierowania.",
+            "ru": "Переднее правое крыло Škoda Superb после удаления вмятины методом PDR без покраски.",
+            "en": "Right front fender of a Škoda Superb after paintless dent removal."
+          },
+          "phase": "after"
+        }
+      ],
+      "localized_content": {
+        "pl": {
+          "title": "Škoda Superb – naprawa prawego przedniego błotnika PDR",
+          "damage_description": "Wgniecenie z wyraźnym załamaniem blachy w górnej części prawego przedniego błotnika"
+        },
+        "ru": {
+          "title": "Škoda Superb — ремонт переднего правого крыла методом PDR",
+          "damage_description": "Вмятина с выраженным заломом металла в верхней части переднего правого крыла"
+        },
+        "en": {
+          "title": "Škoda Superb – Right Front Fender PDR Repair",
+          "damage_description": "Creased dent in the upper part of the right front fender"
+        }
+      },
+      "url_pl": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "url_ru": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/",
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md",
+        "ru": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/index.md"
+      },
+      "damage_count": 1
     }
   ],
   "articles": [
@@ -3015,7 +3108,8 @@
         "mercedes-glb-pdr-wroclaw",
         "audi-a6-pdr-wroclaw",
         "renault-pdr-wroclaw",
-        "mercedes-s-class-pdr-wroclaw"
+        "mercedes-s-class-pdr-wroclaw",
+        "skoda-superb-prawy-przedni-blotnik-pdr"
       ],
       "related_article_ids": [
         "pdr-price-factors",
@@ -3139,6 +3233,11 @@
       "canonical_source": "https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/"
     },
     {
+      "title": "Škoda Superb – naprawa prawego przedniego błotnika PDR",
+      "url": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/"
+    },
+    {
       "title": "Toyota Corolla — naprawa prawych przednich drzwi PDR",
       "url": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
       "canonical_source": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
@@ -3232,6 +3331,11 @@
       "title": "Renault — устранение глубокой вмятины переднего крыла методом PDR",
       "url": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/"
+    },
+    {
+      "title": "Škoda Superb — ремонт переднего правого крыла методом PDR",
+      "url": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/"
     },
     {
       "title": "Toyota Corolla — удаление вмятины на правой передней двери",
@@ -3537,6 +3641,11 @@
       "title": "Renault – paintless dent repair near Wrocław",
       "url": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/"
+    },
+    {
+      "title": "Škoda Superb – Right Front Fender PDR Repair",
+      "url": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/"
     },
     {
       "title": "Toyota Corolla – paintless dent repair near Wrocław",

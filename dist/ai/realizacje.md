@@ -206,6 +206,20 @@ Koszt naprawy: 800 zł.
 
 Miejsce naprawy: Radwanice.
 
+## Škoda Superb
+
+Problem: Wgniecenie z wyraźnym załamaniem blachy w górnej części prawego przedniego błotnika.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · [Markdown](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md).
+
+Czas naprawy: 1 godz..
+
+Koszt naprawy: 300 zł.
+
+Miejsce naprawy: Radwanice.
+
 ## Toyota Corolla
 
 Problem: Wgniecenie prawych przednich drzwi.

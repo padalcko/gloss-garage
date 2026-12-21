@@ -120,6 +120,12 @@
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/>; rel="canonical"
 
+/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/>; rel="canonical"
+
 /realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -233,6 +239,12 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/>; rel="canonical"
+
+/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/>; rel="canonical"
 
 /ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -597,6 +609,12 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/>; rel="canonical"
+
+/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/>; rel="canonical"
 
 /en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/index.md
   Content-Type: text/markdown; charset=utf-8

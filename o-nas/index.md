@@ -119,10 +119,10 @@ Najlepszym sposobem na ocenę jakości pracy są rzeczywiste efekty napraw.
 
 Zobacz realizacje Gloss Garage, zdjęcia przed i po naprawie, czas wykonania oraz koszt poszczególnych prac.
 
+- [Škoda Superb](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · 2026-12-21 · 1 godzina · 300 zł
 - [Mercedes-Benz Klasa S](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/) · 2026-12-15 · 90 minut · 600 zł
 - [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) · 2026-12-14 · 3 godziny · 800 zł
 - [Audi A6](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) · 2026-12-14 · 5 minut · 100 zł
-- [Audi Q7](https://gg-pdr.pl/realizacje/audi-q7-pdr-wroclaw/) · 2026-12-14 · 15 minut · 200 zł
 
 [Zobacz wszystkie realizacje](https://gg-pdr.pl/realizacje/)
 

@@ -1902,5 +1902,73 @@
         "bytes": 130958
       }
     ]
+  },
+  {
+    "original": "photo_2026-12-21 11.03.18.jpeg",
+    "slug": "skoda-superb-prawy-przedni-blotnik-pdr",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 122647,
+    "variants": [
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-before-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 17348
+      },
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-before-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 32478
+      },
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-before-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 54462
+      },
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-before.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 82614
+      }
+    ]
+  },
+  {
+    "original": "photo_2026-12-21 11.03.21.jpeg",
+    "slug": "skoda-superb-prawy-przedni-blotnik-pdr",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 129559,
+    "variants": [
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 18800
+      },
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 33850
+      },
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 57226
+      },
+      {
+        "file": "images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 85798
+      }
+    ]
   }
 ]

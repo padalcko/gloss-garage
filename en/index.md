@@ -60,6 +60,24 @@ Paintless dent removal often takes considerably less time than conventional body
 
 See recent repairs at Gloss Garage: real vehicles, damage, repair times and prices.
 
+![Right front fender of a Škoda Superb after paintless dent removal.](https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp)
+
+Published: 21.12.2026
+
+### Škoda Superb
+
+Creased dent in the upper part of the right front fender.
+
+Radwanice
+
+Repair time 1 h
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/)
+
 ![Mercedes-Benz S-Class – Right rear quarter panel dent before PDR](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-540.webp)
 
 Published: 15.12.2026
@@ -113,24 +131,6 @@ Cost 100 PLN
 PDR · no repainting
 
 [View case study](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
-
-![Audi Q7 – Right rear quarter panel before PDR](https://gg-pdr.pl/images/realizacje/audi-q7-pdr-wroclaw-01-540.webp)
-
-Published: 14.12.2026
-
-### Audi Q7
-
-Localised dent on the upper right rear quarter panel near the rear pillar.
-
-Radwanice
-
-Repair time 15 min
-
-Cost 200 PLN
-
-PDR · no repainting
-
-[View case study](https://gg-pdr.pl/en/case-studies/audi-q7-pdr-wroclaw/)
 
 [View all case studies](https://gg-pdr.pl/en/case-studies/)
 
