@@ -132,12 +132,12 @@ Chcę, aby właściciele samochodów wiedzieli, na czym polega technologia PDR, 
 
 Na blogu Gloss Garage wyjaśniam możliwości i ograniczenia usuwania wgnieceń bez lakierowania, porównuję technologie naprawy oraz przedstawiam praktyczne informacje dotyczące pielęgnacji i napraw karoserii.
 
+- [PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/) · 29 grudnia 2026 · Serhii Zadorozhnii
+  Dowiedz się, które wgniecenia warto ocenić przed zwrotem samochodu, jak porównać koszt naprawy z możliwymi dopłatami i zachować fabryczny lakier.
 - [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · 15 grudnia 2026 · Serhii Zadorozhnii
   Dlaczego niewielkie wgniecenie może być trudniejsze do usunięcia niż duże? Wyjaśniamy, jak konstrukcja karoserii, przetłoczenia i ograniczony dostęp wpływają na koszt oraz czas naprawy PDR.
 - [PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/) · 14 grudnia 2026 · Serhii Zadorozhnii
   Trzy rzeczywiste naprawy PDR i przejrzyste porównanie kosztów oraz czasu tradycyjnego lakierowania.
-- [Od czego zależy cena naprawy PDR? Dlaczego małe wgniecenie może kosztować więcej niż duże?](https://gg-pdr.pl/blog/od-czego-zalezy-cena-naprawy-pdr/) · 10 grudnia 2026 · Serhii Zadorozhnii
-  Sprawdź, co wpływa na cenę PDR: liczba wgnieceń, dostęp, aluminium, folia PPF i czas pracy. Rzeczywisty przykład naprawy Mercedes GLB za 800 zł.
 
 [Przejdź do bloga](https://gg-pdr.pl/blog/)
 

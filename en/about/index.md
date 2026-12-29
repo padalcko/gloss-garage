@@ -214,6 +214,16 @@ I want car owners to understand PDR, when it is useful and what determines cost.
 
 The Gloss Garage blog explains limitations, compares repair methods and provides practical bodywork information.
 
+![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
+
+### PDR before a leased car return
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+Learn which dents to assess before return, how to compare repair costs with potential charges, and when PDR preserves the original paint.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/)
+
 ![Mercedes-Benz S-Class right rear quarter panel dent near the fuel flap under PDR lighting](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-360.webp)
 
 ### The hardest areas for PDR: body lines, edges and reinforcements
@@ -233,16 +243,6 @@ The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage ex
 PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
 
 [Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
-
-![Roof rail dent on a Mercedes-Benz GLB before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
-
-### What determines the price of PDR? Why can a small dent cost more than a large one?
-
-2026-12-10  · Serhii Zadorozhnii
-
-What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
-
-[Read article](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
 
 [Visit the blog](https://gg-pdr.pl/en/blog/)
 

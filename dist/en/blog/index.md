@@ -8,6 +8,16 @@ Language: English (en). HTML is authoritative.
 
 Practical information about paintless dent removal, repair costs, car care and real workshop examples.
 
+![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
+
+## PDR before a leased car return
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+Learn which dents to assess before return, how to compare repair costs with potential charges, and when PDR preserves the original paint.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/)
+
 ![Mercedes-Benz S-Class right rear quarter panel dent near the fuel flap under PDR lighting](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-360.webp)
 
 ## The hardest areas for PDR: body lines, edges and reinforcements

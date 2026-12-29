@@ -192,6 +192,16 @@ Two dents in my car roof caused by falling chestnuts were removed very quickly. 
 
 Practical information about paintless repairs, costs and our workshop experience.
 
+![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
+
+### PDR before a leased car return
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+Learn which dents to assess before return, how to compare repair costs with potential charges, and when PDR preserves the original paint.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/)
+
 ![Mercedes-Benz S-Class right rear quarter panel dent near the fuel flap under PDR lighting](https://gg-pdr.pl/images/realizacje/mercedes-s-class-pdr-before-360.webp)
 
 ### The hardest areas for PDR: body lines, edges and reinforcements
@@ -221,16 +231,6 @@ PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garag
 What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
 
 [Read article](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
-
-![PDR specialist working beside an inspection lamp](https://gg-pdr.pl/images/hail-damage-pdr-480.webp)
-
-### How long does paintless dent repair take?
-
-2026-12-10  · Serhii Zadorozhnii
-
-How long does paintless dent repair take?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
-
-[Read article](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/)
 
 [View all articles](https://gg-pdr.pl/en/blog/)
 

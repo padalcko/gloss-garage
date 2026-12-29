@@ -560,7 +560,7 @@
   <!-- PRICING AND BLOG START -->
   <url>
     <loc>https://gg-pdr.pl/cennik/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/cennik/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/cennik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/pricing/" />
@@ -568,7 +568,7 @@
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/cennik/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/cennik/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/cennik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/pricing/" />
@@ -576,7 +576,7 @@
   </url>
   <url>
     <loc>https://gg-pdr.pl/en/pricing/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/cennik/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/cennik/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/pricing/" />
@@ -584,7 +584,7 @@
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/blog/" />
@@ -592,7 +592,7 @@
   </url>
   <url>
     <loc>https://gg-pdr.pl/ru/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/blog/" />
@@ -600,11 +600,35 @@
   </url>
   <url>
     <loc>https://gg-pdr.pl/en/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/" />
+  </url>
+  <url>
+    <loc>https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/" />
   </url>
   <url>
     <loc>https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/</loc>

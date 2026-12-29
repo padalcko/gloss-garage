@@ -14,6 +14,35 @@ Practical information about paintless dent removal, repair costs, car care and r
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
+## PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?
+
+Dowiedz się, które wgniecenia warto ocenić przed zwrotem samochodu, jak porównać koszt naprawy z możliwymi dopłatami i zachować fabryczny lakier.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/) · [Markdown](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/index.md)
+
+Powiązane materiały: [Czy każde wgniecenie można usunąć bez lakierowania?](https://gg-pdr.pl/blog/czy-kazde-wgniecenie-mozna-usunac-bez-lakierowania/) · [Czy naprawa PDR wpływa na wartość rynkową samochodu?](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/) · [Jak zrobić zdjęcia do wyceny naprawy PDR?](https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/) · [Toyota Corolla](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [BMW M5 G90](https://gg-pdr.pl/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Mercedes-Benz GLB](https://gg-pdr.pl/realizacje/mercedes-glb-pdr-wroclaw/)
+
+## PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?
+
+Какие вмятины стоит оценить перед возвратом автомобиля, как сопоставить стоимость ремонта с возможными доплатами и сохранить заводской лак.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/index.md)
+
+Связанные материалы: [Можно ли удалить любую вмятину без покраски?](https://gg-pdr.pl/ru/blog/mozhno-li-udalit-lyubuyu-vmyatinu-bez-pokraski/) · [Как ремонт PDR влияет на рыночную стоимость автомобиля?](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/) · [Как правильно сделать фотографии для оценки стоимости ремонта PDR?](https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/) · [Toyota Corolla](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [BMW M5 G90](https://gg-pdr.pl/ru/realizacje/bmw-m5-g90-pdr-wroclaw/) · [Mercedes-Benz GLB](https://gg-pdr.pl/ru/realizacje/mercedes-glb-pdr-wroclaw/)
+
+## PDR before returning a leased car – is it worth removing dents?
+
+Learn which dents to assess before return, how to compare repair costs with potential charges, and when PDR preserves the original paint.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/index.md)
+
+### Key facts
+
+- PDR may remove eligible dents before a lease or long-term rental return without repainting; it does not repair damaged paint or structural damage.
+- Acceptance and charges depend on the individual contract and condition assessment; PDR does not guarantee avoidance of fees.
+- Gloss Garage pricing starts from PLN 100 for PDR; the actual price depends on the damage and is assessed individually.
+- The service workshop is at ul. Szkolna 40, 55-010 Radwanice near Wrocław, Poland.
+
 ## Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii
 
 Dlaczego niewielkie wgniecenie może być trudniejsze do usunięcia niż duże? Wyjaśniamy, jak konstrukcja karoserii, przetłoczenia i ograniczony dostęp wpływają na koszt oraz czas naprawy PDR.

@@ -32,6 +32,7 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 - [How long does paintless dent repair take?](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/) · [Markdown](https://gg-pdr.pl/en/blog/how-long-does-pdr-take/index.md)
 - [How to photograph dents for a PDR estimate](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/) · [Markdown](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/index.md)
 - [Gloss Garage blog – PDR guides](https://gg-pdr.pl/en/blog/) · [Markdown](https://gg-pdr.pl/en/blog/index.md)
+- [PDR before returning a leased car – is it worth removing dents?](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/index.md)
 - [How much does paintless dent repair cost in Wrocław?](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/index.md)
 - [Parking dent removal in Wrocław without repainting](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/index.md)
 - [Does paintless dent repair help preserve car value?](https://gg-pdr.pl/en/blog/pdr-and-car-value/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-and-car-value/index.md)
@@ -129,6 +130,8 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 
 ## Artykuły / Статьи
 
+- [PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/) · [Markdown](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/index.md)
+- [PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?](https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/index.md)
 - [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · [Markdown](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/index.md)
 - [Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/) · [Markdown](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/index.md)
 - [PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/) · [Markdown](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/index.md)

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-29",
   "website": "https://gg-pdr.pl/",
   "languages": [
     "pl",
@@ -161,6 +161,11 @@
       "title": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy"
     },
     {
+      "url": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/",
+      "language": "pl",
+      "title": "PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?"
+    },
+    {
       "url": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/",
       "language": "pl",
       "title": "Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii"
@@ -218,6 +223,11 @@
       "url": "https://gg-pdr.pl/en/blog/",
       "language": "en",
       "title": "Gloss Garage blog – PDR guides"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/",
+      "language": "en",
+      "title": "PDR before returning a leased car – is it worth removing dents?"
     },
     {
       "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/",
@@ -537,6 +547,11 @@
       "url": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/",
       "language": "ru",
       "title": "PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/",
+      "language": "ru",
+      "title": "PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?"
     },
     {
       "url": "https://gg-pdr.pl/ru/blog/skolko-stoit-udalenie-vmyatin-pdr-wroclaw/",
@@ -3047,6 +3062,48 @@
         "PDR lighting",
         "corrosion protection"
       ]
+    },
+    {
+      "id": "pdr-lease-return",
+      "title_pl": "PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?",
+      "title_ru": "PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?",
+      "title_en": "PDR before returning a leased car – is it worth removing dents?",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/#article",
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/#article",
+        "en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/#article"
+      },
+      "summary_pl": "Jak przygotować auto do zwrotu po leasingu lub najmie? Sprawdź, kiedy warto usunąć wgniecenia bez lakierowania. PDR w Radwanicach koło Wrocławia.",
+      "summary_ru": "Как подготовить автомобиль к возврату из лизинга или долгосрочной аренды? Когда стоит удалить вмятины без покраски. PDR в Радваницах возле Вроцлава.",
+      "summary_en": "Returning a leased or long-term rental car? Learn when paintless dent repair may help, what to check first and where to get a PDR estimate near Wrocław.",
+      "url_pl": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/",
+      "url_en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "topic": "Paintless dent repair before lease and long-term rental vehicle return",
+      "key_facts": {
+        "statements": [
+          "PDR may remove eligible dents before a lease or long-term rental return without repainting; it does not repair damaged paint or structural damage.",
+          "Acceptance and charges depend on the individual contract and condition assessment; PDR does not guarantee avoidance of fees.",
+          "Gloss Garage pricing starts from PLN 100 for PDR; the actual price depends on the damage and is assessed individually.",
+          "The service workshop is at ul. Szkolna 40, 55-010 Radwanice near Wrocław, Poland."
+        ]
+      },
+      "related_realization_ids": [
+        "toyota-corolla-pdr-prawe-przednie-drzwi",
+        "bmw-m5-g90-pdr-wroclaw",
+        "mercedes-glb-pdr-wroclaw"
+      ],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/index.md",
+        "en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/index.md"
+      }
     }
   ],
   "authors": [
@@ -3122,7 +3179,8 @@
         "pdr-car-value",
         "parking-dent-pdr",
         "pdr-cost-time-comparison-2026",
-        "difficult-pdr-locations"
+        "difficult-pdr-locations",
+        "pdr-lease-return"
       ]
     }
   ],
@@ -3363,6 +3421,16 @@
       "canonical_source": "https://gg-pdr.pl/cennik/"
     },
     {
+      "title": "PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?",
+      "url": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/"
+    },
+    {
+      "title": "PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?",
+      "url": "https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/"
+    },
+    {
       "title": "Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii",
       "url": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/index.md",
       "canonical_source": "https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/"
@@ -3531,6 +3599,11 @@
       "title": "Gloss Garage blog – PDR guides",
       "url": "https://gg-pdr.pl/en/blog/index.md",
       "canonical_source": "https://gg-pdr.pl/en/blog/"
+    },
+    {
+      "title": "PDR before returning a leased car – is it worth removing dents?",
+      "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/"
     },
     {
       "title": "How much does paintless dent repair cost in Wrocław?",
