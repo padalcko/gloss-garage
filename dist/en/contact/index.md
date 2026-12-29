@@ -20,7 +20,7 @@ ul. Szkolna 40, 55-010 Radwanice, Poland
 
 ### WhatsApp
 
-[+380 66 783 51 84](https://wa.me/380667835184)
+[+48 884 012 737](https://wa.me/48884012737)
 
 Send photos of the damage for an assessment
 

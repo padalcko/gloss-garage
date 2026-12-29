@@ -14,6 +14,36 @@ Practical information about paintless dent removal, repair costs, car care and r
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
 
+## PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?
+
+Kiedy można zachować folię ochronną podczas usuwania wgnieceń, a kiedy jej stan lub dostęp do blachy wymagają innej metody.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/) · [Markdown](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/index.md)
+
+Powiązane materiały: [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · [Jak zrobić zdjęcia do wyceny naprawy PDR?](https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/) · [Czy naprawa PDR wpływa na wartość rynkową samochodu?](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/)
+
+## PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?
+
+Когда можно сохранить защитную плёнку при удалении вмятин, а когда состояние покрытия или доступ к металлу требуют другого подхода.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/index.md)
+
+Связанные материалы: [Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/) · [Как правильно сделать фотографии для оценки стоимости ремонта PDR?](https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/) · [Как ремонт PDR влияет на рыночную стоимость автомобиля?](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/)
+
+## PDR on a car with PPF – can dents be removed without damaging the film?
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/index.md)
+
+### Key facts
+
+- PDR may preserve both paint and PPF when the dent, film condition and panel access permit it; preservation cannot be guaranteed before inspection.
+- Self-healing PPF can recover from fine surface marks, not a deformation of the metal underneath.
+- Rear access generally avoids adhesive attachment to the film; glue pulling requires individual assessment of film age, condition, adhesion and compatibility.
+- Damaged or lifting PPF may require professional removal and replacement; PDR does not repair torn film or damaged paint.
+- Gloss Garage assesses dents at ul. Szkolna 40, 55-010 Radwanice near Wrocław, Poland; the general PDR starting price is PLN 100, not a fixed PPF repair quote.
+
 ## PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?
 
 Dowiedz się, które wgniecenia warto ocenić przed zwrotem samochodu, jak porównać koszt naprawy z możliwymi dopłatami i zachować fabryczny lakier.

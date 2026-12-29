@@ -288,6 +288,8 @@ Aby umożliwić przygotowanie możliwie dokładnej wstępnej wyceny, warto przes
 
 W przypadku szczególnie wymagających uszkodzeń ostateczna cena może zostać ustalona po bezpośrednich oględzinach samochodu.
 
+Jeśli nadwozie jest zabezpieczone folią, sprawdź także [jak oceniamy PDR na samochodzie z PPF](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/).
+
 ## Najczęściej zadawane pytania
 
 ### Czy cena PDR zależy od liczby wgnieceń?
@@ -346,4 +348,4 @@ Prześlij zdjęcia uszkodzenia do [Gloss Garage](https://gg-pdr.pl/kontakt/). Oc
 
 Gloss Garage – ul. Szkolna 40, Radwanice koło Wrocławia.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)

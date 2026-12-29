@@ -177,6 +177,6 @@
 
 Gloss Garage — ul. Szkolna 40, Radwanice, Вроцлав и окрестности.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 [Посмотреть цены](https://gg-pdr.pl/ru/cennik/) · [Посмотреть выполненные работы](https://gg-pdr.pl/ru/realizacje/)

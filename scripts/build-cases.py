@@ -111,7 +111,7 @@ for lang in COPY:
    body+='<section class="section gallery" aria-label="'+c['label']+'"><div class="container case-cards">'
    body+=''.join(case_card(s,car,lang,first=i==0) for i,(s,car) in enumerate(ORDERED))
    body+='</div></section>'
-  body+=f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(d.get("cta",c["cta"]))}</h2><p>{E(d.get("cta_text",c["cta_text"]))}</p><div class="case-actions"><a class="btn btn--red" href="https://wa.me/380667835184" target="_blank" rel="noopener noreferrer">{E(d.get("whatsapp",c["whatsapp"]))}</a><a class="btn btn--outline" href="{home}#contact">{c["contact"]}</a></div>'
+  body+=f'<section class="section contact case-cta"><div class="container case-copy"><h2>{E(d.get("cta",c["cta"]))}</h2><p>{E(d.get("cta_text",c["cta_text"]))}</p><div class="case-actions"><a class="btn btn--red" href="https://wa.me/48884012737" target="_blank" rel="noopener noreferrer">{E(d.get("whatsapp",c["whatsapp"]))}</a><a class="btn btn--outline" href="{home}#contact">{c["contact"]}</a></div>'
   if not slug:body+=f'<nav class="case-links" aria-label="{c["label"]}"><a href="{route(lang)}">{c["back"]}</a><a href="{home}#pdr">{c["service"]}</a></nav>'
   body+='</div></section>'
   if slug and DATA[slug].get('related'):

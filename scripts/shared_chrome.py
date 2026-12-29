@@ -20,7 +20,7 @@ AUTHOR = {'name': 'Serhii Zadorozhnii', 'pl': 'Mistrz PDR', 'ru': 'Мастер 
 AUTHOR_ID = BASE + '/#serhii-zadorozhnii'
 ANALYTICS = '<script src="/js/analytics-consent.js" defer></script>'
 NAVIGATION = '<script src="/js/navigation.js" defer></script>'
-WHATSAPP = 'https://wa.me/380667835184'
+WHATSAPP = 'https://wa.me/48884012737'
 
 
 def path(lang, section=''):

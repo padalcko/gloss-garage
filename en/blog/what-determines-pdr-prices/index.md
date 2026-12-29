@@ -96,6 +96,8 @@ These are individual completed repairs, not a fixed price list.
 
 Send clear photos of the whole panel and the dent from multiple angles. Mention prior repairs, coatings or wraps. See our [photo estimate guide](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/)  and [pricing](https://gg-pdr.pl/en/pricing/) .
 
+If the bodywork is covered in protective film, see [how PDR is assessed on cars with PPF](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/) .
+
 ## Frequently asked questions
 
 ### Does the number of dents determine the cost?
@@ -146,6 +148,6 @@ An individual quote reflects the work needed to restore body geometry, not simpl
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)

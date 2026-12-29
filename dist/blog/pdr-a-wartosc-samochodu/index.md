@@ -160,7 +160,7 @@ Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. 
 
 [Skontaktuj się z Gloss Garage](https://gg-pdr.pl/kontakt/) i prześlij zdjęcia uszkodzeń. Ocenimy możliwość wykonania naprawy PDR oraz jej przewidywany koszt.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz nasze realizacje](https://gg-pdr.pl/realizacje/)
 

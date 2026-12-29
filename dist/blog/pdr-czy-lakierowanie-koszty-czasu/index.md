@@ -428,6 +428,6 @@ Radwanice, ul. Szkolna 40, Wrocław i okolice.
 
 Prześlij zdjęcia uszkodzenia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). Ocenimy możliwość naprawy bez lakierowania i przygotujemy wstępną wycenę.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Sprawdź cennik PDR](https://gg-pdr.pl/cennik/)

@@ -116,6 +116,6 @@ Gloss Garage, ul. Szkolna 40, Radwanice.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)

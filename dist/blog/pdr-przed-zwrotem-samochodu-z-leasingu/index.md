@@ -116,6 +116,6 @@ Gloss Garage mieści się przy ul. Szkolnej 40, 55-010 Radwanice, niedaleko Wroc
 
 Prześlij do Gloss Garage zdjęcia wgnieceń i informację o terminie zwrotu. Ocenimy możliwość naprawy bez lakierowania oraz jej przewidywany koszt. Nasz warsztat znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Sprawdź cennik](https://gg-pdr.pl/cennik/) · [Zobacz nasze realizacje](https://gg-pdr.pl/realizacje/)

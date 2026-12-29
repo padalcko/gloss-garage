@@ -159,7 +159,7 @@ Masz wgniecenie na drzwiach, błotniku lub innym elemencie samochodu?
 
 Gloss Garage – Radwanice, Wrocław i okolice.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Sprawdź cennik PDR](https://gg-pdr.pl/cennik/)
 

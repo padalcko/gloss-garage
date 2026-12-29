@@ -177,6 +177,6 @@ Pomożemy ocenić możliwość usunięcia uszkodzenia bez lakierowania oraz prze
 
 Gloss Garage – ul. Szkolna 40, Radwanice, Wrocław i okolice.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz cennik](https://gg-pdr.pl/cennik/) · [Zobacz realizacje](https://gg-pdr.pl/realizacje/)

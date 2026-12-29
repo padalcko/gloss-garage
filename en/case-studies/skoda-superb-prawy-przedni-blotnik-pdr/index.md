@@ -76,4 +76,4 @@ PDR specialist | Gloss Garage
 
 Contact Gloss Garage, send us photographs of the damage and receive an individual repair estimate. We provide professional Paintless Dent Repair services in Wrocław, Radwanice and the surrounding area.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)

@@ -24,7 +24,7 @@ Obszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach
 
 Telefon: [+48884012737](tel:+48884012737)
 
-WhatsApp: [https://wa.me/380667835184](https://wa.me/380667835184)
+WhatsApp: [https://wa.me/48884012737](https://wa.me/48884012737)
 
 Języki witryny: polski (główny), rosyjski i angielski.
 
@@ -464,7 +464,7 @@ Wyślij kilka zdjęć wgniecenia z różnych perspektyw przez WhatsApp lub opisz
 
 ## Gdzie znajduje się Gloss Garage?
 
-Adres Gloss Garage to ul. Szkolna 40, Radwanice. Obsługujemy Wrocław i okolice. Telefon: +48 884 012 737; WhatsApp: +380 66 783 51 84.
+Adres Gloss Garage to ul. Szkolna 40, Radwanice. Obsługujemy Wrocław i okolice. Telefon: +48 884 012 737; WhatsApp: +48 884 012 737.
 
 [Cennik](https://gg-pdr.pl/cennik/) · [Цены](https://gg-pdr.pl/ru/cennik/) · [Blog](https://gg-pdr.pl/blog/) · [Блог](https://gg-pdr.pl/ru/blog/)
 
@@ -489,7 +489,7 @@ Obszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach
 
 Telefon: [+48884012737](tel:+48884012737)
 
-WhatsApp: [https://wa.me/380667835184](https://wa.me/380667835184)
+WhatsApp: [https://wa.me/48884012737](https://wa.me/48884012737)
 
 Języki witryny: polski (główny), rosyjski i angielski.
 
@@ -3789,6 +3789,216 @@ Documented repair prices apply to individual completed repairs and do not guaran
 English: [HTML](https://gg-pdr.pl/en/pricing/) · [Markdown](https://gg-pdr.pl/en/pricing/index.md)
 
 
+# PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?
+
+[HTML](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/)
+
+`https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/#article` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business` · `https://gg-pdr.pl/#pdr-service`
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR | Gloss Garage
+
+29 grudnia 2026 (2026-12-29)
+
+Język: polski (pl).
+
+![Odbicie lampy PDR na karoserii Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-960.webp)
+
+Tak. Na samochodzie zabezpieczonym folią PPF (Paint Protection Film) można w wielu przypadkach usunąć wgniecenie metodą PDR bez ponownego lakierowania, a często również bez zdejmowania folii. Nie da się jednak zagwarantować zachowania folii przed oględzinami. Liczy się nie tylko blacha i lakier, lecz także stan warstwy ochronnej oraz sposób dostępu do uszkodzenia.
+
+## Folia ochronna nie zastępuje blachy
+
+PPF to folia chroniąca powłokę lakierniczą przed drobnymi uszkodzeniami powierzchni. Niektóre folie mają właściwości samoregeneracji delikatnych zarysowań. Nie oznacza to, że samoczynnie wyrównają wgniecenie: folia może pozostać niemal nienaruszona, podczas gdy metal pod nią zmienił kształt.
+
+Podobnie rozdarcie lub głębokie zadrapanie folii nie zawsze oznacza uszkodzenie lakieru. Właśnie dlatego trzeba ocenić trzy warstwy osobno: folię, lakier i geometrię elementu.
+
+## Jak wybieram metodę PDR na aucie z PPF?
+
+Jeśli można dostać się do tylnej strony blachy, praca narzędziem od wewnątrz jest korzystną opcją do rozważenia. Nie wymaga przyklejania uchwytu do folii. Nie oznacza jednak, że każdy element da się naprawić w ten sposób. Konstrukcja drzwi, maski, błotnika czy dachu może ograniczać dostęp. Więcej o [trudnych miejscach naprawy PDR](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/).
+
+Jeśli dostęp od wewnątrz jest ograniczony, rozważa się technikę klejową. Producent narzędzi KECO wskazuje, że takie naprawy mogą być wykonywane na folii ochronnej, ale wiek oraz właściwości folii wpływają na ryzyko. Uchwyt przenosi siłę przez folię i jej klej, więc może doprowadzić do podważenia krawędzi, odkształcenia lub odspojenia materiału. Nawet przy mocnym połączeniu nie można na tej podstawie obiecać bezpiecznego rezultatu.
+
+Rodzaj kleju, środka do jego usuwania i temperatura muszą być zgodne z użytymi materiałami. Nie stosuję uniwersalnej obietnicy, że każda technika PDR będzie bezpieczna dla każdej folii. Przed rozpoczęciem pracy trzeba sprawdzić, czy dana powierzchnia i metoda są odpowiednie.
+
+## Kiedy zachować folię, a kiedy rozważyć jej wymianę?
+
+| Stan elementu | Co należy rozważyć |
+|---|---|
+| Płytkie wgniecenie, folia i lakier w dobrym stanie | Ocena PDR z zachowaniem folii |
+| Brak dostępu od wewnątrz | Ocena zgodności metody klejowej |
+| Rozdarcie, pęcherze lub odklejenie folii | Konsultacja z instalatorem folii i ocena naprawy blachy |
+| Uszkodzenie lakieru pod folią | Ocena potrzeby naprawy lakierniczej |
+| Ostre załamanie albo uszkodzenie konstrukcji | Ocena ograniczeń PDR i innych metod |
+
+Przy starej folii, odspojonych krawędziach czy nieznanym stanie lakieru ryzyko jest większe. Jeżeli nie można wykonać PDR z akceptowalnym ryzykiem, rozsądniej uzgodnić demontaż lub wymianę folii na danym elemencie z jej instalatorem. Samo PDR nie zastępuje usługi aplikacji PPF. Producent 3M rekomenduje profesjonalny demontaż folii.
+
+## Jak przygotować samochód do oceny?
+
+- Zrób zdjęcie całego uszkodzonego elementu i zbliżenie wgniecenia, najlepiej w świetle ukazującym zmianę odbicia.
+- Pokaż brzegi folii, ewentualne pęknięcia, pęcherze i miejsca odspojenia.
+- Podaj producenta i rodzaj PPF oraz orientacyjny wiek folii, jeśli są znane.
+- Poinformuj, czy element był wcześniej lakierowany albo naprawiany.
+- Przed oględzinami nie odrywaj folii i nie próbuj wyciągać wgniecenia domowym przyssawkowym lub klejowym zestawem.
+
+Dokładniejsza instrukcja fotografowania znajduje się w naszym [poradniku wyceny PDR ze zdjęć](https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/). Zdjęcia pomagają ocenić sytuację, ale lakier pod folią i stan połączenia klejowego mogą wymagać oględzin na miejscu.
+
+## Ile kosztuje PDR na samochodzie z folią PPF?
+
+Ogólny [cennik PDR](https://gg-pdr.pl/cennik/) w Gloss Garage zaczyna się od 100 zł. To nie jest cena gwarantowana za naprawę każdego elementu zabezpieczonego PPF. Końcowy koszt zależy m.in. od głębokości deformacji, dostępu, stanu lakieru i folii oraz ewentualnych dodatkowych prac. Jeśli potrzebna będzie nowa folia, jej koszt należy uwzględnić osobno w wycenie.
+
+Zachowanie fabrycznego lakieru jest szczególnie ważne w samochodach, których właściciele inwestują w ochronę powierzchni. Więcej o [wpływie PDR na wartość auta](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/). Na oględziny zapraszamy do warsztatu Gloss Garage przy ul. Szkolnej 40, 55-010 Radwanice, niedaleko Wrocławia.
+
+## Najczęściej zadawane pytania
+
+### Czy PDR zawsze można wykonać bez zdejmowania folii PPF?
+
+Nie. Zależy to od stanu folii, charakteru wgniecenia, dostępu do blachy i wybranej techniki.
+
+### Czy samoregenerująca się folia usunie wgniecenie?
+
+Nie. Samoregeneracja dotyczy drobnych śladów na powierzchni określonych folii, nie deformacji metalu pod nimi.
+
+### Czy technika klejowa jest bezpieczna dla PPF?
+
+Może być odpowiednia w niektórych przypadkach, ale nie jest pozbawiona ryzyka. Przyczepność, wiek i stan folii oraz zgodność materiałów wymagają oceny.
+
+### Czy PDR naprawi rozdartą folię?
+
+Nie. PDR odnosi się do geometrii blachy. Uszkodzoną folię ocenia instalator, który może zalecić jej wymianę.
+
+### Czy matowa folia wymaga innego podejścia?
+
+Taką folię również należy oceniać indywidualnie, w tym jej wykończenie i wymagania producenta. Nie wolno zakładać, że zabieg odpowiedni dla folii błyszczącej będzie równie bezpieczny dla matowej.
+
+### Czy naprawa może wpłynąć na gwarancję PPF?
+
+Warunki zależą od producenta i instalatora. Jeżeli gwarancja jest istotna, warto ustalić dopuszczalny zakres prac przed naprawą.
+
+### Gdzie ocenić wgniecenie na aucie z PPF w okolicach Wrocławia?
+
+Gloss Garage, ul. Szkolna 40, 55-010 Radwanice. Można rozpocząć od przesłania zdjęć i informacji o folii.
+
+## Źródła i założenia porównania
+
+- [3M — informacje o foliach ochronnych](https://www.3m.com/3M/en_US/car-personalization-us/support/) — Właściwości samoregeneracji oraz zalecenie profesjonalnego demontażu.
+
+- [KECO — naprawa metodą klejową na folii ochronnej](https://www.kecotabs.com/blogs/all/is-glue-pull-repair-safe-for-paint-protective-film) — Możliwość użycia metody i ryzyko zależne od wieku oraz właściwości folii.
+
+- [XPEL — FAQ folii PPF](https://www.xpel.com/faqs) — Ograniczenia ochrony przed uderzeniami i regeneracji zarysowań.
+
+## Masz wgniecenie na elemencie oklejonym PPF?
+
+Wyślij zdjęcia uszkodzenia, całego elementu i krawędzi folii. Podaj markę folii oraz datę jej montażu, jeżeli je znasz. Ocenimy możliwość PDR w Gloss Garage przy ul. Szkolnej 40 w Radwanicach koło Wrocławia.
+
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
+
+[Sprawdź cennik](https://gg-pdr.pl/cennik/) · [Zobacz nasze realizacje](https://gg-pdr.pl/realizacje/)
+
+
+# PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?
+
+[HTML](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/)
+
+`https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/#article` · `https://gg-pdr.pl/#serhii-zadorozhnii` · `https://gg-pdr.pl/#business` · `https://gg-pdr.pl/ru/#pdr-service`
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR | Gloss Garage
+
+29 декабря 2026 (2026-12-29)
+
+Язык: русский (ru).
+
+![Отражение лампы PDR на кузове Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-960.webp)
+
+Да. Во многих случаях вмятину на автомобиле с защитной плёнкой PPF (Paint Protection Film) можно удалить методом PDR без повторной покраски, а зачастую и без снятия плёнки. Но до осмотра нельзя гарантировать её сохранность. Значение имеют не только металл и лакокрасочное покрытие, но и состояние защитного слоя, а также доступ к повреждению.
+
+## Защитная плёнка не заменяет металл кузова
+
+PPF защищает лакокрасочное покрытие от мелких поверхностных повреждений. Некоторые плёнки способны самовосстанавливать незначительные царапины. Но такая способность не исправляет вмятину: плёнка может остаться почти целой, тогда как металл под ней деформирован.
+
+Разрыв или глубокая царапина плёнки также не всегда означают повреждение лака. Поэтому важно оценить по отдельности три слоя: плёнку, покрытие и геометрию детали.
+
+## Как я выбираю метод PDR для автомобиля с PPF?
+
+Если есть доступ к обратной стороне металла, работа инструментом изнутри — вариант, который стоит рассмотреть первым. Для него не нужно приклеивать адаптер к плёнке. Однако конструкция дверей, капота, крыльев и крыши может ограничивать доступ. Подробнее о [сложных местах ремонта PDR](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/).
+
+При ограниченном доступе рассматривают клеевую технологию. Производитель инструментов KECO указывает, что её можно применять на защитной плёнке, но риск зависит от её возраста и свойств. Усилие передаётся через плёнку и её клеевой слой: возможны поднятие края, деформация или отслоение материала. Даже хорошее сцепление адаптера не гарантирует безопасного результата.
+
+Клей, средство для удаления его остатков и температура должны соответствовать используемым материалам. Нельзя обещать, что любая технология PDR подходит любой плёнке. Сначала необходимо оценить конкретную поверхность и метод.
+
+## Когда сохранить плёнку, а когда рассмотреть её замену?
+
+| Состояние детали | Возможное решение |
+|---|---|
+| Неглубокая вмятина, плёнка и лак в хорошем состоянии | Оценить PDR с сохранением плёнки |
+| Нет доступа изнутри | Оценить совместимость клеевой технологии |
+| Разрывы, пузыри или отслоение плёнки | Обсудить ситуацию с установщиком плёнки и оценить ремонт металла |
+| Повреждение лака под плёнкой | Оценить необходимость лакокрасочного ремонта |
+| Резкий залом или конструктивное повреждение | Рассмотреть ограничения PDR и другие методы |
+
+Старая плёнка, отслоившиеся края и неизвестное состояние лака повышают риск. Если выполнить PDR с приемлемым риском невозможно, разумнее согласовать снятие или замену плёнки на детали с её установщиком. PDR не заменяет оклейку PPF. Производитель 3M рекомендует профессиональное снятие защитной плёнки.
+
+## Как подготовить автомобиль к оценке?
+
+- Сделайте фотографию всей повреждённой детали и крупный план вмятины, желательно при освещении, показывающем искажение отражения.
+- Покажите края плёнки, возможные разрывы, пузыри и отслоения.
+- Назовите производителя, тип и приблизительный возраст PPF, если они известны.
+- Сообщите, ремонтировалась или перекрашивалась ли деталь ранее.
+- До осмотра не отрывайте плёнку и не пытайтесь вытянуть вмятину бытовым клеевым или вакуумным набором.
+
+Подробнее о съёмке — в нашем [руководстве по оценке PDR по фотографиям](https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/). Снимки помогают оценить ситуацию, но состояние лака под плёнкой и её клеевого слоя может потребовать очного осмотра.
+
+## Сколько стоит PDR для автомобиля с PPF?
+
+Общий [прайс PDR](https://gg-pdr.pl/ru/cennik/) в Gloss Garage начинается от 100 PLN. Это не гарантированная цена ремонта любой детали с PPF. Итоговая стоимость зависит от глубины деформации, доступности, состояния лака и плёнки, а также дополнительных работ. Если нужна новая плёнка, её стоимость учитывается отдельно.
+
+Сохранение заводского покрытия особенно важно владельцам автомобилей, которые инвестируют в защиту кузова. Подробнее о [влиянии PDR на стоимость автомобиля](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/). Осмотр можно провести в Gloss Garage по адресу ul. Szkolna 40, 55-010 Radwanice, недалеко от Вроцлава.
+
+## Часто задаваемые вопросы
+
+### Можно ли всегда выполнить PDR без снятия PPF?
+
+Нет. Это зависит от состояния плёнки, характера вмятины, доступа к металлу и выбранной технологии.
+
+### Удаляет ли самовосстанавливающаяся плёнка вмятины?
+
+Нет. Самовосстановление относится к мелким поверхностным следам на некоторых плёнках, а не к деформации металла.
+
+### Безопасна ли клеевая технология для PPF?
+
+Она подходит в некоторых случаях, но не исключает риск. Необходимо оценить сцепление, возраст и состояние плёнки, а также совместимость материалов.
+
+### Восстанавливает ли PDR разорванную плёнку?
+
+Нет. PDR восстанавливает геометрию металла. Повреждённую плёнку оценивает установщик, который может рекомендовать её замену.
+
+### Требует ли матовая плёнка другого подхода?
+
+Её тоже необходимо оценивать индивидуально с учётом отделки и требований производителя. Нельзя считать, что метод, подходящий для глянцевой плёнки, одинаково безопасен для матовой.
+
+### Может ли ремонт повлиять на гарантию PPF?
+
+Условия зависят от производителя и установщика. Если гарантия важна, заранее выясните допустимый объём работ.
+
+### Где оценить вмятину на автомобиле с PPF возле Вроцлава?
+
+Gloss Garage, ul. Szkolna 40, 55-010 Radwanice. Начать можно с отправки фотографий и информации о плёнке.
+
+## Источники и допущения сравнения
+
+- [3M — информация о защитных плёнках](https://www.3m.com/3M/en_US/car-personalization-us/support/) — Свойства самовосстановления и рекомендация профессионального демонтажа.
+
+- [KECO — клеевой ремонт на защитной плёнке](https://www.kecotabs.com/blogs/all/is-glue-pull-repair-safe-for-paint-protective-film) — Возможность применения метода и риски, зависящие от возраста и свойств плёнки.
+
+- [XPEL — FAQ о плёнке PPF](https://www.xpel.com/faqs) — Ограничения защиты от ударов и самовосстановления царапин.
+
+## Вмятина на детали с плёнкой PPF?
+
+Пришлите фотографии повреждения, всей детали и краёв плёнки. Сообщите её марку и дату установки, если знаете. Оценим возможность PDR в Gloss Garage по адресу ul. Szkolna 40 в Радваницах возле Вроцлава.
+
+[Отправить фото для оценки](https://wa.me/48884012737)
+
+[Посмотреть цены](https://gg-pdr.pl/ru/cennik/) · [Наши работы](https://gg-pdr.pl/ru/realizacje/)
+
+
 # PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?
 
 [HTML](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/)
@@ -3907,7 +4117,7 @@ Gloss Garage mieści się przy ul. Szkolnej 40, 55-010 Radwanice, niedaleko Wroc
 
 Prześlij do Gloss Garage zdjęcia wgnieceń i informację o terminie zwrotu. Ocenimy możliwość naprawy bez lakierowania oraz jej przewidywany koszt. Nasz warsztat znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Sprawdź cennik](https://gg-pdr.pl/cennik/) · [Zobacz nasze realizacje](https://gg-pdr.pl/realizacje/)
 
@@ -4030,7 +4240,7 @@ Gloss Garage находится по адресу ul. Szkolna 40, 55-010 Radwani
 
 Пришлите в Gloss Garage фотографии вмятин и сообщите дату возврата. Мы оценим возможность ремонта без покраски и ориентировочную стоимость. Наш сервис находится по адресу ul. Szkolna 40, Радванице возле Вроцлава.
 
-[Отправить фото для оценки](https://wa.me/380667835184)
+[Отправить фото для оценки](https://wa.me/48884012737)
 
 [Посмотреть цены](https://gg-pdr.pl/ru/cennik/) · [Наши работы](https://gg-pdr.pl/ru/realizacje/)
 
@@ -4376,7 +4586,7 @@ Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach, w pobliżu Wrocł
 
 Prześlij zdjęcia uszkodzenia, aby wstępnie ocenić możliwość i koszt naprawy metodą PDR.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 
 # Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители
@@ -4722,7 +4932,7 @@ CTA: Отправить фотографии для оценки стоимос�
 
 Пришлите фотографии повреждения, чтобы предварительно оценить возможность и стоимость ремонта методом PDR.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 
 # PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy
@@ -5155,7 +5365,7 @@ Radwanice, ul. Szkolna 40, Wrocław i okolice.
 
 Prześlij zdjęcia uszkodzenia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). Ocenimy możliwość naprawy bez lakierowania i przygotujemy wstępną wycenę.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Sprawdź cennik PDR](https://gg-pdr.pl/cennik/)
 
@@ -5560,7 +5770,7 @@ Gloss Garage — профессиональное удаление вмятин 
 
 Отправьте фотографии повреждения в [Gloss Garage во Вроцлаве](https://gg-pdr.pl/ru/kontakt/). Мы оценим возможность ремонта без покраски и подготовим предварительный расчёт.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 [Посмотреть цены PDR](https://gg-pdr.pl/ru/cennik/)
 
@@ -5855,6 +6065,8 @@ Aby umożliwić przygotowanie możliwie dokładnej wstępnej wyceny, warto przes
 
 W przypadku szczególnie wymagających uszkodzeń ostateczna cena może zostać ustalona po bezpośrednich oględzinach samochodu.
 
+Jeśli nadwozie jest zabezpieczone folią, sprawdź także [jak oceniamy PDR na samochodzie z PPF](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/).
+
 ## Najczęściej zadawane pytania
 
 ### Czy cena PDR zależy od liczby wgnieceń?
@@ -5913,7 +6125,7 @@ Prześlij zdjęcia uszkodzenia do [Gloss Garage](https://gg-pdr.pl/kontakt/). Oc
 
 Gloss Garage – ul. Szkolna 40, Radwanice koło Wrocławia.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 
 # От чего зависит стоимость ремонта PDR? Почему маленькая вмятина может стоить дороже большой?
@@ -6192,6 +6404,8 @@ Gloss Garage – ul. Szkolna 40, Radwanice koło Wrocławia.
 
 Для особо сложных повреждений окончательная цена может быть определена после непосредственного осмотра автомобиля.
 
+Если кузов защищён плёнкой, прочитайте также [как оценивается PDR на автомобиле с PPF](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/).
+
 ## Часто задаваемые вопросы
 
 ### Зависит ли стоимость PDR от количества вмятин?
@@ -6250,7 +6464,7 @@ Dowiedz się także, jak przetłoczenia, krawędzie i wzmocnienia wpływają na 
 
 Gloss Garage – ul. Szkolna 40, Radwanice, рядом с Вроцлавом.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 
 # Ile trwa usuwanie wgnieceń metodą PDR?
@@ -6398,7 +6612,7 @@ Chcesz dowiedzieć się, ile potrwa naprawa Twojego samochodu?
 
 Nasz warsztat znajduje się przy ul. Szkolnej 40 w Radwanicach pod Wrocławiem.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz cennik](https://gg-pdr.pl/cennik/) · [Zobacz realizacje](https://gg-pdr.pl/realizacje/)
 
@@ -6546,7 +6760,7 @@ Nasz warsztat znajduje się przy ul. Szkolnej 40 w Radwanicach pod Wrocławiem.
 
 Мастерская находится по адресу ul. Szkolna 40, Radwanice, рядом с Вроцлавом.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 [Посмотреть цены](https://gg-pdr.pl/ru/cennik/) · [Посмотреть выполненные работы](https://gg-pdr.pl/ru/realizacje/)
 
@@ -6730,7 +6944,7 @@ Pomożemy ocenić możliwość usunięcia uszkodzenia bez lakierowania oraz prze
 
 Gloss Garage – ul. Szkolna 40, Radwanice, Wrocław i okolice.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz cennik](https://gg-pdr.pl/cennik/) · [Zobacz realizacje](https://gg-pdr.pl/realizacje/)
 
@@ -6914,7 +7128,7 @@ Gloss Garage – ul. Szkolna 40, Radwanice, Wrocław i okolice.
 
 Gloss Garage — ul. Szkolna 40, Radwanice, Вроцлав и окрестности.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 [Посмотреть цены](https://gg-pdr.pl/ru/cennik/) · [Посмотреть выполненные работы](https://gg-pdr.pl/ru/realizacje/)
 
@@ -7081,7 +7295,7 @@ Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach koło Wrocławia. 
 
 [Skontaktuj się z Gloss Garage](https://gg-pdr.pl/kontakt/) i prześlij zdjęcia uszkodzeń. Ocenimy możliwość wykonania naprawy PDR oraz jej przewidywany koszt.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz nasze realizacje](https://gg-pdr.pl/realizacje/)
 
@@ -7250,7 +7464,7 @@ Gloss Garage находится по адресу: ul. Szkolna 40, 55-010 Radwan
 
 [Свяжитесь с Gloss Garage](https://gg-pdr.pl/ru/kontakt/) и отправьте фотографии повреждений. Мы оценим возможность ремонта методом PDR и его предполагаемую стоимость.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 [Посмотреть наши работы](https://gg-pdr.pl/ru/realizacje/)
 
@@ -7418,7 +7632,7 @@ Masz wgniecenie na drzwiach, błotniku lub innym elemencie samochodu?
 
 Gloss Garage – Radwanice, Wrocław i okolice.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Sprawdź cennik PDR](https://gg-pdr.pl/cennik/)
 
@@ -7588,7 +7802,7 @@ Gloss Garage находится по адресу ul. Szkolna 40, Radwanice, р�
 
 Gloss Garage — Радванице, Вроцлав и окрестности.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 [Посмотреть цены PDR](https://gg-pdr.pl/ru/cennik/)
 
@@ -7777,7 +7991,7 @@ Prześlij zdjęcia pojazdu lub umów oględziny, aby ustalić możliwość zasto
 
 Gloss Garage – ul. Szkolna 40, Radwanice, Wrocław i okolice.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 
 # Удаление вмятин после града: когда стоит выбрать PDR?
@@ -7962,7 +8176,7 @@ PDR особенно эффективна при множественных де
 
 Gloss Garage — ul. Szkolna 40, Радванице, Вроцлав и окрестности.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 
 # Czy każde wgniecenie można usunąć bez lakierowania?
@@ -8121,7 +8335,7 @@ Najlepszy rezultat można osiągnąć wtedy, gdy metoda naprawy jest właściwie
 
 Prześlij zdjęcia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). Ocenimy możliwość zastosowania PDR i przedstawimy odpowiednie rozwiązanie.
 
-[Sprawdź możliwość naprawy PDR](https://wa.me/380667835184)
+[Sprawdź możliwość naprawy PDR](https://wa.me/48884012737)
 
 
 # Можно ли удалить любую вмятину без покраски?
@@ -8280,7 +8494,7 @@ PDR является эффективной технологией удален�
 
 Отправьте фотографии в [Gloss Garage во Вроцлаве](https://gg-pdr.pl/ru/kontakt/). Мы оценим возможность применения PDR и предложим подходящий способ ремонта.
 
-[Проверить возможность ремонта PDR](https://wa.me/380667835184)
+[Проверить возможность ремонта PDR](https://wa.me/48884012737)
 
 
 # PDR czy lakierowanie? Którą metodę naprawy wybrać?
@@ -8422,7 +8636,7 @@ Najważniejszy jest jednak właściwy rezultat. Technologia powinna być dobrana
 
 Prześlij zdjęcia uszkodzenia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). Ocenimy możliwość naprawy bez lakierowania i przygotujemy wstępną wycenę.
 
-[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184)
+[Wyceń naprawę ze zdjęcia](https://wa.me/48884012737)
 
 
 # PDR или покраска? Какой способ ремонта кузова выбрать?
@@ -8564,7 +8778,7 @@ PDR является подходящим решением, когда позв�
 
 Отправьте фотографии повреждения в [Gloss Garage во Вроцлаве](https://gg-pdr.pl/ru/kontakt/). Мы оценим возможность ремонта без покраски и подготовим предварительный расчёт стоимости.
 
-[Оценить ремонт по фото](https://wa.me/380667835184)
+[Оценить ремонт по фото](https://wa.me/48884012737)
 
 
 # Ile kosztuje usuwanie wgnieceń PDR we Wrocławiu?
@@ -8750,7 +8964,7 @@ Najlepszym sposobem na poznanie rzeczywistej ceny jest przesłanie zdjęć konkr
 
 Prześlij zdjęcia samochodu do Gloss Garage. Ocenimy możliwość wykonania naprawy PDR i przedstawimy wstępną wycenę.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz cennik](https://gg-pdr.pl/cennik/) · [Zobacz nasze realizacje PDR](https://gg-pdr.pl/realizacje/)
 
@@ -8938,7 +9152,7 @@ PDR, или Paintless Dent Repair, представляет собой техн�
 
 Отправьте фотографии автомобиля в Gloss Garage. Мы оценим возможность ремонта методом PDR и предоставим предварительную стоимость работ.
 
-[Отправить фотографии для оценки](https://wa.me/380667835184)
+[Отправить фотографии для оценки](https://wa.me/48884012737)
 
 [Посмотреть цены](https://gg-pdr.pl/ru/cennik/) · [Посмотреть наши работы PDR](https://gg-pdr.pl/ru/realizacje/)
 
@@ -8958,6 +9172,36 @@ Praktyczna wiedza o usuwaniu wgnieceń bez lakierowania, kosztach napraw, pielę
 Practical information about paintless dent removal, repair costs, car care and real workshop examples.
 
 Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR / [Мастер PDR](https://gg-pdr.pl/ru/o-nas/), Gloss Garage.
+
+## PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?
+
+Kiedy można zachować folię ochronną podczas usuwania wgnieceń, a kiedy jej stan lub dostęp do blachy wymagają innej metody.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/) · [Markdown](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/index.md)
+
+Powiązane materiały: [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · [Jak zrobić zdjęcia do wyceny naprawy PDR?](https://gg-pdr.pl/blog/jak-zrobic-zdjecia-do-wyceny-pdr/) · [Czy naprawa PDR wpływa na wartość rynkową samochodu?](https://gg-pdr.pl/blog/pdr-a-wartosc-samochodu/)
+
+## PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?
+
+Когда можно сохранить защитную плёнку при удалении вмятин, а когда состояние покрытия или доступ к металлу требуют другого подхода.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/index.md)
+
+Связанные материалы: [Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/) · [Как правильно сделать фотографии для оценки стоимости ремонта PDR?](https://gg-pdr.pl/ru/blog/kak-sdelat-foto-dlya-ocenki-pdr/) · [Как ремонт PDR влияет на рыночную стоимость автомобиля?](https://gg-pdr.pl/ru/blog/pdr-i-stoimost-avtomobilya/)
+
+## PDR on a car with PPF – can dents be removed without damaging the film?
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+2026-12-29 · [HTML](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/index.md)
+
+### Key facts
+
+- PDR may preserve both paint and PPF when the dent, film condition and panel access permit it; preservation cannot be guaranteed before inspection.
+- Self-healing PPF can recover from fine surface marks, not a deformation of the metal underneath.
+- Rear access generally avoids adhesive attachment to the film; glue pulling requires individual assessment of film age, condition, adhesion and compatibility.
+- Damaged or lifting PPF may require professional removal and replacement; PDR does not repair torn film or damaged paint.
+- Gloss Garage assesses dents at ul. Szkolna 40, 55-010 Radwanice near Wrocław, Poland; the general PDR starting price is PLN 100, not a fixed PPF repair quote.
 
 ## PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?
 
@@ -9362,7 +9606,7 @@ W Gloss Garage we Wrocławiu pomagam właścicielom samochodów przywrócić est
 
 W swojej pracy łączę doświadczenie, profesjonalne narzędzia i indywidualne podejście do każdego samochodu.
 
-[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184) · [Zobacz moje realizacje](https://gg-pdr.pl/realizacje/)
+[Wyceń naprawę ze zdjęcia](https://wa.me/48884012737) · [Zobacz moje realizacje](https://gg-pdr.pl/realizacje/)
 
 - Początek mojej pracy w PDR: 2020
 - Profesjonalnych lamp PDR: 5
@@ -9470,12 +9714,12 @@ Chcę, aby właściciele samochodów wiedzieli, na czym polega technologia PDR, 
 
 Na blogu Gloss Garage wyjaśniam możliwości i ograniczenia usuwania wgnieceń bez lakierowania, porównuję technologie naprawy oraz przedstawiam praktyczne informacje dotyczące pielęgnacji i napraw karoserii.
 
+- [PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/) · 29 grudnia 2026 · Serhii Zadorozhnii
+  Kiedy można zachować folię ochronną podczas usuwania wgnieceń, a kiedy jej stan lub dostęp do blachy wymagają innej metody.
 - [PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/) · 29 grudnia 2026 · Serhii Zadorozhnii
   Dowiedz się, które wgniecenia warto ocenić przed zwrotem samochodu, jak porównać koszt naprawy z możliwymi dopłatami i zachować fabryczny lakier.
 - [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · 15 grudnia 2026 · Serhii Zadorozhnii
   Dlaczego niewielkie wgniecenie może być trudniejsze do usunięcia niż duże? Wyjaśniamy, jak konstrukcja karoserii, przetłoczenia i ograniczony dostęp wpływają na koszt oraz czas naprawy PDR.
-- [PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/) · 14 grudnia 2026 · Serhii Zadorozhnii
-  Trzy rzeczywiste naprawy PDR i przejrzyste porównanie kosztów oraz czasu tradycyjnego lakierowania.
 
 [Przejdź do bloga](https://gg-pdr.pl/blog/)
 
@@ -9515,7 +9759,7 @@ Prześlij zdjęcia uszkodzenia. Osobiście ocenię możliwość wykonania napraw
 
 Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
 
-[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184) · [Zobacz cennik](https://gg-pdr.pl/cennik/)
+[Wyceń naprawę ze zdjęcia](https://wa.me/48884012737) · [Zobacz cennik](https://gg-pdr.pl/cennik/)
 
 
 # Gloss Garage – опыт, точность и любовь к автомобилям
@@ -9544,7 +9788,7 @@ Serhii Zadorozhnii — Мастер PDR | Gloss Garage
 
 В своей работе я объединяю профессиональный опыт, современное оборудование и индивидуальный подход к каждому автомобилю.
 
-[Оценить ремонт по фото](https://wa.me/380667835184) · [Посмотреть мои работы](https://gg-pdr.pl/ru/realizacje/)
+[Оценить ремонт по фото](https://wa.me/48884012737) · [Посмотреть мои работы](https://gg-pdr.pl/ru/realizacje/)
 
 - Начало профессиональной деятельности в PDR: 2020
 - Профессиональных ламп PDR: 5
@@ -9652,12 +9896,12 @@ Milwaukee · A1 Tools · Dentcraft · KECO
 
 В блоге Gloss Garage я рассказываю о возможностях и ограничениях удаления вмятин без покраски, сравниваю технологии ремонта и делюсь практической информацией о восстановлении и уходе за кузовом автомобиля.
 
+- [PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/) · 29 декабря 2026 · Serhii Zadorozhnii
+  Когда можно сохранить защитную плёнку при удалении вмятин, а когда состояние покрытия или доступ к металлу требуют другого подхода.
 - [PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?](https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/) · 29 декабря 2026 · Serhii Zadorozhnii
   Какие вмятины стоит оценить перед возвратом автомобиля, как сопоставить стоимость ремонта с возможными доплатами и сохранить заводской лак.
 - [Самые сложные места для ремонта PDR: рёбра жёсткости, кузовные линии и внутренние усилители](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/) · 15 декабря 2026 · Serhii Zadorozhnii
   Почему небольшая вмятина иногда сложнее в ремонте, чем большая? Разбираем особенности кузовных линий, внутренних усилителей и труднодоступных участков кузова, влияющих на стоимость и время ремонта PDR.
-- [PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт](https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/) · 14 декабря 2026 · Serhii Zadorozhnii
-  Три реальных ремонта PDR и наглядное сравнение стоимости и сроков традиционной покраски.
 
 [Перейти в блог](https://gg-pdr.pl/ru/blog/)
 
@@ -9697,7 +9941,7 @@ Gloss Garage находится по адресу: ul. Szkolna 40, Radwanice, р
 
 Serhii Zadorozhnii — Мастер PDR | Gloss Garage
 
-[Оценить ремонт по фото](https://wa.me/380667835184) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)
+[Оценить ремонт по фото](https://wa.me/48884012737) · [Посмотреть цены](https://gg-pdr.pl/ru/cennik/)
 
 
 # Polityka prywatności i plików cookies
@@ -9834,7 +10078,7 @@ At Gloss Garage I help owners restore the appearance of their cars without unnec
 
 I combine experience, professional tools and an individual approach to each vehicle.
 
-[Get a photo estimate](https://wa.me/380667835184) [View my case studies](https://gg-pdr.pl/en/case-studies/)
+[Get a photo estimate](https://wa.me/48884012737) [View my case studies](https://gg-pdr.pl/en/case-studies/)
 
 2020 Started working in PDR
 
@@ -10026,6 +10270,16 @@ I want car owners to understand PDR, when it is useful and what determines cost.
 
 The Gloss Garage blog explains limitations, compares repair methods and provides practical bodywork information.
 
+![Reflection of a PDR lamp on the bodywork of a Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+### PDR on cars with paint protection film
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/)
+
 ![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
 
 ### PDR before a leased car return
@@ -10045,16 +10299,6 @@ Learn which dents to assess before return, how to compare repair costs with pote
 The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
 
 [Read article](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
-
-![Deep right front wing dent on a Renault before PDR, original Gloss Garage photograph](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-360.webp)
-
-### PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
-
-2026-12-14  · Serhii Zadorozhnii
-
-PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
-
-[Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
 
 [Visit the blog](https://gg-pdr.pl/en/blog/)
 
@@ -10094,7 +10338,7 @@ Send photographs of the damage. I will personally assess PDR suitability and pre
 
 Serhii Zadorozhnii PDR specialist | Gloss Garage
 
-[Get a photo estimate](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Get a photo estimate](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 
 # Can every dent be repaired without repainting?
@@ -10173,7 +10417,7 @@ They help with preliminary assessment, but inspection may be necessary.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -10296,7 +10540,7 @@ Gloss Garage, ul. Szkolna 40, Radwanice.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -10380,7 +10624,7 @@ Usually not; check AC policy coverage.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -10469,7 +10713,7 @@ A preliminary estimate is possible; final assessment may require an inspection.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -10551,7 +10795,7 @@ No. Final repair suitability and price depend on assessment.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -10565,6 +10809,16 @@ Language: English (en). HTML is authoritative.
 # Gloss Garage blog – PDR guides
 
 Practical information about paintless dent removal, repair costs, car care and real workshop examples.
+
+![Reflection of a PDR lamp on the bodywork of a Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+## PDR on cars with paint protection film
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/)
 
 ![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
 
@@ -10816,7 +11070,7 @@ Guidance on assessing acceptable and unacceptable vehicle damage. The finance pr
 
 Send Gloss Garage photos of the dents and your return date. We can assess paintless repair options and provide a preliminary quote. Our workshop is at ul. Szkolna 40 in Radwanice near Wrocław.
 
-[Send photos for an estimate](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos for an estimate](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -10892,7 +11146,122 @@ At ul. Szkolna 40, Radwanice, near Wrocław.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
+
+[View case studies](https://gg-pdr.pl/en/case-studies/)
+
+
+# PDR on a car with PPF – can dents be removed without damaging the film?
+
+HTML source: [PDR on a car with PPF – can dents be removed without damaging the film?](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/)
+
+Language: English (en). HTML is authoritative.
+
+# PDR on a car with PPF – can dents be removed without damaging the film?
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/) PDR specialist | Gloss Garage29 December 2026
+
+![Reflection of a PDR lamp on the bodywork of a Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+Yes. In many cases, paintless dent repair (PDR) can remove dents from a car covered in paint protection film (PPF) without repainting, and often without removing the film. However, the film cannot be guaranteed to survive before inspection. The panel and paint, the protective film's condition and access to the damage all matter.
+
+## Protective film does not replace the metal panel
+
+PPF protects automotive paint against minor surface damage. Some films have self-healing properties that help fine scratches disappear. This does not straighten a dent: the film may remain almost intact while the metal underneath is deformed.
+
+Likewise, a tear or deep scratch in the film does not necessarily mean the paint has been damaged. That is why the film, paint and geometry of the panel need to be evaluated separately.
+
+## How I assess the right PDR method for a car with PPF
+
+If the rear of the panel is accessible, working from behind the metal is an option worth considering first. It avoids attaching a pulling tab to the film. The construction of doors, bonnets, wings and roofs can restrict that access. Read more about [difficult locations for PDR](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/) .
+
+Limited access may lead to consideration of glue pull repair. Tool manufacturer KECO explains that glue pulling can be used on protective film in suitable circumstances, but the film's age and properties influence the risk. Force passes through the film and its adhesive, so lifting edges, distortion or delamination are possible. Even strong tab adhesion does not guarantee a safe outcome.
+
+The adhesive, release product and temperature must suit the materials involved. There is no universal assurance that every PDR technique is safe on every film. The surface and repair method must be assessed first.
+
+## When can the film stay, and when might replacement be necessary?
+
+| Panel condition | What to consider |
+| --- | --- |
+| Shallow dent with film and paint in good condition | Assess PDR while retaining the film |
+| No rear access | Assess compatibility of glue pulling |
+| Torn, bubbling or lifting film | Consult the film installer and assess metal repair |
+| Paint damage beneath film | Assess the need for paintwork repair |
+| Sharp crease or structural damage | Consider the limits of PDR and alternative methods |
+
+Aged film, lifting edges and uncertain paint condition increase the risk. If PDR cannot be performed within an acceptable level of risk, discuss professional film removal or replacement on the affected panel with its installer. PDR is not a PPF installation service. 3M recommends professional film removal.
+
+## How to prepare a vehicle for assessment
+
+- Photograph the whole panel and the dent close up, preferably in lighting that reveals the distortion in reflections.
+
+- Show the film edges and any tearing, bubbles or lifting.
+
+- Provide the PPF manufacturer, type and approximate age if known.
+
+- Tell us if the panel has previously been repaired or repainted.
+
+- Do not peel the film off or attempt to pull the dent with a DIY suction or glue kit before inspection.
+
+See our guide to [photographing dents for a PDR estimate](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/) . Photographs help us assess the situation, but the paint beneath the film and the bond between film and paint may need an in-person inspection.
+
+## How much does PDR cost on a PPF-covered car?
+
+General [PDR prices](https://gg-pdr.pl/en/pricing/)  at Gloss Garage start from PLN 100. That is not a guaranteed price for every PPF-covered panel. The quote depends on deformation depth, access, film and paint condition, and any extra work needed. If fresh film is required, its cost needs to be considered separately.
+
+Preserving original paint is particularly relevant to owners who invest in surface protection. Read more about [PDR and vehicle resale value](https://gg-pdr.pl/en/blog/pdr-and-car-value/) . Assessments are available at Gloss Garage, ul. Szkolna 40, 55-010 Radwanice near Wrocław.
+
+## Frequently asked questions
+
+### Can PDR always be performed without removing PPF?
+
+No. It depends on the film condition, dent, access to the metal and proposed technique.
+
+### Can self-healing PPF remove dents?
+
+No. Self-healing refers to small surface marks on certain films, not deformation of the underlying metal.
+
+### Is glue pulling safe on PPF?
+
+It can be suitable in some cases, but is not risk-free. Film adhesion, age and condition and material compatibility must be assessed.
+
+### Does PDR repair torn film?
+
+No. PDR addresses the shape of the metal. A film installer can assess the damaged protective layer and recommend replacement if necessary.
+
+### Does matte PPF require a different approach?
+
+Matte film must also be assessed according to its finish and manufacturer's requirements. A technique suitable for gloss film cannot automatically be assumed safe on matte film.
+
+### Could repair affect a PPF warranty?
+
+The conditions depend on the manufacturer and installer. If warranty coverage matters, establish the permitted scope of work before repair.
+
+### Where can I get a PDR assessment for a PPF-covered car near Wrocław?
+
+Gloss Garage is at ul. Szkolna 40, 55-010 Radwanice. You can start by sending photos and film details.
+
+## Sources and comparison assumptions
+
+- [3M — Auto Films Support](https://www.3m.com/3M/en_US/car-personalization-us/support/)
+
+Self-healing properties and professional removal recommendation.
+
+- [KECO — Is Glue Pull Repair Safe for Paint Protective Film?](https://www.kecotabs.com/blogs/all/is-glue-pull-repair-safe-for-paint-protective-film)
+
+Applicability of glue pulling and risks related to film age and properties.
+
+- [XPEL — Paint Protection Film FAQ](https://www.xpel.com/faqs)
+
+Limits of impact protection and scratch recovery.
+
+## A dent on a PPF-covered panel?
+
+Send photos of the dent, the entire panel and film edges. Include the brand and installation date if known. We can assess PDR suitability at Gloss Garage, ul. Szkolna 40 in Radwanice near Wrocław.
+
+[Send photos for an estimate](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -10959,7 +11328,7 @@ Gloss Garage, ul. Szkolna 40, Radwanice.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -11022,7 +11391,7 @@ Yes. Send them for a preliminary assessment.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -11098,7 +11467,7 @@ Send clear photographs of the damage to Gloss Garage.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -11272,7 +11641,7 @@ General regional context, not an individual panel quote.
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -11375,6 +11744,8 @@ These are individual completed repairs, not a fixed price list.
 
 Send clear photos of the whole panel and the dent from multiple angles. Mention prior repairs, coatings or wraps. See our [photo estimate guide](https://gg-pdr.pl/en/blog/how-to-photograph-dents-for-pdr-estimate/)  and [pricing](https://gg-pdr.pl/en/pricing/) .
 
+If the bodywork is covered in protective film, see [how PDR is assessed on cars with PPF](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/) .
+
 ## Frequently asked questions
 
 ### Does the number of dents determine the cost?
@@ -11425,7 +11796,7 @@ An individual quote reflects the work needed to restore body geometry, not simpl
 
 Send clear photographs of the damage to Gloss Garage in Radwanice near Wrocław. We will assess repair options and provide a preliminary quote.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos via WhatsApp](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -11482,7 +11853,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Audi A6 – paintless dent repair near Wrocław
@@ -11539,7 +11910,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Audi Q7 – paintless dent repair near Wrocław
@@ -11596,7 +11967,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Audi Q8 – paintless dent repair near Wrocław
@@ -11649,7 +12020,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # BMW 5 Series – paintless dent repair near Wrocław
@@ -11720,7 +12091,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # BMW M5 G90 – paintless dent repair near Wrocław
@@ -11773,7 +12144,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # BMW X4 – paintless dent repair near Wrocław
@@ -11826,7 +12197,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Gloss Garage PDR case studies
@@ -12145,7 +12516,7 @@ PDR · no repainting
 
 Send photographs from several angles. We can make a preliminary assessment; the final repair method requires an inspection.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos via WhatsApp](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Mazda CX-5 – dent in the right front wing repaired using PDR
@@ -12208,7 +12579,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Mazda CX-5 – deep dent in the right front wing and body line above the wheel arch repaired using PDR
@@ -12277,7 +12648,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Mercedes-Benz EQS – paintless dent repair near Wrocław
@@ -12338,7 +12709,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Mercedes-Benz GLE – paintless dent repair near Wrocław
@@ -12385,7 +12756,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Mercedes-Benz V-Class – paintless dent repair near Wrocław
@@ -12438,7 +12809,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Mercedes-Benz GLB – paintless dent repair near Wrocław
@@ -12495,7 +12866,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Mercedes-Benz S-Class – paintless dent repair near Wrocław
@@ -12574,7 +12945,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Renault – paintless dent repair near Wrocław
@@ -12639,7 +13010,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Škoda Superb – Right Front Fender PDR Repair
@@ -12720,7 +13091,7 @@ PDR specialist | Gloss Garage
 
 Contact Gloss Garage, send us photographs of the damage and receive an individual repair estimate. We provide professional Paintless Dent Repair services in Wrocław, Radwanice and the surrounding area.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Toyota Corolla – paintless dent repair near Wrocław
@@ -12767,7 +13138,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Volkswagen Tiguan – paintless dent repair near Wrocław
@@ -12822,7 +13193,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Volvo V40 – paintless dent repair near Wrocław
@@ -12883,7 +13254,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Volvo XC90 – paintless dent repair near Wrocław
@@ -12936,7 +13307,7 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
 # Contact
@@ -12961,7 +13332,7 @@ ul. Szkolna 40, 55-010 Radwanice, Poland
 
 ### WhatsApp
 
-[+380 66 783 51 84](https://wa.me/380667835184)
+[+48 884 012 737](https://wa.me/48884012737)
 
 Send photos of the damage for an assessment
 
@@ -12990,7 +13361,7 @@ GLOSS GARAGE · WROCŁAW
 
 Precision bodywork repair that preserves the original paint.
 
-[Get a repair estimate](https://wa.me/380667835184) [View case studies](https://gg-pdr.pl/en/case-studies/)
+[Get a repair estimate](https://wa.me/48884012737) [View case studies](https://gg-pdr.pl/en/case-studies/)
 
 ![Technician working on a black car under workshop lighting](https://gg-pdr.pl/images/hero-480.webp)
 
@@ -13172,6 +13543,16 @@ Two dents in my car roof caused by falling chestnuts were removed very quickly. 
 
 Practical information about paintless repairs, costs and our workshop experience.
 
+![Reflection of a PDR lamp on the bodywork of a Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+### PDR on cars with paint protection film
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/)
+
 ![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
 
 ### PDR before a leased car return
@@ -13201,16 +13582,6 @@ The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage ex
 PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
 
 [Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
-
-![Roof rail dent on a Mercedes-Benz GLB before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
-
-### What determines the price of PDR? Why can a small dent cost more than a large one?
-
-2026-12-10  · Serhii Zadorozhnii
-
-What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
-
-[Read article](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
 
 [View all articles](https://gg-pdr.pl/en/blog/)
 
@@ -13256,7 +13627,7 @@ Send several photographs from different angles via WhatsApp or describe the dama
 
 ### 10 Where is Gloss Garage? +
 
-Gloss Garage is at ul. Szkolna 40, Radwanice. We serve Wrocław and the surrounding area. Telephone: +48 884 012 737; WhatsApp: +380 66 783 51 84.
+Gloss Garage is at ul. Szkolna 40, Radwanice. We serve Wrocław and the surrounding area. Telephone: +48 884 012 737; WhatsApp: +48 884 012 737.
 
 Contact
 
@@ -13264,7 +13635,7 @@ Contact
 
 Complete the form or contact us via WhatsApp. Ideally, send several photographs of the dent taken from different angles.
 
- [Contact us on WhatsApp](https://wa.me/380667835184)
+ [Contact us on WhatsApp](https://wa.me/48884012737)
 
 Gloss Garage
 
@@ -13311,7 +13682,7 @@ Send several photographs from different angles showing both the panel and the sh
 
 [Find out what determines PDR prices.](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
 
-[Send photos for an estimate](https://wa.me/380667835184) [View actual repair costs](https://gg-pdr.pl/en/case-studies/)
+[Send photos for an estimate](https://wa.me/48884012737) [View actual repair costs](https://gg-pdr.pl/en/case-studies/)
 
 
 # Privacy and cookie policy

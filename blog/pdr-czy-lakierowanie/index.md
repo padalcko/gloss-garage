@@ -137,4 +137,4 @@ Najważniejszy jest jednak właściwy rezultat. Technologia powinna być dobrana
 
 Prześlij zdjęcia uszkodzenia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). Ocenimy możliwość naprawy bez lakierowania i przygotujemy wstępną wycenę.
 
-[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184)
+[Wyceń naprawę ze zdjęcia](https://wa.me/48884012737)

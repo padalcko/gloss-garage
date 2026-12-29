@@ -60,7 +60,7 @@ for row in seo:
   target=pages[u.removeprefix(BASE)];back={a['hreflang']:a['href'] for a in target.attrs('link') if a.get('hreflang')};check(back.get(lang)==row['url'],route+' reciprocal '+l)
  titles.append(row['title']);descs.append(row['description'])
  check('/js/script.js' not in s,route+' unnecessary form JS')
- check('https://wa.me/380667835184' in s and 'tel:+48884012737' in s,route+' contact preservation')
+ check('https://wa.me/48884012737' in s and 'tel:+48884012737' in s,route+' contact preservation')
  schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',s,re.S).group(1));slug=route.strip('/').split('/')[-1];data=json.loads((ROOT/'scripts/cases-content.json').read_text());check([x['@type'] for x in schema['@graph']]==(['WebPage','BreadcrumbList','Article'] if data.get(slug,{}).get('article') else ['WebPage','BreadcrumbList']),route+' schema')
  check(not re.search(r'"(?:aggregateRating|review|price|offers)"',json.dumps(schema)),route+' invented schema')
  check(p.attrs('img')[0]['loading']=='eager',route+' first image lazy')

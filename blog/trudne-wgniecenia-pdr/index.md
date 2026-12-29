@@ -339,4 +339,4 @@ Gloss Garage znajduje się przy ul. Szkolnej 40 w Radwanicach, w pobliżu Wrocł
 
 Prześlij zdjęcia uszkodzenia, aby wstępnie ocenić możliwość i koszt naprawy metodą PDR.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)

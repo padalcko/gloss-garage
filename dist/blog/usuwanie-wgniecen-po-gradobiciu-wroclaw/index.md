@@ -180,4 +180,4 @@ Prześlij zdjęcia pojazdu lub umów oględziny, aby ustalić możliwość zasto
 
 Gloss Garage – ul. Szkolna 40, Radwanice, Wrocław i okolice.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)

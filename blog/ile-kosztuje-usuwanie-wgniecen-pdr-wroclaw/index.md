@@ -181,6 +181,6 @@ Najlepszym sposobem na poznanie rzeczywistej ceny jest przesłanie zdjęć konkr
 
 Prześlij zdjęcia samochodu do Gloss Garage. Ocenimy możliwość wykonania naprawy PDR i przedstawimy wstępną wycenę.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz cennik](https://gg-pdr.pl/cennik/) · [Zobacz nasze realizacje PDR](https://gg-pdr.pl/realizacje/)

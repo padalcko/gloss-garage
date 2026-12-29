@@ -127,6 +127,6 @@ Guidance on assessing acceptable and unacceptable vehicle damage. The finance pr
 
 Send Gloss Garage photos of the dents and your return date. We can assess paintless repair options and provide a preliminary quote. Our workshop is at ul. Szkolna 40 in Radwanice near Wrocław.
 
-[Send photos for an estimate](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Send photos for an estimate](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)
 
 [View case studies](https://gg-pdr.pl/en/case-studies/)

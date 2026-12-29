@@ -22,7 +22,7 @@ At Gloss Garage I help owners restore the appearance of their cars without unnec
 
 I combine experience, professional tools and an individual approach to each vehicle.
 
-[Get a photo estimate](https://wa.me/380667835184) [View my case studies](https://gg-pdr.pl/en/case-studies/)
+[Get a photo estimate](https://wa.me/48884012737) [View my case studies](https://gg-pdr.pl/en/case-studies/)
 
 2020 Started working in PDR
 
@@ -214,6 +214,16 @@ I want car owners to understand PDR, when it is useful and what determines cost.
 
 The Gloss Garage blog explains limitations, compares repair methods and provides practical bodywork information.
 
+![Reflection of a PDR lamp on the bodywork of a Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+### PDR on cars with paint protection film
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/)
+
 ![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
 
 ### PDR before a leased car return
@@ -233,16 +243,6 @@ Learn which dents to assess before return, how to compare repair costs with pote
 The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
 
 [Read article](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
-
-![Deep right front wing dent on a Renault before PDR, original Gloss Garage photograph](https://gg-pdr.pl/images/realizacje/renault-pdr-wroclaw-before-01-360.webp)
-
-### PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs
-
-2026-12-14  · Serhii Zadorozhnii
-
-PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
-
-[Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
 
 [Visit the blog](https://gg-pdr.pl/en/blog/)
 
@@ -282,4 +282,4 @@ Send photographs of the damage. I will personally assess PDR suitability and pre
 
 Serhii Zadorozhnii PDR specialist | Gloss Garage
 
-[Get a photo estimate](https://wa.me/380667835184) [View pricing](https://gg-pdr.pl/en/pricing/)
+[Get a photo estimate](https://wa.me/48884012737) [View pricing](https://gg-pdr.pl/en/pricing/)

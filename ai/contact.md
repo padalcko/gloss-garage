@@ -14,7 +14,7 @@ Obszar obsługi: Wrocław i okolice. Adres warsztatu znajduje się w Radwanicach
 
 Telefon: [+48884012737](tel:+48884012737)
 
-WhatsApp: [https://wa.me/380667835184](https://wa.me/380667835184)
+WhatsApp: [https://wa.me/48884012737](https://wa.me/48884012737)
 
 Języki witryny: polski (główny), rosyjski i angielski.
 

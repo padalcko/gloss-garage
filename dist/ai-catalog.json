@@ -161,6 +161,11 @@
       "title": "PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy"
     },
     {
+      "url": "https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/",
+      "language": "pl",
+      "title": "PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?"
+    },
+    {
       "url": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/",
       "language": "pl",
       "title": "PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?"
@@ -233,6 +238,11 @@
       "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/",
       "language": "en",
       "title": "How much does paintless dent repair cost in Wrocław?"
+    },
+    {
+      "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/",
+      "language": "en",
+      "title": "PDR on a car with PPF – can dents be removed without damaging the film?"
     },
     {
       "url": "https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/",
@@ -547,6 +557,11 @@
       "url": "https://gg-pdr.pl/ru/blog/pdr-ili-pokraska-stoimost-i-vremya/",
       "language": "ru",
       "title": "PDR или покраска? Три автомобиля, 200 минут и 1100 злотых за ремонт"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/",
+      "language": "ru",
+      "title": "PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?"
     },
     {
       "url": "https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/",
@@ -2525,7 +2540,7 @@
       "url_en": "https://gg-pdr.pl/en/blog/what-determines-pdr-prices/",
       "author_id": "serhii-zadorozhnii",
       "date_published": "2026-12-10",
-      "date_modified": "2026-12-15",
+      "date_modified": "2026-12-29",
       "topic": "Technical factors in PDR repair pricing",
       "key_facts": {
         "pdr_price_from": 100,
@@ -3064,6 +3079,45 @@
       ]
     },
     {
+      "id": "pdr-with-ppf",
+      "title_pl": "PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?",
+      "title_ru": "PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?",
+      "title_en": "PDR on a car with PPF – can dents be removed without damaging the film?",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/#article",
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/#article",
+        "en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/#article"
+      },
+      "summary_pl": "Czy usuwanie wgnieceń bez lakierowania jest możliwe na aucie z folią PPF? Sprawdź ryzyko, metody i kiedy potrzebna jest wymiana folii. PDR koło Wrocławia.",
+      "summary_ru": "Можно ли удалить вмятину на автомобиле с защитной плёнкой PPF без покраски? Методы, риски, оценка и случаи, когда нужна замена плёнки. PDR возле Вроцлава.",
+      "summary_en": "Can paintless dent repair preserve paint protection film (PPF)? Learn about access, glue-pull risks, inspection and when film replacement may be needed near Wrocław.",
+      "url_pl": "https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/",
+      "url_ru": "https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/",
+      "url_en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/",
+      "author_id": "serhii-zadorozhnii",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "topic": "Paintless dent repair on vehicles with paint protection film",
+      "key_facts": {
+        "statements": [
+          "PDR may preserve both paint and PPF when the dent, film condition and panel access permit it; preservation cannot be guaranteed before inspection.",
+          "Self-healing PPF can recover from fine surface marks, not a deformation of the metal underneath.",
+          "Rear access generally avoids adhesive attachment to the film; glue pulling requires individual assessment of film age, condition, adhesion and compatibility.",
+          "Damaged or lifting PPF may require professional removal and replacement; PDR does not repair torn film or damaged paint.",
+          "Gloss Garage assesses dents at ul. Szkolna 40, 55-010 Radwanice near Wrocław, Poland; the general PDR starting price is PLN 100, not a fixed PPF repair quote."
+        ]
+      },
+      "related_realization_ids": [],
+      "related_service_ids": [
+        "pdr"
+      ],
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/index.md",
+        "ru": "https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/index.md",
+        "en": "https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/index.md"
+      }
+    },
+    {
       "id": "pdr-lease-return",
       "title_pl": "PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?",
       "title_ru": "PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?",
@@ -3180,6 +3234,7 @@
         "parking-dent-pdr",
         "pdr-cost-time-comparison-2026",
         "difficult-pdr-locations",
+        "pdr-with-ppf",
         "pdr-lease-return"
       ]
     }
@@ -3421,6 +3476,16 @@
       "canonical_source": "https://gg-pdr.pl/cennik/"
     },
     {
+      "title": "PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?",
+      "url": "https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/index.md",
+      "canonical_source": "https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/"
+    },
+    {
+      "title": "PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?",
+      "url": "https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/"
+    },
+    {
       "title": "PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?",
       "url": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/index.md",
       "canonical_source": "https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/"
@@ -3609,6 +3674,11 @@
       "title": "How much does paintless dent repair cost in Wrocław?",
       "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/index.md",
       "canonical_source": "https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/"
+    },
+    {
+      "title": "PDR on a car with PPF – can dents be removed without damaging the film?",
+      "url": "https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/"
     },
     {
       "title": "Parking dent removal in Wrocław without repainting",

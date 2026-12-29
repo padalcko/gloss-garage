@@ -10,7 +10,7 @@ GLOSS GARAGE · WROCŁAW
 
 Precision bodywork repair that preserves the original paint.
 
-[Get a repair estimate](https://wa.me/380667835184) [View case studies](https://gg-pdr.pl/en/case-studies/)
+[Get a repair estimate](https://wa.me/48884012737) [View case studies](https://gg-pdr.pl/en/case-studies/)
 
 ![Technician working on a black car under workshop lighting](https://gg-pdr.pl/images/hero-480.webp)
 
@@ -192,6 +192,16 @@ Two dents in my car roof caused by falling chestnuts were removed very quickly. 
 
 Practical information about paintless repairs, costs and our workshop experience.
 
+![Reflection of a PDR lamp on the bodywork of a Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+### PDR on cars with paint protection film
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/)
+
 ![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
 
 ### PDR before a leased car return
@@ -221,16 +231,6 @@ The hardest areas for PDR: body lines, edges and reinforcements. Gloss Garage ex
 PDR or repainting? Three cars, 200 minutes and 1,100 PLN in repairs. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
 
 [Read article](https://gg-pdr.pl/en/blog/pdr-vs-repainting-cost-and-time/)
-
-![Roof rail dent on a Mercedes-Benz GLB before PDR](https://gg-pdr.pl/images/realizacje/mercedes-glb-pdr-roof-before-360.webp)
-
-### What determines the price of PDR? Why can a small dent cost more than a large one?
-
-2026-12-10  · Serhii Zadorozhnii
-
-What determines the price of PDR? Why can a small dent cost more than a large one?. Gloss Garage explains repair suitability, costs and practical considerations for drivers near Wrocław.
-
-[Read article](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
 
 [View all articles](https://gg-pdr.pl/en/blog/)
 
@@ -276,7 +276,7 @@ Send several photographs from different angles via WhatsApp or describe the dama
 
 ### 10 Where is Gloss Garage? +
 
-Gloss Garage is at ul. Szkolna 40, Radwanice. We serve Wrocław and the surrounding area. Telephone: +48 884 012 737; WhatsApp: +380 66 783 51 84.
+Gloss Garage is at ul. Szkolna 40, Radwanice. We serve Wrocław and the surrounding area. Telephone: +48 884 012 737; WhatsApp: +48 884 012 737.
 
 Contact
 
@@ -284,7 +284,7 @@ Contact
 
 Complete the form or contact us via WhatsApp. Ideally, send several photographs of the dent taken from different angles.
 
- [Contact us on WhatsApp](https://wa.me/380667835184)
+ [Contact us on WhatsApp](https://wa.me/48884012737)
 
 Gloss Garage
 

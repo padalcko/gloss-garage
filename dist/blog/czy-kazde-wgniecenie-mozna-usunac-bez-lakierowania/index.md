@@ -154,4 +154,4 @@ Najlepszy rezultat można osiągnąć wtedy, gdy metoda naprawy jest właściwie
 
 Prześlij zdjęcia do [Gloss Garage we Wrocławiu](https://gg-pdr.pl/kontakt/). Ocenimy możliwość zastosowania PDR i przedstawimy odpowiednie rozwiązanie.
 
-[Sprawdź możliwość naprawy PDR](https://wa.me/380667835184)
+[Sprawdź możliwość naprawy PDR](https://wa.me/48884012737)

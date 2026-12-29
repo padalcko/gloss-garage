@@ -35,7 +35,7 @@ for lang,c in copy.items():
  <section class="contact-section"><div class="container"><div class="contact-cards">
  <article class="contact-card">{pin}<div><h3>{c['address']}</h3><p>{html.escape(ADDRESS.replace("Polska", "Poland") if lang == "en" else ADDRESS)}</p></div></article>
  <article class="contact-card">{phone}<div><h3>{c['phone']}</h3><a href="tel:+48884012737">+48 884 012 737</a></div></article>
- <article class="contact-card">{message}<div><h3>WhatsApp</h3><a href="https://wa.me/380667835184" target="_blank" rel="noopener noreferrer">+380 66 783 51 84</a><p>{c['photo']}</p></div></article></div>
+ <article class="contact-card">{message}<div><h3>WhatsApp</h3><a href="https://wa.me/48884012737" target="_blank" rel="noopener noreferrer">+48 884 012 737</a><p>{c['photo']}</p></div></article></div>
  </div></section>
  <section class="contact-section contact-work"><div class="container contact-work__grid"><div class="contact-work__column"><h2>{c['contact']}</h2>{form}</div>
  <div class="contact-work__column"><h2>{c['map']}</h2><div class="map contact-map">{map_content}</div><a class="btn btn--black" href="{esc(DIRECTIONS_URL)}" target="_blank" rel="noopener noreferrer">{c['route']}</a></div></div></section>'''

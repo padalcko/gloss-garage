@@ -275,6 +275,18 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
 
+/blog/pdr-na-samochodzie-z-folia-ppf/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/>; rel="canonical"
+
+/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/>; rel="canonical"
+
 /blog/pdr-przed-zwrotem-samochodu-z-leasingu/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -501,6 +513,12 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/>; rel="canonical"
+
+/en/blog/paintless-dent-repair-on-cars-with-ppf/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/>; rel="canonical"
 
 /en/blog/parking-dent-removal-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8

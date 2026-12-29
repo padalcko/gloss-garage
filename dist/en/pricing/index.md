@@ -34,4 +34,4 @@ Send several photographs from different angles showing both the panel and the sh
 
 [Find out what determines PDR prices.](https://gg-pdr.pl/en/blog/what-determines-pdr-prices/)
 
-[Send photos for an estimate](https://wa.me/380667835184) [View actual repair costs](https://gg-pdr.pl/en/case-studies/)
+[Send photos for an estimate](https://wa.me/48884012737) [View actual repair costs](https://gg-pdr.pl/en/case-studies/)

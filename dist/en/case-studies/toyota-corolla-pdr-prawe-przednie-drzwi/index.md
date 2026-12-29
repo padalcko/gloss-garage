@@ -42,4 +42,4 @@ PDR specialist | Gloss Garage
 
 Send photographs of the damage to Gloss Garage for an individual assessment and estimate.
 
-[Send photos for an estimate](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)

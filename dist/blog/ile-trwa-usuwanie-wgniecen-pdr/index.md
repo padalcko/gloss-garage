@@ -143,6 +143,6 @@ Chcesz dowiedzieć się, ile potrwa naprawa Twojego samochodu?
 
 Nasz warsztat znajduje się przy ul. Szkolnej 40 w Radwanicach pod Wrocławiem.
 
-[Wyślij zdjęcia do wyceny](https://wa.me/380667835184)
+[Wyślij zdjęcia do wyceny](https://wa.me/48884012737)
 
 [Zobacz cennik](https://gg-pdr.pl/cennik/) · [Zobacz realizacje](https://gg-pdr.pl/realizacje/)

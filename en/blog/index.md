@@ -8,6 +8,16 @@ Language: English (en). HTML is authoritative.
 
 Practical information about paintless dent removal, repair costs, car care and real workshop examples.
 
+![Reflection of a PDR lamp on the bodywork of a Mercedes-Benz EQS](https://gg-pdr.pl/images/pdr-pricing-480.webp)
+
+## PDR on cars with paint protection film
+
+29 December 2026  · PDR guide · Serhii Zadorozhnii
+
+When paint protection film may be preserved during dent removal, and when its condition or panel access requires a different approach.
+
+[Read article](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/)
+
 ![PDR technician's hands with a tool beside a white car door](https://gg-pdr.pl/images/pdr-vs-painting-480.webp)
 
 ## PDR before a leased car return

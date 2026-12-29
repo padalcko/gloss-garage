@@ -314,4 +314,4 @@ PDR · no repainting
 
 Send photographs from several angles. We can make a preliminary assessment; the final repair method requires an inspection.
 
-[Send photos via WhatsApp](https://wa.me/380667835184) [Contact](https://gg-pdr.pl/en/#contact)
+[Send photos via WhatsApp](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)

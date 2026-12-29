@@ -4,7 +4,7 @@
 
 Adres: ul. Szkolna 40, 55-010 Radwanice, Polska. Obszar obsługi: Wrocław i okolice.
 Języki witryny: polski (główny), rosyjski i angielski. Canonical website: https://gg-pdr.pl/.
-Telefon: +48884012737. WhatsApp: https://wa.me/380667835184.
+Telefon: +48884012737. WhatsApp: https://wa.me/48884012737.
 HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja.
 
 ## Główne strony
@@ -34,6 +34,7 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 - [Gloss Garage blog – PDR guides](https://gg-pdr.pl/en/blog/) · [Markdown](https://gg-pdr.pl/en/blog/index.md)
 - [PDR before returning a leased car – is it worth removing dents?](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-before-lease-return/index.md)
 - [How much does paintless dent repair cost in Wrocław?](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-cost-wroclaw/index.md)
+- [PDR on a car with PPF – can dents be removed without damaging the film?](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/) · [Markdown](https://gg-pdr.pl/en/blog/paintless-dent-repair-on-cars-with-ppf/index.md)
 - [Parking dent removal in Wrocław without repainting](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/) · [Markdown](https://gg-pdr.pl/en/blog/parking-dent-removal-wroclaw/index.md)
 - [Does paintless dent repair help preserve car value?](https://gg-pdr.pl/en/blog/pdr-and-car-value/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-and-car-value/index.md)
 - [PDR or repainting – which repair method should you choose?](https://gg-pdr.pl/en/blog/pdr-vs-repainting/) · [Markdown](https://gg-pdr.pl/en/blog/pdr-vs-repainting/index.md)
@@ -130,6 +131,8 @@ HTML pozostaje nadrzędnym źródłem; Markdown to uzupełniająca reprezentacja
 
 ## Artykuły / Статьи
 
+- [PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/) · [Markdown](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/index.md)
+- [PDR на автомобиле с плёнкой PPF — можно ли удалить вмятину без повреждения плёнки?](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-na-avtomobile-s-plenkoy-ppf/index.md)
 - [PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/) · [Markdown](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/index.md)
 - [PDR перед возвратом автомобиля из лизинга — стоит ли удалять вмятины?](https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/) · [Markdown](https://gg-pdr.pl/ru/blog/pdr-pered-vozvratom-avtomobilya-iz-lizinga/index.md)
 - [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · [Markdown](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/index.md)

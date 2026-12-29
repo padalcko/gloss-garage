@@ -24,7 +24,7 @@ W Gloss Garage we Wrocławiu pomagam właścicielom samochodów przywrócić est
 
 W swojej pracy łączę doświadczenie, profesjonalne narzędzia i indywidualne podejście do każdego samochodu.
 
-[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184) · [Zobacz moje realizacje](https://gg-pdr.pl/realizacje/)
+[Wyceń naprawę ze zdjęcia](https://wa.me/48884012737) · [Zobacz moje realizacje](https://gg-pdr.pl/realizacje/)
 
 - Początek mojej pracy w PDR: 2020
 - Profesjonalnych lamp PDR: 5
@@ -132,12 +132,12 @@ Chcę, aby właściciele samochodów wiedzieli, na czym polega technologia PDR, 
 
 Na blogu Gloss Garage wyjaśniam możliwości i ograniczenia usuwania wgnieceń bez lakierowania, porównuję technologie naprawy oraz przedstawiam praktyczne informacje dotyczące pielęgnacji i napraw karoserii.
 
+- [PDR na samochodzie z folią PPF – czy można usunąć wgniecenie bez uszkodzenia folii?](https://gg-pdr.pl/blog/pdr-na-samochodzie-z-folia-ppf/) · 29 grudnia 2026 · Serhii Zadorozhnii
+  Kiedy można zachować folię ochronną podczas usuwania wgnieceń, a kiedy jej stan lub dostęp do blachy wymagają innej metody.
 - [PDR przed zwrotem samochodu z leasingu – czy warto usunąć wgniecenia?](https://gg-pdr.pl/blog/pdr-przed-zwrotem-samochodu-z-leasingu/) · 29 grudnia 2026 · Serhii Zadorozhnii
   Dowiedz się, które wgniecenia warto ocenić przed zwrotem samochodu, jak porównać koszt naprawy z możliwymi dopłatami i zachować fabryczny lakier.
 - [Najtrudniejsze miejsca do naprawy PDR – przetłoczenia, krawędzie i wzmocnienia karoserii](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/) · 15 grudnia 2026 · Serhii Zadorozhnii
   Dlaczego niewielkie wgniecenie może być trudniejsze do usunięcia niż duże? Wyjaśniamy, jak konstrukcja karoserii, przetłoczenia i ograniczony dostęp wpływają na koszt oraz czas naprawy PDR.
-- [PDR czy lakierowanie? Trzy samochody, 200 minut i 1100 zł za naprawy](https://gg-pdr.pl/blog/pdr-czy-lakierowanie-koszty-czasu/) · 14 grudnia 2026 · Serhii Zadorozhnii
-  Trzy rzeczywiste naprawy PDR i przejrzyste porównanie kosztów oraz czasu tradycyjnego lakierowania.
 
 [Przejdź do bloga](https://gg-pdr.pl/blog/)
 
@@ -177,4 +177,4 @@ Prześlij zdjęcia uszkodzenia. Osobiście ocenię możliwość wykonania napraw
 
 Serhii Zadorozhnii — Mistrz PDR | Gloss Garage
 
-[Wyceń naprawę ze zdjęcia](https://wa.me/380667835184) · [Zobacz cennik](https://gg-pdr.pl/cennik/)
+[Wyceń naprawę ze zdjęcia](https://wa.me/48884012737) · [Zobacz cennik](https://gg-pdr.pl/cennik/)
