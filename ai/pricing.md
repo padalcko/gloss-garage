@@ -59,6 +59,7 @@ Prices are indicative starting prices. A final quote is provided after assessmen
 | [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) | 3 godziny | 800 PLN |
 | [Mercedes-Benz S-Class](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/) | 90 minut | 600 PLN |
 | [Škoda Superb](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) | 1 godzina | 300 PLN |
+| [Volkswagen Passat B7](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) | 40 minut | 300 PLN |
 
 ## Pricing limitations
 

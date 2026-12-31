@@ -1970,5 +1970,73 @@
         "bytes": 85798
       }
     ]
+  },
+  {
+    "original": "IMG_9427.jpeg",
+    "slug": "volkswagen-passat-b7-pdr-krawedz-dachu",
+    "number": 1,
+    "width": 960,
+    "height": 1280,
+    "bytes": 265579,
+    "variants": [
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 41114
+      },
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 70822
+      },
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 114804
+      },
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 159468
+      }
+    ]
+  },
+  {
+    "original": "IMG_9428.jpeg",
+    "slug": "volkswagen-passat-b7-pdr-krawedz-dachu",
+    "number": 2,
+    "width": 960,
+    "height": 1280,
+    "bytes": 281256,
+    "variants": [
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-360.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 41412
+      },
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp",
+        "width": 540,
+        "height": 720,
+        "bytes": 76172
+      },
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 122446
+      },
+      {
+        "file": "images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 179050
+      }
+    ]
   }
 ]

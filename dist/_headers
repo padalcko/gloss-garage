@@ -132,6 +132,12 @@
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/>; rel="canonical"
 
+/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/>; rel="canonical"
+
 /realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -251,6 +257,12 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/>; rel="canonical"
+
+/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/>; rel="canonical"
 
 /ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -657,6 +669,12 @@
   X-Content-Type-Options: nosniff
   X-Robots-Tag: noindex, follow
   Link: <https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/>; rel="canonical"
+
+/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, follow
+  Link: <https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/>; rel="canonical"
 
 /en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md
   Content-Type: text/markdown; charset=utf-8

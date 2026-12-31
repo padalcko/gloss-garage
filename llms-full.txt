@@ -366,6 +366,7 @@ Rozwiązanie: usunięcie wgniecenia metodą PDR, po ocenie możliwości naprawy.
 - [Renault – naprawa głębokiego wgniecenia przedniego błotnika metodą PDR](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/)
 - [Škoda Superb – naprawa prawego przedniego błotnika PDR](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/)
 - [Toyota Corolla — naprawa prawych przednich drzwi PDR](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/)
+- [Volkswagen Passat B7 – naprawa wgniecenia na krawędzi dachu metodą PDR](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/)
 - [Volkswagen Tiguan — PDR prawego tylnego błotnika](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
 - [Volvo V40 – usuwanie rozległych wgnieceń tylnego błotnika metodą PDR we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-v40-pdr/)
 - [Volvo XC90 – usuwanie wgnieceń bez lakierowania we Wrocławiu](https://gg-pdr.pl/realizacje/volvo-xc90-pdr-wroclaw/)
@@ -734,6 +735,20 @@ Problem: Wgniecenie prawych przednich drzwi.
 Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 [Pełny opis HTML](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown](https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md).
+
+Miejsce naprawy: Radwanice.
+
+## Volkswagen Passat B7
+
+Problem: Wgniecenie bocznej części dachu nad drzwiami.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) · [Markdown](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md).
+
+Czas naprawy: 40 min.
+
+Koszt naprawy: 300 zł.
 
 Miejsce naprawy: Radwanice.
 
@@ -2037,6 +2052,72 @@ PDR nie zastępuje naprawy uszkodzonej powłoki. Pęknięcia lakieru lub charakt
 Wykonaliśmy naprawę wgniecenia bez ponownego lakierowania drzwi. Dwa ujęcia z lampą ilustrują kontrolę geometrii powierzchni; nie przypisujemy im niepotwierdzonych etykiet „przed” i „po”.
 
 [Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+
+# Volkswagen Passat B7 – naprawa wgniecenia na krawędzi dachu metodą PDR
+
+Źródło HTML: [Volkswagen Passat B7 – naprawa wgniecenia na krawędzi dachu metodą PDR](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
+Język: Polski. HTML jest źródłem nadrzędnym.
+
+`https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/#article`
+
+- Samochód: Volkswagen Passat B7
+- Uszkodzenie: Wgniecenie bocznej części dachu nad drzwiami
+- Metoda: PDR — Paintless Dent Repair · `https://gg-pdr.pl/#pdr-service`
+- Autor: [Serhii Zadorozhnii](https://gg-pdr.pl/o-nas/) — Mistrz PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Wykonawca: Gloss Garage · `https://gg-pdr.pl/#business`
+- Element karoserii: boczna część dachu nad drzwiami
+- Miejsce naprawy: Radwanice
+- Data publikacji: 2026-12-31
+
+W Volkswagenie Passacie B7 usunięto wgniecenie na bocznej części dachu nad drzwiami metodą PDR. Naprawa trwała 40 minut i kosztowała 300 zł.
+
+## Szczegóły realizacji
+
+- Czas naprawy: 40 min
+- Koszt naprawy: 300 zł
+
+- Technologia: PDR
+- Lakierowanie: Nie
+
+Podana cena dotyczy tej konkretnej realizacji.
+
+Koszt kolejnej naprawy PDR ustalany jest indywidualnie.
+
+[Usuwanie wgnieceń metodą PDR](https://gg-pdr.pl/#pdr)  · [Cennik usług](https://gg-pdr.pl/cennik/)  · [Wszystkie realizacje](https://gg-pdr.pl/realizacje/)  · [Kontakt](https://gg-pdr.pl/kontakt/)  · [Najtrudniejsze miejsca do naprawy PDR](https://gg-pdr.pl/blog/trudne-wgniecenia-pdr/)
+
+[Wyślij zdjęcia uszkodzenia](https://gg-pdr.pl/#contact)
+
+## Zdjęcia
+
+![Volkswagen Passat B7 – wgniecenie bocznej części dachu widoczne w odbiciu lampy PDR przed naprawą.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-540.webp)
+
+PRZED
+
+![Volkswagen Passat B7 – boczna część dachu po usunięciu wgniecenia metodą PDR.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+PO
+
+## Wgniecenie nad drzwiami Volkswagena Passata B7
+
+Na bocznej części dachu, w pobliżu relingu i górnej krawędzi drzwi, widoczne było miejscowe wgniecenie. Na ciemnym lakierze załamania linii odbitych od lampy PDR wyraźnie pokazują deformację.
+
+## Dlaczego krawędź dachu jest wymagającym miejscem do PDR?
+
+W okolicy krawędzi dachu i słupków geometria blachy jest złożona, a dostęp do jej wewnętrznej strony bywa ograniczony przez wzmocnienia. Naprawa wymaga dobrania metody do konkretnego uszkodzenia i precyzyjnej kontroli powierzchni.
+
+## Naprawa bez lakierowania i efekt końcowy
+
+Wgniecenie usunięto metodą Paintless Dent Repair (PDR), bez ponownego lakierowania elementu. Na zdjęciu po naprawie odbicie linii lampy jest znacznie bardziej równomierne niż przed naprawą. Oba zdjęcia dokumentują rzeczywistą realizację Gloss Garage.
+
+## Ile kosztowała naprawa PDR Volkswagena Passata B7?
+
+Ta naprawa trwała 40 minut i kosztowała 300 zł. Jest to cena tej konkretnej realizacji, a nie stała stawka za naprawę dachu. Wycena podobnego uszkodzenia zależy od jego kształtu, położenia i stanu lakieru. W Gloss Garage w Radwanicach koło Wrocławia można przesłać zdjęcia do indywidualnej oceny.
+
+[Usługi PDR](https://gg-pdr.pl/#pdr) · [Kontakt](https://gg-pdr.pl/kontakt/)
+
+[Škoda Superb](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · [Volkswagen Tiguan](https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
 
 
 # Volkswagen Tiguan — PDR prawego tylnego błotnika
@@ -3511,6 +3592,72 @@ PDR не восстанавливает повреждённое лакокра�
 [Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
 
 
+# Volkswagen Passat B7 — удаление вмятины на краю крыши методом PDR
+
+Источник HTML: [Volkswagen Passat B7 — удаление вмятины на краю крыши методом PDR](https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
+Язык: Русский. HTML — основной источник.
+
+`https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/#article`
+
+- Автомобиль: Volkswagen Passat B7
+- Повреждение: Вмятина на боковой части крыши над дверями
+- Метод: PDR — Paintless Dent Repair · `https://gg-pdr.pl/ru/#pdr-service`
+- Автор: [Serhii Zadorozhnii](https://gg-pdr.pl/ru/o-nas/) — Мастер PDR · `https://gg-pdr.pl/#serhii-zadorozhnii`
+- Исполнитель: Gloss Garage · `https://gg-pdr.pl/#business`
+- Элемент кузова: боковая часть крыши над дверями
+- Место ремонта: Radwanice
+- Дата публикации: 2026-12-31
+
+На Volkswagen Passat B7 удалили вмятину на боковой части крыши над дверями методом PDR. Ремонт занял 40 минут и стоил 300 злотых.
+
+## Детали ремонта
+
+- Время ремонта: 40 мин
+- Стоимость ремонта: 300 zł
+
+- Технология: PDR
+- Покраска: Нет
+
+Указанная стоимость относится к данной работе.
+
+Стоимость следующего ремонта PDR рассчитывается индивидуально.
+
+[Удаление вмятин методом PDR](https://gg-pdr.pl/ru/#pdr)  · [Цены на услуги](https://gg-pdr.pl/ru/cennik/)  · [Все работы](https://gg-pdr.pl/ru/realizacje/)  · [Контакты](https://gg-pdr.pl/ru/kontakt/)  · [Сложные места для ремонта PDR](https://gg-pdr.pl/ru/blog/slozhnye-vmyatiny-pdr/)
+
+[Отправьте фотографии повреждения](https://gg-pdr.pl/ru/#contact)
+
+## Фотографии
+
+![Volkswagen Passat B7 — вмятина боковой части крыши в отражении лампы PDR до ремонта.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-540.webp)
+
+ДО
+
+![Volkswagen Passat B7 — боковая часть крыши после удаления вмятины методом PDR.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+ПОСЛЕ
+
+## Вмятина над дверями Volkswagen Passat B7
+
+На боковой части крыши, рядом с рейлингом и верхним краем дверей, была видна локальная вмятина. На тёмном лаке искажения отражённых линий лампы PDR хорошо показывают деформацию.
+
+## Почему край крыши относится к сложным зонам PDR?
+
+В области краёв крыши и стоек геометрия металла сложная, а доступ к внутренней поверхности может быть ограничен усилителями. Ремонт требует подбора метода под конкретное повреждение и точного контроля поверхности.
+
+## Ремонт без покраски и результат
+
+Вмятину удалили методом Paintless Dent Repair (PDR) без повторной покраски элемента. На фотографии после ремонта отражение линий лампы заметно ровнее. Оба снимка документируют реальную работу Gloss Garage.
+
+## Сколько стоил ремонт PDR Volkswagen Passat B7?
+
+Ремонт занял 40 минут и стоил 300 злотых. Это стоимость конкретной работы, а не фиксированная цена ремонта крыши. Стоимость подобного ремонта зависит от формы, расположения повреждения и состояния лакокрасочного покрытия. В Gloss Garage в Радваницах возле Вроцлава можно отправить фотографии для индивидуальной оценки.
+
+[Услуги PDR](https://gg-pdr.pl/ru/#pdr) · [Контакты](https://gg-pdr.pl/ru/kontakt/)
+
+[Škoda Superb](https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · [Volkswagen Tiguan](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
+
+
 # Volkswagen Tiguan — ремонт правого заднего крыла PDR
 
 Источник HTML: [Volkswagen Tiguan — ремонт правого заднего крыла PDR](https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
@@ -3779,6 +3926,7 @@ Prices are indicative starting prices. A final quote is provided after assessmen
 | [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) | 3 godziny | 800 PLN |
 | [Mercedes-Benz S-Class](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/) | 90 minut | 600 PLN |
 | [Škoda Superb](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) | 1 godzina | 300 PLN |
+| [Volkswagen Passat B7](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) | 40 minut | 300 PLN |
 
 ## Pricing limitations
 
@@ -9701,10 +9849,10 @@ Najlepszym sposobem na ocenę jakości pracy są rzeczywiste efekty napraw.
 
 Zobacz realizacje Gloss Garage, zdjęcia przed i po naprawie, czas wykonania oraz koszt poszczególnych prac.
 
+- [Volkswagen Passat B7](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) · 2026-12-31 · 40 minut · 300 zł
 - [Škoda Superb](https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · 2026-12-21 · 1 godzina · 300 zł
 - [Mercedes-Benz Klasa S](https://gg-pdr.pl/realizacje/mercedes-s-class-pdr-wroclaw/) · 2026-12-15 · 90 minut · 600 zł
 - [Renault](https://gg-pdr.pl/realizacje/renault-pdr-wroclaw/) · 2026-12-14 · 3 godziny · 800 zł
-- [Audi A6](https://gg-pdr.pl/realizacje/audi-a6-pdr-wroclaw/) · 2026-12-14 · 5 minut · 100 zł
 
 [Zobacz wszystkie realizacje](https://gg-pdr.pl/realizacje/)
 
@@ -9883,10 +10031,10 @@ Milwaukee · A1 Tools · Dentcraft · KECO
 
 Посмотрите выполненные работы Gloss Garage, фотографии до и после ремонта, продолжительность и стоимость выполненных работ.
 
+- [Volkswagen Passat B7](https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) · 2026-12-31 · 40 минут · 300 zł
 - [Škoda Superb](https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · 2026-12-21 · 1 час · 300 zł
 - [Mercedes-Benz S-Class](https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/) · 2026-12-15 · 90 минут · 600 zł
 - [Renault](https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/) · 2026-12-14 · 3 часа · 800 zł
-- [Audi A6](https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/) · 2026-12-14 · 5 минут · 100 zł
 
 [Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/)
 
@@ -10190,6 +10338,24 @@ Real results are the best way to assess workmanship.
 
 Explore photographs, confirmed repair times and prices.
 
+![Volkswagen Passat B7 – side section of the roof after paintless dent removal.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+Published: 31.12.2026
+
+### Volkswagen Passat B7
+
+Dent in the side section of the roof above the doors.
+
+Radwanice
+
+Repair time 40 min
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
 ![Right front fender of a Škoda Superb after paintless dent removal.](https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp)
 
 Published: 21.12.2026
@@ -10243,24 +10409,6 @@ Cost 800 PLN
 PDR · no repainting
 
 [View case study](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/)
-
-![Audi A6 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-540.webp)
-
-Published: 14.12.2026
-
-### Audi A6
-
-Localised body dent.
-
-Radwanice
-
-Repair time 5 min
-
-Cost 100 PLN
-
-PDR · no repainting
-
-[View case study](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
 
 [View all case studies](https://gg-pdr.pl/en/case-studies/)
 
@@ -12212,6 +12360,22 @@ Gloss Garage · Wrocław and surrounding area
 
 Real cars, real damage and completed repairs in Wrocław and the surrounding area. Explore dents repaired without conventional repainting.
 
+![Volkswagen Passat B7 – side section of the roof after paintless dent removal.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+Published: 31.12.2026
+
+## Volkswagen Passat B7
+
+Dent in the side section of the roof above the doors.
+
+Repair time 40 min
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
 ![Right front fender of a Škoda Superb after paintless dent removal.](https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp)
 
 Published: 21.12.2026
@@ -13141,6 +13305,77 @@ Send photographs of the damage to Gloss Garage for an individual assessment and 
 [Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
 
 
+# Volkswagen Passat B7 – Roof Edge Paintless Dent Repair
+
+HTML source: [Volkswagen Passat B7 – Roof Edge Paintless Dent Repair](https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
+Language: English (en). HTML is authoritative.
+
+Gloss Garage · Wrocław and surrounding area
+
+# Volkswagen Passat B7 – Roof Edge Paintless Dent Repair
+
+Published: 31.12.2026
+
+A dent on the side section of the roof above the doors of a Volkswagen Passat B7 was removed using PDR. The repair took 40 minutes and cost PLN 300.
+
+## Repair details
+
+Repair time 40 min
+
+Repair cost 300 PLN
+
+Method PDR
+
+Repainting No
+
+The price applies to this specific repair.
+
+The cost of another PDR repair is assessed individually.
+
+[Paintless Dent Repair](https://gg-pdr.pl/en/#pdr)  · [Service pricing](https://gg-pdr.pl/en/pricing/)  · [All case studies](https://gg-pdr.pl/en/case-studies/)  · [Contact](https://gg-pdr.pl/en/contact/)  · [The hardest areas for PDR](https://gg-pdr.pl/en/blog/difficult-pdr-locations-body-lines-reinforcements/)
+
+[Send photos of the damage](https://gg-pdr.pl/en/#contact)
+
+## Repair photographs
+
+![Volkswagen Passat B7 – roof side dent reflected in the PDR inspection light before repair.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-540.webp)
+
+BEFORE
+
+![Volkswagen Passat B7 – side section of the roof after paintless dent removal.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+AFTER
+
+## Dent above the doors of a Volkswagen Passat B7
+
+A localised dent was visible on the side section of the roof near the roof rail and the upper door edge. The reflected lines from the PDR inspection light clearly reveal the deformation in the dark paint.
+
+## Why is the roof edge a challenging area for PDR?
+
+Roof edges and pillars feature complex metal geometry, and reinforcement may restrict access from behind. Each dent requires a suitable repair method and precise surface control.
+
+## Paintless repair and the result
+
+The dent was removed using Paintless Dent Repair (PDR) without repainting the panel. In the after photograph, the reflected inspection-light lines are noticeably more regular than before the repair. Both images document the actual Gloss Garage work.
+
+## How much did the Volkswagen Passat B7 PDR repair cost?
+
+This repair took 40 minutes and cost PLN 300. This is the actual price of this specific job, not a fixed roof repair tariff. The cost of similar damage depends on its shape, location and paint condition. Send photos to Gloss Garage in Radwanice near Wrocław for an individual estimate.
+
+![Serhii Zadorozhnii](https://gg-pdr.pl/images/serhii-zadorozhnii-avatar.webp)
+
+[Serhii Zadorozhnii](https://gg-pdr.pl/en/about/)
+
+PDR specialist | Gloss Garage
+
+## Have a similar dent on the roof or above the doors?
+
+Contact Gloss Garage, send us photographs of the damage and receive an individual repair estimate. We provide professional Paintless Dent Repair services in Wrocław, Radwanice and the surrounding area.
+
+[Send photos for an estimate](https://wa.me/48884012737) [Contact](https://gg-pdr.pl/en/#contact)
+
+
 # Volkswagen Tiguan – paintless dent repair near Wrocław
 
 HTML source: [Volkswagen Tiguan – paintless dent repair near Wrocław](https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/)
@@ -13411,6 +13646,24 @@ Paintless dent removal often takes considerably less time than conventional body
 
 See recent repairs at Gloss Garage: real vehicles, damage, repair times and prices.
 
+![Volkswagen Passat B7 – side section of the roof after paintless dent removal.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+Published: 31.12.2026
+
+### Volkswagen Passat B7
+
+Dent in the side section of the roof above the doors.
+
+Radwanice
+
+Repair time 40 min
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
 ![Right front fender of a Škoda Superb after paintless dent removal.](https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp)
 
 Published: 21.12.2026
@@ -13464,24 +13717,6 @@ Cost 800 PLN
 PDR · no repainting
 
 [View case study](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/)
-
-![Audi A6 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-540.webp)
-
-Published: 14.12.2026
-
-### Audi A6
-
-Localised body dent.
-
-Radwanice
-
-Repair time 5 min
-
-Cost 100 PLN
-
-PDR · no repainting
-
-[View case study](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
 
 [View all case studies](https://gg-pdr.pl/en/case-studies/)
 

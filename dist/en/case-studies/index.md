@@ -10,6 +10,22 @@ Gloss Garage · Wrocław and surrounding area
 
 Real cars, real damage and completed repairs in Wrocław and the surrounding area. Explore dents repaired without conventional repainting.
 
+![Volkswagen Passat B7 – side section of the roof after paintless dent removal.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+Published: 31.12.2026
+
+## Volkswagen Passat B7
+
+Dent in the side section of the roof above the doors.
+
+Repair time 40 min
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
 ![Right front fender of a Škoda Superb after paintless dent removal.](https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp)
 
 Published: 21.12.2026

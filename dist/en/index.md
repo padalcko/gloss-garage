@@ -60,6 +60,24 @@ Paintless dent removal often takes considerably less time than conventional body
 
 See recent repairs at Gloss Garage: real vehicles, damage, repair times and prices.
 
+![Volkswagen Passat B7 – side section of the roof after paintless dent removal.](https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-540.webp)
+
+Published: 31.12.2026
+
+### Volkswagen Passat B7
+
+Dent in the side section of the roof above the doors.
+
+Radwanice
+
+Repair time 40 min
+
+Cost 300 PLN
+
+PDR · no repainting
+
+[View case study](https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/)
+
 ![Right front fender of a Škoda Superb after paintless dent removal.](https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after-540.webp)
 
 Published: 21.12.2026
@@ -113,24 +131,6 @@ Cost 800 PLN
 PDR · no repainting
 
 [View case study](https://gg-pdr.pl/en/case-studies/renault-pdr-wroclaw/)
-
-![Audi A6 – Bodywork after paintless dent removal](https://gg-pdr.pl/images/realizacje/audi-a6-pdr-wroclaw-after-540.webp)
-
-Published: 14.12.2026
-
-### Audi A6
-
-Localised body dent.
-
-Radwanice
-
-Repair time 5 min
-
-Cost 100 PLN
-
-PDR · no repainting
-
-[View case study](https://gg-pdr.pl/en/case-studies/audi-a6-pdr-wroclaw/)
 
 [View all case studies](https://gg-pdr.pl/en/case-studies/)
 

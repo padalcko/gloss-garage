@@ -273,6 +273,19 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp"
   },
   {
+    "url": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+    "title": "Volkswagen Passat B7 – PDR krawędzi dachu | Gloss Garage Wrocław",
+    "description": "Usuwanie wgniecenia na bocznej części dachu VW Passat B7 bez lakierowania. Naprawa PDR w 40 minut za 300 zł. Zdjęcia przed i po, Radwanice koło Wrocławia.",
+    "canonical": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "en": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "x-default": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-960.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/ru/realizacje/",
     "title": "Работы Gloss Garage — примеры ремонта PDR во Вроцлаве",
     "description": "Реальные работы Gloss Garage во Вроцлаве и окрестностях. Фото и описания удаления вмятин на дверях и крыльях методом PDR без покраски.",
@@ -546,6 +559,19 @@
     "og_image": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp"
   },
   {
+    "url": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+    "title": "Volkswagen Passat B7 — PDR края крыши | Gloss Garage Вроцлав",
+    "description": "Удаление вмятины на боковой части крыши VW Passat B7 без покраски. PDR за 40 минут, 300 PLN. Фото до и после, Радванице возле Вроцлава.",
+    "canonical": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "en": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "x-default": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-960.webp"
+  },
+  {
     "url": "https://gg-pdr.pl/en/case-studies/",
     "title": "PDR case studies in Wrocław | Gloss Garage",
     "description": "Real paintless dent repairs by Gloss Garage in Wrocław and the surrounding area. See authentic photographs and repair descriptions.",
@@ -817,5 +843,18 @@
       "x-default": "https://gg-pdr.pl/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/"
     },
     "og_image": "https://gg-pdr.pl/images/realizacje/skoda-superb-prawy-przedni-blotnik-pdr-after.webp"
+  },
+  {
+    "url": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/",
+    "title": "Volkswagen Passat B7 Roof Edge Dent Repair | Gloss Garage Wrocław",
+    "description": "Paintless dent repair on the roof side of a VW Passat B7, completed in 40 minutes for PLN 300. Before-and-after photos, Radwanice near Wrocław.",
+    "canonical": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/",
+    "hreflang": {
+      "pl": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "en": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "x-default": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/"
+    },
+    "og_image": "https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-960.webp"
   }
 ]

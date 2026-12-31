@@ -360,6 +360,11 @@
       "title": "Toyota Corolla – paintless dent repair near Wrocław"
     },
     {
+      "url": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "language": "en",
+      "title": "Volkswagen Passat B7 – Roof Edge Paintless Dent Repair"
+    },
+    {
       "url": "https://gg-pdr.pl/en/case-studies/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
       "language": "en",
       "title": "Volkswagen Tiguan – paintless dent repair near Wrocław"
@@ -507,6 +512,11 @@
       "url": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "language": "pl",
       "title": "Toyota Corolla — naprawa prawych przednich drzwi PDR"
+    },
+    {
+      "url": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "language": "pl",
+      "title": "Volkswagen Passat B7 – naprawa wgniecenia na krawędzi dachu metodą PDR"
     },
     {
       "url": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
@@ -711,6 +721,11 @@
       "url": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/",
       "language": "ru",
       "title": "Toyota Corolla — удаление вмятины на правой передней двери"
+    },
+    {
+      "url": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "language": "ru",
+      "title": "Volkswagen Passat B7 — удаление вмятины на краю крыши методом PDR"
     },
     {
       "url": "https://gg-pdr.pl/ru/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/",
@@ -2519,6 +2534,84 @@
         "en": "https://gg-pdr.pl/en/case-studies/skoda-superb-prawy-przedni-blotnik-pdr/index.md"
       },
       "damage_count": 1
+    },
+    {
+      "id": "volkswagen-passat-b7-pdr-krawedz-dachu",
+      "vehicle_make": "Volkswagen",
+      "vehicle_model": "Passat B7",
+      "vehicle_name": "Volkswagen Passat B7",
+      "schema_id": {
+        "pl": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/#article",
+        "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/#article",
+        "en": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/#article"
+      },
+      "service": "pdr",
+      "author": "Serhii Zadorozhnii",
+      "damage_location": {
+        "pl": "boczna część dachu nad drzwiami",
+        "ru": "боковая часть крыши над дверями",
+        "en": "side section of the roof above the doors"
+      },
+      "damage_description": {
+        "pl": "Wgniecenie bocznej części dachu nad drzwiami",
+        "ru": "Вмятина на боковой части крыши над дверями",
+        "en": "Dent in the side section of the roof above the doors"
+      },
+      "repair_method": "Paintless Dent Repair",
+      "repair_result": null,
+      "repair_duration_minutes": 40,
+      "repair_price": 300,
+      "currency": "PLN",
+      "city": "Radwanice",
+      "publication_date": "2026-12-31",
+      "technician_id": "serhii-zadorozhnii",
+      "images": [
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-01-960.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Volkswagen Passat B7 – wgniecenie bocznej części dachu widoczne w odbiciu lampy PDR przed naprawą.",
+            "ru": "Volkswagen Passat B7 — вмятина боковой части крыши в отражении лампы PDR до ремонта.",
+            "en": "Volkswagen Passat B7 – roof side dent reflected in the PDR inspection light before repair."
+          },
+          "phase": "before"
+        },
+        {
+          "url": "https://gg-pdr.pl/images/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu-02-960.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": {
+            "pl": "Volkswagen Passat B7 – boczna część dachu po usunięciu wgniecenia metodą PDR.",
+            "ru": "Volkswagen Passat B7 — боковая часть крыши после удаления вмятины методом PDR.",
+            "en": "Volkswagen Passat B7 – side section of the roof after paintless dent removal."
+          },
+          "phase": "after"
+        }
+      ],
+      "localized_content": {
+        "pl": {
+          "title": "Volkswagen Passat B7 – naprawa wgniecenia na krawędzi dachu metodą PDR",
+          "damage_description": "Wgniecenie bocznej części dachu nad drzwiami"
+        },
+        "ru": {
+          "title": "Volkswagen Passat B7 — удаление вмятины на краю крыши методом PDR",
+          "damage_description": "Вмятина на боковой части крыши над дверями"
+        },
+        "en": {
+          "title": "Volkswagen Passat B7 – Roof Edge Paintless Dent Repair",
+          "damage_description": "Dent in the side section of the roof above the doors"
+        }
+      },
+      "url_pl": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "url_ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "url_en": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/",
+      "markdown_urls": {
+        "pl": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md",
+        "ru": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md",
+        "en": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/index.md"
+      },
+      "damage_count": 1
     }
   ],
   "articles": [
@@ -3220,7 +3313,8 @@
         "audi-a6-pdr-wroclaw",
         "renault-pdr-wroclaw",
         "mercedes-s-class-pdr-wroclaw",
-        "skoda-superb-prawy-przedni-blotnik-pdr"
+        "skoda-superb-prawy-przedni-blotnik-pdr",
+        "volkswagen-passat-b7-pdr-krawedz-dachu"
       ],
       "related_article_ids": [
         "pdr-price-factors",
@@ -3356,6 +3450,11 @@
       "canonical_source": "https://gg-pdr.pl/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
     },
     {
+      "title": "Volkswagen Passat B7 – naprawa wgniecenia na krawędzi dachu metodą PDR",
+      "url": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md",
+      "canonical_source": "https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/"
+    },
+    {
       "title": "Volkswagen Tiguan — PDR prawego tylnego błotnika",
       "url": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/index.md",
       "canonical_source": "https://gg-pdr.pl/realizacje/volkswagen-tiguan-pdr-prawy-tylny-blotnik/"
@@ -3454,6 +3553,11 @@
       "title": "Toyota Corolla — удаление вмятины на правой передней двери",
       "url": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
       "canonical_source": "https://gg-pdr.pl/ru/realizacje/toyota-corolla-pdr-prawe-przednie-drzwi/"
+    },
+    {
+      "title": "Volkswagen Passat B7 — удаление вмятины на краю крыши методом PDR",
+      "url": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md",
+      "canonical_source": "https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/"
     },
     {
       "title": "Volkswagen Tiguan — ремонт правого заднего крыла PDR",
@@ -3794,6 +3898,11 @@
       "title": "Toyota Corolla – paintless dent repair near Wrocław",
       "url": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/index.md",
       "canonical_source": "https://gg-pdr.pl/en/case-studies/toyota-corolla-pdr-prawe-przednie-drzwi/"
+    },
+    {
+      "title": "Volkswagen Passat B7 – Roof Edge Paintless Dent Repair",
+      "url": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/index.md",
+      "canonical_source": "https://gg-pdr.pl/en/case-studies/volkswagen-passat-b7-pdr-krawedz-dachu/"
     },
     {
       "title": "Volkswagen Tiguan – paintless dent repair near Wrocław",

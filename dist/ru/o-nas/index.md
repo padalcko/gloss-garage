@@ -119,10 +119,10 @@ Milwaukee · A1 Tools · Dentcraft · KECO
 
 Посмотрите выполненные работы Gloss Garage, фотографии до и после ремонта, продолжительность и стоимость выполненных работ.
 
+- [Volkswagen Passat B7](https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) · 2026-12-31 · 40 минут · 300 zł
 - [Škoda Superb](https://gg-pdr.pl/ru/realizacje/skoda-superb-prawy-przedni-blotnik-pdr/) · 2026-12-21 · 1 час · 300 zł
 - [Mercedes-Benz S-Class](https://gg-pdr.pl/ru/realizacje/mercedes-s-class-pdr-wroclaw/) · 2026-12-15 · 90 минут · 600 zł
 - [Renault](https://gg-pdr.pl/ru/realizacje/renault-pdr-wroclaw/) · 2026-12-14 · 3 часа · 800 zł
-- [Audi A6](https://gg-pdr.pl/ru/realizacje/audi-a6-pdr-wroclaw/) · 2026-12-14 · 5 минут · 100 zł
 
 [Посмотреть все работы](https://gg-pdr.pl/ru/realizacje/)
 

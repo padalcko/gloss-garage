@@ -230,6 +230,20 @@ Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
 
 Miejsce naprawy: Radwanice.
 
+## Volkswagen Passat B7
+
+Problem: Wgniecenie bocznej części dachu nad drzwiami.
+
+Rozwiązanie: naprawa metodą PDR bez ponownego lakierowania.
+
+[Pełny opis HTML](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) · [Markdown](https://gg-pdr.pl/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md) · [Русский](https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/) · [Markdown RU](https://gg-pdr.pl/ru/realizacje/volkswagen-passat-b7-pdr-krawedz-dachu/index.md).
+
+Czas naprawy: 40 min.
+
+Koszt naprawy: 300 zł.
+
+Miejsce naprawy: Radwanice.
+
 ## Volkswagen Tiguan
 
 Problem: Wgniecenie prawego tylnego błotnika.
